@@ -1,0 +1,7 @@
+deploy/
+out/
+node_modules/
+.dev.vars
+.wrangler/
+*.zip
+__pycache__/

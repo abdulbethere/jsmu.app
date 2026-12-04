@@ -1,0 +1,4 @@
+# Local testing only (wrangler dev). Never set these on the live worker.
+DEV_AUTH=1
+BANK_URL=http://127.0.0.1:8775/data/battle-bank.json
+STUDY_MIN_MS=1000
