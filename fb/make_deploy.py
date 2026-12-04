@@ -54,7 +54,7 @@ rep('<p class="cp">© ${new Date().getFullYear()} jsmu.app</p></footer>`;','<p c
 # --- link previews, icons and install metadata
 for f in ['og.jpg','icon-192.png','icon-512.png']:shutil.copy(SRC+'/brand/'+f,f'{OUT}/'+f)
 shutil.copy(SRC+'/brand/icon-180.png',f'{OUT}/apple-touch-icon.png');shutil.copy(SRC+'/brand/icon-32.png',f'{OUT}/favicon-32.png')
-json.dump({"name":"jsmu.app","short_name":"jsmu.app","description":"Past-paper MCQs, OSPE stations, flashcards and high-yield notes for JSMU first and second year MBBS.","start_url":"/","scope":"/","display":"standalone","background_color":"#FBF7F1","theme_color":"#3E1726","icons":[{"src":"/icon-192.png","sizes":"192x192","type":"image/png"},{"src":"/icon-512.png","sizes":"512x512","type":"image/png"},{"src":"/icon-512.png","sizes":"512x512","type":"image/png","purpose":"maskable"}]},open(f'{OUT}/site.webmanifest','w'))
+json.dump({"name":"jsmu.app","short_name":"jsmu.app","description":"Past-paper MCQs, OSPE stations, flashcards and high-yield notes for JSMU first, second and third year MBBS.","start_url":"/","scope":"/","display":"standalone","background_color":"#FBF7F1","theme_color":"#3E1726","icons":[{"src":"/icon-192.png","sizes":"192x192","type":"image/png"},{"src":"/icon-512.png","sizes":"512x512","type":"image/png"},{"src":"/icon-512.png","sizes":"512x512","type":"image/png","purpose":"maskable"}]},open(f'{OUT}/site.webmanifest','w'))
 D='All in one app made for JSMU exams: past-paper MCQs, OSPE stations, flashcards, high-yield notes and analytics.'
 OGD='All in one app made for JSMU exams.'
 meta=f'''<meta name="description" content="{D}">
@@ -91,7 +91,8 @@ def hv(path):return hashlib.md5(open(path,'rb').read()).hexdigest()[:10]
 for fpath in re.findall(r'<script src="((?:data|js)/[^"?]+\.js)"></script>',h):
     h=h.replace(f'<script src="{fpath}"></script>',f'<script src="{fpath}?v={hv(OUT+"/"+fpath)}"></script>')
 # year content files are loaded by the yearboot script: give them version hashes too
-_yf=sorted({f for fs in json.loads(re.search(r'window\.JSMU_YEARS=(\{.*?\});',h).group(1).replace("'",'"').replace('{1:','{"1":').replace(',2:',',"2":')).values() for f in fs})
+_yj=re.search(r'window\.JSMU_YEARS=(\{.*?\});',h).group(1).replace("'",'"')
+_yf=sorted({f for fs in json.loads(re.sub(r'([{,])(\d+):',r'\1"\2":',_yj)).values() for f in fs})
 h=h.replace('<script id="yearboot">','<script>window.JSMU_V='+json.dumps({f:hv(OUT+'/'+f) for f in _yf})+'</script>\n<script id="yearboot">',1)
 build=hashlib.md5(h.encode()).hexdigest()[:12]
 h=h.replace('<script src="js/config.js','<script>window.JSMU_BUILD="'+build+'"</script>\n<script src="js/config.js',1)

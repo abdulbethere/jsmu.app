@@ -1,0 +1,124 @@
+## Pathology
+# Oral cavity lesions
+- Discuss aphthous ulcers, fibroproliferative lesions, precancerous lesions and squamous cell carcinoma
+# Salivary gland disease
+- Discuss xerostomia, sialadenitis, mucocele and salivary gland tumours
+# Congenital anomalies of the GIT
+- Describe atresia, fistulae, diaphragmatic hernia, omphalocele, Meckel diverticulum, pyloric stenosis and Hirschsprung disease
+# Oesophageal disease
+- Explain obstruction, varices, achalasia, oesophagitis and Barrett oesophagus
+- Classify oesophageal tumours and their pathogenesis
+# Gastritis and peptic ulcer disease
+- Describe acute gastritis, stress-related mucosal disease and chronic (H. pylori, autoimmune) gastritis
+- Discuss peptic ulcer disease and complications of chronic gastritis
+# Gastric polyps and tumours
+- Discuss gastric polyps, adenocarcinoma, lymphoma, carcinoid and GIST
+# Intestinal obstruction, ischaemic bowel and angiodysplasia
+- Describe types of obstruction and ischaemic bowel disease
+# Malabsorption and diarrhoea
+- Discuss coeliac disease, lactase deficiency, cystic fibrosis and Whipple disease
+# IBS, inflammatory bowel disease and colitis
+- Differentiate Crohn disease and ulcerative colitis and their complications
+# Intestinal polyps and tumours
+- Classify polyps; FAP, HNPCC and the adenoma-carcinoma sequence
+- Discuss anal tumours, haemorrhoids, appendicitis and peritonitis
+# General features of liver disease
+- Describe liver injury, liver failure, portal hypertension and liver function tests
+# Hepatitis: viral, autoimmune and drug-induced
+- Discuss morphology of viral hepatitis, autoimmune and drug-induced hepatitis
+# Alcoholic and non-alcoholic fatty liver disease
+- Explain the pathogenesis and morphology of ALD and NAFLD
+# Storage and metabolic liver disease
+- Discuss haemochromatosis, Wilson disease and alpha-1 antitrypsin deficiency
+# Cholestatic disease and biliary tree
+- Describe jaundice, cholestasis, biliary atresia, PBC and PSC
+# Circulatory and pregnancy-related liver disease
+- Describe circulatory liver disorders, graft-versus-host disease and liver disease of pregnancy
+# Liver tumours
+- Classify benign and malignant liver tumours
+# Gallbladder disease
+- Discuss cholecystitis, cholelithiasis and carcinoma of the gallbladder
+# Pancreatic disease
+- Discuss pancreatitis, pseudocysts, cystic neoplasms and pancreatic carcinoma
+## Microbiology
+# Upper GIT infections: H. pylori and Candida
+- Discuss properties, pathogenesis and diagnosis of H. pylori and Candida
+# Food poisoning organisms
+- Discuss S. aureus, Listeria, Bacillus cereus, Clostridium botulinum and C. perfringens
+# Infectious enterocolitis
+- Discuss E. coli, Vibrio, Campylobacter, Yersinia, Salmonella and Shigella
+# Typhoid fever
+- Discuss agents, laboratory diagnosis, treatment and prevention of typhoid
+# GIT viruses
+- Discuss polio and rotavirus
+# Hepatotropic viruses
+- Discuss hepatitis A, E and G and hepatitis B, C and D
+# Intestinal protozoa
+- Discuss Entamoeba histolytica, Giardia and Cryptosporidium
+# Cestodes and trematodes
+- Discuss Taenia, Diphyllobothrium, Echinococcus, Hymenolepis, Schistosoma, Clonorchis, Paragonimus and Fasciola
+# Intestinal nematodes
+- Discuss Enterobius, Ascaris, Trichuris, hookworms, Strongyloides and Trichinella
+## Pharmacology
+# Prokinetics and antiemetics
+- Classify prokinetic and antiemetic drugs
+# Drugs for acid peptic disease and H. pylori
+- Classify drugs for acid peptic disease and H. pylori regimens
+# Drugs for viral hepatitis
+- Discuss antiviral drugs and interferons in viral hepatitis
+# Laxatives
+- Classify laxatives and purgatives
+# Drugs for amoebiasis, diarrhoea and IBS
+- Classify antiamoebic and antidiarrhoeal drugs and IBS treatment
+# Anthelmintic drugs
+- Classify anthelmintic drugs and their pharmacology
+# Treatment of typhoid
+- Discuss drug regimens used in typhoid
+## Forensic Medicine
+# Head injuries
+- Describe scalp injuries, skull fractures and intracranial haemorrhages
+- Describe brain and spinal injuries, coup and contrecoup injury
+# Injuries of face, neck, chest, abdomen and pelvis
+- Describe cut throat, whiplash, chest and abdominal injuries
+# Road traffic accidents and blast injuries
+- Describe pedestrian, driver and motorcyclist injuries and seat belt syndrome
+- Classify explosives and blast injuries
+# Causes of death due to trauma
+- Describe immediate and delayed causes of death from wounds
+# Forensic psychiatry
+- Describe the Mental Health Ordinance 2001, legal insanity and McNaughton rule
+# Metallic poisons
+- Describe arsenic, mercury, lead and copper poisoning
+# Food poisoning and opium
+- Differentiate toxin-type and infection-type food poisoning; opium poisoning
+# Corrosives, organic acids and phosphorus
+- Describe mineral acids, oxalic and carbolic acid, cyanide, alkalis and phosphorus poisoning
+# Household poisons and drug dependence
+- Describe common household poisons and drug addiction
+## Community Medicine
+# Nutrition and balanced diet
+- Classify macro- and micronutrients and calculate energy value
+# Food hygiene and food poisoning
+- Discuss food hazards, preservation, fortification and adulteration
+# Nutritional assessment and malnutrition
+- Describe growth charts and assessment, classification and prevention of malnutrition
+# Hepatitis prevention
+- Discuss epidemiology and the hepatitis control programme in Pakistan
+# Enteric fever, diarrhoeal disease and cholera
+- Describe epidemiology and prevention of each
+# Worm infestations, amoebiasis and leishmaniasis
+- Describe epidemiology and prevention
+# Water pollution and purification
+- Classify water-related diseases and methods of water purification
+# School health services and travel medicine
+- Describe components of school health and prevention of travellers' diseases
+# Eating disorders
+- Define anorexia and bulimia nervosa and their public health impact
+## Medicine
+# Approach to epigastric pain and jaundice
+- Explain differential diagnosis and investigations
+# Approach to acute and chronic diarrhoea
+- Explain differential diagnosis and management
+## Surgery
+# Surgical and tropical infections and nutrition
+- Discuss surgical aspects of viral and tropical gut infections and nutritional support

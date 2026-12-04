@@ -1,0 +1,119 @@
+## Pathology
+# Classification of anaemia
+- Define anaemia, red cell indices and their reference ranges
+- Classify anaemia by mechanism and morphology; effects of blood loss
+# Megaloblastic anaemia and anaemia of chronic disease
+- Discuss vitamin B12 and folate metabolism, pernicious anaemia and blood findings
+- Discuss anaemia of chronic disease, renal, liver and endocrine disease
+# Iron deficiency, aplastic anaemia and polycythaemia
+- Describe iron metabolism and the pathogenesis and morphology of iron deficiency anaemia
+- Discuss aplastic anaemia, pure red cell aplasia, myelophthisic anaemia and polycythaemia
+# Haemolytic anaemias
+- Describe extravascular and intravascular haemolysis, hereditary spherocytosis and G6PD deficiency
+- Discuss sickle cell disease, PNH, immunohaemolytic anaemia and Coombs tests
+# Thalassaemia syndromes
+- Classify thalassaemia; pathogenesis and morphology of beta and alpha thalassaemia
+# Non-neoplastic white cell disorders
+- Discuss neutropenia, leukocytosis and lymphadenitis
+# Acute leukaemia
+- Describe the pathogenesis, morphology and clinical features of ALL and AML
+# Non-Hodgkin lymphoma
+- Discuss CLL/SLL, follicular, diffuse large B-cell, Burkitt, mantle cell lymphoma and hairy cell leukaemia
+# Hodgkin lymphoma
+- Discuss subtypes of HL, differences from NHL and Ann Arbor staging
+# Myeloproliferative disorders and myelodysplastic syndrome
+- Describe CML, polycythaemia vera, essential thrombocythaemia, primary myelofibrosis and MDS
+# Bleeding disorders
+- Discuss thrombocytopenia, ITP, Bernard-Soulier syndrome and Glanzmann thrombasthenia
+- Discuss DIC, TTP and HUS
+# Coagulation disorders
+- Describe von Willebrand disease and haemophilia A and B
+# Safe blood transfusion
+- Discuss indications, pre-transfusion testing, monitoring and complications of transfusion
+## Microbiology
+# Zoonotic gram-negative rods
+- Discuss Francisella, Yersinia, Pasteurella, Bartonella and Brucella
+# Rickettsiae
+- Describe properties, diseases, transmission and diagnosis of rickettsial infections
+# Arboviruses
+- Discuss dengue, yellow fever, chikungunya and Ebola
+# HIV
+- Discuss properties, replication, transmission, pathogenesis and prevention of HIV/AIDS
+# Blood and tissue protozoa
+- Discuss Plasmodium, Leishmania and Toxoplasma: pathogenesis, clinical findings and diagnosis
+# Tissue nematodes
+- Discuss Wuchereria, Dracunculus and Ancylostoma
+# Serological testing
+- Discuss agglutination, precipitation, immunofluorescence and ELISA
+# Patient safety and infection control
+- Discuss patient safety culture and risk management
+## Pharmacology
+# Drugs used in anaemia and haematopoietic growth factors
+- Explain the pharmacology of iron, vitamin B12, folic acid and growth factors
+# Anticoagulants, fibrinolytics and thrombolytics
+- Classify and discuss anticoagulant, fibrinolytic and thrombolytic drugs
+# Principles of antimicrobial therapy
+- Classify antimicrobials, mechanisms of action, spectra and resistance
+# Cell wall synthesis inhibitors
+- Describe penicillins, cephalosporins and other cell wall inhibitors
+# Protein synthesis inhibitors
+- Describe the pharmacology of protein synthesis inhibitors
+# Sulfonamides, trimethoprim and fluoroquinolones
+- Explain the pharmacology, uses and adverse effects of antimetabolites and fluoroquinolones
+# Antiviral drugs
+- Classify antivirals (except hepatitis drugs) and their mode of action
+# Antimalarial drugs
+- Classify antimalarial drugs and their uses and adverse effects
+# Immunosuppressants and immunomodulators
+- Describe immunosuppressant and immunomodulator drugs
+# Anticancer drugs
+- Classify anticancer drugs by cell-cycle specificity and their pharmacology
+# Antifungal drugs
+- Classify antifungal drugs and their pharmacology
+# Antiseptics and disinfectants
+- Classify antiseptics and disinfectants and their properties
+## Forensic Medicine
+# Biological stains: blood and semen
+- Describe tests for blood stains and blood stain pattern analysis
+- Describe tests for seminal stains and their medicolegal importance
+# Analytic techniques
+- Explain chromatography, spectrophotometry and the Stas-Otto process
+# Laws in relation to the medical profession
+- Describe medical ethics, bioethics and the Pakistan Medical Commission
+- Explain consent, professional misconduct and negligence (res ipsa loquitur, vicarious liability)
+- Discuss the Transplantation of Human Organs and Tissues Act 2010 and euthanasia
+# Alcohol poisoning
+- Describe metabolism, intoxication, examination of a drunk person and methyl alcohol poisoning
+# Blood grouping and paternity
+- Discuss medicolegal importance of ABO and Rh groups
+# Kerosene and petroleum poisoning
+- Describe features, treatment and postmortem findings of hydrocarbon poisoning
+## Community Medicine
+# Nutritional anaemia
+- Classify anaemia; causes, consequences, prevention and control of nutritional anaemia
+# Immunity, vaccines and cold chain
+- Describe live and killed vaccines, adverse events following immunisation and the cold chain
+# Expanded Programme on Immunisation
+- Discuss the EPI programme in Pakistan
+# Cancer epidemiology and prevention
+- Discuss carcinogens and levels of prevention of cancer
+# Malaria and dengue
+- Explain the epidemiology, vectors, prevention and control of malaria and dengue
+# Thalassaemia and sickle cell disease in Pakistan
+- Discuss the prevalence of thalassaemia and sickle cell disease
+# Hospital-acquired infections
+- Describe surveillance, epidemiology and prevention of nosocomial infections
+# Safe blood transfusion policy
+- Discuss transfusion policy, adverse events and blood safety guidelines
+## Medicine
+# Approach to anaemia and bleeding disorders
+- Discuss aetiology, investigations and management of anaemia and bleeding disorders
+## Surgery
+# Metabolic response to injury
+- Explain mediators and the ebb and flow model of the response to injury
+# Fluids and electrolytes
+- Describe fluid compartments and perioperative fluid requirements
+# Wound healing
+- Describe phases of wound healing, keloids, hypertrophic scars and compartment syndrome
+# Surgical infections
+- Discuss surgical site infections, gas gangrene, necrotising fasciitis and prevention

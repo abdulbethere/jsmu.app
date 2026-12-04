@@ -1,0 +1,175 @@
+## Pathology
+# Cellular responses to stress and adaptation
+- Define pathology, pathogenesis and adaptation
+- Describe the causes and mechanisms of hypertrophy, hyperplasia, atrophy and metaplasia
+# Cell injury and cell death
+- List the causes and types of cell injury
+- Discuss reversible and irreversible injury
+# Necrosis
+- Discuss the pathological and morphological types of necrosis
+# Mechanisms of cell injury
+- Describe ATP depletion, mitochondrial damage, calcium influx, free radicals, membrane and DNA damage
+- Discuss ischaemia-reperfusion injury and chemical injury
+# Apoptosis
+- Discuss causes, morphology, biochemistry and pathways of apoptosis, and necroptosis
+# Intracellular accumulations
+- Discuss pigments, hyaline change and lipid, protein and glycogen accumulation
+# Acute inflammation and its mediators
+- Define and classify inflammation and the sequence of acute inflammation
+- Describe the main inflammatory mediators
+# Chronic and granulomatous inflammation
+- Describe morphological patterns and outcomes of acute inflammation
+- Describe the cells, mediators and systemic effects of chronic inflammation
+- Discuss the pathogenesis, causes and morphology of granulomas
+# Tissue repair and healing
+- Describe regeneration, scar formation and factors affecting repair
+- Contrast healing by first and second intention and its complications
+# Oedema, hyperaemia and congestion
+- Define oedema, effusion, exudate, transudate, hyperaemia and congestion
+- Describe chronic passive congestion of lung and liver
+# Haemostasis and thrombosis
+- Describe primary and secondary haemostasis and its defects
+- Discuss thrombus types, predisposing factors, fate and DIC
+# Embolism, infarction and shock
+- Discuss pulmonary, systemic, fat, air and amniotic fluid embolism
+- Classify infarcts
+- Describe the types, mechanisms and stages of shock
+# Mendelian disorders and mutations
+- Discuss autosomal dominant, recessive and X-linked transmission and types of mutation
+# Single gene disorders
+- Discuss Marfan, Ehlers-Danlos, familial hypercholesterolaemia, lysosomal and glycogen storage diseases
+# Chromosomal disorders
+- Discuss Down, Edwards, Patau, 22q11.2 deletion, Klinefelter and Turner syndromes
+# Introduction to neoplasia
+- Discuss nomenclature and features of benign and malignant tumours
+- Define anaplasia, dysplasia and metastasis and the routes of spread
+# Epidemiology of cancer
+- Discuss environmental, occupational, inflammatory and genetic factors in cancer
+# Molecular basis of cancer
+- Describe oncogenes, tumour suppressor genes (RB, p53) and hallmarks of cancer
+- Discuss Warburg effect, angiogenesis, invasion and metastasis
+# Grading, staging and clinical effects of neoplasia
+- Define grading, staging and cachexia; classify paraneoplastic syndromes
+# Tumour markers and carcinogenic agents
+- Classify chemical, radiation and microbial carcinogens and tumour markers
+## Microbiology
+# Introduction to microbiology and bacterial structure
+- Differentiate prokaryotes and eukaryotes and gram-positive and gram-negative bacteria
+- Describe essential and non-essential bacterial structures and the growth cycle
+# Bacterial genetics
+- Discuss mutation, DNA transfer and recombination
+# Classification of bacteria and normal microbiome
+- Classify bacteria and discuss normal flora of body sites
+# Bacterial pathogenesis
+- Discuss transmission, adherence, invasion, exotoxins and endotoxins and Koch's postulates
+# Host defence and bacterial vaccines
+- Describe innate and adaptive defence and active and passive bacterial vaccines
+# Antimicrobial drugs and resistance
+- Discuss antimicrobial stewardship, mechanisms of action and mechanisms of resistance
+# Gram-positive cocci: Staphylococci and Streptococci
+- Discuss properties, pathogenesis, clinical findings, treatment and prevention
+# Basic virology
+- Classify viruses and describe structure, replication, pathogenesis and viral vaccines
+# Basic mycology
+- Describe fungal structure, pathogenesis, toxins, diagnosis and treatment
+# Innate and adaptive immunity
+- Discuss components of the immune system, T and B cells and antibody structure and function
+# MHC and transplantation
+- Classify MHC proteins and transplant rejection; HLA typing
+# Complement system
+- Discuss activation, regulation and clinical aspects of complement
+# Hypersensitivity reactions
+- Discuss pathogenesis and clinical presentation of types I to IV hypersensitivity
+- Explain agglutination, precipitation, ELISA, ABO groups and Rh incompatibility
+# Tolerance, autoimmunity and immunodeficiency
+- Discuss tolerance, autoimmune disease and classification of immunodeficiency
+## Pharmacology
+# Introduction to pharmacology, routes and sources of drugs
+- Discuss branches and terminology of pharmacology
+- Classify routes of administration and sources of drugs
+# Absorption, bioavailability and distribution
+- Explain absorption, bioavailability, volume of distribution and protein binding
+# Biotransformation of drugs
+- Describe phase I and II reactions and enzyme induction and inhibition
+# Excretion, steady state and elimination kinetics
+- Explain clearance, half-life, steady state and kinetics of elimination
+# Drug receptors and dose-response relationship
+- Explain receptor types, potency, efficacy and therapeutic index
+# Adverse drug reactions and drug interactions
+- Discuss side effects, toxic effects and pharmacokinetic and pharmacodynamic interactions
+# Introduction to autonomic pharmacology
+- Describe the organisation of the ANS and autonomic receptors
+# Parasympathomimetic and parasympatholytic drugs
+- Classify cholinoceptor stimulants, antimuscarinics, skeletal muscle relaxants and ganglion blockers
+# Sympathomimetic and sympatholytic drugs
+- Classify adrenoceptor agonists and alpha and beta blockers with their uses and adverse effects
+## Forensic Medicine
+# Introduction to forensic medicine
+- Describe branches of forensic science and the legal system of Pakistan
+# Legal procedures
+- Define summons, warrant, perjury, FIR and types of evidence
+- Differentiate dying declaration and dying deposition; types of witnesses
+- Explain professional secrecy, privileged communication, PPC and CrPC
+# Thanatology
+- Explain brain death, cause, manner and mode of death and suspended animation
+- Describe algor, rigor and livor mortis, putrefaction, adipocere and mummification
+- Explain the death certificate and estimation of time since death
+# Autopsy
+- Define types of autopsy, incisions and examination of body cavities
+- Describe preservation of viscera, exhumation and postmortem artefacts
+# Traumatology
+- Classify injuries; describe abrasions, bruises, lacerations, incised and stab wounds
+- Summarise Qisas and Diyat Act
+# Custodial deaths and torture
+- Define torture (Declaration of Tokyo) and its sequelae and the doctor's role
+# Infanticide and battered baby
+- Define infanticide and signs of live birth; describe battered baby syndrome and SIDS
+# Animal poisons: snakes and scorpions
+- Differentiate poisonous snakes and describe snake and scorpion bite treatment
+# Thermal injuries and environmental trauma
+- Classify burns and calculate burn surface area; antemortem vs postmortem burns
+- Describe cold and heat injuries
+# Electrocution and starvation
+- Describe electrical and lightning injuries and starvation
+# General toxicology
+- Classify poisons, diagnosis of poisoning and principles of treatment
+## Community Medicine
+# Introduction to public health
+- Discuss comprehensive health care and development of public health in Pakistan
+# Determinants and natural history of disease
+- Explain determinants of health and disease, iceberg phenomenon and levels of prevention
+# Introduction to epidemiology
+- Explain theories of disease causation
+# International organisations
+- Discuss WHO regional offices and functions of WHO and UNICEF (GOBI-FFF)
+# Health care system and primary health care
+- Describe the district health system and components of primary health care
+# Environmental health and nuclear medicine
+- Describe environmental problems, radiation protection and radioactive waste
+# Genomics
+- Differentiate genetics and genomics; genetic counselling
+# Demography and vital statistics
+- Describe sources of demographic data, demographic transition and vital registration
+- Describe population pyramids, balancing equations, doubling time and momentum
+# Morbidity and mortality measures
+- Calculate incidence, prevalence and mortality rates
+# Infection and its control
+- Discuss incubation period, control measures and emerging and re-emerging diseases
+# Screening and surveillance
+- Classify screening and calculate sensitivity, specificity, PPV and NPV
+- Differentiate surveillance and monitoring
+# Health education
+- Explain principles and stages of health education and IEC
+# Waste disposal and biomedical waste
+- Describe excreta disposal, sewage treatment and colour coding of biomedical waste
+# Outbreak investigation
+- Identify key steps in outbreak investigation
+# MDGs and SDGs
+- List health-related MDGs and SDGs and Pakistan's performance
+## Biochemistry
+# Regulation of gene expression
+- Explain gene expression in prokaryotes and eukaryotes
+# DNA isolation and recombinant DNA technology
+- Describe methods of DNA isolation and types of recombinant DNA technology
+# Hybridisation and blotting techniques
+- Explain types of hybridisation and blotting and their uses

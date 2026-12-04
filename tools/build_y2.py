@@ -49,5 +49,6 @@ with open(os.path.join(ROOT,'data','y2','mcqs.js'),'w') as f:
     f.write('const MCQ_DATA='+json.dumps(out,ensure_ascii=False)+';\n')
     f.write('const MCQ_ALIAS={};\n')
     f.write('const BYEAR_Y2='+json.dumps(dict(sorted(codes.items())))+';\n')
+    f.write('const MCQ_BYEAR=BYEAR_Y2;\n')
     f.write('const NOTES=[],FC_CLIN=[];\n')
 print(len(out),'questions;',len(skipped),'skipped',skipped[:10]);print(codes)
