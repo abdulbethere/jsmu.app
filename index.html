@@ -46,8 +46,8 @@ button{font:inherit;color:inherit;-webkit-tap-highlight-color:transparent}
 
 /* ---------- shell ---------- */
 .shell{display:grid;grid-template-columns:252px minmax(0,1fr);min-height:100vh}
-.side{position:sticky;top:0;height:100vh;display:flex;flex-direction:column;padding:22px 14px 16px;border-right:1px solid var(--bd);background:rgba(var(--s2r),.72);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
-.side .logo{padding:2px 10px 26px}
+.side{position:sticky;top:0;height:100vh;height:100dvh;display:flex;flex-direction:column;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:var(--bd2) transparent;padding:22px 14px 16px;border-right:1px solid var(--bd);background:rgba(var(--s2r),.72);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+.side .logo{padding:2px 10px 26px}.side>*{flex-shrink:0}.side::-webkit-scrollbar{width:6px}.side::-webkit-scrollbar-thumb{background:var(--bd2);border-radius:6px}
 .navl{font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--tx3);padding:0 12px 8px}
 .nav{position:relative;display:flex;align-items:center;gap:12px;width:100%;padding:10px 12px;margin-bottom:2px;border:0;border-radius:12px;background:none;color:var(--tx2);font-weight:600;font-size:14.5px;cursor:pointer;text-align:left;transition:background .15s,color .15s}
 .nav:hover{background:rgba(255,255,255,.035);color:var(--tx)}
@@ -142,7 +142,7 @@ textarea{resize:vertical;min-height:48px;line-height:1.5}
 .empty p{color:var(--tx2);margin-top:6px}
 .kbd{display:inline-grid;place-items:center;min-width:20px;height:20px;padding:0 5px;border-radius:6px;border:1px solid var(--bd2);border-bottom-width:2px;font-family:var(--mono);font-size:10.5px;color:var(--tx3)}
 .modal{position:fixed;inset:0;z-index:50;display:grid;place-items:center;padding:20px;background:rgba(2,4,3,.7);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
-.modal .card{max-width:420px;width:100%;padding:26px}
+.modal .card{max-width:420px;width:100%;padding:26px}.modal .card{max-height:calc(100vh - 40px);max-height:calc(100dvh - 40px);overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
 .modal h3{font-size:18px;margin-bottom:6px}.modal p{color:var(--tx2);margin-bottom:20px}
 
 /* ---------- dashboard ---------- */
@@ -1338,6 +1338,8 @@ textarea.sainp{height:auto;padding:10px 12px;width:100%;resize:vertical}
 /* quiz extras */
 .qimg{margin:6px 0 16px;text-align:center}.qimg img{max-width:100%;max-height:420px;border-radius:12px;border:1px solid var(--bd)}
 .dots .dot{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;margin:0;border-radius:10px}
+.grid>*{min-width:0}@media(max-width:900px){.split,.c3{grid-template-columns:minmax(0,1fr)}}@media(max-width:620px){.c2{grid-template-columns:minmax(0,1fr)}}
+.trow .tx{flex:1;min-width:0;cursor:pointer}.trow .tt{overflow-wrap:anywhere}@media(max-width:620px){.trow{flex-wrap:wrap}.trow .tx{flex-basis:calc(100% - 44px)}.trow .trsel{margin-left:40px}}
 .qbm.on{color:var(--amb)}.qrv.on{color:var(--red)}.dot.rv{box-shadow:0 0 0 2px var(--red) inset}
 /* Y2 dashboard */
 .dbars{display:flex;align-items:flex-end;gap:6px;height:120px}.dbars>div{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;gap:4px}.dbars i{display:block;width:100%;min-height:3px;border-radius:6px 6px 2px 2px;background:var(--g)}.dbars span{font-size:10.5px;color:var(--tx3);font-weight:600}
@@ -1709,8 +1711,8 @@ function subscribeBoard(){
 
 /* ===================== ROUTER ===================== */
 const NAV=YEAR===1?[['dash','Home','home'],['practice','Practice','book'],['battle','Battle','swords'],['study','Study Rooms','clock'],['trends','Trends','trend'],['notes','High-yield notes','note'],['flash','Flashcards','cards'],['ospe','OSPE','clip'],['analytics','Analytics','chart'],['syllabus','Syllabus','list'],['mistakes','Mistakes','redo'],['board','Leaderboard','trophy']]
- :[['dash','Home','home'],['practice','MCQs','book'],['syllabus','Syllabus tracker','list'],['analytics','Analytics','chart'],['flash','Flashcards','cards'],['notes','High-yield notes','note'],['ospe','OSPE','clip'],['viva','VIVA','users'],['trends','Trends','trend'],['study','Study Rooms','clock'],['mistakes','Mistakes','redo'],['board','Leaderboard','trophy']];
-const TABS=YEAR===1?['dash','practice','battle','ospe']:['dash','practice','syllabus','flash'];
+ :[['dash','Home','home'],['practice','Practice','book'],['study','Study Rooms','clock'],['trends','Trends','trend'],['notes','High-yield notes','note'],['flash','Flashcards','cards'],['ospe','OSPE','clip'],['viva','VIVA','users'],['analytics','Analytics','chart'],['syllabus','Syllabus','list'],['mistakes','Mistakes','redo'],['board','Leaderboard','trophy']];
+const TABS=YEAR===1?['dash','practice','battle','ospe']:['dash','practice','study','ospe'];
 function moreSheet(){const nm=App.prog.wrong.length;modal(`<div class="row between" style="margin-bottom:12px"><h3 style="margin:0">More</h3><button class="btn ghost icon" style="width:34px;height:34px" onclick="closeModal()">${ic('x','s')}</button></div><div class="msheet">${navItems().filter(([k])=>!TABS.includes(k)).concat([['profile','Profile','user']]).map(([k,l,i])=>`<button onclick="go('${k}')">${ic(i)}${l}${k==='mistakes'&&nm?`<span class="pill r cnt">${nm}</span>`:''}${k==='reports'&&openCount()?`<span class="pill a cnt">${openCount()}</span>`:''}</button>`).join('')}<button onclick="yearModal()">${ic('swap')}Switch year · ${YC.short}</button><button onclick="toggleTheme();closeModal()">${ic(isLight()?'moon':'sun')}${isLight()?'Dark mode':'Light mode'}</button><button onclick="closeModal();signOut()">${ic('logout')}Sign out</button></div><a class="msig" href="${IG_URL}" target="_blank" rel="noopener"><span class="igdot">${ic('ig','s')}</span><span style="flex:1"><b>Follow @jsmu.app</b><small>on Instagram</small></span><span class="arr">↗</span></a>`)}
 const navItems=()=>App.isOwner?[...NAV,['reports','Reports','flag'],['members','Members','users'],['qadmin','Question bank','edit'],...(YEAR>1?[['syladmin','Edit syllabus','list']]:[])]:NAV;
 function go(v){if(v==='ask')v='dash';if(v==='battle'&&YEAR!==1)v='dash';stopTimer();$('modal').innerHTML='';if(App.ready&&!App.cloud){S.view='gate';render();return}if(App.ready&&App.cloud&&!App.memberYear&&!['year','gate'].includes(v))v='year';if(App.ready&&App.cloud&&needsOnboard()&&!['onboard','gate'].includes(v)){v='onboard';initForm()}S.view=v;if(v==='profile')initForm();if(v==='reports')loadInbox();if(v==='members')loadMembers();render();window.scrollTo(0,0)}
@@ -1756,7 +1758,7 @@ function igCard(){return `<div class="igban">
   <p>New MCQs, OSPE stations and exam-week tips, posted there first.</p>
   <a class="igcta" href="${IG_URL}" target="_blank" rel="noopener">${ic('ig','s')}Follow on Instagram<span class="arr">↗</span></a>
  </div>`}
-const FOOTER=()=>`<footer class="foot"><div class="figp">${igIc('soft')}</div><p class="ftag"><b>jsmu.app</b> · The app to ace your exams. By JSMU students, for JSMU exams.</p><p>jsmu.app is an independent student project and is <b>not affiliated with Jinnah Sindh Medical University</b> or jsmu.edu.pk.</p>
+const FOOTER=()=>`<footer class="foot"><div class="figp">${igIc('soft')}</div><p class="ftag"><b>jsmu.app</b> · The app to ace your exams. Made for JSMU students.</p><p>jsmu.app is an independent student project and is <b>not affiliated with Jinnah Sindh Medical University</b> or jsmu.edu.pk.</p>
 <details><summary>Disclaimer</summary><p>jsmu.app is run by students and is not endorsed by, sponsored by, or officially connected to Jinnah Sindh Medical University (JSMU). "JSMU" is used only to describe the syllabus this site helps students revise. All questions, OSPE stations and explanations are prepared independently for revision only. They are not official university material and may contain errors, so always check your lectures, study guides and faculty. Spotted a mistake? Tap <b>Report</b> on any question.</p></details>
 <p class="cp">© ${new Date().getFullYear()} jsmu.app</p></footer>`;
 const isLight=()=>document.documentElement.dataset.theme==='light';
@@ -1801,7 +1803,7 @@ function heroL(){const n=(()=>{const pr=App.prog;try{if(!App.prog)App.prog=blank
   return `<section class="onb-l hx"><svg class="hx-wm" viewBox="${ROD.match(/viewBox="([^"]+)"/)[1]}" aria-hidden="true">${ROD.replace(/<svg[^>]*>|<\/svg>/g,'').replace(/fill="#[0-9A-Fa-f]+"/g,'fill="currentColor"').replace(/stroke="#[0-9A-Fa-f]+"/g,'stroke="currentColor"')}</svg>
    <div class="row between hx-top"><div class="logo">${LOGO}</div>${thmIc()}</div>
    <div class="hx-c">
-    <div class="hx-k">By JSMU students, for JSMU exams</div>
+    <div class="hx-k">Made for JSMU students</div>
     <h1>Ace your<br><em>exams.</em></h1>
     <p class="lead">Everything for the first-year prof in one place: MCQs, OSPE stations, flashcards and the full syllabus.</p>
    </div>
@@ -1862,7 +1864,7 @@ function vProfile(){
   const st=(v,k)=>`<div class="kpi" style="background:var(--s1)"><div class="v" style="font-size:22px">${v}</div><div class="k">${k}</div></div>`;
   return `<div class="head"><h1>Profile</h1><p>Change how you appear to your classmates.</p></div>
   <div class="grid split" style="align-items:start">
-   <div class="card">${prevBlock()}${formBlock()}<div class="row" style="margin-top:24px"><button class="btn pri" onclick="saveProfile()">${ic('check')}Save changes</button><button class="btn ghost" onclick="go('dash')">Cancel</button><button class="btn ghost" style="margin-left:auto;color:var(--red)" onclick="signOut()">${ic('logout','s')}Sign out</button></div></div>
+   <div class="card">${prevBlock()}${formBlock()}<div class="row wrap" style="margin-top:24px;gap:8px"><button class="btn pri" onclick="saveProfile()">${ic('check')}Save changes</button><button class="btn ghost" onclick="go('dash')">Cancel</button><button class="btn ghost" style="margin-left:auto;color:var(--red)" onclick="signOut()">${ic('logout','s')}Sign out</button></div></div>
    <div class="grid">
     ${idBlock()}
     <div class="card"><div class="row between wrap" style="gap:10px"><div><div class="xs t3 b">ACADEMIC YEAR</div><h3 style="margin-top:4px">${YC.name}</h3><p class="sm t3" style="margin-top:4px">Progress, bookmarks and the leaderboard are kept separately for each year.</p></div><button class="btn" onclick="yearModal()">${ic('swap','s')}Switch year</button></div></div>
