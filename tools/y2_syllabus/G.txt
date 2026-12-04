@@ -1,0 +1,266 @@
+## Physiology
+# Overview of the GIT and accessory glands
+- Describe the characteristics of the gastrointestinal wall
+- Explain the functional types of movement in the GIT: propulsive and mixing
+- Describe the splanchnic circulation and nervous regulation of blood flow
+# Electrical properties and function of GI smooth muscle
+- Explain slow waves and spike potentials of GI smooth muscle
+- Describe the genesis of the basic electrical rhythm and its role in GI motility
+- Describe the mechanism of smooth muscle contraction
+# Neural control of the GIT
+- Describe the enteric nervous system
+- Differentiate between the myenteric and Meissner's plexus
+- Explain the role of the autonomic nervous system on the GIT
+- Describe the gastrointestinal reflexes (gastrocolic, enterogastric, colonoileal)
+# Hormonal control of the GIT
+- Explain the functions of gastrin, secretin, CCK, GIP, somatostatin, ghrelin and motilin
+# Salivary glands: physiological anatomy and secretions
+- List the salivary glands and their functions
+- Describe the types of secretion of each salivary gland
+# Saliva: composition, functions and regulation
+- Describe the composition of saliva and the mechanism of secretion
+- Explain the nervous regulation of salivary secretion
+- Discuss salivary gland dysfunction: xerostomia, sialadenitis, sialolithiasis
+# Mastication and the deglutition reflex
+- Describe the mechanism of mastication
+- Explain the phases of deglutition
+- Discuss the disorders of swallowing
+- Describe the importance of the gag reflex and effects of its impairment
+# Upper and lower oesophageal sphincters
+- Explain the role of the upper and lower oesophageal sphincters in deglutition
+- Describe achalasia cardia and Barrett's oesophagus
+# Motor functions of the stomach
+- Describe storage, mixing and emptying functions of the stomach
+- Explain the regulation of gastric emptying
+# Gastric secretion: composition, function and regulation
+- Explain the characteristics and secretions of gastric and pyloric glands
+- Describe the mechanism of hydrochloric acid secretion
+- Describe the cephalic, gastric and intestinal phases of gastric secretion
+- Explain the regulation of gastric secretion
+# Movements of the small and large intestine
+- Describe segmentation and peristalsis in the small intestine
+- Explain haustrations and mass movements in the colon
+- Describe autonomic modulation of intestinal motility
+- Discuss motility disorders: paralytic ileus, Hirschsprung's disease
+# Secretions of the small and large intestine
+- List the enzymes secreted in the small and large intestines
+- Describe the regulation of small and large intestinal secretions
+- Describe the composition, functions and control of succus entericus
+# Digestion and absorption in the small intestine
+- Explain digestion and absorption of proteins, lipids and carbohydrates
+- Discuss the role of intrinsic factor in vitamin B12 absorption
+- Identify the key enzymes of digestion and absorption
+- Mention malabsorption syndromes: sprue, coeliac disease, IBS
+# Defecation reflex and diarrhoea
+- Explain the defecation reflex and its nervous regulation
+- Discuss the effect of spinal cord injury on the defecation reflex
+- List causes of diarrhoea: enteritis, psychogenic diarrhoea, ulcerative colitis
+# Exocrine pancreas and pancreatic enzymes
+- Describe the exocrine role of the pancreas and its secretions
+- Discuss the role of pancreatic enzymes in digestion
+- Explain the mechanism of bicarbonate secretion
+# Secretion of pancreatic juice
+- Explain the phases of pancreatic secretion
+- Describe the regulation of pancreatic secretion
+- Discuss the causes of acute pancreatitis
+# Functions of the liver and types of jaundice
+- Describe the physiological anatomy and metabolic functions of the liver
+- Define jaundice
+- Differentiate pre-hepatic, hepatic and post-hepatic jaundice
+# Bile secretion: composition, function and regulation
+- List the composition of bile and factors for its release
+- Explain secretion of bile salts and their role in fat digestion and absorption
+- Describe the enterohepatic circulation of bile salts
+- List the causes of gallstone formation
+# Regulation of feeding and energy expenditure
+- Discuss regulation of food intake and energy storage
+- Explain the role of the hypothalamus, neurotransmitters and hormones in feeding
+- Define obesity, inanition, anorexia, cachexia and starvation and list their causes
+# Disorders of the GIT
+- Discuss vomiting, GERD, gastritis, constipation and GI obstruction
+# Tutorial: peptic ulcer and CBD obstruction
+- Predict the effects of chronic acid peptic disease on body functions
+- Identify the type of jaundice in a scenario and predict effects of CBD obstruction
+# Tutorial: GIT radiology
+- Interpret abdominal x-rays (erect and supine)
+- Explain barium swallow, barium meal and barium enema
+- Interpret ultrasound report findings
+# Skill: abdominal examination
+- Perform abdominal examination on a mannequin or normal subject
+## Biochemistry
+# Digestion and absorption of carbohydrates
+- Classify dietary carbohydrates and describe the action of digestive enzymes
+- Explain the significance of the glycaemic index and dietary fibre
+- Explain absorption of monosaccharides by intestinal mucosal cells
+- Discuss abnormalities of digestion and absorption, e.g. lactose intolerance
+# Digestion and absorption of proteins
+- List the sources of dietary protein and discuss protein digestion
+- Explain the functions of proteolytic enzymes and absorption of amino acids
+- Discuss the amino acid pool and nitrogen balance
+- Discuss protein allergy, coeliac sprue and cystinuria
+# Digestion and absorption of lipids
+- Define steatorrhoea and list its causes
+- Discuss digestion of lipids, cholesterol and phospholipids and the role of lipases
+- Explain hormonal regulation of lipid digestion
+- Discuss lipid absorption, re-synthesis and chylomicron secretion by enterocytes
+- Discuss abnormal lipid digestion with reference to cystic fibrosis
+# Glycolysis
+- List the reactions of the energy investment and energy generation phases
+- Differentiate aerobic and anaerobic glycolysis
+- Explain the role of insulin in glucose transport and hormonal regulation of glycolysis
+- Discuss the fate of pyruvate and glycolysis in RBCs
+- Discuss abnormalities of glycolysis
+# TCA cycle
+- Discuss the TCA cycle as an amphibolic pathway
+- Discuss its reactions, regulatory steps and energy yield
+- Explain disorders of the TCA cycle
+# Glycogen metabolism and its disorders
+- Explain the structure and functions of glycogen
+- Describe glycogenesis and glycogenolysis and their regulation
+- Discuss maintenance of blood glucose
+- Explain the glycogen storage diseases
+# Gluconeogenesis
+- Describe the mechanism and unique reactions of gluconeogenesis
+- Describe its regulation
+- Explain the Cori cycle
+# HMP shunt
+- Describe the significance and oxidative and non-oxidative stages of the HMP shunt
+- Discuss its enzymes and regulation
+- Explain abnormalities of the HMP shunt, especially G6PD deficiency
+- Discuss reactive oxygen species and the functions of NADPH and glutathione
+# Fructose, galactose and uronic acid pathways
+- Explain the metabolic pathways of fructose and galactose and their key enzymes
+- Explain disorders due to enzyme deficiencies in fructose and galactose metabolism
+- Explain the uronic acid pathway and its role in liver detoxification
+# Bioenergetics and biological oxidation
+- List high and low energy phosphates and oxidoreductase enzymes
+- Define bioenergetics, free energy and the equilibrium constant
+- Describe coupling of endergonic and exergonic reactions and the role of ATP
+- Describe biological oxidation and redox potential
+# Oxidative phosphorylation and the electron transport chain
+- Describe the organisation and complexes of the ETC
+- Explain the site and mechanism of ATP synthesis and Mitchell's chemiosmotic theory
+- Discuss coenzyme Q and the Q cycle
+- Discuss inhibitors and uncouplers of the ETC and genetic defects of oxidative phosphorylation
+- Explain the P:O ratio and the glycerophosphate and malate shuttles
+# Metabolic role of the liver and detoxification
+- Discuss the metabolic, synthetic, excretory, detoxification and storage functions of the liver
+- List liver function tests and interpret bilirubin and urobilinogen in jaundice
+- Discuss serum enzymes (ALT, AST, ALP, LDH, GGT, 5'-nucleotidase) in jaundice
+- Discuss albumin, total protein and prothrombin time in liver disease
+# Haemoglobin degradation and bilirubin metabolism
+- List the steps of haem degradation to bilirubin
+- Discuss hepatic uptake, conjugation and secretion of bilirubin
+- Explain the fate of bilirubin in the intestine and its excretion
+# Jaundice and its biochemical investigations
+- Describe disorders of bilirubin metabolism and types of bilirubin in blood
+- Classify jaundice and explain causes and investigations of each type
+# Tutorials: clinical biochemistry of the GIT
+- Abnormalities of digestion and absorption (lactose intolerance)
+- Disturbances of carbohydrate metabolism (G6PD deficiency)
+- Disturbances of the ETC (carbon monoxide poisoning)
+- Jaundice and its biochemical investigations
+# Practicals: serum glucose, LFTs, ALT and bilirubin
+- Estimate and interpret serum glucose by spectrophotometry
+- Interpret a liver function test profile
+- Estimate and interpret serum ALT
+- Estimate and interpret serum bilirubin (total, direct and indirect)
+## Anatomy
+# Introduction to the GIT and abdominal quadrants
+- Describe the divisions and parts of the digestive tract
+- List the abdominal quadrants and regions
+# Anterior abdominal wall
+- Enumerate the structures and boundaries of the anterior abdominal wall
+- Describe its muscles and fasciae
+- Discuss related clinical conditions
+# Inguinal canal and inguinal region
+- Describe the extent, boundaries and contents of the inguinal canal
+- Describe the superficial and deep inguinal rings
+- Describe direct and indirect inguinal hernias and list other hernias
+# Peritoneum
+- Describe the extent of the peritoneum horizontally and vertically
+- Define peritoneal layers, cavity, mesenteries, omentum and ligaments
+- Explain peritoneal attachments, including on the liver
+- Describe the boundaries of the lesser sac
+# Abdominal oesophagus and stomach
+- Explain their gross features and peritoneal and visceral relations
+- Explain their blood supply, lymphatic drainage and nerve supply
+# Small and large intestine
+- Explain the parts, relations, blood, nerve and lymphatic supply of the intestine
+- Describe the attachment and contents of the mesentery
+- List structural differences between small and large intestine
+- Discuss volvulus and intussusception
+# Liver and gallbladder
+- Describe the lobes, surfaces, relations, impressions and segments of the liver
+- Describe the ligaments of the liver
+- Discuss the biliary tract and the parts, relations and functions of the gallbladder
+- Discuss related clinical conditions
+# Hepatic portal system
+- Identify the veins of the GIT and hepatic portal system
+- Describe the venous drainage of the GI organs
+- Describe the clinical importance of portosystemic connections
+# Pancreas and spleen
+- Discuss the parts, location and relations of the pancreas
+- List the relations and ligaments of the spleen
+- Describe the blood and nerve supply of the pancreas and spleen
+- Discuss their clinical relevance
+# Posterior abdominal wall and diaphragm
+- Identify the vertebral levels of the diaphragmatic orifices and the structures passing through them
+- Enumerate the structures and boundaries of the posterior abdominal wall
+- Discuss the lumbar vertebrae and the muscles and fasciae of the posterior wall
+- Discuss related clinical conditions, including hernias
+# Rectum and anal canal
+- Explain the gross features of the rectum, anal canal and anorectal junction
+- Describe the nerve and blood supply of the anal canal
+- Describe anorectal fistula, polyps and diverticulum
+# Abdominal aorta and arterial supply of the abdomen
+- Describe the course of the abdominal aorta
+- Enumerate its paired and unpaired branches
+- Discuss the arteries supplying the abdominal walls
+# Inferior vena cava and venous drainage of the abdomen
+- Describe the formation, tributaries and relations of the IVC
+- Discuss related clinical conditions
+# Lymphatic drainage and innervation of the abdomen
+- Explain the lymph node groups, lymphatic trunks, cisterna chyli and thoracic duct
+- Summarise the nerve supply of the abdominal viscera
+- Discuss the sympathetic trunk, splanchnic nerves and prevertebral plexuses
+# Surface anatomy of the abdomen
+- Identify bony landmarks and the surface anatomy of the liver and gallbladder
+- Locate the abdominal organs in each quadrant
+- Discuss the surface anatomy of the stomach and spleen and positions of the diaphragm
+# Radiological anatomy of the GIT
+- Identify parts of the normal GIT on a plain x-ray
+## Histology
+# General plan of the GIT and oesophagus
+- Describe the general histological features of the GIT
+- Describe the histology of the oesophagus
+# Stomach
+- Describe the histology of the stomach and differentiate it from the oesophagus
+- Describe gastric glands, their cells and secretions
+- Differentiate cardiac, fundic and pyloric glands
+# Small intestine
+- Explain the layers, glands and cells of the small intestine
+- Explain Peyer's patches
+- Differentiate the parts of the small intestine histologically
+# Large intestine
+- Describe the layers, glands and cells of the large intestine
+- Differentiate small and large intestine; identify the appendix and anorectal region
+# Liver and gallbladder
+- Explain the histology of the liver and the intrahepatic and portal circulation
+- Describe the classic hepatic lobule, portal lobule and hepatic acinus
+- Describe the microscopic structure of the gallbladder
+# Pancreas
+- Discuss the histological features of the pancreas
+- Explain the arrangement of pancreatic parenchyma and stroma
+## Embryology
+# Development of the GIT I: foregut
+- Describe the divisions of the primitive gut and derivatives of the foregut
+- Describe foregut anomalies: oesophageal atresia and stenosis, pyloric stenosis, duodenal atresia, biliary atresia, annular pancreas, accessory spleen
+# Development of the GIT II: midgut and hindgut
+- Describe the derivatives of the midgut and hindgut and gut rotation
+- Explain formation of the greater and lesser omentum and omental bursa
+- Discuss omphalocele, gastroschisis, malrotation, ileal diverticulum, Hirschsprung disease and anorectal anomalies
+# Development of the liver, gallbladder and pancreas
+- Describe development of the liver, hepatocytes and sinusoids and its molecular regulation
+- Explain formation of the gallbladder and cystic duct and their anomalies
+- Discuss pancreatic buds, islets of Langerhans, molecular regulation and pancreatic anomalies

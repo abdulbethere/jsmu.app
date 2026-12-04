@@ -1,0 +1,118 @@
+## Physiology
+# General functions of the kidneys and the nephron
+- List the general functions of the kidneys
+- Describe the structure, types and blood supply of the nephron
+# Glomerular filtration rate and its regulation
+- Define GFR and explain the composition of glomerular filtrate
+- Discuss net filtration pressure and the hydrostatic and colloid osmotic pressures
+# Autoregulation of GFR and renal blood flow
+- Define tubuloglomerular feedback
+- Explain the juxtaglomerular apparatus and macula densa
+- Discuss myogenic autoregulation
+# Tubular reabsorption and secretion I
+- Discuss transport mechanisms in the renal tubule
+- Explain reabsorption and secretion in the PCT and loop of Henle
+# Tubular reabsorption and secretion II
+- Explain reabsorption and secretion in the distal tubule and collecting duct
+- Describe glomerulotubular balance
+- Discuss hormonal control of tubular reabsorption and secretion
+# Urine formation: dilute and concentrated urine
+- Explain the renal mechanisms for excreting dilute urine
+- Discuss the role of ADH in forming concentrated urine
+# Countercurrent mechanism
+- Explain the countercurrent multiplier and exchanger
+- Discuss the role of urea in concentrating urine
+# Micturition and the micturition reflex
+- Describe the functional anatomy of the bladder
+- Explain the micturition reflex and its abnormalities
+# Buffer systems and acid-base basics
+- Describe the bicarbonate and phosphate buffer systems
+- Explain proteins as intracellular buffers
+# Regulation of acid-base balance
+- Explain renal control of acidosis and alkalosis
+- Describe respiratory regulation of acid-base balance
+# Regulation of ECF osmolality and sodium
+- Explain the osmoreceptor-ADH feedback system
+- Describe the role of thirst
+# Renal regulation of potassium, calcium, phosphate and magnesium
+- Explain the factors regulating their secretion and excretion
+# Renal function tests and clearance
+- Determine renal plasma flow, renal blood flow and GFR
+- Calculate clearance of PAH and inulin
+- Explain creatinine clearance
+# Endocrine functions of the kidney and hormones acting on it
+- Explain erythropoietin release
+- Explain the actions of ADH, angiotensin, aldosterone and ANP on the kidney
+# Diuretics and kidney disease
+- Explain the mechanism of action of diuretics in each nephron segment
+- Discuss the principles and indications of dialysis
+# Tutorials: renal calculi, countercurrent mechanism and oedema
+- Explain the causes of renal stones
+- Discuss the countercurrent mechanism in concentrating urine
+- Define oedema and explain causes of intracellular and extracellular oedema
+# Case-based learning: nephrotic syndrome and UTI
+- Discuss the causes, risk factors and clinical features of nephrotic syndrome
+- Identify UTI from a urine detailed report
+## Biochemistry
+# Water distribution, regulation and disturbances
+- Describe the distribution of body water and its hormonal regulation
+- Discuss the consequences of dehydration and overhydration
+# pH disturbances
+- Discuss the renal regulation of pH
+- Discuss respiratory and metabolic acidosis and alkalosis and their compensation
+- Interpret ABGs in compensated and uncompensated disturbances
+# Sodium and chloride disturbances
+- Discuss sources, requirements, distribution and metabolism of sodium and chloride
+- Discuss related disorders such as hypertension and their lab investigations
+# Potassium and phosphate disturbances
+- Discuss sources, requirements, distribution and metabolism of potassium and phosphate
+- Discuss hypokalaemia, hyperkalaemia and their lab investigations
+# Renal function tests
+- List and explain the renal function tests
+- Interpret clinical conditions with their lab results
+# Purine synthesis
+- Discuss the structure and functions of nucleotides
+- Describe the sources of atoms in the purine ring
+- Discuss de novo and salvage pathways and Lesch-Nyhan syndrome
+# Purine degradation
+- Explain uric acid formation
+- Discuss gout, SCID, PNP deficiency and hypouricaemia
+# Pyrimidine metabolism
+- Discuss pyrimidine synthesis and degradation
+- Discuss orotic aciduria
+# Tutorials: electrolytes, renal function and gout
+- Water, electrolyte and pH disturbances
+- Renal function tests
+- Nucleotide metabolism, e.g. gout
+# Practicals: urine analysis, urea, creatinine and uric acid
+- Detect normal and abnormal urine constituents by chemical tests and dipstick
+- Estimate and interpret urea and creatinine by spectrophotometry
+- Estimate and interpret uric acid by spectrophotometry
+## Anatomy
+# Gross anatomy of the kidneys
+- Describe the location, shape, coverings, cortex, medulla and relations of the kidney
+- Discuss related clinical conditions
+# Blood supply, nerve supply and lymphatics of the kidneys
+- Describe structures at the hilum in sequence
+- Discuss renal blood supply and vascular segments
+- Discuss nerve supply, lymphatic drainage and related clinical conditions
+# Ureter, urinary bladder and urethra
+- Describe the course, constrictions and relations of the ureter
+- Explain the surfaces, relations, trigone and supports of the bladder
+- Describe their blood and nerve supply and lymphatic drainage
+# Surface anatomy of the urinary system
+- Mark the kidney, ureter and urinary bladder on the body surface
+## Histology
+# Histology of the kidney
+- Describe the cortex, medulla and types of nephron
+- Describe the filtration barrier and juxtaglomerular apparatus
+- Identify the renal corpuscle, PCT, DCT, medullary rays and collecting ducts
+# Histology of the ureter, bladder and urethra
+- Describe and identify the layers of the ureter, bladder and urethra
+## Embryology
+# Development of the kidney and urinary bladder
+- Describe the role of intermediate mesoderm
+- Describe the pronephros, mesonephros and metanephros
+- Discuss development of the nephron, collecting system, ureter, bladder and urethra
+# Anomalies of the kidney and urinary bladder
+- Describe polycystic, pelvic and horseshoe kidney and bifid ureter

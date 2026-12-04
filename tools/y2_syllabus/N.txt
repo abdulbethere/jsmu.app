@@ -1,0 +1,243 @@
+## Physiology
+# Neuron membrane potential and nerve impulse
+- Describe the structure and functions of a neuron
+- Discuss the classification and functions of nerve fibres
+- Describe threshold, initiation and propagation of the action potential
+# Synapses and their properties
+- Describe the properties of chemical and electrical synapses
+# Sensory receptors and neuronal circuits
+- Discuss the classification, functions and properties of sensory receptors
+- Explain the properties of neuronal circuits
+# Somatic sensations I: tactile and position senses
+- Explain the organisation of tactile and position senses
+- Discuss the dorsal column-medial lemniscus pathway
+# Somatic sensations II: anterolateral pathway and temperature
+- Discuss the anterolateral pathway
+- Describe thermal receptors and their excitation
+# Pain I and headache
+- Discuss fast and slow pain and their characteristics
+- Explain stimulation of pain receptors
+- Discuss hyperalgesia and headache and its causes
+# Pain II: brain analgesia system
+- Explain the analgesia system and opiate system of the brain
+- Describe visceral and referred pain
+# Spinal cord and cord reflexes
+- Describe the motor functions of the spinal cord
+- Explain the structure and function of the muscle spindle
+- Discuss the stretch reflex and its clinical applications
+# Muscle proprioceptors and spinal reflexes
+- Discuss flexor, crossed extensor, scratch, postural and locomotor reflexes
+- Discuss spinal cord transection, spinal shock and Brown-Sequard syndrome
+- Explain the Golgi tendon reflex and its role in motor control
+# Somatosensory cortex
+- Describe the areas of the somatosensory cortex and their functions
+- Discuss the somatosensory association areas
+- Define amorphosynthesis
+# Functions of the brainstem
+- Explain the role of brainstem nuclei in motor control
+- Discuss vital and non-vital brainstem functions (respiratory, cardiac, vasomotor centres; cough, sneeze, vomiting)
+# Cerebellum and its functions
+- Explain the functional areas of the cerebellum
+- List the functions of the vermis, intermediate zone and lateral zone
+# Cerebellar circuits and disorders
+- Discuss the afferent and efferent pathways of the cerebellum
+- Describe the functions of Purkinje cells and deep cerebellar nuclei
+- Explain the motor abnormalities of cerebellar lesions
+# Vestibular system and equilibrium
+- State the components and functions of the vestibular system
+- Discuss the utricle and saccule in static equilibrium
+- Discuss the semicircular ducts in angular acceleration
+# Functions of the diencephalon
+- Discuss the functions of the thalamus and its nuclei
+- Elaborate the functions of the epithalamic and hypothalamic nuclei
+# Body temperature regulation and fever
+- Differentiate skin and core temperature
+- Describe heat loss by conduction, convection, radiation and evaporation
+- Explain the role of the anterior and posterior hypothalamus
+- Explain the set point and the role of pyrogens in fever
+# Limbic system and hypothalamus
+- Describe the functional areas of the limbic system
+- Discuss the hypothalamus, hippocampus and amygdala
+- Discuss reward and punishment centres and Kluver-Bucy syndrome
+# Basal ganglia
+- Explain the caudate and putamen circuits
+- List the neurotransmitters of the basal ganglia
+- Explain hypokinetic and hyperkinetic disorders
+# Motor cortex, pyramidal tract and motor neurons
+- Explain the functions of the pyramidal tract and cortical motor areas
+- Differentiate upper and lower motor neuron lesions
+# Sleep and sleep disorders
+- Explain slow wave and REM sleep
+- Explain theories of sleep and the origin of brain waves
+# Learning and memory
+- Define the role of the cerebral cortex in higher intellectual functions
+- Classify the types of memory
+# CSF: formation, circulation and function
+- Describe CSF formation, circulation and functions
+# Autonomic nervous system I
+- Explain the functional divisions of the ANS
+- Discuss sympathetic and parasympathetic organisation, neurotransmitters and receptors
+# Autonomic nervous system II
+- Explain sympathetic and parasympathetic effects on organs
+- Discuss abnormalities caused by sympathetic and parasympathetic activation
+# Speech and its disorders
+- Explain the physiology of speech and its disorders
+# Tutorials: migraine, stroke and hydrocephalus
+- Describe migraine, aura and its risk factors and differentiate it from other headaches
+- Define stroke and coma, list stroke risk factors and effects of UMN lesions
+- Define hydrocephalus and describe its causes and types
+# Practicals: neurological examination
+- Perform superficial reflexes (corneal, abdominal, plantar)
+- Perform deep reflexes and relate them to UMN and LMN lesions
+- Perform cerebellar function tests
+- Measure body temperature and describe the routes of measurement
+- Record and interpret an EEG
+- Examine cranial nerves I to XII
+## Biochemistry
+# Lipids of the nervous system
+- Classify brain lipids and explain their chemistry
+- Describe the composition and functions of myelin
+- Discuss lipid storage diseases
+# Blood-brain barrier
+- Define the blood-brain barrier and state its composition and functions
+- Explain the impact and clinical disorders of BBB disruption
+# Cerebrospinal fluid
+- Describe the composition and functions of CSF
+- Explain its production, flow and reabsorption
+- Explain lumbar puncture and interpret CSF investigations in disease
+# Introduction to neurotransmitters
+- Define and classify neurotransmitters and their receptors
+- Explain their mechanism of action, synthesis and degradation
+- Discuss disorders of neurotransmitters
+# Acetylcholine and dopamine
+- Describe their structure, metabolism, receptors and functions
+- Explain the clinical disorders associated with them
+# Serotonin and GABA
+- Describe their structure, metabolism, receptors and functions
+- Explain the clinical disorders associated with them
+# Neurodegenerative diseases of the CNS
+- List common neurodegenerative diseases and their mediators
+- Discuss their biochemical changes
+- Describe the biochemistry of ageing
+# Free radicals and vitamins in CNS disorders
+- Explain sources of free radicals and the mechanism of free radical injury
+- Classify antioxidants and discuss the oxidative stress response
+- Discuss vitamins B1, B6, B9 and B12: sources, roles, requirements and deficiency diseases
+# Practicals: lumbar puncture and CSF analysis
+- Explain lumbar puncture and identify parts of the LP needle
+- Estimate and interpret CSF glucose, protein and chloride
+- Interpret CSF reports in CNS diseases
+## Anatomy
+# Organisation of the nervous system, neurons and neuroglia
+- Discuss the divisions of the nervous system into CNS, PNS and ANS
+- Classify and describe neurons and neuroglia
+# Gross features of the spinal cord
+- Discuss the extent, gross features and regional enlargements of the spinal cord
+- Describe its blood supply
+# Internal features of the spinal cord I: ascending tracts
+- Discuss grey and white matter of the spinal cord
+- Discuss first, second and third order sensory neurons
+- Discuss the ascending tracts and their lesions
+# Internal features of the spinal cord II: descending tracts
+- Discuss the descending tracts and relate their lesions
+# Blood supply of the spinal cord
+- Describe the vertebral system of arteries and radicular and feeder arteries
+- Describe the venous drainage of the spinal cord
+- Relate the consequences of spinal cord ischaemia
+# Spinal cord lesions, transection and spinal shock
+- Discuss lesions of anterior and posterior nerve roots and tracts
+- Discuss tabes dorsalis, spinal shock, Brown-Sequard syndrome, poliomyelitis and syringomyelia
+# Skull, vault and cranial fossae
+- Describe the skull, its sutures and normal views
+- Describe the boundaries and foramina of the anterior, middle and posterior cranial fossae
+# Brainstem I: medulla oblongata
+- Describe the external and internal features and blood supply of the medulla
+- Discuss the cranial nerves emerging from it and its clinical importance
+# Brainstem II: pons
+- Discuss the external and internal features and blood supply of the pons
+- Discuss its relation to the fourth ventricle, its cranial nerves and clinical conditions
+# Brainstem III: midbrain
+- Discuss the external and internal features and blood supply of the midbrain
+- Discuss its cranial nerves and clinical conditions
+# Gross anatomy of the cerebellum
+- Describe the location, lobes, folia, tracts, nuclei and blood supply of the cerebellum
+- Relate clinical conditions of cerebellar dysfunction
+- Discuss the functional cortical areas of the cerebellum and their lesions
+# Diencephalon I: thalamus
+- Describe the boundaries, divisions and blood supply of the diencephalon
+- Discuss the nuclei, connections, functions and lesions of the thalamus
+# Diencephalon II: subthalamus, hypothalamus and epithalamus
+- Describe their location, relations and components
+- Discuss their nuclei, connections, functions and lesions
+# Limbic system and reticular formation
+- Describe the parts of the limbic system and the hippocampal formation
+- Discuss disorders of the limbic system
+# Basal ganglia
+- Describe the components, blood supply, connections and functions of the basal ganglia
+- Discuss their lesions
+# Gross anatomy of the cerebrum
+- Discuss the surfaces, borders, poles, lobes, sulci and gyri of the cerebrum
+- Describe its blood supply
+# Functional cortical areas I: frontal and occipital lobes
+- Describe the primary motor, premotor, prefrontal cortex and Broca's area
+- Describe the visual cortices, visual pathway and effects of occipital lesions
+# Functional cortical areas II: parietal and temporal lobes
+- Describe the somatosensory cortices and association areas
+- Describe the auditory cortices and Wernicke's area
+- Correlate clinical features with lesions of these areas
+# White matter I: projection fibres and internal capsule
+- Describe the parts, relations, connections and blood supply of the internal capsule
+- Discuss lesions of the internal capsule
+# White matter II: commissural and association fibres
+- Describe the corpus callosum and other commissural fibres
+- Explain association fibres and their lesions
+# Meninges of the brain and spinal cord
+- Describe the dural layers, folds and spaces
+- Discuss the pia mater, arachnoid, subarachnoid space and cisterns
+- Describe the blood and nerve supply of the meninges
+# Dural venous sinuses
+- Describe the location, relations and drainage of the dural venous sinuses
+- Describe the contents and communications of the cavernous sinus
+- Discuss their clinical importance
+# Ventricular system I: lateral ventricles
+- Describe the location, boundaries, relations and blood supply of the lateral ventricles
+- Discuss related clinical conditions
+# Ventricular system II: third and fourth ventricles and CSF circulation
+- Describe the third and fourth ventricles and cerebral aqueduct
+- Discuss CSF circulation, the blood-brain barrier and their applied anatomy
+# Cranial nerves I to VI
+- Name all cranial nerves in sequence
+- List the nuclei and distribution of nerves I to VI and effects of their lesions
+# Cranial nerves VII to XII
+- List the nuclei and distribution of nerves VII to XII and effects of their lesions
+# Blood supply of the brain
+- Discuss the carotid and vertebral systems and their branches
+- Describe the circle of Willis and areas supplied by the three cerebral arteries
+- Discuss cerebral veins and the clinical features of brain ischaemia
+# Autonomic nervous system I: sympathetic
+- Describe the divisions of the ANS and components of the sympathetic system
+# Autonomic nervous system II: parasympathetic
+- List the parasympathetic ganglia and describe pre- and postganglionic pathways
+- Differentiate sympathetic and parasympathetic systems by structure and function
+## Histology
+# Neurons and neuroglia
+- Describe the structure, types and functions of neurons and neuroglia
+- Discuss formation of the blood-brain barrier
+- Identify neurons and neuroglia under the microscope
+# Spinal cord, spinal nerve and ganglia
+- Discuss the microscopic structure of the spinal cord at different levels
+- Identify spinal cord, spinal nerve and ganglia under the microscope
+# Cerebellar cortex
+- Describe the layers and cellular organisation of the cerebellar cortex
+# Cerebral cortex
+- Describe the layers of the cerebral cortex and their regional variation
+- Describe the neurons and fibres in each layer
+## Embryology
+# Development of the brain and spinal cord
+- Describe primary and secondary brain vesicles and flexures and relate them to the ventricles
+- Describe differentiation of the neuroepithelium and alar and basal plates
+- Discuss positioning of the spinal cord and spina bifida occulta, spina bifida cystica and myeloschisis
+# Development of the forebrain
+- Discuss development of the forebrain and its anomalies
+# Development of the midbrain and hindbrain
+- Discuss development of the midbrain and hindbrain and their anomalies
