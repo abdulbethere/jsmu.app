@@ -29,6 +29,16 @@ service cloud.firestore {
       allow delete: if isMe(uid) || isOwner();
     }
 
+    // Second year leaderboard rows: same rules as first year. Add a matching block for each new year.
+    match /profiles_y2/{uid} {
+      allow read: if signedIn();
+      allow create, update: if isMe(uid)
+        && request.resource.data.name is string && request.resource.data.name.size() <= 40
+        && avatarOk()
+        && request.resource.data.xp is number && request.resource.data.xp >= 0;
+      allow delete: if isMe(uid) || isOwner();
+    }
+
     // Private university / batch / email: the student and the admin only.
     match /members/{uid} {
       allow read, write: if isMe(uid);

@@ -10,7 +10,7 @@
        os: [stationId, unixSec, marks, maxMarks, secondsUsed, "per-question marks", circuit(0/1)]
 */
 const AN={meta:null,mon:{},ok:false,loading:false,err:0,metaBad:0,pend:[],ver:0,saveT:null,chain:Promise.resolve(),dirty:new Set()};
-const anDefMeta=()=>({v:1,start:Date.now(),days:{},lt:0,goals:{dMin:60,dQ:40,wQ:250,dFc:30},th:{minN:10,strong:75,weak:50,imp:10,pass:50},exam:{date:'',mods:['F','L']},months:[]});
+const anDefMeta=()=>({v:1,start:Date.now(),days:{},lt:0,goals:{dMin:60,dQ:40,wQ:250,dFc:30},th:{minN:10,strong:75,weak:50,imp:10,pass:50},exam:{date:'',mods:YC.papers[0][2].slice()},months:[]});
 const anMk=(ms=Date.now())=>{const d=new Date(ms);return 'an_'+d.getFullYear()+String(d.getMonth()+1).padStart(2,'0')};
 const anDoc=k=>App.db.doc('data/users/'+App.uid+'/'+k);
 async function anGet(k){if(App.cloud){const s=await withTimeout(anDoc(k).get(),20000);return s.exists?s.data():null}return lsGet(k,null)}
@@ -20,7 +20,7 @@ async function anLoad(){
   if(AN.metaBad){AN.err=1;AN.loading=false;AN.ok=false;AN.retryT=setTimeout(()=>{AN.loading=false;anLoad()},20000);if(S.view==='analytics')keep();return}
   const d=anDefMeta();m=m&&typeof m==='object'?m:null;
   AN.meta={...d,...(m||{}),goals:{...d.goals,...(m&&m.goals||{})},th:{...d.th,...(m&&m.th||{})},exam:{...d.exam,...(m&&m.exam||{})},days:m&&m.days&&typeof m.days==='object'?m.days:{},months:Array.isArray(m&&m.months)?m.months.filter(k=>/^an_\d{6}$/.test(k)):[]};
-  if(!Array.isArray(AN.meta.exam.mods))AN.meta.exam.mods=['F','L'];
+  if(!Array.isArray(AN.meta.exam.mods))AN.meta.exam.mods=YC.papers[0][2].slice();
   if(!m&&!AN.metaBad)AN.dirty.add('an_meta');
   await Promise.all(AN.meta.months.map(async k=>{try{let x;try{x=await anGet(k)}catch(e){await new Promise(r=>setTimeout(r,2000));x=await anGet(k)}AN.mon[k]={mq:Array.isArray(x&&x.mq)?x.mq.filter(Array.isArray):[],os:Array.isArray(x&&x.os)?x.os.filter(Array.isArray):[]}}catch(e){AN.err=1;AN.mon[k]={mq:[],os:[],bad:1}}}));
   AN.ok=true;AN.loading=false;const p=AN.pend;AN.pend=[];p.forEach(f=>f());AN.ver++;if(AN.dirty.size)anSave();
@@ -325,7 +325,7 @@ function anMcqTab(){const R=anRange(),A=mcqAgg(R),t=A.tot,T=AN.meta.th,mods=Obje
    <div class="card anc"><h3>Correct vs incorrect</h3>${ringSeg([{l:'Correct',v:t.c,c:'var(--ok)'},{l:'Incorrect',v:wrong,c:'var(--red)'},{l:'Unanswered',v:t.un,c:'var(--gl3)'}],pct(pc(t.c,t.n)),'accuracy')}</div>
    <div class="card anc"><h3>Accuracy over time</h3>${sm.some(x=>x.v!=null)?lineSvg([{name:'Accuracy',c:'var(--g)',v:sm.map(x=>x.v),n:sm.map(x=>x.n)}],B.b.map(b=>b.l),{h:170}):anEmpty('Not enough dated answers','')}</div>
   </div>
-  <div class="ansec"><h2>By subject</h2><span class="xs t3 b">First year MBBS · tap a subject for its topics</span></div>
+  <div class="ansec"><h2>By subject</h2><span class="xs t3 b">${YC.name} · tap a subject for its topics</span></div>
   <div class="card antw"><table class="antbl"><thead><tr><th>Module · Subject</th><th>Attempted</th><th>Accuracy</th><th>Correct / wrong</th><th>Avg time</th><th>Trend</th><th>Status</th></tr></thead><tbody>
    ${subjRows.map(r=>{const k=r.m+'|'+r.s,op=S.an.open[k];const tps=tp.filter(x=>x.m===r.m&&x.s===r.s);const strong=tps.filter(x=>x.cls==='str').map(x=>x.t),weak=tps.filter(x=>x.cls==='weak').map(x=>x.t);
      return `<tr class="tap" onclick="S.an.open['${k}']=!S.an.open['${k}'];keep()"><td><b>${MODULES[r.m].name}</b> · ${esc(r.s)}</td><td>${r.Sb.n.toLocaleString()}</td><td><div class="anmini"><i style="width:${r.acc}%;background:${clsColor(r.cls)}"></i></div>${pct(r.acc)}</td><td>${r.Sb.c} / ${r.Sb.n-r.Sb.c}</td><td>${anFmtT(r.Sb.mc?r.Sb.ms/r.Sb.mc:0)}</td><td>${r.tr==null?'<span class="t3">—</span>':(r.tr>0?'▲ +':r.tr<0?'▼ ':'')+r.tr+' pts'}</td><td>${anBadge(r.cls)}</td></tr>
@@ -444,9 +444,9 @@ function anGoal(k,v){AN.meta.goals[k]=Math.max(0,Math.min(2000,Math.round(+v||0)
 
 function anExamTab(){const E=AN.meta.exam,T=AN.meta.th,mods=E.mods.filter(m=>MODULES[m]),now=Date.now();
   const days=E.date?Math.ceil((new Date(E.date+'T09:00').getTime()-now)/AN_DAY):null;
-  const setup=`<div class="card anc"><h3>Your exam</h3><div class="row wrap" style="gap:14px;align-items:flex-end"><label class="anlab">Year<select class="fsel" disabled><option>First year MBBS</option></select></label><label class="anlab">Exam date<input type="date" class="fsel" value="${E.date}" onchange="anExam('date',this.value)"></label>
+  const setup=`<div class="card anc"><h3>Your exam</h3><div class="row wrap" style="gap:14px;align-items:flex-end"><label class="anlab">Year<select class="fsel" disabled><option>${YC.name}</option></select></label><label class="anlab">Exam date<input type="date" class="fsel" value="${E.date}" onchange="anExam('date',this.value)"></label>
     <div class="anlab">Modules in this exam<div class="row wrap" style="gap:6px">${Object.entries(MODULES).map(([k,M])=>`<button class="chip ${mods.includes(k)?'on':''}" onclick="anExamMod('${k}')">${M.name}</button>`).join('')}</div></div>
-    <div class="row" style="gap:6px"><button class="btn sm" onclick="anExam('mods',['F','L'])">Paper 1</button><button class="btn sm" onclick="anExam('mods',['H','R','C'])">Paper 2</button></div></div></div>`;
+    <div class="row" style="gap:6px">${YC.papers.map(([,nm,ms])=>`<button class="btn sm" onclick="anExam('mods',${esc(JSON.stringify(ms))})">${nm}</button>`).join('')}</div></div></div>`;
   if(!mods.length)return setup+anEmpty('Choose at least one module','');
   const ids=MCQS.filter(q=>mods.includes(q.mod)).map(q=>q.id),st=App.prog.stats,seen=ids.filter(id=>st[id]).length;
   const syl=mods.map(sylStats).reduce((a,s)=>({d:a.d+s.d,n:a.n+s.n}),{d:0,n:0}),sylP=pc(syl.d,syl.n);
