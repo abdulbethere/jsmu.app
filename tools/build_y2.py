@@ -1,6 +1,6 @@
 """Build data/y2/mcqs.js (Second Year MBBS question bank) from the compiled, module-sorted JSON.
 
-Usage: python3 tools/build_y2.py path/to/second_year_mcqs_by_module.json
+Usage: python3 tools/build_y2.py second_year_mcqs_by_module.json [second_year_mcqs_additions.json ...]
 
 - Question ids are permanent. Second-year ids live in the range 200001-299999 so they never
   collide with first-year ids (which stay below 200000). The mapping from the compile's source
@@ -11,12 +11,14 @@ Usage: python3 tools/build_y2.py path/to/second_year_mcqs_by_module.json
 """
 import json,sys,os,re
 HERE=os.path.dirname(os.path.abspath(__file__));ROOT=os.path.dirname(HERE)
-SRC=sys.argv[1]
 MAP=os.path.join(HERE,'y2_idmap.json')
 idmap=json.load(open(MAP)) if os.path.exists(MAP) else {}
-rows=json.load(open(SRC))
+rows=[r for f in sys.argv[1:] for r in json.load(open(f))]
+assert len({r['id'] for r in rows})==len(rows),'duplicate source ids'
 MODS={'G','N','P','S','E','U','K'}
-SUBJ={'Anatomy','Physiology','Biochemistry','Pharmacology','Pakistan Studies'}
+SUBJ={'Anatomy','Physiology','Biochemistry','Pharmacology','Histology','Pathology','Microbiology','Community Medicine','Medicine','Pakistan Studies'}
+SUBJ_ALIAS={'Clinical':'Medicine'}  # the additions file uses both names for the same clinical questions
+for r in rows: r['subject']=SUBJ_ALIAS.get(r.get('subject'),r.get('subject'))
 nxt=max([200000]+list(idmap.values()))+1
 out=[];codes={};skipped=[]
 def code(batch,year,paper):
@@ -35,7 +37,10 @@ for r in rows:
     for b,y in zip(bs,ys):
         c,p=code(b,y,str(r.get('paper','')));codes[c]=y;parts+=[c,p if p in ('1','2','5') else 'M']
     flags=1 if r.get('pastPaper') else 0
-    out.append([r['moduleCode'],r['subject'],r['topic'],r['question'],r['options'],r['answerIndex'],r['explanation'],flags,'|'.join(parts),idmap[sid]])
+    row=[r['moduleCode'],r['subject'],r['topic'],r['question'],r['options'],r['answerIndex'],r['explanation'],flags,'|'.join(parts),idmap[sid]]
+    org=str(r.get('origin','')).strip()
+    if org and not parts: row.append({'o':org})  # shown as a label when the question has no dated paper
+    out.append(row)
 assert len({x[9] for x in out})==len(out)
 json.dump(idmap,open(MAP,'w'),indent=0,sort_keys=True)
 os.makedirs(os.path.join(ROOT,'data','y2'),exist_ok=True)

@@ -1389,7 +1389,7 @@ S:{name:"Head & Neck and Special Senses",full:"Head and Neck and Special Senses-
 E:{name:"Endocrine System",full:"Endocrine System-1",short:"Endo",paper:"Paper 2",c:"var(--mC)",icon:_mi('<path d="M12 6v4"/><path d="M12 10c-1-3-6-5-7-2s1 9 5 8c1.5-.4 2-2 2-3 0 1 .5 2.6 2 3 4 1 6-5 5-8s-6-1-7 2z"/>',"var(--mC)")},
 U:{name:"Urinary System",full:"Urinary System-1",short:"Urinary",paper:"Paper 2",c:"var(--mU)",icon:_mi('<path d="M8.5 3C5 3 4 7 4 10s1.5 6 4.5 6c2 0 2.5-1.5 2.5-3s-1.5-2-1.5-3.5S11 7 11 5.5 10 3 8.5 3z"/><path d="M11 12h2v5l2 4"/>',"var(--mU)")}};
 const MODULES=YEAR===2?MODULES_Y2:MODULES_Y1;
-const mcqRow=(q,i)=>({id:q[9]??i,diff:(q[10]&&q[10].d)||'',img:(q[10]&&q[10].img)||'',mod:q[0],subj:q[1],topic:titleCase(q[2]),q:q[3],opts:q[4],ans:q[5],exp:q[6],past:!!(q[7]&1)||!!q[8],clin:!!(q[7]&2),slide:!!(q[7]&4),remade:!!(q[7]&8),bt:(q[8]||'').split('|').filter((x,j)=>j%2===0).filter(Boolean),bp:q[8]||''});
+const mcqRow=(q,i)=>({id:q[9]??i,diff:(q[10]&&q[10].d)||'',img:(q[10]&&q[10].img)||'',org:(q[10]&&q[10].o)||'',mod:q[0],subj:q[1],topic:titleCase(q[2]),q:q[3],opts:q[4],ans:q[5],exp:q[6],past:!!(q[7]&1)||!!q[8],clin:!!(q[7]&2),slide:!!(q[7]&4),remade:!!(q[7]&8),bt:(q[8]||'').split('|').filter((x,j)=>j%2===0).filter(Boolean),bp:q[8]||''});
 const MCQS=MCQ_DATA.map(mcqRow);
 const QBY={};MCQS.forEach(q=>QBY[q.id]=q);
 const BYEAR=YEAR===2?BYEAR_Y2:{B18:'2013',B19:'2014',B20:'2015',B21:'2016',B22:'2017',B27:'2022',B28:'2023',B28R:'2024',B29:'2024',B29R:'2025',B30:'2025',B31:'2026',K27:'2023',K28:'2024',K29:'2025',K30:'2026',FM19:'2019',Y2013:'2013',Y2014:'2014',Y2015:'2015',Y2016:'2016',Y2017:'2017',Y2018:'2018',Y2019:'2019'};
@@ -1400,7 +1400,7 @@ const mcqPost=q=>{q.yrs=[...new Set(q.bt.map(b=>BYEAR[b]).filter(Boolean))];q.ma
 if(YEAR===1&&typeof MOCK!=='undefined')for(const x of MOCK.items)if(QBY[x[0]]&&!QBY[x[0]].diff)QBY[x[0]].diff=x[3];
 const QMOD=YEAR===2?Object.assign({},MODULES,{K:{name:"Pakistan Studies",short:"Pak St.",paper:"Pakistan Studies",c:"var(--mI)",icon:_mi('<path d="M5 21V4"/><path d="M5 4h12l-2 4 2 4H5"/>',"var(--mI)")}}):Object.assign({},MODULES,{I:{name:"Islamiat",paper:"Islamiat",c:"var(--mI)",icon:_mi('<path d="M4 4.5A1.5 1.5 0 0 1 5.5 3H20v15H5.5A1.5 1.5 0 0 0 4 19.5z"/><path d="M4 19.5A1.5 1.5 0 0 0 5.5 21H20v-3"/><path d="M12 7v6M9 10h6"/>',"var(--mI)")}});
 const CORE=Object.keys(MODULES);
-const MCQ_SUBJS=YEAR===2?['Anatomy','Physiology','Biochemistry','Pharmacology','Pakistan Studies']:['Anatomy','Embryology','Physiology','Biochemistry','Islamiat'];
+const MCQ_SUBJS=YEAR===2?['Anatomy','Histology','Physiology','Biochemistry','Pharmacology','Pathology','Microbiology','Community Medicine','Medicine','Pakistan Studies']:['Anatomy','Embryology','Physiology','Biochemistry','Islamiat'];
 const XMOD=YC.extra,XNAME=QMOD[XMOD].paper;
 const DIFF=[['E','Easy'],['M','Medium'],['H','Hard'],['V','Very hard']];
 
@@ -1611,7 +1611,7 @@ const rawDb=()=>App.db&&App.db.raw||App.db;
 const profCol=y=>y===1?'profiles':'profiles_y'+y;
 const pRef=()=>App.db.doc('profiles/'+App.uid);
 const SESSIONS=(()=>{const y=new Date().getFullYear()+1,a=[];for(let s=y;s>=2000;s--)a.push(s+'–'+(s+5));return a})();
-const SRC_DEF=[['past','Past papers','Recalled from JSMU module, semester and prof papers, with the year'],['remade','Past papers (remade)','Questions from a past-paper bank, reworded, with no year'],['slide','JSMU slide questions','MCQs, fill-in-the-blanks and quiz questions from the lecture slides'],['made','Practice questions','Extra questions written from the lecture notes']];
+const SRC_DEF=[['past','Past papers','Recalled from JSMU module, semester and prof papers, with the year'],['remade','Past papers (remade)','Questions from a past-paper bank, reworded, with no year'],['slide','JSMU slide questions','MCQs, fill-in-the-blanks and quiz questions from the lecture slides'],['made','Practice questions',YEAR===1?'Extra questions written from the lecture notes':'Module tests, semester papers and practice banks, with no exam year']];
 App.hidden=new Set();App.hidOsp=new Set();const isHid=id=>App.hidden.has(id);const isHidO=id=>App.hidOsp.has(id);const OSPV=()=>OSPE.filter(s=>!App.hidOsp.has(s.id));
 const normSess=s=>{s=String(s||'').replace(/\s+/g,'').trim();const m=s.match(/^(\d{4})(?:[-–—](\d{2,4}))?$/);if(!m)return '';const y=+m[1];return (y>=1990&&y<=2100)?y+'–'+(y+5):''};
 const migSess=s=>normSess(s);
@@ -2032,7 +2032,7 @@ function vQuiz(){qTick();
   return `<div class="qwrap">
   <div class="qbar"><button class="btn ghost icon" onclick="confirmQuit()" title="Exit">${ic('x')}</button><div class="segbar">${segs}</div>${pr?`<span class="sm b t2" style="white-space:nowrap">${Z.i+1}/${Z.qs.length}</span>`:`<span class="timer ${Z.left<60?'low':''}" id="tmr">${ic('clock','s')}<span>${fmt(Z.left)}</span></span>`}</div>
   <div class="card qcard">
-   <div class="row wrap" style="gap:8px"><span class="pill g">${QMOD[q.mod].icon} ${QMOD[q.mod].name}</span><span class="pill">${esc(q.subj)} · ${esc(q.topic)}</span>${q.bp?`<span class="pill pp">${esc(bLabel(q))}</span>`:q.past?'<span class="pill pp">Past paper</span>':''}${q.slide?'<span class="pill pp">JSMU slide question</span>':''}${!pr?`<span class="pill">Q${Z.i+1} of ${Z.qs.length}</span>`:''}<span style="margin-left:auto" class="row" ><button class="btn ghost icon qbm ${(App.prog.bmq||[]).includes(q.id)?'on':''}" title="Bookmark" onclick="togBm(${q.id})">${ic((App.prog.bmq||[]).includes(q.id)?'starf':'star','s')}</button>${!pr?`<button class="btn ghost icon qrv ${Z.rv&&Z.rv[Z.i]?'on':''}" title="Mark for review" onclick="togRev()">${ic('flag','s')}</button>`:''}${repBtn('mcq',q.id)}</span></div>
+   <div class="row wrap" style="gap:8px"><span class="pill g">${QMOD[q.mod].icon} ${QMOD[q.mod].name}</span><span class="pill">${esc(q.subj)} · ${esc(q.topic)}</span>${q.bp?`<span class="pill pp">${esc(bLabel(q))}</span>`:q.past?'<span class="pill pp">Past paper</span>':q.org?`<span class="pill">${esc(q.org)}</span>`:''}${q.slide?'<span class="pill pp">JSMU slide question</span>':''}${!pr?`<span class="pill">Q${Z.i+1} of ${Z.qs.length}</span>`:''}<span style="margin-left:auto" class="row" ><button class="btn ghost icon qbm ${(App.prog.bmq||[]).includes(q.id)?'on':''}" title="Bookmark" onclick="togBm(${q.id})">${ic((App.prog.bmq||[]).includes(q.id)?'starf':'star','s')}</button>${!pr?`<button class="btn ghost icon qrv ${Z.rv&&Z.rv[Z.i]?'on':''}" title="Mark for review" onclick="togRev()">${ic('flag','s')}</button>`:''}${repBtn('mcq',q.id)}</span></div>
    <div class="qtext">${q.q}</div>${q.img?`<figure class="qimg"><img src="${esc(q.img)}" alt="Question image" loading="lazy"></figure>`:''}${opts}
    ${rev?`<div class="explain ${a===q.ans?'ok':'no'}"><div class="eh">${a===q.ans?ic('check')+'Correct':ic('x')+'Incorrect · saved to Mistakes'}</div><div class="eb">${q.exp}</div></div>`:''}
    <div class="qfoot">
