@@ -37,7 +37,7 @@ async def main():
     # switch to Y2
     await pg.evaluate("chooseYear(2)");await pg.wait_for_timeout(4500)
     y=await pg.evaluate('YEAR');chk(y==2,'switched to Y2')
-    n=await pg.evaluate('MCQS.length');chk(n==2676,f'Y2 bank {n}')
+    n=await pg.evaluate('MCQS.length');chk(n==2764,f'Y2 bank {n}')
     chk(await pg.evaluate('MCQS.every(q=>q.id>=200001)'),'Y2 ids all >=200001')
     chk(await pg.evaluate("JSON.stringify(Object.keys(QMOD).sort())")=='["E","G","K","N","P","S","U"]','Y2 module set')
     chk(await pg.evaluate('App.prog.attempted')==0,'Y2 progress separate (attempted=0)')
