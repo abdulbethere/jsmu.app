@@ -2902,7 +2902,7 @@ async function loadMembers(){if(!App.cloud||!App.isOwner)return;App.members=null
    list.forEach(x=>{if(!nm[x.id]&&x.mn)nm[x.id]=x.mn});
    App.members=list.map(x=>({...x,name:nm[x.id]||'',email:(ps[x.id]&&ps[x.id].email)||''})).sort((a,b)=>b.at-a.at)}catch(e){App.members='err'}
   if(S.view==='members')keep()}
-function vMembers(){const M=App.members;
+function vMembers(){if(!App.isOwner)return `<div class="card empty"><h3>Admins only</h3></div>`;const M=App.members;
   const head=`<div class="head"><h1>Members</h1><p>Only you can see this page. Students' university, batch and email are never shown publicly.</p></div>`;
   if(!App.isOwner)return head+`<div class="card empty"><h3>Owner only</h3></div>`;
   if(M===null||M===undefined)return head+`<div class="card empty"><div class="spin" style="margin:0 auto"></div></div>`;
@@ -2916,7 +2916,7 @@ function vHiddenList(){const ids=[...App.hidden].filter(id=>QBY[id]||(YEAR===1?i
   const oh=os.map(id=>`<div class="rpi"><div class="row between wrap" style="gap:8px"><span class="pill">OSPE station · ${OSPE[id]?QMOD[OSPE[id].mod].name:''}</span></div><div class="q">${esc(OSPE[id]?OSPE[id].title:'(station no longer exists)')}</div><div class="row wrap" style="margin-top:14px;gap:8px">${OSPE[id]?`<button class="btn sm" onclick="openStation(${id})">${ic('eye','s')}Open</button>`:''}<button class="btn sm pri" onclick="setHidOsp(${id},false)">Show on site again</button></div></div>`).join('');
   if(!ids.length&&!os.length)return `<div class="card empty"><div class="eic">${ic('eye','l')}</div><h3>No hidden questions</h3><p>Use "Remove from site" on a report to stop a question or OSPE station being tested. It stays here so you can bring it back.</p></div>`;
   return `<p class="sm t3" style="margin:0 0 12px">Hidden questions and OSPE stations are left out of practice, mock exams and mistakes for everyone. Nothing is deleted.</p>`+oh+ids.map(id=>{const q=QBY[id];return `<div class="rpi"><div class="row between wrap" style="gap:8px"><span class="pill">${q?QMOD[q.mod].name+' · '+esc(q.subj):'MCQ'} · #${id}</span></div><div class="q">${esc(q?strip(q.q):'(question no longer exists)')}</div>${q?`<div class="ans okc">${ic('check','s')}<span class="t2">Key: ${esc(strip(q.opts[q.ans]))}</span></div>`:''}<div class="row wrap" style="margin-top:14px;gap:8px">${q?`<button class="btn sm" onclick="startQuiz([${id}],'practice')">${ic('eye','s')}Open</button>`:''}<button class="btn sm pri" onclick="setHidden(${id},false)">Show on site again</button></div></div>`}).join('')}
-function vReports(){
+function vReports(){if(!App.isOwner)return `<div class="card empty"><h3>Admins only</h3></div>`;
   const head=`<div class="head row between wrap" style="align-items:flex-end;gap:16px"><div><h1>Reports</h1><p>Problems your classmates flagged. Only you can see this page.</p></div><button class="btn" onclick="App.inbox=null;keep();loadInbox()">${ic('redo','s')}Refresh</button></div>`;
   if(App.inbox===null)return head+`<div class="card empty"><div class="spin" style="margin:0 auto"></div></div>`;
   if(App.inbox==='err')return head+`<div class="card empty"><div class="eic">${ic('flag','l')}</div><h3>Couldn't load reports</h3><p>Try Refresh in a moment.</p></div>`;

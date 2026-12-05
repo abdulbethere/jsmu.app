@@ -19,33 +19,39 @@ service cloud.firestore {
         || (av == '💎' && em == 'cvito8049@gmail.com');
     }
 
+    // A leaderboard row: short text fields, a whitelisted avatar, numeric scores. Same check for every year.
+    function shortStr(k, n) {
+      let v = request.resource.data.get(k, '');
+      return v is string && v.size() <= n;
+    }
+    function profileOk() {
+      let d = request.resource.data;
+      return d.name is string && d.name.size() <= 40
+        && shortStr('avatar', 16) && shortStr('color', 16) && shortStr('college', 60)
+        && shortStr('batch', 40) && shortStr('bio', 200)
+        && avatarOk()
+        && d.xp is number && d.xp >= 0 && d.xp < 100000000
+        && d.size() <= 30;
+    }
+
     // Public leaderboard rows: any signed-in student can read; only the owner of the row can write it.
     match /profiles/{uid} {
       allow read: if signedIn();
-      allow create, update: if isMe(uid)
-        && request.resource.data.name is string && request.resource.data.name.size() <= 40
-        && avatarOk()
-        && request.resource.data.xp is number && request.resource.data.xp >= 0;
+      allow create, update: if isMe(uid) && profileOk();
       allow delete: if isMe(uid) || isOwner();
     }
 
     // Second year leaderboard rows: same rules as first year. Add a matching block for each new year.
     match /profiles_y2/{uid} {
       allow read: if signedIn();
-      allow create, update: if isMe(uid)
-        && request.resource.data.name is string && request.resource.data.name.size() <= 40
-        && avatarOk()
-        && request.resource.data.xp is number && request.resource.data.xp >= 0;
+      allow create, update: if isMe(uid) && profileOk();
       allow delete: if isMe(uid) || isOwner();
     }
 
     // Third year leaderboard rows: same rules.
     match /profiles_y3/{uid} {
       allow read: if signedIn();
-      allow create, update: if isMe(uid)
-        && request.resource.data.name is string && request.resource.data.name.size() <= 40
-        && avatarOk()
-        && request.resource.data.xp is number && request.resource.data.xp >= 0;
+      allow create, update: if isMe(uid) && profileOk();
       allow delete: if isMe(uid) || isOwner();
     }
 

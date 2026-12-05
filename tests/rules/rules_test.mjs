@@ -1,0 +1,36 @@
+import {initializeTestEnvironment,assertSucceeds,assertFails} from '@firebase/rules-unit-testing';
+import fs from 'fs';
+const env=await initializeTestEnvironment({projectId:'demo-jsmu',firestore:{rules:fs.readFileSync(new URL('../../fb/firestore.rules',import.meta.url),'utf8'),host:'127.0.0.1',port:8089}});
+const stu=env.authenticatedContext('u1',{email:'s@gmail.com',email_verified:true}).firestore();
+const oth=env.authenticatedContext('u2',{email:'o@gmail.com',email_verified:true}).firestore();
+const adm=env.authenticatedContext('a1',{email:'abdulbethere@gmail.com',email_verified:true}).firestore();
+const fake=env.authenticatedContext('a2',{email:'abdulbethere@gmail.com',email_verified:false}).firestore();
+const anon=env.unauthenticatedContext().firestore();
+const P={name:'Ayesha',avatar:'🧠',color:'#783C50',college:'',batch:'',bio:'',xp:10,correct:1,attempted:2,ospe:0,streak:1,updatedAt:1};
+let ok=0,bad=0;const t=async(n,p)=>{try{await p;ok++;console.log('PASS',n)}catch(e){bad++;console.log('FAIL',n,e.message.slice(0,120))}};
+for(const c of ['profiles','profiles_y2','profiles_y3']){
+ await t(c+' own write',assertSucceeds(stu.doc(c+'/u1').set(P)));
+ await t(c+' others cannot write',assertFails(oth.doc(c+'/u1').set(P)));
+ await t(c+' signed-in read',assertSucceeds(oth.doc(c+'/u1').get()));
+ await t(c+' anon read blocked',assertFails(anon.doc(c+'/u1').get()));
+ await t(c+' long bio blocked',assertFails(stu.doc(c+'/u1').set({...P,bio:'x'.repeat(500)})));
+ await t(c+' crown avatar blocked',assertFails(stu.doc(c+'/u1').set({...P,avatar:'👑'})));
+ await t(c+' negative xp blocked',assertFails(stu.doc(c+'/u1').set({...P,xp:-1})));
+ await t(c+' admin can delete',assertSucceeds(adm.doc(c+'/u1').delete()));
+}
+await t('profiles_y4 closed',assertFails(stu.doc('profiles_y4/u1').set(P)));
+await t('admin crown ok',assertSucceeds(adm.doc('profiles/a1').set({...P,avatar:'👑'})));
+await t('config public read',assertSucceeds(anon.doc('config/syl_y3').get()));
+await t('config student write blocked',assertFails(stu.doc('config/syl_y3').set({x:1})));
+await t('config unverified admin blocked',assertFails(fake.doc('config/syl_y3').set({x:1})));
+await t('config admin write',assertSucceeds(adm.doc('config/syl_y3').set({x:1})));
+await t('members own',assertSucceeds(stu.doc('members/u1').set({uni:'x',year:3})));
+await t('members others blocked',assertFails(oth.doc('members/u1').get()));
+await t('members admin read',assertSucceeds(adm.doc('members/u1').get()));
+await t('members list by student blocked',assertFails(stu.collection('members').get()));
+await t('progress own',assertSucceeds(stu.doc('data/users/u1/y3_progress').set({a:1})));
+await t('progress others blocked',assertFails(oth.doc('data/users/u1/y3_progress').get()));
+await t('reports others blocked',assertFails(oth.doc('reports/u1').get()));
+await t('fc_public student write blocked',assertFails(stu.doc('fc_public/x').set({a:1})));
+await t('random path closed',assertFails(stu.doc('secret/x').set({a:1})));
+console.log(ok,'passed',bad,'failed');await env.cleanup();process.exit(0);
