@@ -1,0 +1,77 @@
+## Pathology
+# Hypertensive vascular and heart disease
+- Discuss vascular injury response, hypertensive vascular disease and hypertensive heart disease
+# Atherosclerosis
+- Describe risk factors, pathogenesis, morphology and consequences of atherosclerosis
+- Interpret lipid profiles
+# Aneurysms and dissection
+- Discuss the pathogenesis and morphology of aneurysms and aortic dissection
+# Vasculitis
+- Classify vasculitis and discuss its types
+# Vasospasm, veins and lymphatics
+- Discuss Raynaud phenomenon, varicose veins, thrombophlebitis, vena cava syndromes and lymphoedema
+# Vascular tumours
+- Classify benign, borderline and malignant vascular tumours
+# Heart failure
+- Discuss left and right heart failure
+# Congenital heart disease
+- Classify left-to-right, right-to-left and obstructive lesions
+# Ischaemic heart disease and myocardial infarction
+- Describe angina, the morphology, laboratory evaluation and complications of MI
+- Discuss chronic IHD and sudden cardiac death
+# Valvular heart disease, rheumatic fever and infective endocarditis
+- Discuss rheumatic fever, rheumatic heart disease, infective endocarditis and non-infected vegetations
+# Cardiomyopathies and myocarditis
+- Discuss types of cardiomyopathy and causes of myocarditis
+# Pericardial disease and cardiac tumours
+- Discuss pericarditis, effusion and primary cardiac tumours
+## Microbiology
+# Pathogens causing cardiovascular disease
+- Discuss viridans streptococci, Staphylococcus epidermidis, Trypanosoma, Coxsackie virus, CMV and EBV
+# Sepsis and septic shock
+- Define sepsis and septic shock; organisms and pathophysiology
+## Pharmacology
+# Drugs for acute coronary syndrome, angina and MI
+- Classify anti-anginal drugs and drugs used in ACS and IHD
+# Antihypertensive drugs
+- Describe the classes of drugs used in hypertension
+# Drugs for heart failure
+- Classify drugs used in cardiac failure
+# Antiarrhythmic drugs
+- Classify antiarrhythmic drugs and their pharmacology
+# Antihyperlipidaemic drugs
+- Classify lipid-lowering drugs and their pharmacology
+# Vasoactive peptides
+- Classify vasoactive peptides and their pharmacology
+## Forensic Medicine
+# Virginity, pregnancy and delivery
+- Describe signs of virginity, pregnancy and recent and remote delivery
+# Impotence, sterility and artificial insemination
+- Describe causes and examination of impotence and sterility; artificial insemination and surrogacy
+# Abortion
+- Define types of abortion and criminal abortion under the PPC; complications and autopsy
+# Sexual offences
+- Describe examination in rape, incest, sodomy and bestiality
+# Sexual perversions
+- Describe sadism, masochism, necrophilia, transvestism and others
+# Aspirin and paracetamol poisoning
+- Describe features, fatal dose and treatment
+# Cardiac poisons, cannabis and cocaine
+- Describe digitalis, aconite, nicotine, cannabis and cocaine poisoning
+# Forensic laboratory techniques
+- Describe polygraph, brain fingerprinting and questioned documents
+## Community Medicine
+# Coronary heart disease and preventive cardiology
+- Describe the epidemiology, risk factors and prevention of CHD
+# Hypertension
+- Classify hypertension and explain the rule of halves
+# Rheumatic heart disease
+- Describe epidemiology, diagnostic criteria and prevention
+## Medicine
+# Approach to chest pain and ECG interpretation
+- Discuss differential diagnosis of chest pain; interpret ECGs in angina, MI and arrhythmias
+## Surgery
+# Shock and haemorrhage
+- Classify shock and haemorrhage; principles of resuscitation and massive transfusion
+# Arterial, venous and lymphatic disorders
+- Describe limb ischaemia, gangrene, varicose veins, venous ulcers, VTE and lymphatic disorders

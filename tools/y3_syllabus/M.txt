@@ -1,0 +1,73 @@
+## Pathology
+# Overview of bone disease
+- Discuss matrix and cells of bone and bone remodelling
+# Developmental disorders of bone and cartilage
+- Discuss cleidocranial dysplasia, achondroplasia, osteogenesis imperfecta and osteopetrosis
+# Osteoporosis and Paget disease
+- Discuss pathophysiology and morphology of osteoporosis and the phases of Paget disease
+# Rickets, osteomalacia and hyperparathyroidism
+- Discuss rickets, osteomalacia, hyperparathyroidism and renal osteodystrophy
+# Fractures and osteonecrosis
+- Describe fracture repair and causes and morphology of osteonecrosis
+# Osteomyelitis
+- Discuss pyogenic, tuberculous osteomyelitis and skeletal syphilis
+# Osteoarthritis and rheumatoid arthritis
+- Describe pathogenesis, morphology and laboratory features of OA and RA
+# JIA, seronegative spondyloarthropathies and infectious arthritis
+- Discuss JIA, ankylosing spondylitis, reactive, enteropathic and psoriatic arthritis
+- Discuss suppurative, tuberculous, Lyme and viral arthritis
+# Gout, pseudogout and joint tumours
+- Describe the pathogenesis and morphology of gout and pseudogout
+- Discuss ganglion, synovial cyst and tenosynovial giant cell tumour
+# Bone tumours and tumour-like lesions
+- Describe osteoid osteoma, osteoblastoma, osteosarcoma, osteochondroma, chondroma and chondrosarcoma
+- Describe Ewing sarcoma, giant cell tumour, aneurysmal bone cyst, fibrous dysplasia and metastases
+# Synovial fluid analysis
+- Correlate synovial fluid findings with disease
+## Pharmacology
+# Eicosanoids
+- Classify eicosanoids and describe their synthesis, receptors and effects
+# NSAIDs and pain management
+- Classify NSAIDs and describe their pharmacology
+# Opioid analgesics
+- Classify opioids and describe their pharmacology in moderate to severe pain
+# Anti-rheumatic drugs
+- Classify drugs used in rheumatoid arthritis and osteoarthritis
+# Drugs for osteoporosis and osteomalacia
+- Classify and describe drugs used in osteoporosis and osteomalacia
+# Drugs used in gout
+- Describe drugs used in acute and chronic gout
+## Forensic Medicine
+# Personal identity
+- Describe parameters of identification, race, age and sex determination
+- Describe dactylography, DNA typing and identification of decomposed bodies
+- Discuss scars, deformities, tattoos and hair in identification
+# Age and sex from teeth and bones
+- Estimate age from teeth and ossification and sex from pelvis, skull, mandible and sternum
+# Firearm injuries
+- Describe firearms, cartridges and gunpowder
+- Describe entry and exit wounds and estimation of range of fire
+# Mass disasters
+- Describe triage and identification of mutilated and skeletal remains
+## Community Medicine
+# Accidents and injury prevention
+- Describe the epidemiology, risk factors and prevention of accidents
+# Disaster management
+- Describe planning of disaster management and the surveillance cycle
+# Sports medicine
+- Discuss the female athlete triad and ergogenic aids
+# Ergonomics
+- Describe ergonomics in occupational health
+## Medicine
+# Osteoarthritis, osteoporosis, rickets and osteomalacia
+- Describe clinical features, investigations and management
+# Inflammatory arthritis
+- Describe clinical features, tests and imaging of RA and seronegative spondyloarthropathies
+## Orthopaedics
+# Presenting problems of musculoskeletal disease
+- Describe presenting problems and investigations
+# Fractures
+- Classify fractures; hip, Colles' and pelvic fractures; principles of management and complications
+## Radiology
+# Imaging of the musculoskeletal system
+- Describe the role of X-ray, MRI, CT and isotope bone scans

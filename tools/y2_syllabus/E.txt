@@ -1,0 +1,134 @@
+## Physiology
+# Introduction to endocrinology: control and feedback
+- Define hormone, target cell and receptor
+- Discuss endocrine, paracrine and autocrine secretion
+- Classify hormones by structure and second messenger system
+- Explain negative and positive feedback control
+# Hypothalamus and anterior pituitary hormones
+- Explain the hypothalamic-hypophyseal portal system and hypothalamic releasing factors
+- List the cells of the anterior pituitary and their hormones
+- Describe the functions and regulation of GH, FSH, LH, ACTH, TSH and prolactin
+- Discuss Sheehan's syndrome and pituitary tumours
+# Growth hormone and its disorders
+- Describe the functions and regulation of GH and its relation to IGFs
+- Discuss other hormones affecting growth
+- Discuss dwarfism, Simmonds' disease, gigantism and acromegaly
+# Posterior pituitary hormones and their disorders
+- Describe the formation, storage, secretion, action and regulation of oxytocin and ADH
+- Discuss SIADH and diabetes insipidus
+# Thyroid hormones
+- Explain the formation and secretion of T3 and T4 and the iodide pump
+- Describe the role of TSH and the metabolic actions of thyroid hormone, including on the fetus
+- Discuss Graves' disease, goitre, myxoedema and cretinism
+# Parathyroid hormone, vitamin D and calcitonin
+- Describe the synthesis and actions of PTH and calcitonin on calcium balance
+- Describe the regulation of osteoclasts and osteoblasts
+- Discuss vitamin D activation and its relationship to PTH
+- List disorders of calcium homeostasis: hypo- and hyperparathyroidism, rickets, osteomalacia, tetany, Chvostek's and Trousseau's signs
+# Insulin
+- Discuss the synthesis, secretion and regulation of insulin
+- Describe the insulin receptor and glucose transporters
+- Explain the role of insulin in glucose, protein and lipid metabolism
+- Explain the mechanism of development of diabetes mellitus
+# Glucagon and somatostatin
+- Describe the formation, secretion, regulation and actions of glucagon
+- Explain the regulatory effects of somatostatin
+# Adrenal cortex: glucocorticoids
+- Explain the synthesis, actions and regulation of glucocorticoids
+- Discuss Addison's disease, Cushing syndrome and Cushing disease
+# Adrenal cortex: mineralocorticoids
+- Discuss the actions and regulation of aldosterone and aldosterone escape
+- Discuss Conn's syndrome, secondary hyperaldosteronism and hypoaldosteronism
+# Adrenal medulla
+- Explain the secretion and actions of adrenal medullary hormones
+- List adrenergic receptors and their functions
+- Discuss phaeochromocytoma and adrenal insufficiency
+# Tutorials: diabetes, thyroid and growth hormone disorders
+- Explain the role of insulin deficiency and resistance in diabetes and its management
+- Explain the causes, signs and symptoms of hypo- and hyperthyroidism and goitre
+- Discuss the signs and symptoms of GH hypo- and hypersecretion
+- Quiz on hormone receptors and second messengers
+## Biochemistry
+# Introduction to hormones
+- Classify hormones and hormone receptors by mechanism of action
+- Describe second messenger systems
+# Hypothalamic hormones
+- List stimulatory and inhibitory hypothalamic hormones and their structure and functions
+- Discuss hypothalamic control of the pituitary, feedback and circadian rhythm
+# Growth hormone
+- Explain the chemical nature, mechanism of action and metabolic effects of GH
+- Discuss diseases of growth hormone
+# Anterior pituitary hormones: ACTH, LH, FSH, TSH and prolactin
+- Explain their structure, mechanism of action, functions and regulation
+- Describe associated clinical diseases
+# Posterior pituitary hormones
+- Explain the synthesis, structure, action, functions and regulation of posterior pituitary hormones
+- Describe associated clinical diseases
+# Thyroid hormones
+- Explain the synthesis, structure, action and metabolic functions of thyroid hormones
+- Discuss the hypothalamic-pituitary-thyroid axis and feedback
+- Describe associated clinical diseases
+# Serum calcium regulation and parathormone
+- Explain the synthesis, structure and action of parathormone on GIT, bone and kidney
+- Describe the roles of calcitriol and calcitonin in calcium homeostasis
+- Describe associated clinical diseases
+# Pancreatic hormones
+- Explain the synthesis, structure, action and regulation of insulin, glucagon and somatostatin
+- Describe associated clinical diseases
+# Blood glucose regulation
+- Explain the regulation of blood glucose and the tissues involved
+- Discuss the complications of hypoglycaemia and hyperglycaemia
+# Diabetes mellitus and its complications
+- Classify diabetes and differentiate type 1 and type 2
+- Discuss the metabolic changes and complications of diabetes
+- Discuss diagnostic investigations for diabetes
+# Glucocorticoids
+- Explain the synthesis, structure, action, functions and regulation of glucocorticoids
+- Describe associated clinical diseases
+# Mineralocorticoids
+- Explain the synthesis, structure, action, functions and regulation of mineralocorticoids
+- Describe associated clinical diseases
+# Adrenal medullary hormones
+- Explain the synthesis, structure, action, functions and regulation of catecholamines
+- Describe associated clinical diseases
+# Tutorials: clinical endocrine biochemistry
+- Pituitary hormones: gigantism, acromegaly, dwarfism
+- Thyroid and adrenal hormones: goitre, hypo- and hyperthyroidism, Addison's disease
+- Pancreatic hormones and diabetes mellitus tests
+# Practicals: thyroid function tests, glucometer and OGTT
+- Interpret thyroid function tests
+- Describe diabetes diagnostic criteria and estimate blood glucose by glucometer
+- Perform and interpret OGTT and glucose challenge test and urine glucose strips
+## Anatomy
+# Overview of the endocrine glands
+- Define and classify endocrine glands
+- Describe the location and functions of all endocrine glands
+# Pituitary gland: gross anatomy
+- Describe its location, relations, external features and divisions
+- Describe its neurovascular supply and the hypophyseal portal system
+- Describe related clinical conditions
+# Thyroid and parathyroid glands
+- Describe the location, relations and neurovascular supply of the thyroid
+- Describe the gross anatomy of the parathyroid glands
+# Adrenal gland: gross anatomy and supply
+- Describe its gross features and neurovascular supply
+- Correlate its structure with common clinical conditions
+## Histology
+# Pituitary gland
+- Enumerate the parts of the adenohypophysis and neurohypophysis
+- Describe their histological features
+# Thyroid and parathyroid glands
+- Describe the cellular architecture of the thyroid and parathyroid
+- Correlate microscopic structure with thyroid disorders
+# Pancreas: exocrine and endocrine
+- Describe the histology of the exocrine and endocrine pancreas
+# Adrenal gland
+- Describe the cells of the adrenal cortex and medulla
+## Embryology
+# Development of the pituitary gland
+- Explain the development of the pituitary and its congenital anomalies
+# Development of the pancreas
+- Describe the development of the endocrine and exocrine pancreas
+# Development of the adrenal gland
+- Explain the origin and development of the adrenal cortex and medulla
+- Describe developmental anomalies of the adrenal gland

@@ -1,0 +1,231 @@
+## Anatomy
+# Bones of the skull
+- Describe the bones, anatomical position and sutures of the skull
+- Enumerate the normae of the skull
+# Norma frontalis, norma verticalis and fontanelles
+- Describe their features, bones and bony landmarks
+- Relate foramina to their contents
+- Discuss the clinical importance of sutures and fontanelles
+# Norma lateralis
+- Recognise its bony landmarks and sutures
+- Describe the parts of the sphenoid and temporal bones
+- Relate foramina to their contents
+# Norma basalis and norma occipitalis
+- List the bones forming the base of the skull
+- Describe the anterior, middle and posterior parts of the base and norma occipitalis
+- Name the structures passing through the foramina of the base
+# Scalp
+- Describe the extent and layers of the scalp
+- Describe occipitofrontalis and its innervation
+- Discuss the nerves, vessels and lymphatics of the scalp and their clinical correlates
+# Temporal fossa and temporomandibular joint
+- Describe the boundaries and contents of the temporal fossa and temporalis
+- Discuss the TMJ: type, articular surfaces, ligaments, innervation and movements
+# Infratemporal fossa
+- Describe its boundaries, contents, muscles, nerves and vessels
+- Describe the otic ganglion and its connections
+# Pterygopalatine fossa
+- Describe its boundaries, contents and openings
+- Explain the location and connections of the pterygopalatine ganglion
+# Face: muscles and nerves
+- Enumerate the muscles of the face and their innervation and actions
+- Discuss the course and distribution of CN V and the extracranial part of CN VII
+- Describe Bell's palsy
+# Arteries, veins and lymphatics of the face
+- Describe the arterial supply, major veins and lymphatic drainage of the face
+- Discuss their clinical importance
+# Mandible and hyoid bone
+- Identify the parts, attachments and foramina of the mandible
+- Describe ossification and applied anatomy of the mandible
+- Describe the parts, level and attachments of the hyoid
+# Parotid gland and parotid region
+- Describe the boundaries of the parotid region and structure of the gland
+- Discuss the parotid duct and structures within the gland
+- Describe its secretomotor supply and discuss stones and parotitis
+# Orbit and its contents
+- Describe the boundaries, fascia, contents and relations of the orbit
+- Describe the ciliary ganglion and its disorders
+# Eyelids and lacrimal apparatus
+- Explain the innervation and blood supply of the eyelids
+- Describe the parts of the lacrimal apparatus and their diseases
+# Eyeball
+- Explain the coats and compartments of the eyeball
+- Explain its neurovascular supply and related clinical anatomy
+# Extraocular muscles
+- Describe the attachments, innervation and actions of the extraocular muscles
+- Discuss the related clinical anatomy
+# External nose, nasal cavity and paranasal sinuses
+- Describe the external nose and the bones of the nasal cavity
+- Describe the blood and nerve supply of the nose and Little's area
+- Describe the location, relations, drainage and clinical significance of paranasal sinuses
+# Oral cavity
+- Discuss the boundaries and divisions of the oral cavity
+- Describe the vestibule and oral cavity proper
+# Tongue
+- Identify its gross features and intrinsic and extrinsic muscles
+- Discuss its blood supply, innervation, lymphatics and clinical conditions
+# Hard and soft palate
+- Discuss their structure, muscles, mucosa, supply and role in swallowing
+- Discuss the gag reflex
+# External and middle ear
+- Describe the parts of the external ear and the boundaries and contents of the middle ear
+- Discuss their role in hearing and related clinical conditions
+# Internal ear
+- Describe the semicircular canals, utricle, saccule and cochlea
+- Discuss their role in hearing and balance and related clinical conditions
+# Cranial nerves I to VI
+- Explain their functional components, nuclei and pathways
+- Describe the areas they supply and effects of their lesions
+# Cranial nerves VII to XII
+- Explain their functional components, nuclei and course
+- Describe the areas they supply and effects of their lesions
+# Cervical vertebrae
+- Describe typical and atypical cervical vertebrae
+- Describe their joints and movements
+# Neck: deep cervical fascia, carotid sheath and platysma
+- Discuss the layers of the neck and its cutaneous supply
+- Describe the prevertebral, pretracheal and investing layers and the carotid sheath
+- Describe the ansa cervicalis and platysma
+# Anterior triangle of the neck
+- Describe the boundaries and contents of the submental, submandibular, muscular and carotid triangles
+# Submandibular region and gland
+- Describe the submandibular triangle, gland and duct
+- Describe the submandibular ganglion and lymph nodes
+# Thyroid and parathyroid glands
+- Explain their gross anatomy, blood supply and nerve supply
+- Relate their clinical anatomy
+# Posterior triangle, cervical plexus and CN XI
+- Describe the boundaries and contents of the posterior triangle
+- Discuss the cervical plexus and the course of CN XI and related clinical conditions
+# Pharynx and tonsils
+- Discuss the parts of the pharynx and the tonsils
+- Discuss the pharyngeal muscles, innervation, blood supply and clinical conditions
+# Larynx
+- Describe the cartilages, muscles and vocal folds
+- Describe the actions and nerve supply of the laryngeal muscles and clinical anatomy
+# Nerves and vessels of the head and neck
+- Describe the vessels of the head and neck and the cervical nerves
+# Surface anatomy of the head and neck
+- Palpate and trace the facial artery
+- Mark the parotid gland and the course of its duct
+## Physiology
+# Optics of the eye
+- Explain the refractive surfaces of the eye and basic principles of optics
+# Aqueous humour and intraocular pressure
+- Describe the formation, circulation and drainage of aqueous humour
+- Explain regulation of intraocular pressure and the types and pathophysiology of glaucoma
+# Visual acuity and errors of refraction
+- Define visual acuity
+- Describe myopia, hyperopia and astigmatism and their correction
+# Accommodation
+- Describe the mechanism and control of accommodation and presbyopia
+# Phototransduction
+- Describe the retinal layers and the rhodopsin-retinal cycle
+- Describe activation of rods and cones
+# Visual pathway and its lesions
+- Explain the neural circuitry of the retina and the visual pathway
+- Discuss lesions of the visual pathway
+# Eye movements and their control
+- Explain muscular control and fixation movements of the eye
+- Define the accommodation and pupillary light reflexes and discuss squint
+# Mechanism of hearing
+- Describe the tympanic membrane and ossicular system, impedance matching and the attenuation reflex
+- Explain sound conduction in the cochlea and the organ of Corti
+# Vestibular apparatus and vertigo
+- Describe the components and functions of the vestibular system
+- Explain the causes of vertigo
+# Auditory pathway
+- Explain the auditory pathway and its abnormalities
+- Describe the role of the cerebral cortex in hearing
+# Taste
+- Describe the primary taste sensations and their disorders
+- Explain taste perception and transmission
+# Smell
+- Describe the primary sensations of smell and their disorders
+- Describe stimulation of olfactory cells and transmission
+# Tutorials: eye and hearing disorders
+- Discuss glaucoma, cataract and squint
+- Explain the types and causes of deafness
+# Practicals: special senses
+- Test visual acuity (Snellen) and colour vision (Ishihara)
+- Perform and interpret perimetry and define the blind spot
+- Perform Rinne, Weber and Schwabach tests and distinguish conductive from sensorineural deafness
+- Test smell and taste and discuss their abnormalities
+## Biochemistry
+# Introduction to nutrition
+- Discuss nutrients, BMI, RDA and RMR
+- Discuss a balanced diet, the basic food groups and essential nutrients
+# Dietary carbohydrates
+- Classify dietary carbohydrates and discuss simple and complex carbohydrates
+- Explain glycaemic index and glycaemic load
+- Describe obesity and metabolic syndrome and their complications
+# Dietary proteins
+- Classify proteins by nutritional value and list their functions
+- Explain protein requirements, the amino acid pool and nitrogen balance
+- Describe marasmus and kwashiorkor
+# Dietary lipids
+- Classify dietary lipids and explain their functions, sources and RDA
+- Discuss the mechanism of atherosclerosis and metabolic syndrome
+# Vitamin A
+- Explain the structure, forms and functions of vitamin A
+- Discuss its role in the visual cycle
+- Discuss its sources, requirements, deficiency and toxicity
+# Dietary minerals
+- Classify dietary minerals and describe their sources, RDA and functions
+- Discuss mineral deficiency and toxicity
+# Tutorials: clinical nutrition
+- Balanced diet
+- Vitamin A
+- Mineral deficiencies, e.g. iron and calcium
+- Obesity
+- Protein-calorie malnutrition, marasmus and kwashiorkor
+- Metabolic syndrome and atherosclerosis
+# Practicals: BMI and glycaemic index
+- Calculate and interpret BMI
+- Define, compare and interpret glycaemic index and glycaemic load
+## Histology
+# Eyelid and its glands
+- Describe the histological features of the eyelid and its glands
+# Eyeball
+- Describe the histology of each coat, the cornea and lens
+- Discuss the layers of the retina
+# Nasal cavity, respiratory and olfactory epithelia
+- Discuss the histology of the nasal cavity
+- Describe the cells of the respiratory and olfactory epithelia
+# Oral cavity
+- Describe the classification and organisation of oral mucosa and epithelium
+- Discuss the histology of the lips, cheek and gums
+# Tongue
+- Describe the anterior two-thirds and posterior one-third of the tongue
+- Discuss lingual papillae, taste buds and lingual glands
+# External, middle and internal ear
+- Explain the histology of the external, middle and internal ear
+# Salivary glands
+- Differentiate the three major salivary glands
+- Describe the types of acini
+# Larynx
+- Describe the histology of the larynx and its epithelium in different areas
+## Embryology
+# Pharyngeal apparatus and its anomalies
+- Define pharyngeal arches, pouches, clefts and membranes
+- Describe the derivatives of each arch and the fate of pouches and clefts
+- Describe common anomalies of the pharyngeal apparatus
+# Development of the face
+- Describe the facial prominences, nasal placode, nasal pit and nasolacrimal groove
+- Describe formation of the face and its common anomalies
+# Development of the eye
+- Describe development of the retina, lens, choroid, ciliary body, cornea, iris, eyelid and lacrimal apparatus
+- Discuss congenital anomalies of the eye
+# Development of the nose and paranasal sinuses
+- Describe their development and congenital anomalies
+# Development of the tongue and salivary glands
+- Describe development of the tongue and its anomalies
+- Explain development of the salivary glands
+# Development of the palate
+- Describe palatal development in weeks 7 to 9
+- Explain the embryological basis of cleft lip and palate
+# Development of the ear
+- Explain development of the external, middle and internal ear
+- Discuss congenital deafness and anomalies of the ear
+# Development of the thyroid, parathyroid, larynx and thymus
+- Describe their development and congenital anomalies

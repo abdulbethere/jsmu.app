@@ -1,0 +1,97 @@
+## Pathology
+# Congenital anomalies, atelectasis and pulmonary oedema
+- Classify atelectasis and pulmonary oedema; haemodynamic vs microvascular injury
+# Acute lung injury and ARDS
+- Discuss causes, pathogenesis and morphology of ARDS
+# Emphysema and chronic bronchitis
+- Classify emphysema and discuss pathogenesis and morphology of COPD
+# Asthma and bronchiectasis
+- Classify asthma and discuss causes and morphology of asthma and bronchiectasis
+# Chronic interstitial (restrictive) lung disease
+- Discuss idiopathic pulmonary fibrosis, NSIP, COP and lung involvement in autoimmune disease
+# Pneumoconiosis
+- Discuss causative agents, pathogenesis and morphology of pneumoconioses
+# Granulomatous lung disease
+- Discuss sarcoidosis, hypersensitivity pneumonitis, pulmonary eosinophilia and smoking-related disease
+# Pneumonia and lung abscess
+- Classify pneumonia and discuss morphology, pathogenesis and diagnosis
+# Pulmonary tuberculosis
+- Discuss primary, secondary and miliary TB and its investigations
+# Lung tumours
+- Classify lung tumours, precursor lesions, risk factors and molecular profile of carcinoma
+- Discuss TNM staging, local effects, carcinoid tumour, hamartoma and metastases
+# Pleural pathology
+- Discuss pleural effusion, pneumothorax and pleural tumours
+# Pulmonary vascular disease
+- Discuss pulmonary embolism, infarction, hypertension and diffuse haemorrhage syndromes
+# Laboratory diagnosis of tuberculosis
+- Discuss acid-fast staining, PPD, IGRA and NAAT
+## Microbiology
+# Bacteria and fungi causing pneumonia
+- Discuss Streptococcus pneumoniae, Aspergillus, Histoplasma, Blastomyces, Mucor and Rhizopus
+# Mycobacterium tuberculosis
+- Discuss properties, transmission, pathogenesis and laboratory diagnosis
+# Mycobacterium leprae and atypical mycobacteria
+- Discuss M. leprae and atypical mycobacteria
+# Respiratory gram-positive and gram-negative rods
+- Discuss Corynebacterium diphtheriae, Haemophilus, Bordetella and Legionella
+# Respiratory viruses
+- Discuss influenza, parainfluenza, RSV, adenovirus, coronavirus and rhinovirus
+# Childhood viruses
+- Discuss measles, mumps, rubella and varicella-zoster virus
+# Atypical pneumonia
+- Discuss Nocardia, Actinomyces and Mycoplasma
+## Pharmacology
+# Drugs for bronchial asthma and COPD
+- Classify drugs for asthma and COPD and their pharmacology
+# Antituberculosis drugs
+- Classify ATT, mode of action, toxicity and treatment of MDR and XDR TB
+# Antileprosy drugs
+- Classify anti-leprosy drugs and their pharmacology
+# Histamine and antihistamines
+- Discuss histamine and classify antihistamines
+# Antitussives and mucolytics
+- Describe antitussive, expectorant and mucolytic drugs
+## Forensic Medicine
+# Asphyxia: hanging and strangulation
+- Classify asphyxia and anoxia; types and autopsy findings of hanging
+- Diagnose strangulation, throttling, smothering, gagging, choking and traumatic asphyxia
+# Drowning
+- Describe types, mechanism, postmortem findings and diatoms in drowning
+# Insecticide poisoning
+- Describe organophosphate, carbamate and DDT poisoning
+# Spinal poisons
+- Describe strychnine poisoning
+# Therapeutic poisons
+- Describe barbiturate, diazepam and tranquilliser poisoning
+# Asphyxiant gases
+- Describe CO2, sewer gas, carbon monoxide, hydrogen sulphide and war gases
+# Aluminium phosphide, paraquat and naphthalene poisoning
+- Describe features, treatment and postmortem findings
+## Community Medicine
+# Occupational health and lead poisoning
+- Classify occupational diseases and their prevention; lead poisoning
+# Pneumoconiosis prevention
+- Discuss control and prevention of pneumoconiosis
+# Tuberculosis control
+- List epidemiological indices of TB, DOTS and TB in Pakistan
+# Asthma prevention
+- Discuss diagnosis, control and prevention of asthma
+# Chickenpox, influenza, diphtheria, measles and pertussis
+- Describe epidemiology, clinical features and prevention of each
+# Air pollution
+- Discuss sources, health effects, greenhouse effect, global warming and control of air pollution
+# Pneumonia, SARS and COVID-19
+- Describe transmission, epidemiology and prevention
+# Tobacco control
+- Discuss health effects, pack years, MPOWER and the Tobacco Free Initiative
+## Medicine
+# Asthma and COPD
+- Describe clinical features, investigations and treatment
+# Pneumonia and tuberculosis
+- Classify and describe clinical features, investigations and treatment
+## Surgery
+# Acid-base balance
+- Diagnose and manage common acid-base disturbances
+# Benign lung disease and benign thoracic tumours
+- Classify and outline management

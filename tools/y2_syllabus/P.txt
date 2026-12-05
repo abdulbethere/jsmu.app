@@ -1,0 +1,137 @@
+## Physiology
+# Spermatogenesis, semen and capacitation
+- Explain the stages of spermatogenesis
+- Describe the hormonal control of spermatogenesis
+# Testosterone and its functions
+- Describe the synthesis and regulation of male sex hormones
+- Explain male secondary sexual characteristics at puberty
+- Discuss the functions of testosterone on organ systems
+# Abnormalities of male sexual function
+- Discuss hypogonadism and hypergonadism
+# Functions of the ovary and the ovarian cycle
+- Discuss oogenesis, follicle development, ovulation and the corpus luteum
+# Menstrual cycle, menarche, puberty and menopause
+- Describe the synthesis, function and regulation of female reproductive hormones
+- Describe hormonal changes at puberty and female secondary sexual characteristics
+- Explain negative and positive feedback control of FSH and LH
+- Describe cyclical endometrial changes and their hormonal control
+# Hormones of pregnancy and functions of the placenta
+- Describe the functions of hCG, somatomammotropin, relaxin, oestrogen and progesterone
+- Explain the functions of the placenta and factors in placental transport
+# Maternal changes in pregnancy and parturition
+- Describe physiological changes in pregnancy in each system
+- Describe the stages, mechanism and hormones of parturition
+# Mammary gland and lactation
+- Describe hormonal requirements for breast development and the milk ejection reflex
+# Tutorials: infertility, PCOS and DUB
+- Define infertility, list its male and female causes and screening tests
+- Define PCOS, its pathophysiology, diagnostic criteria and management
+- Define dysfunctional uterine bleeding, its causes and management
+## Biochemistry
+# Male sex hormones
+- List male sex hormones and explain their synthesis, structure, action and functions
+- Discuss the hypothalamic-pituitary axis and feedback regulation
+- Describe related clinical diseases
+# Female sex hormones
+- List female sex hormones and explain their synthesis, structure, action and functions
+- Discuss the hypothalamic-pituitary axis and feedback regulation
+- Describe related clinical diseases
+# Pituitary hormones and the menstrual cycle
+- Discuss the hypothalamic-pituitary-ovarian axis at prepuberty, puberty and menopause
+- Discuss the phases of the ovarian and uterine cycles
+- Discuss menstrual abnormalities and their biochemical investigations
+# Biochemical changes in menopause
+- Define menopause and discuss its hormonal and biochemical changes
+- Discuss associated clinical conditions and the types of amenorrhoea
+# Biochemical role of the placenta
+- List placental hormones and explain their synthesis, action and regulation
+- Describe related clinical conditions and lab investigations
+# Amniotic fluid analysis
+- Discuss the composition and functions of amniotic fluid
+- List biochemical markers of fetal development
+- Discuss related clinical conditions and investigations
+# DNA and RNA structure
+- Explain the central dogma of molecular biology
+- Describe the structure, types and functions of DNA and RNA
+# DNA replication
+- Describe replication in prokaryotes and eukaryotes and its steps
+- Discuss disorders of replication and repair, e.g. xeroderma pigmentosum
+# Transcription
+- Explain transcription in prokaryotes and eukaryotes
+- Discuss post-transcriptional modification of mRNA, tRNA and rRNA
+- Explain retroviruses in relation to cancer and AIDS
+# Translation
+- Explain the genetic code, codons and the wobble hypothesis
+- Explain translation and its inhibitors
+- Discuss post-translational modification and types of mutation
+# Tutorials: clinical reproductive biochemistry
+- Male sex hormones and infertility
+- Menstrual abnormalities
+- Amniocentesis
+- Mutations, e.g. sickle cell anaemia
+# Practicals: pregnancy test and PCR
+- Perform and interpret a urine beta-hCG pregnancy test
+- Explain the principle, procedure and applications of PCR
+## Anatomy
+# Bony pelvis and joints of the pelvis
+- Discuss the osteology of the sacrum and its attachments
+- Describe the pelvic inlet and outlet and differentiate male and female pelves
+- Discuss pelvimetry
+- Explain the joints of the pelvis and factors in their stability
+# Pelvic walls and pelvic floor
+- Describe the pelvic walls and muscles of the pelvic diaphragm
+- Discuss their blood and nerve supply and lymphatic drainage
+- Describe the pelvic fascia and the role of the pelvic floor in continence
+# Pelvic malformations
+- Discuss pelvic malformations in males and females and their clinical correlation
+# Blood supply and lymphatic drainage of the pelvis
+- Describe the blood supply, nerve supply and lymphatic drainage of the pelvis
+# Pelvic peritoneal reflections
+- Describe peritoneal reflections in males and females
+- Discuss the female pelvic fossae and pouches
+# Perineum: divisions and urogenital region
+- Describe the boundaries and divisions of the perineum and its supply
+- Describe the male urogenital triangle and the male urethra
+- Describe the female urogenital triangle
+# Perineum: anal triangle, anal canal and ischiorectal fossa
+- Discuss the boundaries and features of the anal triangle
+- Discuss the pectinate line and its significance
+- Discuss the clinical correlation of the ischiorectal fossa
+# Nerves of the pelvis and perineum, sacral plexus
+- Describe the formation and branches of the sacral and coccygeal plexuses
+- Describe the hypogastric plexus
+- Discuss injuries of pelvic and perineal nerves
+# Testis, epididymis and scrotum
+- Describe the testis, epididymis, ductus deferens and ejaculatory duct
+- Describe their blood and nerve supply and lymphatic drainage
+# Prostate, seminal vesicles and bulbourethral glands
+- Describe their location, relations, blood and nerve supply and lymphatic drainage
+- Discuss associated clinical conditions
+# Ovary and uterine tube
+- Describe the location, parts, ligaments and supply of the ovary and uterine tube
+- Discuss their clinical correlates
+# Uterus, cervix and vagina
+- Describe their parts, location, relations and ligaments
+- Discuss their blood and nerve supply and lymphatic drainage
+- Discuss associated clinical conditions
+## Histology
+# Testis and epididymis
+- Describe seminiferous tubules, Sertoli cells, Leydig cells, rete testis and epididymis
+- Identify the testis and duct system under the microscope
+# Prostate, seminal vesicle and bulbourethral gland
+- Describe and identify their histological features
+# Ovary and uterine tube
+- Identify ovarian follicles at different stages
+- Identify the layers of the uterine tube
+# Uterus, cervix and vagina
+- Identify the perimetrium, myometrium and endometrium and their lining epithelium
+- Identify the cervix and vagina under the microscope
+## Embryology
+# Development of the male reproductive system
+- Describe spermatogenesis and spermiogenesis
+- Describe the development of the male internal and external genitalia
+- Discuss cryptorchidism, hypospadias and other anomalies
+# Development of the female reproductive system
+- Discuss primordial germ cells and the genital ridges
+- Describe development of the paramesonephric ducts, uterus and vagina
+- Discuss congenital anomalies of the female reproductive system
