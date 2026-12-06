@@ -10,7 +10,7 @@ def rep(a,b,c=1):
     global h
     n=h.count(a);assert n==c,(a[:80],n);h=h.replace(a,b)
 V='10.14.1'
-sdk=''.join(f'<script src="https://www.gstatic.com/firebasejs/{V}/firebase-{x}-compat.js"></script>\n' for x in ['app','auth','firestore'])
+sdk=''.join(f'<script src="https://www.gstatic.com/firebasejs/{V}/firebase-{x}-compat.js"></script>\n' for x in ['app','app-check','auth','firestore'])
 rep('<script id="yearboot">',sdk+'<script src="js/config.js"></script>\n<script src="js/firebase-adapter.js"></script>\n<script id="yearboot">')
 rep('<link rel="preconnect" href="https://fonts.googleapis.com">','<link rel="preconnect" href="https://fonts.googleapis.com">\n<link rel="preconnect" href="https://www.gstatic.com" crossorigin>\n<link rel="preconnect" href="https://firestore.googleapis.com" crossorigin>')
 # --- sign-in screen
@@ -42,7 +42,7 @@ h=h[:i]+'''function subscribeBoard(force){
   if(!App.cloud)return;const now=Date.now();if(!force&&App.boardAt&&now-App.boardAt<180000)return;App.boardAt=now;
   const t=setTimeout(()=>{if(App.boardState==='loading'){App.boardState='slow';if(['dash','board'].includes(S.view))render()}},10000);
   App.db.collection('profiles').orderBy('xp','desc').limit(100).get().then(s=>{clearTimeout(t);
-    App.board=s.docs.map(d=>({id:d.id,...cleanProfile(d.data())})).filter(x=>x.name);App.boardState='ok';
+    App.board=s.docs.map(d=>({id:d.id,...cleanProfile(d.data())})).filter(x=>x.name&&!lbHidden(x.id));App.boardState='ok';
     if(['dash','board'].includes(S.view))render();
   },e=>{clearTimeout(t);if(!App.board.length)App.boardState='err';if(['dash','board'].includes(S.view))render()});
 }'''+h[j:]

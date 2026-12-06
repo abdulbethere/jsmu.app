@@ -25,3 +25,7 @@ class_name = "SRoom"
 [[migrations]]
 tag = "v2"
 new_sqlite_classes = ["SHub", "SRoom"]
+
+# Workers Logs: security events (rejected tokens and origins, room password lockouts) are logged as JSON with no tokens or emails.
+[observability]
+enabled = true

@@ -1,12 +1,17 @@
 import {initializeTestEnvironment,assertSucceeds,assertFails} from '@firebase/rules-unit-testing';
 import fs from 'fs';
-const env=await initializeTestEnvironment({projectId:'demo-jsmu',firestore:{rules:fs.readFileSync(new URL('../../fb/firestore.rules',import.meta.url),'utf8'),host:'127.0.0.1',port:8089}});
+import firebase from 'firebase/compat/app';
+import 'firebase/compat/firestore';
+const TS=()=>firebase.firestore.FieldValue.serverTimestamp();
+const env=await initializeTestEnvironment({projectId:'demo-jsmu',firestore:{rules:fs.readFileSync(process.env.RULES||new URL('../../fb/firestore.rules',import.meta.url),'utf8'),host:'127.0.0.1',port:8089}});
 const stu=env.authenticatedContext('u1',{email:'s@gmail.com',email_verified:true}).firestore();
 const oth=env.authenticatedContext('u2',{email:'o@gmail.com',email_verified:true}).firestore();
 const adm=env.authenticatedContext('a1',{email:'abdulbethere@gmail.com',email_verified:true}).firestore();
 const fake=env.authenticatedContext('a2',{email:'abdulbethere@gmail.com',email_verified:false}).firestore();
 const anon=env.unauthenticatedContext().firestore();
-const P={name:'Ayesha',avatar:'🧠',color:'#783C50',college:'',batch:'',bio:'',xp:10,correct:1,attempted:2,ospe:0,streak:1,updatedAt:1};
+const nw=env.authenticatedContext('u9',{email:'n@gmail.com',email_verified:true}).firestore();
+const P0={name:'Ayesha',avatar:'🧠',color:'#783C50',college:'',batch:'',bio:'',xp:10,correct:1,attempted:2,ospe:0,streak:1,updatedAt:1};
+const P={...P0,get ts(){return TS()}};
 let ok=0,bad=0;const t=async(n,p)=>{try{await p;ok++;console.log('PASS',n)}catch(e){bad++;console.log('FAIL',n,e.message.slice(0,120))}};
 for(const c of ['profiles','profiles_y2','profiles_y3']){
  await t(c+' own write',assertSucceeds(stu.doc(c+'/u1').set(P)));
@@ -18,6 +23,45 @@ for(const c of ['profiles','profiles_y2','profiles_y3']){
  await t(c+' negative xp blocked',assertFails(stu.doc(c+'/u1').set({...P,xp:-1})));
  await t(c+' admin can delete',assertSucceeds(adm.doc(c+'/u1').delete()));
 }
+// ---- XP pace (leaderboard cheating)
+const seed=async(path,data)=>env.withSecurityRulesDisabled(async c=>{await c.firestore().doc(path).set(data)});
+const ago=ms=>firebase.firestore.Timestamp.fromMillis(Date.now()-ms);
+for(const c of ['profiles','profiles_y2','profiles_y3']){
+ await t(c+' write without server time blocked',assertFails(stu.doc(c+'/u1').set(P0)));
+ await t(c+' student cannot delete own row',assertFails(stu.doc(c+'/u1').delete()));
+ await t(c+' console jump to 99,999,999 blocked',assertFails(stu.doc(c+'/u1').set({...P,xp:99999999})));
+ await t(c+' new row with huge XP blocked',assertFails(nw.doc(c+'/u9').set({...P,xp:500000})));
+ await t(c+' new row with normal XP ok',assertSucceeds(nw.doc(c+'/u9').set({...P,xp:1200})));
+ await seed(c+'/u1',{...P0,xp:1000,ts:ago(3600e3)});
+ await t(c+' normal 1 hour of study accepted',assertSucceeds(stu.doc(c+'/u1').set({...P,xp:1000+20000})));
+ await seed(c+'/u1',{...P0,xp:1000,ts:ago(3600e3)});
+ await t(c+' more than 8 XP a second blocked',assertFails(stu.doc(c+'/u1').set({...P,xp:1000+3600*8+500})));
+ await seed(c+'/u1',{...P0,xp:1000,ts:ago(30e3)});
+ await t(c+' +10 XP 30 s after last save accepted',assertSucceeds(stu.doc(c+'/u1').set({...P,xp:1010})));
+ await t(c+' +1000 XP a moment later blocked',assertFails(stu.doc(c+'/u1').set({...P,xp:2010})));
+ await t(c+' XP going down accepted',assertSucceeds(stu.doc(c+'/u1').set({...P,xp:900})));
+ await seed(c+'/u1',{...P0,xp:5000});
+ await t(c+' old row (no ts) gets the 2-hour allowance',assertSucceeds(stu.doc(c+'/u1').set({...P,xp:5000+57600})));
+ await seed(c+'/u1',{...P0,xp:5000});
+ await t(c+' old row cannot jump more than 2 hours',assertFails(stu.doc(c+'/u1').set({...P,xp:5000+57601})));
+ await seed(c+'/u1',{...P0,xp:5000,ts:ago(30*86400e3)});
+ await t(c+' a month away still caps one save at 57,600',assertFails(stu.doc(c+'/u1').set({...P,xp:5000+100000})));
+}
+// ---- members, reports, flashcard suggestions
+await t('members own email ok',assertSucceeds(stu.doc('members/u1').set({uni:'x',session:'2025–2030',name:'Ayesha',email:'s@gmail.com',year:1})));
+await t('members someone else\'s email blocked',assertFails(stu.doc('members/u1').set({uni:'x',email:'abdulbethere@gmail.com'})));
+await t('members huge field blocked',assertFails(stu.doc('members/u1').set({uni:'x'.repeat(5000)})));
+await t('members student delete own ok',assertSucceeds(stu.doc('members/u1').delete()));
+const items=n=>[...Array(n)].map((_,i)=>({id:'r'+i,qid:i,reason:'Other',status:'open'}));
+await t('reports 100 items ok',assertSucceeds(stu.doc('reports/u1').set({items:items(100),updatedAt:1})));
+await t('reports 101 items blocked',assertFails(stu.doc('reports/u1').set({items:items(101),updatedAt:1})));
+await t('reports without list blocked',assertFails(stu.doc('reports/u1').set({items:'x'})));
+await t('reports admin resolves',assertSucceeds(adm.doc('reports/u1').set({items:items(100),updatedAt:2})));
+await t('reports others still blocked from writing',assertFails(oth.doc('reports/u1').set({items:[],updatedAt:1})));
+await t('fc_sub 150 ok',assertSucceeds(stu.doc('fc_sub/u1').set({items:items(150),updatedAt:1})));
+await t('fc_sub 151 blocked',assertFails(stu.doc('fc_sub/u1').set({items:items(151),updatedAt:1})));
+await t('fc_sub others blocked',assertFails(oth.doc('fc_sub/u1').get()));
+await t('config student cannot hide leaderboard rows',assertFails(stu.doc('config/mcq').set({hidden:[],lbHide:['u2']})));
 await t('profiles_y4 closed',assertFails(stu.doc('profiles_y4/u1').set(P)));
 await t('admin crown ok',assertSucceeds(adm.doc('profiles/a1').set({...P,avatar:'👑'})));
 await t('config public read',assertSucceeds(anon.doc('config/syl_y3').get()));
@@ -33,4 +77,4 @@ await t('progress others blocked',assertFails(oth.doc('data/users/u1/y3_progress
 await t('reports others blocked',assertFails(oth.doc('reports/u1').get()));
 await t('fc_public student write blocked',assertFails(stu.doc('fc_public/x').set({a:1})));
 await t('random path closed',assertFails(stu.doc('secret/x').set({a:1})));
-console.log(ok,'passed',bad,'failed');await env.cleanup();process.exit(0);
+console.log(ok,'passed',bad,'failed');await env.cleanup();process.exit(bad?1:0);

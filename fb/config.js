@@ -13,3 +13,7 @@ window.JSMU_OWNER_EMAILS=["abdulbethere@gmail.com"];
 window.JSMU_BATTLE_URL="wss://jsmu-battle.abdulbethere.workers.dev";
 /* Personal avatars only these accounts can use (also listed in firestore.rules) */
 window.JSMU_SPECIAL_AV={"abdulbethere@gmail.com":"👑","cvito8049@gmail.com":"💎"};
+/* Firebase App Check (blocks scripts and bots that are not this site from using the Firebase project).
+   Paste the reCAPTCHA v3 site key from Firebase console > App Check here, deploy, watch the metrics, then press Enforce.
+   Empty = App Check off. */
+window.JSMU_APPCHECK_SITE_KEY="";

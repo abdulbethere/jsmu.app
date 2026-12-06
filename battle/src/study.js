@@ -297,7 +297,11 @@ export class SRoom extends DurableObject {
       if (S.pw && me.uid !== S.host && !S.inv.includes(me.uid)) {
         const pw = clean(url.searchParams.get('pw'), 40);
         if (!pw) return deny('PASSWORD');
-        if (await sha(S.code + ':' + pw) !== S.pw) return deny('Wrong password.');
+        // At most 5 wrong passwords per student per 10 minutes for this room (kept in memory).
+        const pf = this.pwFail || (this.pwFail = new Map()), f = pf.get(me.uid);
+        if (f && f.n >= 5 && now() - f.at < 10 * 60e3) { console.log(JSON.stringify({ sec: 'room_pw_locked', room: S.code })); return deny('Too many wrong passwords. Try again in 10 minutes.'); }
+        if (await sha(S.code + ':' + pw) !== S.pw) { const g = f && now() - f.at < 10 * 60e3 ? f : { n: 0, at: now() }; g.n++; pf.set(me.uid, g); if (pf.size > 500) pf.clear(); return deny('Wrong password.'); }
+        pf.delete(me.uid);
       }
       try { if (!(await this.hub().canJoin(me.uid, S.host))) return deny('You can’t join this room.'); } catch (e) { }
     }

@@ -31,40 +31,68 @@ service cloud.firestore {
         && shortStr('batch', 40) && shortStr('bio', 200)
         && avatarOk()
         && d.xp is number && d.xp >= 0 && d.xp < 100000000
+        && d.ts == request.time
         && d.size() <= 30;
+    }
+
+    // XP can only grow at a human pace: 8 XP a second since this row was last saved (server clock),
+    // and never more than 57,600 (2 hours' worth) in one save. A first save starts at 57,600 or less.
+    // Rows saved before this rule have no ts and get the 2-hour allowance once.
+    // The app writes ts itself (firebase-adapter.js sets it to the server time on every leaderboard save).
+    function xpPaceOk() {
+      let d = request.resource.data;
+      let had = resource != null;
+      let oldXp = had && resource.data.get('xp', 0) is number ? resource.data.get('xp', 0) : 0;
+      let hasTs = had && resource.data.get('ts', null) is timestamp;
+      let ms = hasTs ? request.time.toMillis() - resource.data.ts.toMillis() : 7200000;
+      return d.xp - oldXp <= 57600 && (d.xp - oldXp) * 125 <= ms;
     }
 
     // Public leaderboard rows: any signed-in student can read; only the owner of the row can write it.
     match /profiles/{uid} {
       allow read: if signedIn();
-      allow create, update: if isMe(uid) && profileOk();
-      allow delete: if isMe(uid) || isOwner();
+      allow create, update: if isMe(uid) && profileOk() && xpPaceOk();
+      allow delete: if isOwner();
     }
 
     // Second year leaderboard rows: same rules as first year. Add a matching block for each new year.
     match /profiles_y2/{uid} {
       allow read: if signedIn();
-      allow create, update: if isMe(uid) && profileOk();
-      allow delete: if isMe(uid) || isOwner();
+      allow create, update: if isMe(uid) && profileOk() && xpPaceOk();
+      allow delete: if isOwner();
     }
 
     // Third year leaderboard rows: same rules.
     match /profiles_y3/{uid} {
       allow read: if signedIn();
-      allow create, update: if isMe(uid) && profileOk();
-      allow delete: if isMe(uid) || isOwner();
+      allow create, update: if isMe(uid) && profileOk() && xpPaceOk();
+      allow delete: if isOwner();
     }
 
     // Private university / batch / email: the student and the admin only.
+    // The email saved here must be the signed-in account's own, so the admin's Members list can be trusted.
+    function memberOk() {
+      let d = request.resource.data;
+      return d.size() <= 20
+        && shortStr('uni', 120) && shortStr('session', 40) && shortStr('name', 60)
+        && (d.get('email', '') == '' || d.get('email', '') == request.auth.token.get('email', ''));
+    }
     match /members/{uid} {
-      allow read, write: if isMe(uid);
+      allow read, delete: if isMe(uid);
+      allow create, update: if isMe(uid) && memberOk();
       allow read, delete: if isOwner();
     }
 
-    // Question reports: each student writes their own list; the admin reads and resolves them.
+    // A student's list of items (reports, flashcard suggestions): a list of at most n entries and nothing big beside it.
+    function listDoc(n) {
+      let d = request.resource.data;
+      return d.items is list && d.items.size() <= n && d.size() <= 5;
+    }
+
+    // Question reports: each student writes their own list (the app keeps the last 100); the admin reads and resolves them.
     match /reports/{uid} {
       allow read, delete: if isMe(uid) || isOwner();
-      allow create, update: if isMe(uid) || isOwner();
+      allow create, update: if (isMe(uid) || isOwner()) && listDoc(100);
     }
 
     // Community flashcards: everyone reads, only the admin publishes.
@@ -76,7 +104,7 @@ service cloud.firestore {
     // Flashcard submissions waiting for review.
     match /fc_sub/{uid} {
       allow read, delete: if isMe(uid) || isOwner();
-      allow create, update: if isMe(uid) || isOwner();
+      allow create, update: if (isMe(uid) || isOwner()) && listDoc(150);
     }
 
     // Site settings, such as questions the admin has removed from the site: everyone reads, only the admin writes.

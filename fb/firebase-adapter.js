@@ -4,6 +4,8 @@
 (function(){
   var cfg=window.JSMU_FIREBASE_CONFIG;
   firebase.initializeApp(cfg);
+  // App Check: only when a site key is set in config.js (see there). Must run before Auth/Firestore are used.
+  try{if(window.JSMU_APPCHECK_SITE_KEY&&firebase.appCheck)firebase.appCheck().activate(new firebase.appCheck.ReCaptchaV3Provider(window.JSMU_APPCHECK_SITE_KEY),true)}catch(e){}
   var auth=firebase.auth(),fs=firebase.firestore();
   try{fs.settings({ignoreUndefinedProperties:true,experimentalAutoDetectLongPolling:true,merge:true})}catch(e){}
   var OWNERS=(window.JSMU_OWNER_EMAILS||[]).map(function(x){return String(x).toLowerCase()});
@@ -19,9 +21,13 @@
     return v}
   function err(e){if(e&&e.code==='resource-exhausted')e.code='quota_exceeded';return e}
   function snapW(s){return{id:s.id,exists:s.exists,metadata:s.metadata,data:function(){var d=s.data();return d==null?d:dec(d)}}}
+  var LB=/^profiles(_y\d+)?\/[^/]+$/;
   function docW(p){var r=fs.doc(p);return{
     get:function(){return r.get().then(snapW).catch(function(e){throw err(e)})},
-    set:function(v){return r.set(enc(JSON.parse(JSON.stringify(v)))).catch(function(e){throw err(e)})},
+    set:function(v){var o=enc(JSON.parse(JSON.stringify(v)));
+      // Leaderboard rows carry the server's save time; firestore.rules uses it to limit how fast XP can grow.
+      if(LB.test(p)){var FV=firebase.firestore.FieldValue;o.ts=FV&&FV.serverTimestamp?FV.serverTimestamp():Date.now()}
+      return r.set(o).catch(function(e){throw err(e)})},
     delete:function(){return r.delete().catch(function(e){throw err(e)})},
     onSnapshot:function(f,e){return r.onSnapshot(function(s){f(snapW(s))},e)}}}
   function qW(q){var qs=function(s){return{docs:s.docs.map(snapW),metadata:s.metadata}};return{

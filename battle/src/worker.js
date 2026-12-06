@@ -45,22 +45,46 @@ async function verifyToken(tok, env) {
   const k = (await jwks()).find(k => k.kid === h.kid); if (!k) return null;
   const key = await crypto.subtle.importKey('jwk', k, { name: 'RSASSA-PKCS1-v1_5', hash: 'SHA-256' }, false, ['verify']);
   const ok = await crypto.subtle.verify('RSASSA-PKCS1-v1_5', key, b64u(p[2]), new TextEncoder().encode(p[0] + '.' + p[1]));
-  return ok ? { uid: c.sub, email: c.email || '' } : null;
+  // Only a verified email counts (admin checks in Study Rooms, special avatars).
+  return ok ? { uid: c.sub, email: c.email_verified === true ? String(c.email || '').toLowerCase() : '' } : null;
 }
-function cleanId(u) {
+// Personal avatars only their owners may show (same list as JSMU_SPECIAL_AV in js/config.js and firestore.rules).
+const SPECIAL_AV = { '👑': 'abdulbethere@gmail.com', '💎': 'cvito8049@gmail.com' };
+function cleanId(u, email) {
   const name = String(u.get('n') || 'Student').replace(/[<>&"'`]/g, '').trim().slice(0, 30) || 'Student';
-  const av = String(u.get('a') || '').slice(0, 4);
+  let av = String(u.get('a') || '').replace(/[<>&"'`]/g, '').slice(0, 4);
+  if (SPECIAL_AV[av] && SPECIAL_AV[av] !== email) av = '';
   const col = /^#[0-9a-fA-F]{6}$/.test(u.get('c') || '') ? u.get('c') : '';
   return { name, av, col };
 }
 
+// Security events go to Workers Logs (turn on in wrangler.toml / dashboard). Never log tokens, emails or names.
+export function log(ev, d = {}) { try { console.log(JSON.stringify({ sec: ev, ...d })); } catch (e) { } }
+
+// ---------------- App Check for the server's own Firestore read ----------------
+// Once App Check is enforced for Firestore, reads need an App Check token. Set the worker secret APPCHECK_DEBUG_TOKEN
+// (a debug token made in Firebase console > App Check > Apps > Manage debug tokens) and the worker exchanges it here.
+const FB_API_KEY = 'AIzaSyB5DG4cgQquLbpxz2xY9ozNURMQTRa4sbE', FB_APP_ID = '1:603452987332:web:43d732346f113f308df691', FB_PROJECT_NO = '603452987332';
+let AC = null, AC_EXP = 0;
+async function appCheckHeader(env) {
+  if (!env || !env.APPCHECK_DEBUG_TOKEN) return {};
+  if (!AC || now() > AC_EXP) {
+    try {
+      const r = await fetch(`https://firebaseappcheck.googleapis.com/v1/projects/${FB_PROJECT_NO}/apps/${FB_APP_ID}:exchangeDebugToken?key=${FB_API_KEY}`, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ debugToken: env.APPCHECK_DEBUG_TOKEN }) });
+      if (!r.ok) { log('appcheck_fail', { status: r.status }); return {}; }
+      const d = await r.json(); AC = d.token; AC_EXP = now() + Math.max(60, (parseInt(d.ttl, 10) || 3600) - 300) * 1000;
+    } catch (e) { return {}; }
+  }
+  return AC ? { 'X-Firebase-AppCheck': AC } : {};
+}
+
 // ---------------- hidden questions (admin "Remove from site") ----------------
 let HID = new Set(), HID_AT = 0;
-async function hidden() {
+async function hidden(env) {
   if (now() - HID_AT < 600e3) return HID;
   HID_AT = now();
   try {
-    const r = await fetch(`https://firestore.googleapis.com/v1/projects/${PROJECT}/databases/(default)/documents/config/mcq`);
+    const r = await fetch(`https://firestore.googleapis.com/v1/projects/${PROJECT}/databases/(default)/documents/config/mcq`, { headers: await appCheckHeader(env) });
     if (r.ok) { const d = await r.json(); const v = d.fields && d.fields.hidden && d.fields.hidden.arrayValue && d.fields.hidden.arrayValue.values || []; HID = new Set(v.map(x => Number(x.integerValue ?? x.doubleValue))); }
   } catch (e) { }
   return HID;
@@ -78,8 +102,8 @@ function cleanSettings(s = {}) {
   };
 }
 function shuffle(a, rnd = Math.random) { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1));[a[i], a[j]] = [a[j], a[i]]; } return a; }
-async function pickQuestions(s) {
-  const hid = await hidden();
+async function pickQuestions(s, env) {
+  const hid = await hidden(env);
   let pool = BANK.filter(r => !hid.has(r[0]) && (s.mod === 'all' || r[1] === s.mod) && (s.type === 'mixed' || (s.type === 'clinical' ? r[7] === 1 : r[7] === 0)));
   if (pool.length < s.n) pool = BANK.filter(r => !hid.has(r[0]) && (s.mod === 'all' || r[1] === s.mod));
   const lab = { easy: ['E'], medium: ['M'], hard: ['H', 'M'] }[s.diff];
@@ -101,12 +125,12 @@ export default {
     if (!m) return json({ error: 'not found' }, 404);
     if (req.headers.get('Upgrade') !== 'websocket') return json({ error: 'websocket only' }, 426);
     const origin = req.headers.get('Origin') || '';
-    if (env.DEV_AUTH !== '1' && !ORIGINS.some(r => r.test(origin))) return json({ error: 'origin' }, 403);
+    if (env.DEV_AUTH !== '1' && !ORIGINS.some(r => r.test(origin))) { log('reject_origin', { origin: origin.slice(0, 80), path: url.pathname }); return json({ error: 'origin' }, 403); }
     const proto = (req.headers.get('Sec-WebSocket-Protocol') || '').split(',').map(s => s.trim());
     const tok = proto[0] === 'jsmu.v1' ? proto[1] : url.searchParams.get('token');
     let who = null; try { who = await verifyToken(tok, env); } catch (e) { }
-    if (!who) return json({ error: 'auth' }, 401);
-    const id = cleanId(url.searchParams);
+    if (!who) { log('reject_token', { path: url.pathname, has: !!tok }); return json({ error: 'auth' }, 401); }
+    const id = cleanId(url.searchParams, who.email);
     const h = new Headers(req.headers); h.set('X-Uid', who.uid); h.set('X-Name', encodeURIComponent(id.name)); h.set('X-Av', encodeURIComponent(id.av)); h.set('X-Col', id.col); h.set('X-Email', who.email || '');
     const fwd = new Request(req.url, { headers: h, method: 'GET' });
     const stub = m[3] ? env.SROOM.get(env.SROOM.idFromName(m[3])) : m[1] === 'study' ? env.SHUB.get(env.SHUB.idFromName('shub')) : m[2] ? env.ROOM.get(env.ROOM.idFromName(m[2])) : env.HUB.get(env.HUB.idFromName('hub'));
@@ -402,7 +426,7 @@ export class Room extends DurableObject {
   // ---------- game flow (all timing on the server clock) ----------
   async start() {
     const S = this.S; if (S.phase !== 'lobby') return;
-    S.qs = await pickQuestions(S.settings);
+    S.qs = await pickQuestions(S.settings, this.env);
     S.perm = S.qs.map(id => shuffle([...Array(QBY.get(id)[4].length).keys()]));
     S.phase = 'countdown'; S.startAt = now() + COUNT_MS; S.qi = -1; S.started = now();
     for (const u of S.order) { S.players[u].score = 0; S.players[u].ans = {}; }
