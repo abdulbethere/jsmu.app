@@ -1375,7 +1375,7 @@ const YEAR=window.JSMU_YEAR||1;
    (MCQ_DATA, MCQ_BYEAR, SYL_SEED, optional OSPE_DATA) and a profiles_yN rule in fb/firestore.rules.
    feat: which sections the year has content for. Sections without content are hidden (flash, notes, battle) or say "Coming soon" (ospe, viva). */
 const YEARS={
- 1:{n:1,name:'First Year MBBS',short:'First Year',tag:'1st year',desc:'Foundation, Locomotor, Blood, CVS and Respiratory, with past papers, OSPE, notes and flashcards.',papers:[['P1','Paper 1',['F','L']],['P2','Paper 2',['H','C','R']]],extra:'I',qbase:190001,subjs:['Anatomy','Embryology','Physiology','Biochemistry','Islamiat'],feat:{ospe:1,flash:1,notes:1,battle:1,viva:1}},
+ 1:{n:1,name:'First Year MBBS',short:'First Year',tag:'1st year',desc:'Foundation, Locomotor, Blood, CVS, Respiratory, Islamiat and Ethics, with past papers, OSPE, notes and flashcards.',papers:[['P1','Paper 1',['F','L']],['P2','Paper 2',['H','C','R']]],extra:['I','X'],qbase:190001,subjs:['Anatomy','Embryology','Physiology','Biochemistry','Islamiat','Ethics'],feat:{ospe:1,flash:1,notes:1,battle:1,viva:1}},
  2:{n:2,name:'Second Year MBBS',short:'Second Year',tag:'2nd year',desc:'GIT, Neuro, Reproduction, Head & Neck, Endocrine, Urinary and Pakistan Studies, with past-paper MCQs and a full syllabus tracker.',papers:[['P1','Paper 1',['G','N','P']],['P2','Paper 2',['S','E','U']]],extra:'K',qbase:290001,subjs:['Anatomy','Histology','Physiology','Biochemistry','Pharmacology','Pathology','Microbiology','Community Medicine','Medicine','Pakistan Studies'],feat:{}},
  3:{n:3,name:'Third Year MBBS',short:'Third Year',tag:'3rd year',desc:'Foundation-II, Blood-II, Locomotor-II, Respiratory-II, CVS-II and GIT-II, with past-paper MCQs, image OSPE and a syllabus tracker.',papers:[['P1','Paper 1',['A','B']],['P2','Paper 2',['M','T','V','D']]],extra:'',qbase:390001,subjs:['Pathology','Microbiology','Pharmacology','Forensic Medicine','Community Medicine','Biochemistry'],feat:{ospe:1}}};
 const YC=YEARS[YEAR],FEAT=YC.feat||{};
@@ -1410,10 +1410,10 @@ function bLabel(q){if(!q.bp)return '';const p=q.bp.split('|');const out=[];for(l
 const mcqPost=q=>{q.yrs=[...new Set(q.bt.map(b=>BYEAR[b]).filter(Boolean))];q.made=!q.past&&!q.remade&&!q.slide};MCQS.forEach(mcqPost);
 /* year 1: difficulty from the hand-labelled mock pool */
 if(YEAR===1&&typeof MOCK!=='undefined')for(const x of MOCK.items)if(QBY[x[0]]&&!QBY[x[0]].diff)QBY[x[0]].diff=x[3];
-const QMOD=YEAR===3?Object.assign({},MODULES):YEAR===2?Object.assign({},MODULES,{K:{name:"Pakistan Studies",short:"Pak St.",paper:"Pakistan Studies",c:"var(--mI)",icon:_mi('<path d="M5 21V4"/><path d="M5 4h12l-2 4 2 4H5"/>',"var(--mI)")}}):Object.assign({},MODULES,{I:{name:"Islamiat",paper:"Islamiat",c:"var(--mI)",icon:_mi('<path d="M4 4.5A1.5 1.5 0 0 1 5.5 3H20v15H5.5A1.5 1.5 0 0 0 4 19.5z"/><path d="M4 19.5A1.5 1.5 0 0 0 5.5 21H20v-3"/><path d="M12 7v6M9 10h6"/>',"var(--mI)")}});
+const QMOD=YEAR===3?Object.assign({},MODULES):YEAR===2?Object.assign({},MODULES,{K:{name:"Pakistan Studies",short:"Pak St.",paper:"Pakistan Studies",c:"var(--mI)",icon:_mi('<path d="M5 21V4"/><path d="M5 4h12l-2 4 2 4H5"/>',"var(--mI)")}}):Object.assign({},MODULES,{I:{name:"Islamiat",paper:"Islamiat",c:"var(--mI)",icon:_mi('<path d="M4 4.5A1.5 1.5 0 0 1 5.5 3H20v15H5.5A1.5 1.5 0 0 0 4 19.5z"/><path d="M4 19.5A1.5 1.5 0 0 0 5.5 21H20v-3"/><path d="M12 7v6M9 10h6"/>',"var(--mI)")},X:{name:"Ethics",paper:"Ethics",c:"var(--mL)",icon:_mi('<path d="M12 3v18"/><path d="M5 7h14"/><path d="M5 7l-3 6a3 3 0 0 0 6 0z"/><path d="M19 7l-3 6a3 3 0 0 0 6 0z"/><path d="M8 21h8"/>',"var(--mL)")}});
 const CORE=Object.keys(MODULES);
 const MCQ_SUBJS=YC.subjs;
-const XMOD=YC.extra||'',XNAME=XMOD?QMOD[XMOD].paper:'';
+const XMODS=[].concat(YC.extra||[]),XMOD=XMODS[0]||'',XNAME=XMOD?QMOD[XMOD].paper:'';
 const DIFF=[['E','Easy'],['M','Medium'],['H','Hard'],['V','Very hard']];
 
 /* ---------- figures (dark) ---------- */
@@ -2002,7 +2002,7 @@ function vPractice(){
   return `<div class="head"><h1>Practice</h1><p>${MCQS.length.toLocaleString()} MCQs. Filter by module, subject and topic, then set up your session.</p></div>
   ${YEAR===1?mockCard():mockCard2()}
   <div class="card">
-   <div class="row between wrap" style="margin-bottom:14px"><h3>Modules</h3><div class="seg"><button class="${S.mods.size===CORE.length&&CORE.every(k=>S.mods.has(k))?'on':''}" onclick="setMods('all')">All</button><button class="${isPaper('Paper 1')?'on':''}" onclick="setMods('Paper 1')">Paper 1</button><button class="${isPaper('Paper 2')?'on':''}" onclick="setMods('Paper 2')">Paper 2</button><button class="${isPaper(XNAME)?'on':''}" onclick="setMods(XNAME)">${XNAME}</button></div></div>
+   <div class="row between wrap" style="margin-bottom:14px"><h3>Modules</h3><div class="seg"><button class="${S.mods.size===CORE.length&&CORE.every(k=>S.mods.has(k))?'on':''}" onclick="setMods('all')">All</button><button class="${isPaper('Paper 1')?'on':''}" onclick="setMods('Paper 1')">Paper 1</button><button class="${isPaper('Paper 2')?'on':''}" onclick="setMods('Paper 2')">Paper 2</button>${XMODS.map(k=>`<button class="${isPaper(QMOD[k].paper)?'on':''}" onclick="setMods('${QMOD[k].paper}')">${QMOD[k].paper}</button>`).join('')}</div></div>
    <div class="grid c3 modpick" style="gap:10px">${Object.entries(QMOD).map(([k,m])=>`<div class="subj pick ${S.mods.has(k)?'on':''}" onclick="togMod('${k}')"><div class="em">${m.icon}</div><div style="min-width:0"><div class="nm">${m.name}</div><div class="ct">${MCQS.filter(q=>q.mod===k).length.toLocaleString()} questions</div></div><span class="ck">${ic('check','s')}</span></div>`).join('')}</div>
    <h3 style="margin:26px 0 12px">Subjects</h3>
    <div class="chips"><span class="chip ${!S.subjs.size?'on':''}" onclick="S.subjs=new Set();S.topics=new Set();keep()">All subjects</span>${MCQ_SUBJS.map(x=>{const c=MCQS.filter(q=>S.mods.has(q.mod)&&q.subj===x&&(!S.clinOnly||q.clin)&&bOk(q)).length;return c?`<span class="chip ${S.subjs.has(x)?'on':''}" onclick="togSubj('${x}')">${x}<span class="n">${c}</span></span>`:''}).join('')}</div>
@@ -2116,7 +2116,7 @@ function vMistakes(){
   const all=App.prog.wrong.map(id=>QBY[id]).filter(Boolean),list=all.filter(q=>S.mistMod==='all'||q.mod===S.mistMod),cnt=k=>all.filter(q=>q.mod===k).length;
   return `<div class="head row between wrap" style="align-items:flex-end;gap:16px"><div><h1>Mistakes</h1><p>Every question you got wrong. Answer it correctly to clear it.</p></div>
    ${list.length?`<button class="btn pri" onclick="startQuiz(shuffle([${list.map(q=>q.id)}]),'practice')">${ic('redo')}Practice ${list.length}</button>`:''}</div>
-  <div class="chips" style="margin-bottom:18px"><span class="chip ${S.mistMod==='all'?'on':''}" onclick="S.mistMod='all';keep()">All<span class="n">${all.length}</span></span>${Object.entries(QMOD).filter(([k])=>k!=='I'||cnt(k)).map(([k,m])=>`<span class="chip ${S.mistMod===k?'on':''}" onclick="S.mistMod='${k}';keep()">${m.icon} ${m.name}<span class="n">${cnt(k)}</span></span>`).join('')}</div>
+  <div class="chips" style="margin-bottom:18px"><span class="chip ${S.mistMod==='all'?'on':''}" onclick="S.mistMod='all';keep()">All<span class="n">${all.length}</span></span>${Object.entries(QMOD).filter(([k])=>!XMODS.includes(k)||cnt(k)).map(([k,m])=>`<span class="chip ${S.mistMod===k?'on':''}" onclick="S.mistMod='${k}';keep()">${m.icon} ${m.name}<span class="n">${cnt(k)}</span></span>`).join('')}</div>
   ${list.length?list.map(q=>{const w=App.prog.wp[q.id];return `<details class="mk"><summary><span class="x">${ic('x','s')}</span><div style="flex:1;min-width:0"><div style="font-weight:700;line-height:1.45">${q.q}</div><div class="row wrap" style="gap:6px;margin-top:8px"><span class="pill g">${QMOD[q.mod].name}</span><span class="pill">${esc(q.topic)}</span></div></div><span class="chev">${ic('chev')}</span></summary>
    <div class="body">${w!==undefined&&q.opts[w]?`<div class="ans" style="color:var(--red)">${ic('x','s')}<span>You chose: ${q.opts[w]}</span></div>`:''}<div class="ans okc">${ic('check','s')}<span style="color:var(--tx)">${q.opts[q.ans]}</span></div><div class="explain" style="margin-top:10px"><div class="eb">${q.exp}</div></div>
    <div class="row" style="margin-top:14px;gap:6px"><button class="btn sm" onclick="startQuiz([${q.id}],'practice')">${ic('redo','s')}Try again</button>${repBtn('mcq',q.id)}</div></div></details>`}).join('')
@@ -2726,7 +2726,7 @@ function stRestore(){if(!stOk()||ST.code)return;let o=null;try{o=JSON.parse(loca
 
 /* ===================== TRENDS ===================== */
 const TR_SCOPES=[...YC.papers,...(XMOD?[[XMOD,XNAME,[XMOD]]]:[])];
-const TR_SUBJ_C={Anatomy:'var(--g)',Physiology:'var(--rose)',Biochemistry:'var(--ch)',Embryology:'var(--g-2)',Islamiat:'var(--mI)',Pharmacology:'var(--g-2)','Pakistan Studies':'var(--mI)'};
+const TR_SUBJ_C={Anatomy:'var(--g)',Physiology:'var(--rose)',Biochemistry:'var(--ch)',Embryology:'var(--g-2)',Islamiat:'var(--mI)',Ethics:'var(--mL)',Pharmacology:'var(--g-2)','Pakistan Studies':'var(--mI)'};
 let TRC={};
 function trData(scope,mod){const k=scope+'|'+mod+'|'+App.hidden.size;if(TRC[k])return TRC[k];
   const mods=(TR_SCOPES.find(s=>s[0]===scope)||TR_SCOPES[0])[2];
@@ -3859,7 +3859,7 @@ function vFcStats(){
 
 
 /* ===================== ACADEMIC YEARS: selection, switching, year content ===================== */
-const YMETA={1:{ic:'🫀',mods:'Foundation · Locomotor · Blood · CVS · Respiratory · Islamiat'},2:{ic:'🧠',mods:'GIT · Neuro · Reproduction · Head & Neck · Endocrine · Urinary · Pakistan Studies'},3:{ic:'🔬',mods:'Foundation-II · Blood-II · Locomotor-II · Respiratory-II · CVS-II · GIT-II'}};
+const YMETA={1:{ic:'🫀',mods:'Foundation · Locomotor · Blood · CVS · Respiratory · Islamiat · Ethics'},2:{ic:'🧠',mods:'GIT · Neuro · Reproduction · Head & Neck · Endocrine · Urinary · Pakistan Studies'},3:{ic:'🔬',mods:'Foundation-II · Blood-II · Locomotor-II · Respiratory-II · CVS-II · GIT-II'}};
 const ordS=n=>n+(n===1?'st':n===2?'nd':n===3?'rd':'th');
 function vYear(){
   const first=!App.memberYear,nm=App.profile&&App.profile.name?App.profile.name.split(' ')[0]:'';
