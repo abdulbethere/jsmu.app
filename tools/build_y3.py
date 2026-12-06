@@ -11,6 +11,7 @@ Usage: python3 tools/build_y3.py third_year_mcqs_by_module.json [more.json ...]
 - The source college is never named in the data.
 """
 import json,sys,os
+sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 HERE=os.path.dirname(os.path.abspath(__file__));ROOT=os.path.dirname(HERE)
 MAP=os.path.join(HERE,'y3_idmap.json')
 idmap=json.load(open(MAP)) if os.path.exists(MAP) else {}
@@ -48,6 +49,8 @@ for r in rows:
     org=str(r.get('origin','')).strip()
     if org and not parts: row.append({'o':org})
     out.append(row)
+import option_fixes
+option_fixes.apply(out)
 assert len({x[9] for x in out})==len(out)
 assert max(x[9] for x in out)<390000
 json.dump(idmap,open(MAP,'w'),indent=0,sort_keys=True)

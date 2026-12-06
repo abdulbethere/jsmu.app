@@ -10,6 +10,7 @@ Usage: python3 tools/build_y2.py second_year_mcqs_by_module.json [second_year_mc
 - The source college is never named in the data.
 """
 import json,sys,os,re
+sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 HERE=os.path.dirname(os.path.abspath(__file__));ROOT=os.path.dirname(HERE)
 MAP=os.path.join(HERE,'y2_idmap.json')
 idmap=json.load(open(MAP)) if os.path.exists(MAP) else {}
@@ -41,6 +42,8 @@ for r in rows:
     org=str(r.get('origin','')).strip()
     if org and not parts: row.append({'o':org})  # shown as a label when the question has no dated paper
     out.append(row)
+import option_fixes
+option_fixes.apply(out)
 assert len({x[9] for x in out})==len(out)
 json.dump(idmap,open(MAP,'w'),indent=0,sort_keys=True)
 os.makedirs(os.path.join(ROOT,'data','y2'),exist_ok=True)
