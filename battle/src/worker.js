@@ -70,7 +70,7 @@ async function appCheckHeader(env) {
   if (!env || !env.APPCHECK_DEBUG_TOKEN) return {};
   if (!AC || now() > AC_EXP) {
     try {
-      const r = await fetch(`https://firebaseappcheck.googleapis.com/v1/projects/${FB_PROJECT_NO}/apps/${FB_APP_ID}:exchangeDebugToken?key=${FB_API_KEY}`, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ debugToken: env.APPCHECK_DEBUG_TOKEN }) });
+      const r = await fetch(`https://firebaseappcheck.googleapis.com/v1/projects/${FB_PROJECT_NO}/apps/${FB_APP_ID}:exchangeDebugToken?key=${FB_API_KEY}`, { method: 'POST', headers: { 'content-type': 'application/json', referer: 'https://jsmu.app/' }, body: JSON.stringify({ debugToken: env.APPCHECK_DEBUG_TOKEN }) });
       if (!r.ok) { log('appcheck_fail', { status: r.status }); return {}; }
       const d = await r.json(); AC = d.token; AC_EXP = now() + Math.max(60, (parseInt(d.ttl, 10) || 3600) - 300) * 1000;
     } catch (e) { return {}; }
