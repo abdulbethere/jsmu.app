@@ -1,0 +1,6387 @@
+[
+{
+"id": 102738,
+"old": "Lung",
+"new": "Thymus"
+},
+{
+"id": 3605,
+"old": "None",
+"new": "Internal elastic lamina"
+},
+{
+"id": 101748,
+"old": "It has no nucleus",
+"new": "It has nuclei at both ends of the cell"
+},
+{
+"id": 102414,
+"old": "Absence of mitochondria",
+"new": "Presence of T tubules"
+},
+{
+"id": 102738,
+"old": "STEM",
+"new": "Under the electron microscope, a capillary shows endothelium perforated by pores (fenestrae). Among the following, fenestrated capillaries are characteristic of the:"
+},
+{
+"id": 1978,
+"old": "The pericardium has ruptured",
+"new": "A pericardial effusion has formed"
+},
+{
+"id": 1978,
+"old": "The left ventricle has atrophied",
+"new": "Left ventricular hypertrophy has developed"
+},
+{
+"id": 1978,
+"old": "The sternal angle has moved down",
+"new": "The left lung has collapsed"
+},
+{
+"id": 2195,
+"old": "A diet rich in saturated fat",
+"new": "Daily vitamin E (antioxidant) supplements"
+},
+{
+"id": 2195,
+"old": "Smoking low-tar cigarettes",
+"new": "Switching to low-tar cigarettes"
+},
+{
+"id": 2195,
+"old": "Weight gain to increase HDL",
+"new": "Replacing dietary fat with refined sugars"
+},
+{
+"id": 2195,
+"old": "Avoiding all dietary potassium",
+"new": "Daily beta-carotene supplements"
+},
+{
+"id": 4403,
+"old": "None; this is the area of the right atrium",
+"new": "Mitral valve, transmitted to the right"
+},
+{
+"id": 100556,
+"old": "Cartilage",
+"new": "Renal medulla"
+},
+{
+"id": 100477,
+"old": "Osteoporosis",
+"new": "Acute pancreatitis"
+},
+{
+"id": 100477,
+"old": "Gout",
+"new": "Gallstones"
+},
+{
+"id": 100477,
+"old": "Anaemia",
+"new": "Eruptive xanthomas"
+},
+{
+"id": 101732,
+"old": "They are polyunsaturated lipids",
+"new": "VLDL carries dietary fat from the gut to the liver"
+},
+{
+"id": 2059,
+"old": "Zero",
+"new": "Increased only during exercise"
+},
+{
+"id": 2059,
+"old": "Decreased by half",
+"new": "Unchanged at rest but falls on exercise"
+},
+{
+"id": 100209,
+"old": "Filter urine from the blood plasma",
+"new": "Carry absorbed glucose from the gut to the liver"
+},
+{
+"id": 100209,
+"old": "Produce red cells in the bone marrow",
+"new": "Make albumin to maintain plasma oncotic pressure"
+},
+{
+"id": 100879,
+"old": "Red cells",
+"new": "Plasma"
+},
+{
+"id": 100879,
+"old": "Lymph nodes",
+"new": "Transcellular fluid (e.g. CSF)"
+},
+{
+"id": 103184,
+"old": "Antibody production in plasma",
+"new": "Main carrier of thyroxine in plasma"
+},
+{
+"id": 102518,
+"old": "One P wave",
+"new": "Atrial systole followed by ventricular systole"
+},
+{
+"id": 102518,
+"old": "Two diastoles",
+"new": "Ventricular systole only"
+},
+{
+"id": 102518,
+"old": "Two systoles and one diastole",
+"new": "One isovolumetric contraction and one ejection"
+},
+{
+"id": 4121,
+"old": "Only mitral",
+"new": "Pulmonary &amp; tricuspid"
+},
+{
+"id": 4121,
+"old": "Foramen ovale",
+"new": "Aortic &amp; mitral"
+},
+{
+"id": 100959,
+"old": "Ductus arteriosus",
+"new": "Aortic and mitral valves"
+},
+{
+"id": 100959,
+"old": "Foramen ovale",
+"new": "Pulmonary and tricuspid valves"
+},
+{
+"id": 102520,
+"old": "Foramen ovale",
+"new": "Aortic and mitral valves"
+},
+{
+"id": 2010,
+"old": "Normally inaudible with a stethoscope",
+"new": "Heard best at the cardiac apex"
+},
+{
+"id": 100867,
+"old": "10 mL",
+"new": "70 mL"
+},
+{
+"id": 2071,
+"old": "They reset within 1–2 days to the new",
+"new": "They reset within 1–2 days to the new pressure level"
+},
+{
+"id": 3725,
+"old": "O₂ consumption ÷",
+"new": "O₂ consumption ÷ arteriovenous O₂ difference"
+},
+{
+"id": 1732,
+"old": "DL for O₂ rises about threefold and",
+"new": "DL for O₂ rises about threefold as more capillaries open"
+},
+{
+"id": 2050,
+"old": "A permanent pacemaker,",
+"new": "A permanent pacemaker"
+},
+{
+"id": 2104,
+"old": "Both stay exactly the same as at rest",
+"new": "Systolic and diastolic rise by the same amount"
+},
+{
+"id": 2106,
+"old": "Bed rest",
+"new": "Repeated maximal sprint training"
+},
+{
+"id": 103151,
+"old": "Bed rest",
+"new": "Heavy resistance (strength) training"
+},
+{
+"id": 2143,
+"old": "50 L/min",
+"new": "8 L/min, from HR alone"
+},
+{
+"id": 2145,
+"old": "It doubles",
+"new": "It rises by about 50%"
+},
+{
+"id": 2145,
+"old": "It becomes irregular",
+"new": "It falls by about 30 beats/min"
+},
+{
+"id": 100225,
+"old": "Stop venous return",
+"new": "Reduce cardiac output"
+},
+{
+"id": 100181,
+"old": "Both on the chest",
+"new": "Negative on left arm, positive on left leg"
+},
+{
+"id": 103150,
+"old": "Respiratory rate",
+"new": "Ventricular contractility"
+},
+{
+"id": 103150,
+"old": "Body temperature",
+"new": "Stroke volume"
+},
+{
+"id": 103150,
+"old": "Blood glucose",
+"new": "Venous tone"
+},
+{
+"id": 103150,
+"old": "Skeletal muscle tone",
+"new": "Total peripheral resistance"
+},
+{
+"id": 2126,
+"old": "Pericardial cavity",
+"new": "Right ventricle and coronary sinus"
+},
+{
+"id": 2117,
+"old": "Only during sleep",
+"new": "Only when lying flat at night"
+},
+{
+"id": 2117,
+"old": "Never, because collaterals always compensate",
+"new": "Only in cold weather, from coronary spasm"
+},
+{
+"id": 2112,
+"old": "The heart lies directly under the left arm",
+"new": "The pericardium is supplied by the intercostobrachial nerve"
+},
+{
+"id": 2113,
+"old": "Parietal pericardium",
+"new": "Epicardial layer"
+},
+{
+"id": 2113,
+"old": "Visceral pericardium",
+"new": "Outer third of the myocardium"
+},
+{
+"id": 3777,
+"old": "There are no symptoms at all",
+"new": "ST elevation persists beyond 24 hours"
+},
+{
+"id": 101819,
+"old": "Sagittal position",
+"new": "Left lateral position"
+},
+{
+"id": 101448,
+"old": "Carpal",
+"new": "Sacrum and coccyx only"
+},
+{
+"id": 102950,
+"old": "Cells with no matrix between them",
+"new": "Branching elastic fibres around the chondrocytes"
+},
+{
+"id": 102957,
+"old": "Myelinated axons",
+"new": "Striated muscle of the tongue"
+},
+{
+"id": 102177,
+"old": "Are binucleate cardiac cells",
+"new": "Contain many satellite cells within each fibre"
+},
+{
+"id": 101425,
+"old": "Cartilage",
+"new": "Tenascin"
+},
+{
+"id": 101425,
+"old": "Fibronetin",
+"new": "Fibronectin"
+},
+{
+"id": 101377,
+"old": "None",
+"new": "Spleen"
+},
+{
+"id": 101416,
+"old": "Frozen something",
+"new": "Bright-field microscopy of fixed sections"
+},
+{
+"id": 101183,
+"old": "No plane",
+"new": "One plane plus rotation"
+},
+{
+"id": 101384,
+"old": "Kerattin",
+"new": "Keratin"
+},
+{
+"id": 101443,
+"old": "Epitelium",
+"new": "Epithelium"
+},
+{
+"id": 101827,
+"old": "Membranous spicules",
+"new": "Periosteum covering the articular surfaces"
+},
+{
+"id": 101373,
+"old": "Perimyceium",
+"new": "Perimysium"
+},
+{
+"id": 101373,
+"old": "Neomyceium",
+"new": "Perineurium"
+},
+{
+"id": 101373,
+"old": "Epimyceium",
+"new": "Epimysium"
+},
+{
+"id": 101373,
+"old": "Endomyceium",
+"new": "Endomysium"
+},
+{
+"id": 523,
+"old": "It is cured by eating more custard",
+"new": "It is an allergy to cow's milk protein"
+},
+{
+"id": 523,
+"old": "It is caused by too much sucrase in the gut",
+"new": "It is caused by a lack of sucrase in the gut"
+},
+{
+"id": 558,
+"old": "Mainly inside the nucleus",
+"new": "On both surfaces equally"
+},
+{
+"id": 531,
+"old": "Cellulose is absorbed and stored in the liver",
+"new": "Cellulose is fermented to glucose in the ileum"
+},
+{
+"id": 102239,
+"old": "Pernicious anaemia",
+"new": "Fatty liver"
+},
+{
+"id": 2429,
+"old": "ADD",
+"new": "−1/Km"
+},
+{
+"id": 2429,
+"old": "ADD",
+"new": "Km/Vmax"
+},
+{
+"id": 2452,
+"old": "ADD",
+"new": "Km ↓, Vmax same"
+},
+{
+"id": 2452,
+"old": "ADD",
+"new": "Km same, Vmax ↑"
+},
+{
+"id": 100937,
+"old": "Colour",
+"new": "Optimum temperature"
+},
+{
+"id": 101364,
+"old": "Non-Comptetive",
+"new": "Non-competitive"
+},
+{
+"id": 101364,
+"old": "Coptetive",
+"new": "Competitive"
+},
+{
+"id": 101364,
+"old": "Un-Comptetive",
+"new": "Uncompetitive"
+},
+{
+"id": 101367,
+"old": "Protein",
+"new": "Phosphate"
+},
+{
+"id": 101382,
+"old": "STEM",
+"new": "Kink formation occurs in fatty acids that have a(n):"
+},
+{
+"id": 101382,
+"old": "Unsaturated trns bond",
+"new": "Unsaturated trans bond"
+},
+{
+"id": 2425,
+"old": "Zero",
+"new": "One-quarter of Vmax"
+},
+{
+"id": 2425,
+"old": "Twice Vmax",
+"new": "Three-quarters of Vmax"
+},
+{
+"id": 101802,
+"old": "Kornberg segments",
+"new": "Klenow fragments"
+},
+{
+"id": 101802,
+"old": "Double-helix segments",
+"new": "RNA primers"
+},
+{
+"id": 101802,
+"old": "Satellite segments",
+"new": "Telomeric repeats"
+},
+{
+"id": 646,
+"old": "They contain no amino acids",
+"new": "They lack all of the essential amino acids"
+},
+{
+"id": 646,
+"old": "They are not digested at all",
+"new": "They are bound to fibre and cannot be absorbed"
+},
+{
+"id": 646,
+"old": "They contain only D-amino acids",
+"new": "They have a lower nitrogen content than animal protein"
+},
+{
+"id": 701,
+"old": "Both are identical conditions",
+"new": "Osteoporosis; matrix is normal but poorly mineralised"
+},
+{
+"id": 713,
+"old": "Raw egg white contains excess vitamin A",
+"new": "Raw egg white contains excess cholesterol"
+},
+{
+"id": 101508,
+"old": "Lux",
+"new": "Moles per litre"
+},
+{
+"id": 101513,
+"old": "Is radioactive",
+"new": "Is present in very high concentration"
+},
+{
+"id": 101513,
+"old": "Is volatile",
+"new": "Absorbs only in the UV range"
+},
+{
+"id": 539,
+"old": "ECF; red cells multiply in response to diarrhoea",
+"new": "ECF; red cells shrink and pack more tightly"
+},
+{
+"id": 539,
+"old": "ICF; the bone marrow makes more RBCs",
+"new": "ICF; cells lose water into the plasma"
+},
+{
+"id": 101392,
+"old": "Hypothalmaus",
+"new": "Hypothalamus"
+},
+{
+"id": 309,
+"old": "A father with blood group O",
+"new": "Paternal age of 30 years"
+},
+{
+"id": 330,
+"old": "Always need surgery",
+"new": "Usually resolve without any follow-up"
+},
+{
+"id": 330,
+"old": "Never recur",
+"new": "Indicate a chromosomal trisomy in every case"
+},
+{
+"id": 330,
+"old": "Are always life-threatening",
+"new": "Reflect maternal nutritional deficiency only"
+},
+{
+"id": 346,
+"old": "Myopia",
+"new": "Maternal hypertension controlled before conception"
+},
+{
+"id": 346,
+"old": "Blood group O",
+"new": "Maternal Rh-positive blood group"
+},
+{
+"id": 346,
+"old": "Lactose intolerance",
+"new": "Maternal hypothyroidism treated before pregnancy"
+},
+{
+"id": 359,
+"old": "Acts as a hormone that changes fetal sex",
+"new": "Mainly causes chromosomal non-disjunction in the mother"
+},
+{
+"id": 359,
+"old": "Causes only tooth staining and nothing else",
+"new": "Causes defects only when given in the third trimester"
+},
+{
+"id": 361,
+"old": "PKU genes cause trisomy",
+"new": "The fetus always inherits PKU and develops it in utero"
+},
+{
+"id": 361,
+"old": "Phenylalanine prevents implantation",
+"new": "Low maternal tyrosine blocks organogenesis directly"
+},
+{
+"id": 100375,
+"old": "7 minutes",
+"new": "30 minutes"
+},
+{
+"id": 100375,
+"old": "24 days",
+"new": "24 hours"
+},
+{
+"id": 100481,
+"old": "Maternal blood glucose",
+"new": "Maternal serum alpha-fetoprotein alone"
+},
+{
+"id": 101414,
+"old": "Cloacal rectum",
+"new": "Cloacal membrane"
+},
+{
+"id": 101414,
+"old": "Pre chordal",
+"new": "Prechordal plate"
+},
+{
+"id": 101417,
+"old": "Vericella",
+"new": "Varicella"
+},
+{
+"id": 101420,
+"old": "Hydra tidiform mole",
+"new": "Hydatidiform mole"
+},
+{
+"id": 101360,
+"old": "STEM",
+"new": "Which hormone is mainly produced during the proliferative phase of the menstrual cycle?"
+},
+{
+"id": 101360,
+"old": "Progesteron",
+"new": "Progesterone"
+},
+{
+"id": 101360,
+"old": "Testosteron",
+"new": "Testosterone"
+},
+{
+"id": 101360,
+"old": "Growth hormone",
+"new": "Human chorionic gonadotropin"
+},
+{
+"id": 101380,
+"old": "STEM",
+"new": "The ovulated ovum is arrested in:"
+},
+{
+"id": 101412,
+"old": "Progestrone",
+"new": "Progesterone"
+},
+{
+"id": 101389,
+"old": "Neuckeus pulposus",
+"new": "Nucleus pulposus"
+},
+{
+"id": 101393,
+"old": "Primitve streak",
+"new": "Primitive streak"
+},
+{
+"id": 269,
+"old": "Vitamin A in high doses",
+"new": "Vitamin B12 alone from the second trimester"
+},
+{
+"id": 269,
+"old": "Iodide supplements",
+"new": "Calcium supplements from the second trimester"
+},
+{
+"id": 269,
+"old": "Iron tablets started only after delivery",
+"new": "Iron supplements from the second trimester"
+},
+{
+"id": 269,
+"old": "Vitamin K injections",
+"new": "Vitamin D supplements in the third trimester"
+},
+{
+"id": 101451,
+"old": "Neurogenic",
+"new": "Electroneutral"
+},
+{
+"id": 101451,
+"old": "Hydrogenic",
+"new": "Passive"
+},
+{
+"id": 3454,
+"old": "None at all",
+"new": "4–5 neurons"
+},
+{
+"id": 102170,
+"old": "No effect",
+"new": "Accommodation for near vision"
+},
+{
+"id": 102170,
+"old": "Ptosis",
+"new": "Increased lacrimation"
+},
+{
+"id": 102170,
+"old": "Loss of the light reflex",
+"new": "Miosis"
+},
+{
+"id": 102655,
+"old": "Corticospinal tract",
+"new": "Adrenal medulla"
+},
+{
+"id": 102655,
+"old": "Somatic sensory system",
+"new": "Splanchnic sympathetic nerves"
+},
+{
+"id": 101358,
+"old": "STEM",
+"new": "Which ion is present in a larger amount in the intracellular compartment than in the extracellular compartment?"
+},
+{
+"id": 101358,
+"old": "Mg+2",
+"new": "Cl-"
+},
+{
+"id": 102158,
+"old": "STEM",
+"new": "Metabolic acidosis is typically accompanied by which serum electrolyte change?"
+},
+{
+"id": 3304,
+"old": "Dissolves the bilayer",
+"new": "Increases permeability to ions"
+},
+{
+"id": 3376,
+"old": "Becomes a stem cell",
+"new": "Proceeds into mitosis with the damage"
+},
+{
+"id": 3377,
+"old": "Only in G₀",
+"new": "During G₁ only"
+},
+{
+"id": 388,
+"old": "Feces",
+"new": "Feces"
+},
+{
+"id": 388,
+"old": "Insensible loss through lungs",
+"new": "Insensible loss through the lungs"
+},
+{
+"id": 388,
+"old": "Sweat",
+"new": "Sweat"
+},
+{
+"id": 388,
+"old": "Urine",
+"new": "Urine"
+},
+{
+"id": 388,
+"old": "Insensible loss through skin",
+"new": "Insensible loss through the skin"
+},
+{
+"id": 401,
+"old": "Plasma is not electrically neutral",
+"new": "Ca²⁺ and Mg²⁺ add to the anion side"
+},
+{
+"id": 401,
+"old": "Some plasma Na⁺ is uncharged",
+"new": "Phosphate and sulphate alone make up the difference"
+},
+{
+"id": 101371,
+"old": "STEM",
+"new": "A signalling molecule carried to distant target cells in the blood acts by which type of signalling?"
+},
+{
+"id": 101371,
+"old": "Ecrine",
+"new": "Paracrine"
+},
+{
+"id": 101371,
+"old": "Synapse",
+"new": "Synaptic (neurocrine)"
+},
+{
+"id": 101371,
+"old": "Apocrine",
+"new": "Autocrine"
+},
+{
+"id": 485,
+"old": "Kinases A",
+"new": "Cathepsins"
+},
+{
+"id": 485,
+"old": "Catalases",
+"new": "Calpains"
+},
+{
+"id": 486,
+"old": "Fat accumulation",
+"new": "Cytoplasmic vacuolation"
+},
+{
+"id": 3429,
+"old": "Absent in humans",
+"new": "Present only on epithelial cells"
+},
+{
+"id": 3399,
+"old": "Lipids",
+"new": "Weakly acidic"
+},
+{
+"id": 100614,
+"old": "Hypertrophy",
+"new": "Equilibrium"
+},
+{
+"id": 101200,
+"old": "No feedback",
+"new": "Adaptive control"
+},
+{
+"id": 101977,
+"old": "Carried inside red cells",
+"new": "Bound mainly to globulins"
+},
+{
+"id": 439,
+"old": "Aggregation of platelets",
+"new": "Rouleaux formation"
+},
+{
+"id": 101370,
+"old": "STEM",
+"new": "Clathrin-coated vesicles are formed in:"
+},
+{
+"id": 101370,
+"old": "Pinicytosis",
+"new": "Pinocytosis"
+},
+{
+"id": 101090,
+"old": "Making ATP in the mitochondria",
+"new": "Moving solutes through carrier proteins"
+},
+{
+"id": 101090,
+"old": "Copying DNA before cell division",
+"new": "Releasing secretory products from the cell"
+},
+{
+"id": 3502,
+"old": "Absent",
+"new": "Thin dense regular CT"
+},
+{
+"id": 3502,
+"old": "Made of epithelium",
+"new": "Thick elastic CT without trabeculae"
+},
+{
+"id": 3506,
+"old": "No staining at all",
+"new": "Mainly metachromatic staining"
+},
+{
+"id": 3514,
+"old": "Circle of Willis",
+"new": "Cervical lymphoid ring"
+},
+{
+"id": 3533,
+"old": "It has turned into a lymph node",
+"new": "It atrophies from loss of its blood supply"
+},
+{
+"id": 3533,
+"old": "It has moved up into the neck",
+"new": "Its lymphocytes migrate to the spleen"
+},
+{
+"id": 3530,
+"old": "Increase in red pulp",
+"new": "Expansion of medullary sinuses with blood"
+},
+{
+"id": 774,
+"old": "Secretes heparin",
+"new": "Secretes antithrombin"
+},
+{
+"id": 3788,
+"old": "Fe⁰",
+"new": "Fe²⁺ bound to carbon monoxide"
+},
+{
+"id": 3788,
+"old": "Replaced by zinc",
+"new": "Fe²⁺ bound to sulphur"
+},
+{
+"id": 101711,
+"old": "Methaemoglobin kinase",
+"new": "Haem oxygenase"
+},
+{
+"id": 101711,
+"old": "Methaemoglobin mutase",
+"new": "Ferrochelatase"
+},
+{
+"id": 101711,
+"old": "Methaemoglobin oxidase",
+"new": "Pyruvate kinase"
+},
+{
+"id": 101710,
+"old": "Haem kinase",
+"new": "Biliverdin reductase"
+},
+{
+"id": 101710,
+"old": "Haem reductase",
+"new": "Ferrochelatase"
+},
+{
+"id": 101710,
+"old": "Haem mutase",
+"new": "UDP-glucuronyl transferase"
+},
+{
+"id": 101000,
+"old": "Sodium",
+"new": "Copper"
+},
+{
+"id": 1001,
+"old": "0%, because trait",
+"new": "0%"
+},
+{
+"id": 3826,
+"old": "ADD",
+"new": "Ferritin ↓, TIBC ↓, saturation normal"
+},
+{
+"id": 101157,
+"old": "Cold drinks",
+"new": "Raised HbF"
+},
+{
+"id": 3818,
+"old": "β genes are on the X chromosome",
+"new": "β-globin is not needed until puberty"
+},
+{
+"id": 3818,
+"old": "They receive maternal Hb",
+"new": "Maternal iron stores protect them"
+},
+{
+"id": 3815,
+"old": "It is identical to Cooley’s anaemia",
+"new": "It causes severe sickling crises"
+},
+{
+"id": 101698,
+"old": "Fever and colds",
+"new": "Iron deficiency anaemia"
+},
+{
+"id": 101698,
+"old": "Arthritis",
+"new": "Hypercalcaemia"
+},
+{
+"id": 3844,
+"old": "B12 is made by the body",
+"new": "Colonic bacteria supply enough B12"
+},
+{
+"id": 1022,
+"old": "Liver (heme iron",
+"new": "Liver"
+},
+{
+"id": 101993,
+"old": "Haemoglobin stimulates the SA node directly",
+"new": "Raised 2,3-BPG directly stimulates the heart"
+},
+{
+"id": 2792,
+"old": "ADD",
+"new": "c"
+},
+{
+"id": 2792,
+"old": "ADD",
+"new": "e"
+},
+{
+"id": 840,
+"old": "Permanent conversion to Rh-positive",
+"new": "Delayed haemolysis from pre-existing anti-D"
+},
+{
+"id": 842,
+"old": "To the father before conception",
+"new": "8–10 weeks of pregnancy"
+},
+{
+"id": 842,
+"old": "Only after the third child",
+"new": "Only if the fetus is Rh-negative"
+},
+{
+"id": 101158,
+"old": "O plasma is used",
+"new": "A cells carry no H antigen"
+},
+{
+"id": 101158,
+"old": "A cells lack antigens",
+"new": "AB plasma has low-titre anti-A"
+},
+{
+"id": 103246,
+"old": "Antiviral therapy",
+"new": "Intravenous immunoglobulin to the mother"
+},
+{
+"id": 103246,
+"old": "Broad-spectrum antibiotics",
+"new": "Vitamin K injection"
+},
+{
+"id": 2796,
+"old": "Activates the mast cells",
+"new": "Is IgE and binds fetal mast cells"
+},
+{
+"id": 2786,
+"old": "ADD",
+"new": "MCV ↑, MCHC ↓"
+},
+{
+"id": 2786,
+"old": "ADD",
+"new": "MCV ↓, MCHC normal"
+},
+{
+"id": 829,
+"old": "Without intrinsic factor",
+"new": "Intrinsic factor is no longer made"
+},
+{
+"id": 829,
+"old": "Oral B12 causes iron overload",
+"new": "Pancreatic enzymes destroy oral B12"
+},
+{
+"id": 829,
+"old": "B12 is stored only in the stomach",
+"new": "The jejunum can no longer absorb B12"
+},
+{
+"id": 832,
+"old": "Haemophilia in the fetus",
+"new": "Down syndrome in the fetus"
+},
+{
+"id": 832,
+"old": "Polycythaemia in the mother",
+"new": "Gestational diabetes in the mother"
+},
+{
+"id": 832,
+"old": "Iron overload",
+"new": "Congenital hypothyroidism in the fetus"
+},
+{
+"id": 101484,
+"old": "High temperature",
+"new": "High plasma bicarbonate"
+},
+{
+"id": 860,
+"old": "The liver stops making fibrinogen",
+"new": "Splenectomy removes antiplatelet antibodies"
+},
+{
+"id": 860,
+"old": "Splenectomy stimulates EPO",
+"new": "Bone marrow fibrosis follows splenectomy"
+},
+{
+"id": 817,
+"old": "Low plasma bilirubin",
+"new": "Respiratory alkalosis during exertion"
+},
+{
+"id": 817,
+"old": "High plasma albumin",
+"new": "Increased HbF production during exercise"
+},
+{
+"id": 933,
+"old": "Excess production of erythropoietin",
+"new": "Excess IgE bound to mast cells"
+},
+{
+"id": 933,
+"old": "Absence of the normal gut bacterial flora",
+"new": "Selective IgA deficiency"
+},
+{
+"id": 933,
+"old": "Lack of vitamin K",
+"new": "Loss of C1 esterase inhibitor"
+},
+{
+"id": 101442,
+"old": "Systemic Lupus Erythromatus",
+"new": "Systemic lupus erythematosus"
+},
+{
+"id": 101442,
+"old": "Grave disease",
+"new": "Graves disease"
+},
+{
+"id": 2856,
+"old": "Herd",
+"new": "Innate barrier"
+},
+{
+"id": 2856,
+"old": "Passive",
+"new": "Complement-mediated"
+},
+{
+"id": 852,
+"old": "Rh incompatibility present in every newborn",
+"new": "Biliary obstruction in the newborn liver"
+},
+{
+"id": 101694,
+"old": "Antagonising the actions of serotonin",
+"new": "Perforin-mediated pore formation"
+},
+{
+"id": 100902,
+"old": "10 years",
+"new": "2–3 weeks"
+},
+{
+"id": 102868,
+"old": "Increase in wealth",
+"new": "Patience (sabr)"
+},
+{
+"id": 102868,
+"old": "Worldly power and rank",
+"new": "Contentment (qana'ah)"
+},
+{
+"id": 102868,
+"old": "Fame among people",
+"new": "Gratitude (shukr)"
+},
+{
+"id": 103322,
+"old": "Trade",
+"new": "Political authority"
+},
+{
+"id": 103322,
+"old": "Nationality",
+"new": "Social status"
+},
+{
+"id": 103322,
+"old": "Leisure",
+"new": "Knowledge"
+},
+{
+"id": 103322,
+"old": "Language",
+"new": "Freedom of trade"
+},
+{
+"id": 103336,
+"old": "Knowledge of poetry",
+"new": "Knowledge"
+},
+{
+"id": 103303,
+"old": "Most learned in poetry",
+"new": "Most learned in religion"
+},
+{
+"id": 103300,
+"old": "Before the age of forty",
+"new": "Without first warning it"
+},
+{
+"id": 103300,
+"old": "With duties during travel",
+"new": "More than once for the same sin"
+},
+{
+"id": 103304,
+"old": "Regular only on Fridays",
+"new": "Standing long through the night"
+},
+{
+"id": 103306,
+"old": "By leaving the town",
+"new": "By reminding them of the Hereafter"
+},
+{
+"id": 103307,
+"old": "Spend only in Ramadan",
+"new": "Give only to the poor of their tribe"
+},
+{
+"id": 103308,
+"old": "You are travelling",
+"new": "It brings you no benefit"
+},
+{
+"id": 100062,
+"old": "Femoral nerve",
+"new": "Suprascapular nerve"
+},
+{
+"id": 100062,
+"old": "Vagus nerve",
+"new": "Dorsal scapular nerve"
+},
+{
+"id": 101087,
+"old": "Coracoclavicular ligament",
+"new": "Coracohumeral ligament"
+},
+{
+"id": 101087,
+"old": "Cruciate ligaments",
+"new": "Triangular fibrocartilage"
+},
+{
+"id": 101087,
+"old": "Deltoid ligament",
+"new": "Transverse carpal ligament"
+},
+{
+"id": 1182,
+"old": "Palmar lymph drains to the palm",
+"new": "Palmar veins drain into the palmar arches"
+},
+{
+"id": 103028,
+"old": "Ankle",
+"new": "Around the greater trochanter"
+},
+{
+"id": 103028,
+"old": "Knee",
+"new": "Lower part of the anterior thigh"
+},
+{
+"id": 3141,
+"old": "Due to absent femur",
+"new": "Caused mainly by birth trauma"
+},
+{
+"id": 3141,
+"old": "Always present before birth",
+"new": "Most common in the right hip"
+},
+{
+"id": 3141,
+"old": "Never associated with breech",
+"new": "Less common after breech delivery"
+},
+{
+"id": 3142,
+"old": "Not at all",
+"new": "Into hyperextension"
+},
+{
+"id": 3143,
+"old": "At birth",
+"new": "3rd week"
+},
+{
+"id": 101062,
+"old": "Tibialis posterior",
+"new": "TP, FDL, posterior tibial artery, tibial nerve, FHL"
+},
+{
+"id": 101062,
+"old": "Tibialis anterior, EHL, EDL",
+"new": "TP, FHL, artery, nerve, FDL"
+},
+{
+"id": 101062,
+"old": "Fibularis longus and brevis",
+"new": "FDL, TP, nerve, artery, FHL"
+},
+{
+"id": 102388,
+"old": "Gravity",
+"new": "Elastic recoil of the deep fascia"
+},
+{
+"id": 102369,
+"old": "Shoulder joint",
+"new": "Subtalar joint"
+},
+{
+"id": 102369,
+"old": "Elbow joint",
+"new": "Superior tibiofibular joint"
+},
+{
+"id": 100039,
+"old": "Cartilage plates",
+"new": "Elastic laminae"
+},
+{
+"id": 100039,
+"old": "Serous membranes",
+"new": "Dense regular tendinous sheets"
+},
+{
+"id": 100298,
+"old": "Cartilage plates around ducts",
+"new": "Lymphoid follicles around ducts"
+},
+{
+"id": 100935,
+"old": "Thoracic ducts",
+"new": "Areolar sweat ducts"
+},
+{
+"id": 2993,
+"old": "Fracture of the scaphoid bone",
+"new": "Avulsion of the central slip at the middle phalanx"
+},
+{
+"id": 2993,
+"old": "Injury to the median nerve",
+"new": "Thickening of the flexor tendon sheath"
+},
+{
+"id": 2993,
+"old": "Injury to the ulnar nerve",
+"new": "Contracture of the palmar aponeurosis"
+},
+{
+"id": 3043,
+"old": "Subclavian vessels &amp",
+"new": "Subclavian vessels &amp; brachial plexus"
+},
+{
+"id": 3043,
+"old": "Ulnar nerve",
+"new": "Long thoracic nerve"
+},
+{
+"id": 3043,
+"old": "Radial nerve",
+"new": "Phrenic nerve"
+},
+{
+"id": 3036,
+"old": "It is supplied by the ulnar nerve",
+"new": "Its periosteum is thicker"
+},
+{
+"id": 3036,
+"old": "It has no blood supply",
+"new": "It is protected by the nail bed"
+},
+{
+"id": 3030,
+"old": "Radial nerve is involved",
+"new": "Their extensor tendons are shorter"
+},
+{
+"id": 3041,
+"old": "Mid-inguinal point",
+"new": "Junction of medial and middle thirds of the clavicle"
+},
+{
+"id": 1468,
+"old": "Positive only during sleep",
+"new": "Positive, due to tissue repair"
+},
+{
+"id": 1468,
+"old": "Not measurable from urine",
+"new": "Negative only if protein intake is low"
+},
+{
+"id": 1464,
+"old": "AST was never used in myocardial infarction",
+"new": "ALT rises first in myocardial infarction"
+},
+{
+"id": 1477,
+"old": "Form creatinine",
+"new": "Excrete excess sodium"
+},
+{
+"id": 100392,
+"old": "Free ammonia gas",
+"new": "Free ammonium ions"
+},
+{
+"id": 100392,
+"old": "Uric acid crystals",
+"new": "Uric acid"
+},
+{
+"id": 1445,
+"old": "1100–1200 mg/dL",
+"new": "6–8 mg/dL"
+},
+{
+"id": 1445,
+"old": "20–50 ng/mL",
+"new": "12–14 mg/dL"
+},
+{
+"id": 101646,
+"old": "Insulin, glucagon and cortisol",
+"new": "PTH, calcitonin and thyroxine"
+},
+{
+"id": 101646,
+"old": "Aldosterone, ADH and ANP",
+"new": "Calcitriol, calcitonin and cortisol"
+},
+{
+"id": 101646,
+"old": "Thyroxine, GH and prolactin",
+"new": "PTH, calcitriol and growth hormone"
+},
+{
+"id": 1437,
+"old": "Between +1 and −1 only in men",
+"new": "Between −2.5 and −3.5"
+},
+{
+"id": 101422,
+"old": "STEM",
+"new": "The cofactor needed for the formation of hydroxyproline is:"
+},
+{
+"id": 101422,
+"old": "Mg",
+"new": "Copper"
+},
+{
+"id": 101422,
+"old": "Glycine",
+"new": "Pyridoxal phosphate"
+},
+{
+"id": 101422,
+"old": "Pro line",
+"new": "Biotin"
+},
+{
+"id": 101426,
+"old": "Glycine",
+"new": "Zinc"
+},
+{
+"id": 101426,
+"old": "Proline",
+"new": "Vitamin C"
+},
+{
+"id": 101426,
+"old": "Alanine",
+"new": "Manganese"
+},
+{
+"id": 2567,
+"old": "Night blindness",
+"new": "Cystine stones"
+},
+{
+"id": 2567,
+"old": "Rickets",
+"new": "Hypercalcaemia"
+},
+{
+"id": 2597,
+"old": "Urease enzyme",
+"new": "Ornithine"
+},
+{
+"id": 2596,
+"old": "Creatine",
+"new": "Histamine"
+},
+{
+"id": 102220,
+"old": "Fusion of the digits",
+"new": "Dislocation of the hips"
+},
+{
+"id": 102220,
+"old": "Cervical rib",
+"new": "Shortening of the clavicles"
+},
+{
+"id": 1392,
+"old": "Conversion of type I fibres into smooth muscle",
+"new": "Conversion of type I into type II fibres"
+},
+{
+"id": 1395,
+"old": "7000 kg per cm²",
+"new": "10–12 kg per cm²"
+},
+{
+"id": 1390,
+"old": "Lactate causes Wallerian degeneration",
+"new": "Lactate depletes muscle glycogen directly"
+},
+{
+"id": 4272,
+"old": "Excess oxygen supply",
+"new": "Excess phosphocreatine"
+},
+{
+"id": 4272,
+"old": "Increased acetylcholine receptors",
+"new": "A rise in muscle pH"
+},
+{
+"id": 101112,
+"old": "Albumin",
+"new": "Titin"
+},
+{
+"id": 101112,
+"old": "Collagen",
+"new": "Desmin"
+},
+{
+"id": 101112,
+"old": "Keratin",
+"new": "Dystrophin"
+},
+{
+"id": 100020,
+"old": "Loss of sensation in the feet",
+"new": "Proximal leg weakness"
+},
+{
+"id": 100020,
+"old": "Wrist drop",
+"new": "Weakness of hand grip"
+},
+{
+"id": 2703,
+"old": "Contraction during sleep",
+"new": "Contraction against an immovable load"
+},
+{
+"id": 101203,
+"old": "Stops conduction",
+"new": "Has no effect on conduction speed"
+},
+{
+"id": 101203,
+"old": "Produces neurotransmitter",
+"new": "Increases membrane capacitance"
+},
+{
+"id": 101634,
+"old": "The muscle cannot lift any load",
+"new": "Length and tension both change"
+},
+{
+"id": 101985,
+"old": "Absence of venous valves",
+"new": "Gravity-assisted drainage"
+},
+{
+"id": 100520,
+"old": "Bile acids for the digestion of fat",
+"new": "Serous fluid rich in amylase"
+},
+{
+"id": 4051,
+"old": "Below the diaphragm",
+"new": "In the midline at T6"
+},
+{
+"id": 4045,
+"old": "Trachealis muscle",
+"new": "Left lower lobe bronchus"
+},
+{
+"id": 100998,
+"old": "Meninges",
+"new": "Endothoracic fascia"
+},
+{
+"id": 100998,
+"old": "Peritoneum",
+"new": "Mediastinal fascia"
+},
+{
+"id": 1577,
+"old": "Common iliac artery",
+"new": "Posterior intercostal artery"
+},
+{
+"id": 1577,
+"old": "Superior epigastric artery",
+"new": "Subcostal artery"
+},
+{
+"id": 102425,
+"old": "Common iliac artery",
+"new": "Internal thoracic arteries"
+},
+{
+"id": 102425,
+"old": "Inferior epigastric artery",
+"new": "Superior epigastric arteries"
+},
+{
+"id": 103100,
+"old": "Iliac arteries",
+"new": "Internal thoracic arteries"
+},
+{
+"id": 103100,
+"old": "Inferior epigastric arteries",
+"new": "Superior intercostal arteries"
+},
+{
+"id": 3979,
+"old": "ADD",
+"new": "↑ pH, ↑ CO₂"
+},
+{
+"id": 3979,
+"old": "ADD",
+"new": "↓ pH, ↓ CO₂"
+},
+{
+"id": 3979,
+"old": "ADD",
+"new": "Normal pH, ↓ HCO₃⁻"
+},
+{
+"id": 3959,
+"old": "ADD",
+"new": "↑ pH, ↑ HCO₃⁻"
+},
+{
+"id": 101930,
+"old": "Rest",
+"new": "Repeated vomiting"
+},
+{
+"id": 101930,
+"old": "Obesity",
+"new": "Hyperventilation"
+},
+{
+"id": 101930,
+"old": "Overeating",
+"new": "Excess antacid intake"
+},
+{
+"id": 1791,
+"old": "Any value",
+"new": "Between 1.0 and 1.5"
+},
+{
+"id": 1791,
+"old": "Exactly 0",
+"new": "About 1.5"
+},
+{
+"id": 3919,
+"old": "Respiratory muscles are too strong",
+"new": "Airway resistance is low"
+},
+{
+"id": 3921,
+"old": "Aldosterone",
+"new": "Glucocorticoids"
+},
+{
+"id": 3921,
+"old": "Erythropoietin",
+"new": "Thyroxine"
+},
+{
+"id": 3921,
+"old": "Insulin",
+"new": "Prolactin"
+},
+{
+"id": 3934,
+"old": "No exchange occurs",
+"new": "H⁺ leaves and K⁺ enters"
+},
+{
+"id": 3935,
+"old": "Doubles in the same",
+"new": "Continues as in tissues: Cl⁻ enters the RBC"
+},
+{
+"id": 3935,
+"old": "Stops completely",
+"new": "Exchanges HCO₃⁻ for K⁺"
+},
+{
+"id": 3939,
+"old": "Albumin is destroyed",
+"new": "Peptide bonds bind the excess H⁺"
+},
+{
+"id": 3939,
+"old": "Iron binds H⁺",
+"new": "–OH groups of serine release OH⁻"
+},
+{
+"id": 4076,
+"old": "100%",
+"new": "80%"
+},
+{
+"id": 100605,
+"old": "Converted to glucose",
+"new": "Converted to carbamino-Hb"
+},
+{
+"id": 100605,
+"old": "Stored in the lung",
+"new": "Bound to plasma proteins"
+},
+{
+"id": 101995,
+"old": "Haemoglobin cannot buffer",
+"new": "Haemoglobin buffers mainly through its iron"
+},
+{
+"id": 102032,
+"old": "A fall in body temperature",
+"new": "Lung stretch receptors"
+},
+{
+"id": 45,
+"old": "↓ hemoglobin",
+"new": "↑ plasma HCO₃⁻"
+},
+{
+"id": 1711,
+"old": "Excess surfactant",
+"new": "Hypersensitive lung stretch receptors"
+},
+{
+"id": 100531,
+"old": "Low temperature",
+"new": "High plasma bicarbonate"
+},
+{
+"id": 102748,
+"old": "Raised plasma glucose",
+"new": "Low arterial PCO2 alone"
+},
+{
+"id": 102748,
+"old": "Raised plasma osmolality",
+"new": "Raised arterial pH"
+},
+{
+"id": 100166,
+"old": "Hypercapnia from high altitude",
+"new": "Hypocapnia from hyperventilation"
+},
+{
+"id": 100642,
+"old": "0 mmHg",
+"new": "60 mmHg"
+},
+{
+"id": 101128,
+"old": "0 mmHg",
+"new": "30 mmHg"
+},
+{
+"id": 102459,
+"old": "Space to house",
+"new": "A higher affinity of haemoglobin for O₂"
+},
+{
+"id": 1716,
+"old": "Increased surfactant",
+"new": "Reduced dead space ventilation"
+},
+{
+"id": 3246,
+"old": "100%",
+"new": "35–45%"
+},
+{
+"id": 3247,
+"old": "VO₂ falls to zero",
+"new": "VO₂ reaches its maximum"
+},
+{
+"id": 3256,
+"old": "Cooling the pilot",
+"new": "Slowing the pilot's heart rate"
+},
+{
+"id": 100530,
+"old": "Calcitonin",
+"new": "Antidiuretic hormone"
+},
+{
+"id": 100530,
+"old": "Insulin",
+"new": "Cortisol"
+},
+{
+"id": 100917,
+"old": "Falls to zero",
+"new": "Falls at first and stays low"
+},
+{
+"id": 101352,
+"old": "Low body temperature",
+"new": "Raised 2,3-BPG in red cells"
+},
+{
+"id": 101960,
+"old": "Tachycardia",
+"new": "Increased 2,3-BPG in red cells"
+},
+{
+"id": 52,
+"old": "2500 mL",
+"new": "350 mL"
+},
+{
+"id": 101356,
+"old": "Sphygmomanometer",
+"new": "Pneumotachograph"
+},
+{
+"id": 101356,
+"old": "Barometer",
+"new": "Peak flow meter"
+},
+{
+"id": 103191,
+"old": "Cartilage rings",
+"new": "Bronchial gland secretions"
+},
+{
+"id": 103195,
+"old": "Becomes zero",
+"new": "Increases at first, then falls"
+},
+{
+"id": 4360,
+"old": "Equal to the residual",
+"new": "Below 0.7"
+},
+{
+"id": 4360,
+"old": "Zero",
+"new": "Reduced only after a bronchodilator"
+},
+{
+"id": 4359,
+"old": "Unchanged in all cases",
+"new": "Normal with a raised FVC"
+},
+{
+"id": 100832,
+"old": "Always 100%",
+"new": "Normal with a reduced TLC"
+},
+{
+"id": 1692,
+"old": "Saturation of Hb above",
+"new": "Increased binding of O₂ to haemoglobin"
+},
+{
+"id": 100625,
+"old": "10%",
+"new": "60%"
+},
+{
+"id": 102028,
+"old": "Amount of pleural fluid",
+"new": "Chest movement on the opposite side"
+},
+{
+"id": 102415,
+"old": "Peritoneal cavity",
+"new": "Subcutaneous tissue"
+},
+{
+"id": 3176,
+"old": "Rupture",
+"new": "Become leaky"
+},
+{
+"id": 3177,
+"old": "Lined by surfactant",
+"new": "Rich in smooth muscle"
+},
+{
+"id": 100208,
+"old": "Exercising",
+"new": "Alveoli are ventilated but not perfused"
+},
+{
+"id": 100208,
+"old": "Breathing is deep",
+"new": "Cardiac output rises"
+},
+{
+"id": 100233,
+"old": "Haemoglobin",
+"new": "Alveolar macrophages"
+},
+{
+"id": 102018,
+"old": "Zero",
+"new": "0.8"
+},
+{
+"id": 3241,
+"old": "Excessive O2 diffusion",
+"new": "Diffusion impairment alone"
+},
+{
+"id": 3241,
+"old": "Increased CO2 removal",
+"new": "V/Q mismatch with normal PaCO₂"
+},
+{
+"id": 201582,
+"old": "peptide level",
+"new": "C-peptide level"
+},
+{
+"id": 201651,
+"old": "blindness",
+"new": "conjunctival xerosis"
+},
+{
+"id": 201660,
+"old": "have no effect",
+"new": "lower LDL and triglycerides"
+},
+{
+"id": 201660,
+"old": "raise only HDL",
+"new": "raise HDL and lower triglycerides"
+},
+{
+"id": 201667,
+"old": "Apple",
+"new": "Butter"
+},
+{
+"id": 201667,
+"old": "Spinach",
+"new": "Whole milk"
+},
+{
+"id": 201667,
+"old": "Wheat bran",
+"new": "Chicken breast"
+},
+{
+"id": 201667,
+"old": "Olive oil",
+"new": "Cheddar cheese"
+},
+{
+"id": 201691,
+"old": "Climate only",
+"new": "Age alone"
+},
+{
+"id": 201691,
+"old": "Sex and race only",
+"new": "Height alone"
+},
+{
+"id": 201696,
+"old": "Spinach",
+"new": "Rice"
+},
+{
+"id": 201696,
+"old": "Butter",
+"new": "Wheat flour"
+},
+{
+"id": 201696,
+"old": "Apple",
+"new": "Maize"
+},
+{
+"id": 201696,
+"old": "Olive oil",
+"new": "Potatoes"
+},
+{
+"id": 201721,
+"old": "Bile salts",
+"new": "Bilirubin"
+},
+{
+"id": 201721,
+"old": "Urea",
+"new": "Uric acid"
+},
+{
+"id": 202742,
+"old": "Ectopic pregnancy",
+"new": "Addison disease"
+},
+{
+"id": 201778,
+"old": "Kupffer cells",
+"new": "principal cells"
+},
+{
+"id": 201784,
+"old": "the Bohr effect",
+"new": "secondary hyperaldosteronism"
+},
+{
+"id": 201784,
+"old": "the Haldane effect",
+"new": "nephrogenic diabetes insipidus"
+},
+{
+"id": 202359,
+"old": "Failure of the liver",
+"new": "Insulin deficiency"
+},
+{
+"id": 200166,
+"old": "xylulose",
+"new": "D-ribulose"
+},
+{
+"id": 200215,
+"old": "xylulose",
+"new": "D-ribulose"
+},
+{
+"id": 200141,
+"old": "heart from the lungs",
+"new": "oesophagus from the pharynx"
+},
+{
+"id": 200176,
+"old": "urea",
+"new": "ketone bodies"
+},
+{
+"id": 200182,
+"old": "hyperammonaemia",
+"new": "sodium retention from excess aldosterone"
+},
+{
+"id": 202718,
+"old": "Never severe",
+"new": "Felt only over the organ itself"
+},
+{
+"id": 200124,
+"old": "Renal vein",
+"new": "Inferior epigastric vein"
+},
+{
+"id": 202520,
+"old": "Potassium",
+"new": "Copper"
+},
+{
+"id": 202520,
+"old": "Sodium",
+"new": "Zinc"
+},
+{
+"id": 202520,
+"old": "Calcium",
+"new": "Cobalt"
+},
+{
+"id": 202699,
+"old": "Has no blood supply",
+"new": "Lies only in the colon"
+},
+{
+"id": 202583,
+"old": "It is emptied into the stomach",
+"new": "It is secreted by the pancreas"
+},
+{
+"id": 202489,
+"old": "Loss of taste",
+"new": "Faster gastric emptying"
+},
+{
+"id": 200344,
+"old": "Neither, because",
+"new": "Hormones from the adrenal medulla"
+},
+{
+"id": 200349,
+"old": "Cardiac muscle",
+"new": "Elastic connective tissue"
+},
+{
+"id": 202094,
+"old": "Martial law",
+"new": "Nationalisation of industry"
+},
+{
+"id": 202110,
+"old": "Low inflation",
+"new": "Low population growth"
+},
+{
+"id": 202110,
+"old": "Industrial growth",
+"new": "Over-industrialisation"
+},
+{
+"id": 202110,
+"old": "Export surplus",
+"new": "A large trade surplus"
+},
+{
+"id": 202110,
+"old": "High literacy rate",
+"new": "Excess foreign exchange reserves"
+},
+{
+"id": 202114,
+"old": "Reducing imports",
+"new": "Selling government bonds to banks"
+},
+{
+"id": 202114,
+"old": "Imposing more taxes",
+"new": "Removing price controls"
+},
+{
+"id": 202117,
+"old": "Illiteracy",
+"new": "Urbanisation"
+},
+{
+"id": 202117,
+"old": "Isolation",
+"new": "Industrialisation"
+},
+{
+"id": 202117,
+"old": "Nepotism",
+"new": "Military service"
+},
+{
+"id": 202117,
+"old": "Discrimination",
+"new": "Agricultural reform"
+},
+{
+"id": 202118,
+"old": "Reducing teacher salaries",
+"new": "Making the matriculation exam optional"
+},
+{
+"id": 202118,
+"old": "Reducing school years",
+"new": "Teaching all subjects in English only"
+},
+{
+"id": 202118,
+"old": "Closing low-performing",
+"new": "Merging all provincial boards into one"
+},
+{
+"id": 202119,
+"old": "Reducing school hours",
+"new": "Lengthening the summer vacation"
+},
+{
+"id": 202119,
+"old": "Limiting access to books",
+"new": "Making all examinations oral"
+},
+{
+"id": 202119,
+"old": "Raising tuition fees",
+"new": "Adding more subjects to the syllabus"
+},
+{
+"id": 202123,
+"old": "Expand territory",
+"new": "Promote trade with India"
+},
+{
+"id": 202123,
+"old": "Isolate the economy",
+"new": "Spread the Urdu language abroad"
+},
+{
+"id": 202123,
+"old": "Dominate neighbouring",
+"new": "Obtain foreign aid"
+},
+{
+"id": 202124,
+"old": "Hostility towards",
+"new": "Close alliance with the Soviet Union"
+},
+{
+"id": 202124,
+"old": "Economic isolation",
+"new": "Neutrality in all world affairs"
+},
+{
+"id": 202124,
+"old": "Territorial expansion",
+"new": "A pan-Islamic political union"
+},
+{
+"id": 202125,
+"old": "Increasing population",
+"new": "Seeking a permanent UN Security Council seat"
+},
+{
+"id": 202125,
+"old": "Building skyscrapers",
+"new": "Promoting trade with Western Europe"
+},
+{
+"id": 202125,
+"old": "Promoting cricket",
+"new": "Strengthening ties with the Commonwealth"
+},
+{
+"id": 202125,
+"old": "Joining every military",
+"new": "Joining the Non-Aligned Movement"
+},
+{
+"id": 202126,
+"old": "A shared border dispute",
+"new": "A defence pact under SEATO"
+},
+{
+"id": 202126,
+"old": "Religious alliance",
+"new": "A common currency union"
+},
+{
+"id": 202126,
+"old": "Trade barriers",
+"new": "Joint membership of the Arab League"
+},
+{
+"id": 202126,
+"old": "Cultural tension",
+"new": "Shared membership of SAARC"
+},
+{
+"id": 202127,
+"old": "Territorial expansion",
+"new": "Tourism promotion"
+},
+{
+"id": 202127,
+"old": "Religious cooperation",
+"new": "Educational exchange"
+},
+{
+"id": 202128,
+"old": "Prestige in international",
+"new": "Gaining a UN Security Council seat"
+},
+{
+"id": 202129,
+"old": "Shared religious values",
+"new": "Lack of Pakistani workers in the Gulf"
+},
+{
+"id": 202129,
+"old": "A common language",
+"new": "No Pakistani embassies in the region"
+},
+{
+"id": 202129,
+"old": "Equal trade partnerships",
+"new": "A ban on Pakistani exports"
+},
+{
+"id": 202147,
+"old": "Deserts",
+"new": "Oil fields"
+},
+{
+"id": 202147,
+"old": "Beaches",
+"new": "Tea gardens"
+},
+{
+"id": 202152,
+"old": "Rainwater",
+"new": "Desalination plants"
+},
+{
+"id": 202173,
+"old": "Equal distribution",
+"new": "Rapid urbanisation alone"
+},
+{
+"id": 202173,
+"old": "A single national language",
+"new": "Foreign trade policy"
+},
+{
+"id": 202173,
+"old": "Uniform climate",
+"new": "Seasonal migration"
+},
+{
+"id": 202173,
+"old": "Absence of political",
+"new": "Military recruitment"
+},
+{
+"id": 202174,
+"old": "A national custom",
+"new": "A cultural right protected by law"
+},
+{
+"id": 202174,
+"old": "A legal requirement",
+"new": "A form of inheritance"
+},
+{
+"id": 202176,
+"old": "Passing laws",
+"new": "Enforcing laws"
+},
+{
+"id": 202176,
+"old": "Collecting taxes",
+"new": "Regulating prices"
+},
+{
+"id": 202176,
+"old": "Appointing judges",
+"new": "Conducting elections"
+},
+{
+"id": 202176,
+"old": "Setting the budget",
+"new": "Running schools"
+},
+{
+"id": 202382,
+"old": "Internal cerebral vein",
+"new": "Anterior choroidal artery"
+},
+{
+"id": 200402,
+"old": "cerebellum from the occipital",
+"new": "tonsil from the biventral lobule"
+},
+{
+"id": 200466,
+"old": "Corpus callosum",
+"new": "Right frontal lobe only"
+},
+{
+"id": 200466,
+"old": "Cerebellum",
+"new": "Right temporal lobe only"
+},
+{
+"id": 202403,
+"old": "Olfactory mucosa",
+"new": "Ciliary ganglion"
+},
+{
+"id": 202405,
+"old": "Cochlea, nerves",
+"new": "Neurons, glia and synapses"
+},
+{
+"id": 202438,
+"old": "Its body lies within the frontal bone",
+"new": "Its body lies within the temporal lobe"
+},
+{
+"id": 200653,
+"old": "Direct axon fusion",
+"new": "Hormones released into the blood"
+},
+{
+"id": 202434,
+"old": "Vasopressin",
+"new": "Damage to the cerebellum"
+},
+{
+"id": 202434,
+"old": "Dopamine receptor",
+"new": "A lesion of the occipital lobe"
+},
+{
+"id": 202427,
+"old": "Bulk",
+"new": "Joint angle only"
+},
+{
+"id": 202427,
+"old": "Heat",
+"new": "Blood flow"
+},
+{
+"id": 200744,
+"old": "Random orientation",
+"new": "Sagittal"
+},
+{
+"id": 200744,
+"old": "Spiral",
+"new": "Coronal"
+},
+{
+"id": 200752,
+"old": "Globus pallidus",
+"new": "Lymphocytes"
+},
+{
+"id": 202433,
+"old": "Skeletal muscles",
+"new": "Cerebellum"
+},
+{
+"id": 202433,
+"old": "Olfactory bulb",
+"new": "Basal ganglia"
+},
+{
+"id": 200836,
+"old": "Thyroxine",
+"new": "Cortisol"
+},
+{
+"id": 200836,
+"old": "Prolactin",
+"new": "Aldosterone"
+},
+{
+"id": 200884,
+"old": "Increased spermatogenesis",
+"new": "Hydrocele"
+},
+{
+"id": 200844,
+"old": "elastic cartilage",
+"new": "reticular connective tissue"
+},
+{
+"id": 200929,
+"old": "Oxytocin",
+"new": "FSH"
+},
+{
+"id": 200955,
+"old": "Thyroxine",
+"new": "Growth hormone"
+},
+{
+"id": 202640,
+"old": "Disappears",
+"new": "Rises only in obese women"
+},
+{
+"id": 201102,
+"old": "Urachus",
+"new": "Dermoid cyst"
+},
+{
+"id": 201128,
+"old": "Superficial inguinal nodes",
+"new": "Submental nodes"
+},
+{
+"id": 201128,
+"old": "Axillary nodes",
+"new": "Mediastinal nodes"
+},
+{
+"id": 201164,
+"old": "axillary nodes",
+"new": "submental nodes"
+},
+{
+"id": 201164,
+"old": "inguinal nodes",
+"new": "mediastinal nodes"
+},
+{
+"id": 201353,
+"old": "touch",
+"new": "appetite"
+},
+{
+"id": 201353,
+"old": "hearing",
+"new": "taste and smell together"
+},
+{
+"id": 201353,
+"old": "vision",
+"new": "saliva production"
+},
+{
+"id": 201385,
+"old": "Red cells and plasma",
+"new": "Albumin and globulins"
+},
+{
+"id": 201385,
+"old": "Vitamin K and fibrinogen",
+"new": "Cholesterol and phospholipids"
+},
+{
+"id": 201356,
+"old": "adipocytes with serous",
+"new": "serous acini with mucous demilunes"
+},
+{
+"id": 201356,
+"old": "myoepithelial cells only",
+"new": "mixed acini in equal proportions"
+},
+{
+"id": 201906,
+"old": "Iron",
+"new": "Bicarbonate"
+},
+{
+"id": 201906,
+"old": "Copper",
+"new": "Zinc"
+},
+{
+"id": 201910,
+"old": "pH and acidity are unrelated",
+"new": "Urine pH is fixed at 7.4"
+},
+{
+"id": 201923,
+"old": "Serratus anterior",
+"new": "Diaphragm, latissimus dorsi and serratus posterior inferior"
+},
+{
+"id": 201923,
+"old": "Iliacus, sartorius",
+"new": "Psoas major, iliacus and piriformis"
+},
+{
+"id": 201923,
+"old": "Piriformis, obturator",
+"new": "Quadratus lumborum, iliacus and erector spinae"
+},
+{
+"id": 201923,
+"old": "Rectus abdominis, external",
+"new": "Transversus abdominis, internal oblique and rectus abdominis"
+},
+{
+"id": 201925,
+"old": "STEM",
+"new": "Which structure lies at the superior pole of the kidney on the posterior abdominal wall?"
+},
+{
+"id": 202389,
+"old": "Aphasia",
+"new": "Opsoclonus"
+},
+{
+"id": 202389,
+"old": "Ataxia",
+"new": "Smooth pursuit"
+},
+{
+"id": 201492,
+"old": "Cerebellar Golgi cells",
+"new": "Inferior colliculus"
+},
+{
+"id": 202666,
+"old": "Jaundice",
+"new": "Folate deficiency anaemia"
+},
+{
+"id": 201457,
+"old": "Chief and parietal",
+"new": "Goblet and myoepithelial cells"
+},
+{
+"id": 201457,
+"old": "Merkel and Langerhans",
+"new": "Melanocytes and mast cells"
+},
+{
+"id": 202332,
+"old": "Serum sodium of 135",
+"new": "Muscle cramps"
+},
+{
+"id": 202303,
+"old": "Diffusion of whole blood",
+"new": "Diffusion of plasma proteins into the capsule"
+},
+{
+"id": 301987,
+"old": "Random lipid domains",
+"new": "Single-stranded RNA sequences"
+},
+{
+"id": 301987,
+"old": "Mitochondrial membranes",
+"new": "Telomeric repeat sequences"
+},
+{
+"id": 301987,
+"old": "Ribosomal peptide bonds",
+"new": "Methylated CpG sites only"
+},
+{
+"id": 301985,
+"old": "Only extracellular plasma",
+"new": "Plasma membrane, as G-protein-coupled receptors"
+},
+{
+"id": 301985,
+"old": "Only lysosomal lumen",
+"new": "Plasma membrane, as receptor tyrosine kinases"
+},
+{
+"id": 301985,
+"old": "Only bacterial cell walls",
+"new": "Plasma membrane, as ligand-gated ion channels"
+},
+{
+"id": 301985,
+"old": "Only erythrocyte membranes",
+"new": "Extracellular matrix binding proteins"
+},
+{
+"id": 302104,
+"old": "Intron in every case",
+"new": "Intron"
+},
+{
+"id": 302104,
+"old": "Telomere exclusively",
+"new": "Telomere"
+},
+{
+"id": 302104,
+"old": "Centromere exclusively",
+"new": "Centromere"
+},
+{
+"id": 302104,
+"old": "Replication terminator exclusively",
+"new": "Origin of replication"
+},
+{
+"id": 302307,
+"old": "Approximately 60°C",
+"new": "Approximately 37°C"
+},
+{
+"id": 302307,
+"old": "Approximately 4°C exclusively",
+"new": "Approximately 42°C"
+},
+{
+"id": 302307,
+"old": "Approximately 75°C",
+"new": "Approximately 40°C"
+},
+{
+"id": 302431,
+"old": "Loss of all introns",
+"new": "Increased transcription"
+},
+{
+"id": 302431,
+"old": "Complete chromosome duplication",
+"new": "Gene amplification"
+},
+{
+"id": 302431,
+"old": "Increased translation of all genes",
+"new": "Increased mRNA stability"
+},
+{
+"id": 302431,
+"old": "Direct cleavage of proteins",
+"new": "Exon skipping during splicing"
+},
+{
+"id": 302169,
+"old": "Deficient globin translation exclusively",
+"new": "Deficient globin synthesis"
+},
+{
+"id": 302169,
+"old": "Excess erythropoietin action",
+"new": "Impaired heme synthesis"
+},
+{
+"id": 302169,
+"old": "Excess platelet production",
+"new": "Defective iron absorption"
+},
+{
+"id": 302193,
+"old": "Visual comparison of clothing",
+"new": "Mitochondrial DNA sequencing"
+},
+{
+"id": 302193,
+"old": "Serum protein concentration",
+"new": "Y-chromosome STR profiling"
+},
+{
+"id": 302193,
+"old": "Measurement of body height alone",
+"new": "Blood enzyme typing"
+},
+{
+"id": 302219,
+"old": "Create herd immunity directly",
+"new": "Shorten the patient's illness"
+},
+{
+"id": 302219,
+"old": "Replace all treatment",
+"new": "Prevent drug resistance in the patient"
+},
+{
+"id": 302219,
+"old": "Eliminate need for hand hygiene",
+"new": "Allow faster laboratory diagnosis"
+},
+{
+"id": 302219,
+"old": "Increase pathogen virulence",
+"new": "Reduce the cost of treatment"
+},
+{
+"id": 302435,
+"old": "Direct Gram staining",
+"new": "Hybridisation with a labelled probe"
+},
+{
+"id": 302435,
+"old": "Amplification of viral proteins",
+"new": "Transfer to a nitrocellulose membrane"
+},
+{
+"id": 302435,
+"old": "Centrifugation of intact erythrocytes exclusively",
+"new": "Reverse transcription to cDNA"
+},
+{
+"id": 302435,
+"old": "Translation into proteins",
+"new": "Autoradiography"
+},
+{
+"id": 302436,
+"old": "Radiofrequency waves",
+"new": "UVA"
+},
+{
+"id": 302436,
+"old": "Visible red light",
+"new": "Visible light"
+},
+{
+"id": 302436,
+"old": "Microwaves",
+"new": "Visible blue light"
+},
+{
+"id": 302261,
+"old": "It increases births directly",
+"new": "It increases the crude birth rate"
+},
+{
+"id": 302261,
+"old": "It increases population by definition",
+"new": "It increases the population"
+},
+{
+"id": 302261,
+"old": "It eliminates mortality",
+"new": "It reduces the crude death rate"
+},
+{
+"id": 302241,
+"old": "Immediately after prolonged running",
+"new": "After a full working day"
+},
+{
+"id": 302241,
+"old": "At all times exactly equal",
+"new": "Around midday"
+},
+{
+"id": 302241,
+"old": "After carrying heavy loads",
+"new": "Late afternoon"
+},
+{
+"id": 302418,
+"old": "An inverted age pyramid immediately",
+"new": "An ageing population"
+},
+{
+"id": 302507,
+"old": "Only vaccinated individuals",
+"new": "Diagnosed clinical cases"
+},
+{
+"id": 302507,
+"old": "Only hospitalized cases",
+"new": "Hospitalized cases"
+},
+{
+"id": 302507,
+"old": "Only fatal cases",
+"new": "Fatal cases"
+},
+{
+"id": 302507,
+"old": "Confirmed clinical cases exclusively",
+"new": "Recovered cases"
+},
+{
+"id": 302345,
+"old": "Secondary prevention exclusively",
+"new": "Secondary prevention"
+},
+{
+"id": 302345,
+"old": "No prevention category",
+"new": "Health promotion"
+},
+{
+"id": 302102,
+"old": "Store sharps indefinitely",
+"new": "Reduce the hospital's waste disposal costs"
+},
+{
+"id": 302102,
+"old": "Avoid all documentation",
+"new": "Generate revenue from recycling"
+},
+{
+"id": 302102,
+"old": "Increase reuse of disposable",
+"new": "Reduce the total volume of general waste"
+},
+{
+"id": 302102,
+"old": "Mix all infectious waste",
+"new": "Improve the hospital's cleanliness rating"
+},
+{
+"id": 302472,
+"old": "Early diagnosis exclusively",
+"new": "Early diagnosis and treatment"
+},
+{
+"id": 302455,
+"old": "Ordinary paper bin",
+"new": "Black general-waste bag"
+},
+{
+"id": 302455,
+"old": "Recycling sack",
+"new": "Red anatomical-waste bag"
+},
+{
+"id": 302455,
+"old": "Linen hamper",
+"new": "Cardboard pharmaceutical-waste box"
+},
+{
+"id": 302023,
+"old": "Treatment of established metastatic cancer",
+"new": "Treatment of pneumonia"
+},
+{
+"id": 302023,
+"old": "Screening biopsy of an existing lesion",
+"new": "Screening for hypertension"
+},
+{
+"id": 302121,
+"old": "Eradication",
+"new": "Outbreak"
+},
+{
+"id": 302070,
+"old": "Workers divided by live births",
+"new": "Population aged 0–14 divided by total population"
+},
+{
+"id": 302070,
+"old": "Urban population divided by rural",
+"new": "Population aged 65+ divided by population aged 15–64"
+},
+{
+"id": 302070,
+"old": "Males divided by females",
+"new": "Population aged 15–64 divided by total population"
+},
+{
+"id": 302070,
+"old": "Births divided by deaths",
+"new": "Population aged 0–14 and 65+ divided by total population"
+},
+{
+"id": 302133,
+"old": "Dizygotic twins generally",
+"new": "Dizygotic twins"
+},
+{
+"id": 302133,
+"old": "Individuals with different ABO groups",
+"new": "Siblings"
+},
+{
+"id": 302133,
+"old": "Individuals from different families",
+"new": "Parent and child"
+},
+{
+"id": 302158,
+"old": "Protein only",
+"new": "Linear double-stranded DNA"
+},
+{
+"id": 302054,
+"old": "Inactivated hepatitis C virions",
+"new": "Hepatitis B e antigen (HBeAg)"
+},
+{
+"id": 302054,
+"old": "Purified bacterial toxin",
+"new": "Inactivated whole hepatitis B virions"
+},
+{
+"id": 302032,
+"old": "VDRL test",
+"new": "Ziehl-Neelsen smear microscopy"
+},
+{
+"id": 302032,
+"old": "Coagulase test",
+"new": "Interferon-gamma release assay"
+},
+{
+"id": 302032,
+"old": "Widal test",
+"new": "Lowenstein-Jensen culture"
+},
+{
+"id": 302048,
+"old": "Serum calcitonin",
+"new": "HER2 amplification"
+},
+{
+"id": 302048,
+"old": "BCR::ABL1 fusion",
+"new": "Ki-67 index"
+},
+{
+"id": 302094,
+"old": "DMD",
+"new": "ATP7B"
+},
+{
+"id": 302094,
+"old": "F8",
+"new": "SLC40A1"
+},
+{
+"id": 302204,
+"old": "CFTR",
+"new": "COL3A1"
+},
+{
+"id": 302204,
+"old": "COL4A5",
+"new": "CBS"
+},
+{
+"id": 302204,
+"old": "HBB",
+"new": "COL1A1"
+},
+{
+"id": 302204,
+"old": "DMD",
+"new": "TGFBR2"
+},
+{
+"id": 301766,
+"old": "Sterilisation",
+"new": "Surveillance"
+},
+{
+"id": 301766,
+"old": "Disinfection",
+"new": "Segregation"
+},
+{
+"id": 301766,
+"old": "Immunisation",
+"new": "Contact tracing"
+},
+{
+"id": 300694,
+"old": "Enzymatic active sites",
+"new": "Exons of the structural gene"
+},
+{
+"id": 301984,
+"old": "Central-line bloodstream infection necessarily",
+"new": "Central-line-associated bloodstream infection"
+},
+{
+"id": 301984,
+"old": "Community-acquired meningitis",
+"new": "Hospital-acquired pneumonia"
+},
+{
+"id": 302051,
+"old": "About 2–3 days exclusively",
+"new": "About 3–5 days"
+},
+{
+"id": 302051,
+"old": "About 1–3 hours",
+"new": "About 2–6 months"
+},
+{
+"id": 302051,
+"old": "About 5 years",
+"new": "About 6–12 hours"
+},
+{
+"id": 302195,
+"old": "Endemic infection exclusively",
+"new": "Endemic infection"
+},
+{
+"id": 302195,
+"old": "Nosocomial infection necessarily",
+"new": "Re-emerging infection"
+},
+{
+"id": 302320,
+"old": "Congenital disease",
+"new": "Emerging infection"
+},
+{
+"id": 302320,
+"old": "Noncommunicable disease",
+"new": "Endemic infection"
+},
+{
+"id": 302320,
+"old": "Physiologic adaptation",
+"new": "Sporadic infection"
+},
+{
+"id": 302394,
+"old": "Sporadic noninfectious injury",
+"new": "Emerging infectious disease"
+},
+{
+"id": 302394,
+"old": "Latent infection in every individual",
+"new": "Endemic disease"
+},
+{
+"id": 302394,
+"old": "Congenital anomaly",
+"new": "Sporadic disease"
+},
+{
+"id": 302141,
+"old": "Ignore the cluster",
+"new": "Wait for stool culture results before taking any action"
+},
+{
+"id": 302141,
+"old": "Wait for every patient to recover",
+"new": "Start antibiotic prophylaxis for all diners"
+},
+{
+"id": 302141,
+"old": "Advise the restaurant to reopen",
+"new": "Close the restaurant on the doctor's own authority"
+},
+{
+"id": 302141,
+"old": "Treat only the first patient",
+"new": "Isolate all restaurant staff at home"
+},
+{
+"id": 302400,
+"old": "Health insurance coding error",
+"new": "Language barrier"
+},
+{
+"id": 302400,
+"old": "Laboratory measurement error",
+"new": "Financial barrier"
+},
+{
+"id": 302400,
+"old": "Pharmacokinetic interaction",
+"new": "Educational barrier"
+},
+{
+"id": 301946,
+"old": "Greater number of forms printed",
+"new": "Higher number of doses distributed"
+},
+{
+"id": 301946,
+"old": "Higher number of unused doses",
+"new": "Higher community satisfaction scores"
+},
+{
+"id": 301946,
+"old": "More clinic posters exclusively",
+"new": "More children registered at clinics"
+},
+{
+"id": 301946,
+"old": "Lower vaccine storage temperature",
+"new": "Lower cost per dose given"
+},
+{
+"id": 302456,
+"old": "Pre-demographic stage",
+"new": "Declining stage"
+},
+{
+"id": 302456,
+"old": "Low stationary stage with persistently",
+"new": "Low stationary stage"
+},
+{
+"id": 302028,
+"old": "Blood confined solely within intact vessels",
+"new": "Blood confined within dilated vessels"
+},
+{
+"id": 302028,
+"old": "Absence of any microscopic change invariably",
+"new": "Fading of the colour on pressure"
+},
+{
+"id": 302028,
+"old": "Color alone reliably identifies",
+"new": "Distribution over dependent parts"
+},
+{
+"id": 302028,
+"old": "Complete disappearance of every bruise",
+"new": "Uniform colour with sharp margins"
+},
+{
+"id": 300715,
+"old": "dimer",
+"new": "D-dimer"
+},
+{
+"id": 302134,
+"old": "Exact time of injury to the minute",
+"new": "Time of injury"
+},
+{
+"id": 302134,
+"old": "Exact identity of the deceased",
+"new": "Identity of the deceased"
+},
+{
+"id": 302134,
+"old": "Definitive cause of death in every case",
+"new": "Cause of death"
+},
+{
+"id": 302134,
+"old": "Blood group",
+"new": "Manner of death"
+},
+{
+"id": 301979,
+"old": "Completely healed scar",
+"new": "Deep partial-thickness"
+},
+{
+"id": 301979,
+"old": "Fourth-degree extending into bone",
+"new": "Fourth-degree"
+},
+{
+"id": 302076,
+"old": "Decerebrate rigidity exclusively",
+"new": "Cadaveric spasm"
+},
+{
+"id": 302076,
+"old": "Tardieu spots",
+"new": "Rigor mortis"
+},
+{
+"id": 302080,
+"old": "Deep partial-thickness burn necessarily",
+"new": "Deep partial-thickness burn"
+},
+{
+"id": 302098,
+"old": "Ultraviolet erythema",
+"new": "Chilblains"
+},
+{
+"id": 302098,
+"old": "Heat exhaustion",
+"new": "Trench (immersion) foot"
+},
+{
+"id": 302098,
+"old": "Heat stroke",
+"new": "Hypothermia"
+},
+{
+"id": 302399,
+"old": "Mild thirst alone",
+"new": "Profuse sweating"
+},
+{
+"id": 302399,
+"old": "Profuse sweating alone",
+"new": "Tachycardia"
+},
+{
+"id": 302399,
+"old": "Normal mental status",
+"new": "Nausea and vomiting"
+},
+{
+"id": 302399,
+"old": "Isolated muscle cramps",
+"new": "Muscle cramps"
+},
+{
+"id": 301976,
+"old": "Area of abrasion",
+"new": "Width of the wound gap"
+},
+{
+"id": 301976,
+"old": "Surface width exclusively",
+"new": "Breadth of the weapon"
+},
+{
+"id": 301976,
+"old": "Length of a superficial scratch",
+"new": "Length of the tail"
+},
+{
+"id": 302367,
+"old": "Punctate petechiae exclusively",
+"new": "Abraded margins"
+},
+{
+"id": 302367,
+"old": "Crush necrosis exclusively",
+"new": "Bruised margins"
+},
+{
+"id": 302244,
+"old": "Spider angiomas",
+"new": "Joule burns"
+},
+{
+"id": 302244,
+"old": "Café-au-lait macules",
+"new": "Crocodile skin burns"
+},
+{
+"id": 302244,
+"old": "Petechiae from thrombocytopenia",
+"new": "Electric marks"
+},
+{
+"id": 302183,
+"old": "Contusion without abrasion",
+"new": "Contusion"
+},
+{
+"id": 302183,
+"old": "Avulsion of an entire digit",
+"new": "Laceration"
+},
+{
+"id": 302162,
+"old": "Benedict test",
+"new": "Teichmann test"
+},
+{
+"id": 302162,
+"old": "Widal test",
+"new": "Benzidine test"
+},
+{
+"id": 301951,
+"old": "Peptidoglycan monomer",
+"new": "Capsular polysaccharide"
+},
+{
+"id": 301951,
+"old": "Flagellar RNA",
+"new": "Flagellin"
+},
+{
+"id": 301951,
+"old": "Capsular DNA",
+"new": "Pilus protein"
+},
+{
+"id": 302127,
+"old": "Viroid exclusively",
+"new": "Viroid"
+},
+{
+"id": 302127,
+"old": "Prophage exclusively",
+"new": "Prophage"
+},
+{
+"id": 302228,
+"old": "Produce peptidoglycan",
+"new": "Provide the lipid envelope for budding"
+},
+{
+"id": 302228,
+"old": "Generate ATP independently",
+"new": "Replicate the viral genome"
+},
+{
+"id": 302228,
+"old": "Replicate bacterial DNA",
+"new": "Fuse the virus with the nuclear membrane"
+},
+{
+"id": 302419,
+"old": "Host chromosomal DNA",
+"new": "Lipids made by viral enzymes"
+},
+{
+"id": 302419,
+"old": "Extracellular collagen",
+"new": "The viral capsid"
+},
+{
+"id": 302419,
+"old": "Viral ribosomes",
+"new": "Host lysosomal contents"
+},
+{
+"id": 302419,
+"old": "Bacterial peptidoglycan",
+"new": "Host cytoskeletal proteins"
+},
+{
+"id": 302452,
+"old": "Streptococcus exclusively",
+"new": "Peptostreptococcus"
+},
+{
+"id": 302452,
+"old": "Bordetella",
+"new": "Escherichia"
+},
+{
+"id": 302452,
+"old": "Mycoplasma",
+"new": "Clostridium"
+},
+{
+"id": 302452,
+"old": "Neisseria",
+"new": "Pseudomonas"
+},
+{
+"id": 302466,
+"old": "Human epithelial cells",
+"new": "Algae"
+},
+{
+"id": 302084,
+"old": "Type II exclusively",
+"new": "Type II"
+},
+{
+"id": 302084,
+"old": "Type IV exclusively",
+"new": "Type IV"
+},
+{
+"id": 302084,
+"old": "Nonimmune toxicity",
+"new": "Type V (stimulatory)"
+},
+{
+"id": 302269,
+"old": "Serum ferritin",
+"new": "Haemoglobin electrophoresis"
+},
+{
+"id": 302269,
+"old": "PT",
+"new": "Reticulocyte count"
+},
+{
+"id": 302269,
+"old": "Osmotic fragility test alone",
+"new": "Osmotic fragility test"
+},
+{
+"id": 302174,
+"old": "Acid-fast stain",
+"new": "Catalase test"
+},
+{
+"id": 302174,
+"old": "Urease test alone",
+"new": "Novobiocin susceptibility"
+},
+{
+"id": 302109,
+"old": "A toxin without any therapeutic role",
+"new": "A drug given at a low starting dose"
+},
+{
+"id": 302109,
+"old": "A drug that can never be metabolized",
+"new": "A drug excreted unchanged in the urine"
+},
+{
+"id": 302109,
+"old": "A drug that only binds plasma albumin",
+"new": "A drug that is highly bound to plasma albumin"
+},
+{
+"id": 302109,
+"old": "An inactive substance that remains inactive",
+"new": "An inactive metabolite formed after drug breakdown"
+},
+{
+"id": 302164,
+"old": "Alcohol wiping",
+"new": "Boiling for 10 minutes"
+},
+{
+"id": 302164,
+"old": "Routine detergent washing",
+"new": "Soaking in 70% alcohol"
+},
+{
+"id": 302164,
+"old": "Refrigeration",
+"new": "Ultraviolet irradiation"
+},
+{
+"id": 302280,
+"old": "Noninfectious allergic rhinitis",
+"new": "Viral infections"
+},
+{
+"id": 302280,
+"old": "Helminth infection exclusively",
+"new": "Helminth infections"
+},
+{
+"id": 302280,
+"old": "Latent herpes infection exclusively",
+"new": "Pneumocystis infection"
+},
+{
+"id": 302280,
+"old": "Prion disease",
+"new": "Intracellular mycobacterial infections"
+},
+{
+"id": 302037,
+"old": "Delayed T-cell dermatitis exclusively",
+"new": "Type IV delayed hypersensitivity"
+},
+{
+"id": 302037,
+"old": "Type III immune-complex deposition exclusively",
+"new": "Type III immune-complex reaction"
+},
+{
+"id": 302037,
+"old": "Autoimmune hemolysis",
+"new": "Type II cytotoxic reaction"
+},
+{
+"id": 302037,
+"old": "Complement deficiency alone",
+"new": "Classic IgE-mediated type I reaction"
+},
+{
+"id": 302095,
+"old": "Nonimmune cell injury exclusively",
+"new": "Type V"
+},
+{
+"id": 302095,
+"old": "Type IV exclusively",
+"new": "Type IV"
+},
+{
+"id": 302161,
+"old": "IgG4 exclusively",
+"new": "IgG"
+},
+{
+"id": 302161,
+"old": "Secretory IgA exclusively",
+"new": "IgA"
+},
+{
+"id": 302173,
+"old": "Nonimmune osmotic injury",
+"new": "Type V"
+},
+{
+"id": 302359,
+"old": "Drug-induced parkinsonism",
+"new": "Jarisch-Herxheimer reaction"
+},
+{
+"id": 302359,
+"old": "Dose-related nephrotoxicity",
+"new": "Vasovagal syncope"
+},
+{
+"id": 302359,
+"old": "Direct marrow suppression",
+"new": "Serum sickness"
+},
+{
+"id": 302359,
+"old": "Delayed hemolysis exclusively",
+"new": "Drug-induced haemolytic anaemia"
+},
+{
+"id": 302085,
+"old": "Complement C9 alone",
+"new": "B lymphocytes"
+},
+{
+"id": 302085,
+"old": "Erythrocytes",
+"new": "Mast cells"
+},
+{
+"id": 302085,
+"old": "IgE-producing plasma cells exclusively",
+"new": "IgE-producing plasma cells"
+},
+{
+"id": 302085,
+"old": "Platelets",
+"new": "Neutrophils"
+},
+{
+"id": 302091,
+"old": "Exclusive use of IgE in type II",
+"new": "Use of IgE in type II but IgG in type III"
+},
+{
+"id": 302091,
+"old": "Exclusive involvement of T cells in type III",
+"new": "Involvement of T cells in type III"
+},
+{
+"id": 302091,
+"old": "Absence of antibodies in both",
+"new": "IgM in type II but IgG in type III"
+},
+{
+"id": 302216,
+"old": "Cell-mediated active immunity exclusively",
+"new": "Natural passive immunity"
+},
+{
+"id": 302216,
+"old": "Herd immunity exclusively",
+"new": "Cell-mediated immunity"
+},
+{
+"id": 302297,
+"old": "Anti-HCV antibody",
+"new": "IgG antibody to hepatitis B core antigen"
+},
+{
+"id": 302297,
+"old": "Anti-HBs alone after vaccination",
+"new": "Anti-HBs alone"
+},
+{
+"id": 302297,
+"old": "Anti-HAV IgG",
+"new": "HBV DNA below detection limit"
+},
+{
+"id": 302501,
+"old": "Complement convertase",
+"new": "Adjuvant"
+},
+{
+"id": 302501,
+"old": "Apoptosome",
+"new": "Mitogen"
+},
+{
+"id": 300024,
+"old": "reactive protein",
+"new": "C-reactive protein"
+},
+{
+"id": 302047,
+"old": "Transmural pressure necessarily",
+"new": "Transmural pressure"
+},
+{
+"id": 302047,
+"old": "Blood viscosity necessarily",
+"new": "Blood viscosity"
+},
+{
+"id": 302047,
+"old": "Wall stress always decreases",
+"new": "Resistance to flow"
+},
+{
+"id": 302047,
+"old": "Endothelial cell count necessarily",
+"new": "Wall compliance"
+},
+{
+"id": 302338,
+"old": "Capsular hyaluronic acid",
+"new": "O-polysaccharide side chain"
+},
+{
+"id": 302338,
+"old": "Peptidoglycan peptide cross-links",
+"new": "Core polysaccharide"
+},
+{
+"id": 302338,
+"old": "Flagellin alone",
+"new": "Outer membrane porins"
+},
+{
+"id": 302483,
+"old": "Insulin",
+"new": "Interleukin-10"
+},
+{
+"id": 302483,
+"old": "Thrombopoietin",
+"new": "Interleukin-4"
+},
+{
+"id": 302483,
+"old": "Erythropoietin",
+"new": "TGF-beta"
+},
+{
+"id": 302333,
+"old": "Only mature plasma cells",
+"new": "Cells recognizing foreign antigen only"
+},
+{
+"id": 302072,
+"old": "Erythrocytes",
+"new": "B lymphocytes"
+},
+{
+"id": 302072,
+"old": "Megakaryocytes",
+"new": "Natural killer cells"
+},
+{
+"id": 302022,
+"old": "Absence of any inflammatory cells",
+"new": "Granulomatous inflammation"
+},
+{
+"id": 302022,
+"old": "Fibrinoid vascular necrosis exclusively",
+"new": "Lobar consolidation"
+},
+{
+"id": 302022,
+"old": "Dense neutrophilic alveolar exudate in every case",
+"new": "Neutrophilic alveolar exudate"
+},
+{
+"id": 302022,
+"old": "Caseous granulomas exclusively",
+"new": "Abscess formation"
+},
+{
+"id": 302258,
+"old": "Osteophyte formation",
+"new": "Soft callus formation"
+},
+{
+"id": 302258,
+"old": "Complete remodeling",
+"new": "Remodeling"
+},
+{
+"id": 302258,
+"old": "Formation of a mature lamellar",
+"new": "Woven bone formation"
+},
+{
+"id": 302358,
+"old": "Isolated gastric polyps",
+"new": "Crypt abscesses limited to the mucosa"
+},
+{
+"id": 302358,
+"old": "Continuous mucosal inflammation confined",
+"new": "Continuous mucosal inflammation starting in the rectum"
+},
+{
+"id": 302358,
+"old": "Villous atrophy without inflammation exclusively",
+"new": "Villous atrophy with crypt hyperplasia"
+},
+{
+"id": 302358,
+"old": "Pseudomembranes exclusively",
+"new": "Pseudomembrane formation"
+},
+{
+"id": 302083,
+"old": "Collagen IV",
+"new": "Smac/DIABLO"
+},
+{
+"id": 302083,
+"old": "Catalase",
+"new": "BAX"
+},
+{
+"id": 302083,
+"old": "Hemoglobin",
+"new": "Caspase-8"
+},
+{
+"id": 302413,
+"old": "Caseous debris exclusively",
+"new": "Caseous necrosis"
+},
+{
+"id": 302413,
+"old": "Extracellular calcium deposition exclusively",
+"new": "Dystrophic calcification"
+},
+{
+"id": 301966,
+"old": "Mature erythrocytes exclusively",
+"new": "Myeloid precursors"
+},
+{
+"id": 301966,
+"old": "Hepatocytes",
+"new": "Histiocytes"
+},
+{
+"id": 301966,
+"old": "Fibroblasts exclusively",
+"new": "Megakaryocytes"
+},
+{
+"id": 301966,
+"old": "Osteoblasts",
+"new": "Mast cells"
+},
+{
+"id": 302066,
+"old": "Ribosomal transferases",
+"new": "Glutathione peroxidase"
+},
+{
+"id": 302066,
+"old": "Telomerase exclusively",
+"new": "Superoxide dismutase"
+},
+{
+"id": 302066,
+"old": "Hemoglobin synthases",
+"new": "Catalase"
+},
+{
+"id": 302066,
+"old": "DNA ligases exclusively",
+"new": "DNA ligases"
+},
+{
+"id": 302508,
+"old": "Direct bacterial toxin action",
+"new": "Preformed anti-donor antibodies"
+},
+{
+"id": 302508,
+"old": "Maternal IgE transfer",
+"new": "IgE-mediated mast cell degranulation"
+},
+{
+"id": 302508,
+"old": "Loss of all complement proteins",
+"new": "Immune-complex deposition in vessels"
+},
+{
+"id": 302508,
+"old": "Platelet adhesion alone",
+"new": "Chronic intimal fibrosis"
+},
+{
+"id": 302069,
+"old": "Atrophy and apoptosis only",
+"new": "Hyperplasia of endometrial glands alone"
+},
+{
+"id": 302069,
+"old": "Fatty infiltration exclusively",
+"new": "Interstitial oedema"
+},
+{
+"id": 302069,
+"old": "Dysplasia and necrosis",
+"new": "Fibrous tissue proliferation"
+},
+{
+"id": 302069,
+"old": "Squamous metaplasia alone",
+"new": "Increased vascularity alone"
+},
+{
+"id": 302339,
+"old": "Adipocytes exclusively",
+"new": "B lymphocytes"
+},
+{
+"id": 302339,
+"old": "Platelets exclusively",
+"new": "Plasma cells"
+},
+{
+"id": 302339,
+"old": "Hepatocytes exclusively",
+"new": "Neutrophils"
+},
+{
+"id": 302339,
+"old": "Mature erythrocytes",
+"new": "Mast cells"
+},
+{
+"id": 302363,
+"old": "Complete elimination of metabolic",
+"new": "Programmed cell death"
+},
+{
+"id": 302363,
+"old": "Distant malignant metastasis",
+"new": "Neoplastic transformation"
+},
+{
+"id": 302363,
+"old": "Loss of all genetic material",
+"new": "Irreversible cell injury"
+},
+{
+"id": 302363,
+"old": "Mandatory irreversible necrosis",
+"new": "Coagulative necrosis"
+},
+{
+"id": 302029,
+"old": "Immediate IgE-mediated wheal alone",
+"new": "Acute suppurative inflammation"
+},
+{
+"id": 302029,
+"old": "Uncomplicated hemostasis",
+"new": "Acute haemorrhagic inflammation"
+},
+{
+"id": 302144,
+"old": "Basophils and erythrocytes",
+"new": "Neutrophils and eosinophils"
+},
+{
+"id": 302144,
+"old": "Erythrocytes and platelets",
+"new": "Mast cells and basophils"
+},
+{
+"id": 302144,
+"old": "Osteoblasts and chondrocytes",
+"new": "Neutrophils and mast cells"
+},
+{
+"id": 302144,
+"old": "Neutrophils and megakaryocytes only",
+"new": "Neutrophils and platelets"
+},
+{
+"id": 302491,
+"old": "Interleukin-17 alone",
+"new": "Interleukin-17"
+},
+{
+"id": 301994,
+"old": "Plasma cells alone",
+"new": "Plasma cells"
+},
+{
+"id": 301994,
+"old": "Megakaryocytes",
+"new": "Neutrophils"
+},
+{
+"id": 301994,
+"old": "Mature erythrocytes",
+"new": "Eosinophils"
+},
+{
+"id": 302087,
+"old": "Specific inflammatory receptor",
+"new": "Severe inflammatory respiratory syndrome"
+},
+{
+"id": 302179,
+"old": "Immobilization alone",
+"new": "Deep venous thrombosis"
+},
+{
+"id": 302179,
+"old": "Age of the patient",
+"new": "Metastatic cancer"
+},
+{
+"id": 302179,
+"old": "Cardiac arrest without underlying",
+"new": "Acute myocardial infarction"
+},
+{
+"id": 302179,
+"old": "Remote cancer history alone",
+"new": "Cardiac arrest"
+},
+{
+"id": 301978,
+"old": "Factor VIII",
+"new": "Dihydrofolate reductase"
+},
+{
+"id": 301978,
+"old": "Cyclooxygenase-2",
+"new": "Thymidylate synthase"
+},
+{
+"id": 301978,
+"old": "Na+/K+-ATPase alone",
+"new": "Glutathione S-transferase"
+},
+{
+"id": 301978,
+"old": "Hemoglobin A",
+"new": "Topoisomerase II"
+},
+{
+"id": 302011,
+"old": "Universal progression to caseous",
+"new": "Organisation into fibrous tissue"
+},
+{
+"id": 302011,
+"old": "Formation of a bone callus",
+"new": "Abscess formation"
+},
+{
+"id": 302011,
+"old": "Conversion to cartilage",
+"new": "Calcification of the exudate"
+},
+{
+"id": 302011,
+"old": "Permanent replacement by malignant",
+"new": "Expectoration of the entire exudate"
+},
+{
+"id": 302075,
+"old": "Excess erythropoietin",
+"new": "Haemophilia B"
+},
+{
+"id": 302243,
+"old": "Pure competitive blockade",
+"new": "Postsynaptic neuromuscular blockade"
+},
+{
+"id": 302243,
+"old": "Exclusive local histamine release",
+"new": "Direct myotoxic rhabdomyolysis"
+},
+{
+"id": 302243,
+"old": "Selective inhibition of gastric",
+"new": "Presynaptic inhibition of acetylcholine release"
+},
+{
+"id": 302243,
+"old": "Isolated inhibition of renal",
+"new": "Acute kidney injury from hypotension"
+},
+{
+"id": 302167,
+"old": "Diffuse emphysematous destruction",
+"new": "Alveolar congestion with oedema fluid and few cells"
+},
+{
+"id": 302167,
+"old": "Hyaline cartilage formation",
+"new": "Fibrin-rich exudate with disintegrating red cells"
+},
+{
+"id": 302167,
+"old": "Complete clearing of alveolar exudate",
+"new": "Enzymatic digestion of the exudate"
+},
+{
+"id": 302167,
+"old": "Exclusive interstitial eosinophils",
+"new": "Interstitial mononuclear infiltrate"
+},
+{
+"id": 302287,
+"old": "Glycogen exclusively",
+"new": "Glycogen"
+},
+{
+"id": 302287,
+"old": "Amyloid exclusively",
+"new": "Amyloid"
+},
+{
+"id": 302287,
+"old": "Calcium phosphate exclusively",
+"new": "Cholesterol esters"
+},
+{
+"id": 302287,
+"old": "Uric acid crystals",
+"new": "Lipofuscin"
+},
+{
+"id": 302364,
+"old": "Keratin pearls",
+"new": "Interstitial fibrosis with honeycombing"
+},
+{
+"id": 302364,
+"old": "Mature cartilage deposition",
+"new": "Type II pneumocyte hyperplasia"
+},
+{
+"id": 302364,
+"old": "Granulomas in every alveolus",
+"new": "Granulomas"
+},
+{
+"id": 302364,
+"old": "Osteoid matrix",
+"new": "Intra-alveolar neutrophilic exudate"
+},
+{
+"id": 302152,
+"old": "Gallbladder",
+"new": "Stomach"
+},
+{
+"id": 302152,
+"old": "Pancreatic ducts",
+"new": "Oesophagus"
+},
+{
+"id": 302152,
+"old": "Liver parenchyma exclusively",
+"new": "Liver"
+},
+{
+"id": 302152,
+"old": "Gastric fundus exclusively",
+"new": "Pancreas"
+},
+{
+"id": 302153,
+"old": "Iatrogenic disorder exclusively",
+"new": "Endemic disease"
+},
+{
+"id": 302153,
+"old": "Hereditary disorder",
+"new": "Zoonotic disease"
+},
+{
+"id": 302153,
+"old": "Nutritional deficiency",
+"new": "Opportunistic infection"
+},
+{
+"id": 302153,
+"old": "Degenerative disorder",
+"new": "Nosocomial infection"
+},
+{
+"id": 302251,
+"old": "Slow growth alone",
+"new": "Rapid growth"
+},
+{
+"id": 302251,
+"old": "Large size alone",
+"new": "Large size"
+},
+{
+"id": 302251,
+"old": "Presence of a capsule alone",
+"new": "Nuclear pleomorphism"
+},
+{
+"id": 302251,
+"old": "Well-differentiated histology alone",
+"new": "High mitotic count"
+},
+{
+"id": 302198,
+"old": "Voltage-gated sodium channel exclusively",
+"new": "Voltage-gated sodium channel"
+},
+{
+"id": 302201,
+"old": "Calcium oxalate exclusively",
+"new": "Calcium oxalate"
+},
+{
+"id": 302201,
+"old": "Cholesterol monohydrate exclusively",
+"new": "Basic calcium phosphate (hydroxyapatite)"
+},
+{
+"id": 302249,
+"old": "Increased glycogen storage",
+"new": "Increased muscle pH"
+},
+{
+"id": 302249,
+"old": "Increased muscle oxygenation",
+"new": "Denaturation of actin"
+},
+{
+"id": 302305,
+"old": "Physiologic ossification exclusively",
+"new": "Heterotopic ossification"
+},
+{
+"id": 302305,
+"old": "Hyperplasia",
+"new": "Hyaline change"
+},
+{
+"id": 302309,
+"old": "Blockade of viral reverse",
+"new": "Binding to parasite beta-tubulin"
+},
+{
+"id": 302309,
+"old": "Suppression of fungal ergosterol",
+"new": "Activation of glutamate-gated chloride channels"
+},
+{
+"id": 302309,
+"old": "Inhibition of human acetylcholinesterase",
+"new": "Depolarising neuromuscular blockade of the worm"
+},
+{
+"id": 302309,
+"old": "Inhibition of bacterial folate",
+"new": "Uncoupling of parasite oxidative phosphorylation"
+},
+{
+"id": 302350,
+"old": "Bilirubin crystals exclusively",
+"new": "Myoglobin"
+},
+{
+"id": 302350,
+"old": "Excess urinary glucose alone",
+"new": "Haemoglobin"
+},
+{
+"id": 302350,
+"old": "Increased urinary sodium alone",
+"new": "Red cell casts"
+},
+{
+"id": 302350,
+"old": "Myoglobin in all patients",
+"new": "Uric acid crystals"
+},
+{
+"id": 302391,
+"old": "Cyclin D1 exclusively",
+"new": "Cyclin D1"
+},
+{
+"id": 302473,
+"old": "Permanent cessation of leukocyte",
+"new": "Reduced leukocyte recruitment"
+},
+{
+"id": 302473,
+"old": "Suppression of mitochondrial damage",
+"new": "Increased ATP production"
+},
+{
+"id": 302473,
+"old": "Immediate elimination of all calcium",
+"new": "Reduced intracellular calcium"
+},
+{
+"id": 302473,
+"old": "Complete prevention of inflammatory",
+"new": "Reduced complement activation"
+},
+{
+"id": 301960,
+"old": "Autosomal recessive exclusively",
+"new": "Autosomal recessive"
+},
+{
+"id": 302185,
+"old": "Autosomal recessive exclusively",
+"new": "Autosomal recessive"
+},
+{
+"id": 302461,
+"old": "Autosomal recessive exclusively",
+"new": "Autosomal recessive"
+},
+{
+"id": 302461,
+"old": "Mitochondrial exclusively",
+"new": "Mitochondrial"
+},
+{
+"id": 302461,
+"old": "Autosomal dominant exclusively",
+"new": "X-linked dominant"
+},
+{
+"id": 302012,
+"old": "Irreversible blockade of all CNS",
+"new": "Rapid hepatic metabolism"
+},
+{
+"id": 302012,
+"old": "Inactivation by saliva",
+"new": "High plasma protein binding"
+},
+{
+"id": 302012,
+"old": "Absence of lipid solubility",
+"new": "Low lipid solubility"
+},
+{
+"id": 302012,
+"old": "Immediate complete renal excretion",
+"new": "Rapid renal excretion"
+},
+{
+"id": 302330,
+"old": "Coagulative necrosis exclusively",
+"new": "Coagulative necrosis"
+},
+{
+"id": 302330,
+"old": "Liquefactive necrosis exclusively",
+"new": "Liquefactive necrosis"
+},
+{
+"id": 302465,
+"old": "Complete replacement by adipose",
+"new": "Neutrophil infiltration with myocyte fragmentation"
+},
+{
+"id": 302465,
+"old": "Calcified mature scar",
+"new": "Macrophage removal of necrotic myocytes"
+},
+{
+"id": 302329,
+"old": "Appendiceal fecalith alone",
+"new": "Appendiceal fecalith"
+},
+{
+"id": 302142,
+"old": "Active arterial hyperemia only",
+"new": "Active arterial hyperaemia"
+},
+{
+"id": 302142,
+"old": "Acute leukocyte chemotaxis",
+"new": "Splenic infarction"
+},
+{
+"id": 302142,
+"old": "Lymphatic aplasia",
+"new": "Lymphatic obstruction"
+},
+{
+"id": 302026,
+"old": "No inflammatory response",
+"new": "Less wound contraction"
+},
+{
+"id": 302026,
+"old": "No extracellular matrix deposition",
+"new": "Less granulation tissue"
+},
+{
+"id": 302026,
+"old": "Faster closure in every case",
+"new": "Faster closure"
+},
+{
+"id": 302026,
+"old": "Complete absence of a scar",
+"new": "A smaller scar"
+},
+{
+"id": 302027,
+"old": "Skeletal muscle without any",
+"new": "Skeletal muscle"
+},
+{
+"id": 302027,
+"old": "Infarcted renal tissue",
+"new": "Cartilage"
+},
+{
+"id": 302490,
+"old": "Megakaryocyte",
+"new": "Fibroblast"
+},
+{
+"id": 302490,
+"old": "Mature erythrocyte",
+"new": "Endothelial cell"
+},
+{
+"id": 302490,
+"old": "Eosinophil",
+"new": "Macrophage"
+},
+{
+"id": 302490,
+"old": "Osteoclast",
+"new": "Keratinocyte"
+},
+{
+"id": 301999,
+"old": "Direct antiglobulin test alone",
+"new": "Direct antiglobulin test"
+},
+{
+"id": 302235,
+"old": "A drug that always cures cancer",
+"new": "A histological grade of the tumour"
+},
+{
+"id": 302235,
+"old": "A universal screening test",
+"new": "A screening test for all cancers"
+},
+{
+"id": 302235,
+"old": "A measure of blood pressure",
+"new": "An imaging feature of a tumour"
+},
+{
+"id": 302235,
+"old": "Any infectious organism",
+"new": "A carcinogen that causes the tumour"
+},
+{
+"id": 302107,
+"old": "Intradermal only",
+"new": "Intradermal"
+},
+{
+"id": 302107,
+"old": "Intrathecal",
+"new": "Intramuscular"
+},
+{
+"id": 302160,
+"old": "Increased gastric pepsin secretion",
+"new": "Faster gastric emptying"
+},
+{
+"id": 302160,
+"old": "Competitive blockade of ribosomes",
+"new": "Increased gastric acid secretion"
+},
+{
+"id": 302160,
+"old": "Inhibition of renal filtration",
+"new": "Increased renal excretion"
+},
+{
+"id": 302160,
+"old": "Activation of hepatic CYP enzymes",
+"new": "Induction of hepatic CYP enzymes"
+},
+{
+"id": 302409,
+"old": "Plantar fasciitis exclusively",
+"new": "Plantar fasciitis"
+},
+{
+"id": 302409,
+"old": "Isolated shoulder impingement",
+"new": "Shoulder impingement"
+},
+{
+"id": 302067,
+"old": "A packaging defect with no exposure",
+"new": "A dosing error by the prescriber"
+},
+{
+"id": 302067,
+"old": "Any disease unrelated to medication",
+"new": "A predictable therapeutic effect"
+},
+{
+"id": 302067,
+"old": "A beneficial placebo response",
+"new": "A response seen only in overdose"
+},
+{
+"id": 302067,
+"old": "Every intended therapeutic effect",
+"new": "Loss of drug effect over time"
+},
+{
+"id": 302405,
+"old": "Red-green color blindness exclusively",
+"new": "Red-green colour blindness"
+},
+{
+"id": 302405,
+"old": "Cataracts in every patient",
+"new": "Cataract formation"
+},
+{
+"id": 302405,
+"old": "Acute osteomalacia after one dose",
+"new": "Acute osteomalacia"
+},
+{
+"id": 302332,
+"old": "Manufacture of a dosage form",
+"new": "Formulation of a dosage form"
+},
+{
+"id": 302332,
+"old": "Binding to a receptor without metabolism",
+"new": "Binding of a drug to its receptor"
+},
+{
+"id": 302332,
+"old": "Movement of unchanged drug across a membrane only",
+"new": "Movement of unchanged drug across a membrane"
+},
+{
+"id": 302332,
+"old": "Glomerular filtration alone",
+"new": "Glomerular filtration of the drug"
+},
+{
+"id": 302188,
+"old": "Bioavailability invariably becomes zero",
+"new": "Bioavailability falls to zero"
+},
+{
+"id": 302188,
+"old": "The drug is always converted to an inactive product fa",
+"new": "The drug is converted to an inactive product faster"
+},
+{
+"id": 302188,
+"old": "Clearance invariably increases",
+"new": "Clearance increases"
+},
+{
+"id": 302188,
+"old": "Protein binding always becomes zero",
+"new": "Protein binding is abolished"
+},
+{
+"id": 302254,
+"old": "Innate immunity exclusively",
+"new": "Innate immunity"
+},
+{
+"id": 302322,
+"old": "Anopheles mosquito exclusively",
+"new": "Anopheles mosquito"
+},
+{
+"id": 302306,
+"old": "Replace microbiological diagnosis",
+"new": "Reduce the cost of the drugs"
+},
+{
+"id": 302306,
+"old": "Permit routine single-drug treatment",
+"new": "Shorten the treatment to two months"
+},
+{
+"id": 302306,
+"old": "Avoid all follow-up visits",
+"new": "Reduce the number of follow-up visits"
+},
+{
+"id": 302306,
+"old": "Stop therapy when cough improves",
+"new": "Allow treatment at home"
+},
+{
+"id": 302327,
+"old": "Unmodified live pathogen",
+"new": "Live unattenuated vaccine"
+},
+{
+"id": 302327,
+"old": "Toxoid exclusively",
+"new": "Toxoid"
+},
+{
+"id": 302184,
+"old": "Complement C3b binding site exclusively",
+"new": "Complement C3b binding site"
+},
+{
+"id": 302184,
+"old": "Transmembrane segment alone",
+"new": "Transmembrane segment"
+},
+{
+"id": 302184,
+"old": "Fc constant region alone",
+"new": "Fc constant region"
+},
+{
+"id": 302184,
+"old": "Hinge region alone",
+"new": "Hinge region"
+},
+{
+"id": 302135,
+"old": "A method of sterilizing needles",
+"new": "A record of vaccine batch numbers"
+},
+{
+"id": 302135,
+"old": "One-time freezing of every vaccine",
+"new": "Freezing of every vaccine before use"
+},
+{
+"id": 302135,
+"old": "Storage at room temperature after delivery",
+"new": "Storage at room temperature"
+},
+{
+"id": 302135,
+"old": "Recording only vaccine expiry dates",
+"new": "Checking vaccine expiry dates"
+},
+{
+"id": 302123,
+"old": "Close all windows regardless of vector activity exclus",
+"new": "Close all windows during the day"
+},
+{
+"id": 302123,
+"old": "Increase storage of uncovered water",
+"new": "Store drinking water in uncovered containers"
+},
+{
+"id": 302123,
+"old": "Use antibiotics prophylactically",
+"new": "Give antibiotics to household contacts"
+},
+{
+"id": 302123,
+"old": "Provide untreated standing water for mosquitoes",
+"new": "Spray indoor surfaces with disinfectant"
+},
+{
+"id": 302175,
+"old": "Routine anticoagulation of the entire population",
+"new": "Mass antibiotic treatment of the population"
+},
+{
+"id": 302175,
+"old": "Restriction of dietary calcium",
+"new": "Routine iron supplementation"
+},
+{
+"id": 302175,
+"old": "Universal antibiotic treatment unrelated to malaria",
+"new": "Chlorination of drinking water"
+},
+{
+"id": 302175,
+"old": "Discontinuation of surveillance",
+"new": "Routine deworming of schoolchildren"
+},
+{
+"id": 302343,
+"old": "HbSS as complete immunity",
+"new": "HbSS"
+},
+{
+"id": 302343,
+"old": "Hb Bart's hydrops fetalis",
+"new": "HbCC"
+},
+{
+"id": 302379,
+"old": "Polar regions exclusively",
+"new": "Polar regions"
+},
+{
+"id": 302379,
+"old": "Deep ocean environments",
+"new": "Temperate regions with cold winters"
+},
+{
+"id": 302379,
+"old": "Arid polar deserts exclusively",
+"new": "High-altitude regions above 2,500 m"
+},
+{
+"id": 302379,
+"old": "High-altitude glaciers exclusively",
+"new": "Arid desert regions"
+},
+{
+"id": 302289,
+"old": "Isopropanol exclusively",
+"new": "Isopropanol"
+},
+{
+"id": 302046,
+"old": "Centrifugation only",
+"new": "Centrifugation"
+},
+{
+"id": 302046,
+"old": "Spectrophotometry alone",
+"new": "Spectrophotometry"
+},
+{
+"id": 302262,
+"old": "Immediately after wound healing alone",
+"new": "As soon as the wound has healed"
+},
+{
+"id": 302262,
+"old": "Whenever postoperative pain resolves",
+"new": "As soon as the pain settles"
+},
+{
+"id": 302262,
+"old": "Exactly one week later regardless of semen testing",
+"new": "One week after the procedure"
+},
+{
+"id": 302317,
+"old": "Prior sexual activity can always be established by ins",
+"new": "Prior sexual activity can be established by inspection"
+},
+{
+"id": 302317,
+"old": "An intact hymen excludes penetration",
+"new": "An intact hymen makes penetration unlikely"
+},
+{
+"id": 302317,
+"old": "Absence of genital trauma disproves assault",
+"new": "Absence of genital trauma makes assault unlikely"
+},
+{
+"id": 302437,
+"old": "Percutaneous biopsy only",
+"new": "Percutaneous needle biopsy"
+},
+{
+"id": 302437,
+"old": "Rokitansky method exclusively",
+"new": "Rokitansky method"
+},
+{
+"id": 302186,
+"old": "Reactive leukocytosis alone",
+"new": "Reactive leukocytosis"
+},
+{
+"id": 302186,
+"old": "Absence of leukemic cells in all tissues",
+"new": "Absence of leukaemic cells in the marrow"
+},
+{
+"id": 302186,
+"old": "High circulating blasts in every patient",
+"new": "Numerous circulating blasts"
+},
+{
+"id": 302186,
+"old": "Isolated thrombocytosis without clonal cells",
+"new": "Isolated thrombocytosis"
+},
+{
+"id": 302214,
+"old": "100% exclusively",
+"new": "50% or more"
+},
+{
+"id": 302214,
+"old": "10% or more in every category",
+"new": "10% or more"
+},
+{
+"id": 302499,
+"old": "Immunoglobulin light chains alone",
+"new": "Immunoglobulin light chains"
+},
+{
+"id": 302499,
+"old": "Terminal deoxynucleotidyl transferase alone",
+"new": "Terminal deoxynucleotidyl transferase"
+},
+{
+"id": 302380,
+"old": "Increased factor VIII alone",
+"new": "Increased factor VIII"
+},
+{
+"id": 302380,
+"old": "Increased fibrinogen alone",
+"new": "Increased fibrinogen"
+},
+{
+"id": 302382,
+"old": "GPVI exclusively",
+"new": "GPVI"
+},
+{
+"id": 302438,
+"old": "Osteomalacia after every dose",
+"new": "Osteomalacia"
+},
+{
+"id": 302223,
+"old": "Basophils exclusively",
+"new": "Basophils"
+},
+{
+"id": 302223,
+"old": "Platelets exclusively",
+"new": "Platelets"
+},
+{
+"id": 302044,
+"old": "Reduced erythrocyte destruction",
+"new": "Portal hypertension from hepatic fibrosis"
+},
+{
+"id": 302044,
+"old": "Excess bile salt secretion",
+"new": "Iron deposition in the splenic pulp"
+},
+{
+"id": 302044,
+"old": "Primary splenic carcinoma in all cases",
+"new": "Repeated splenic infarction"
+},
+{
+"id": 302044,
+"old": "Loss of lymphatic drainage alone",
+"new": "Loss of splenic lymphatic drainage"
+},
+{
+"id": 302218,
+"old": "Normal fluid with no red cells invariably",
+"new": "Normal opening pressure"
+},
+{
+"id": 302218,
+"old": "High chloride exclusively",
+"new": "Raised chloride"
+},
+{
+"id": 302218,
+"old": "Marked eosinophilia alone",
+"new": "Marked eosinophilia"
+},
+{
+"id": 302218,
+"old": "Absent glucose in every case",
+"new": "Absent glucose"
+},
+{
+"id": 302274,
+"old": "Platelet count greater than 450,000/µL",
+"new": "MCV of 80 to 100 fL"
+},
+{
+"id": 302274,
+"old": "ESR greater than 20 mm/h",
+"new": "MCV less than 80 fL"
+},
+{
+"id": 302274,
+"old": "MCHC less than 20 g/dL",
+"new": "MCH greater than 34 pg"
+},
+{
+"id": 302274,
+"old": "Reticulocytes less than 1%",
+"new": "RDW greater than 15%"
+},
+{
+"id": 302335,
+"old": "Nonimmune toxicity",
+"new": "Type V"
+},
+{
+"id": 302061,
+"old": "Low platelet count only",
+"new": "Low platelet count with a normal aPTT"
+},
+{
+"id": 302061,
+"old": "Prolonged PT and aPTT in every case",
+"new": "Prolonged PT and aPTT"
+},
+{
+"id": 302061,
+"old": "Prolonged PT only",
+"new": "Prolonged PT with a normal aPTT"
+},
+{
+"id": 302082,
+"old": "Autosomal recessive exclusively",
+"new": "Autosomal recessive"
+},
+{
+"id": 302266,
+"old": "Splinter hemorrhages alone",
+"new": "Splinter haemorrhages"
+},
+{
+"id": 302266,
+"old": "Isolated petechiae only",
+"new": "Isolated petechiae"
+},
+{
+"id": 301969,
+"old": "Low MCV alone",
+"new": "Low MCV with a raised RDW"
+},
+{
+"id": 301969,
+"old": "High ferritin alone and normal urine",
+"new": "High ferritin with a normal urine"
+},
+{
+"id": 301964,
+"old": "Cholesterol polyps only",
+"new": "Cholesterol gallstones"
+},
+{
+"id": 302430,
+"old": "Hemoglobin electrophoresis alone",
+"new": "Haemoglobin electrophoresis"
+},
+{
+"id": 302469,
+"old": "Increased megakaryocytes alone",
+"new": "Increased megakaryocytes"
+},
+{
+"id": 302192,
+"old": "Immune thrombocytopenia exclusively",
+"new": "Immune thrombocytopenia"
+},
+{
+"id": 301950,
+"old": "Giant platelets alone",
+"new": "Giant platelets"
+},
+{
+"id": 301950,
+"old": "Target cells alone",
+"new": "Target cells"
+},
+{
+"id": 302246,
+"old": "Renal pelvis exclusively",
+"new": "Renal pelvis"
+},
+{
+"id": 302246,
+"old": "Collecting duct exclusively",
+"new": "Collecting ducts"
+},
+{
+"id": 302331,
+"old": "Folate alone",
+"new": "Folate"
+},
+{
+"id": 302331,
+"old": "Vitamin K exclusively",
+"new": "Vitamin K"
+},
+{
+"id": 302331,
+"old": "Vitamin D exclusively",
+"new": "Vitamin D"
+},
+{
+"id": 302331,
+"old": "Vitamin E exclusively",
+"new": "Vitamin E"
+},
+{
+"id": 302302,
+"old": "Universal deletion of all four alpha-globin genes",
+"new": "Deletion of all four alpha-globin genes"
+},
+{
+"id": 302302,
+"old": "Trisomy 21 exclusively",
+"new": "Trisomy 21"
+},
+{
+"id": 302302,
+"old": "Mitochondrial DNA deletion exclusively",
+"new": "Mitochondrial DNA deletion"
+},
+{
+"id": 302376,
+"old": "Spherocytic necessarily",
+"new": "Spherocytic"
+},
+{
+"id": 302376,
+"old": "Polychromatophilic exclusively",
+"new": "Polychromatophilic"
+},
+{
+"id": 302376,
+"old": "Normochromic necessarily",
+"new": "Normochromic"
+},
+{
+"id": 302423,
+"old": "Iron deficiency alone",
+"new": "Iron deficiency anaemia"
+},
+{
+"id": 302426,
+"old": "Absence of HbA with only HbF in every case",
+"new": "Absence of HbA with only HbF"
+},
+{
+"id": 302043,
+"old": "It is destroyed instantly by plasma enzymes",
+"new": "It is destroyed by plasma enzymes"
+},
+{
+"id": 302043,
+"old": "It always causes maternal renal failure",
+"new": "It causes maternal renal failure"
+},
+{
+"id": 302043,
+"old": "It cannot enter maternal blood",
+"new": "It is poorly absorbed orally"
+},
+{
+"id": 302043,
+"old": "It has no anticoagulant activity",
+"new": "It has a very short half-life"
+},
+{
+"id": 302231,
+"old": "Phenytoin as a simple pure inducer",
+"new": "Phenytoin"
+},
+{
+"id": 302315,
+"old": "Low ferritin from depleted iron stores",
+"new": "Microcytic anaemia with a low ferritin"
+},
+{
+"id": 302315,
+"old": "Iron deficiency after blood loss",
+"new": "Anaemia after chronic blood loss"
+},
+{
+"id": 302315,
+"old": "Confirmed iron deficiency",
+"new": "Anaemia of pregnancy"
+},
+{
+"id": 301991,
+"old": "Severe hypertrichosis exclusively",
+"new": "Hypertrichosis"
+},
+{
+"id": 301991,
+"old": "Hypoglycemia in all patients",
+"new": "Hypoglycaemia"
+},
+{
+"id": 302053,
+"old": "Azithromycin exclusively",
+"new": "Azithromycin"
+},
+{
+"id": 302372,
+"old": "RNA transcription alone",
+"new": "RNA transcription"
+},
+{
+"id": 302502,
+"old": "Tea leaves exclusively",
+"new": "Tea leaves"
+},
+{
+"id": 302502,
+"old": "Plain flour exclusively",
+"new": "Wheat flour"
+},
+{
+"id": 302502,
+"old": "Cooking oil exclusively",
+"new": "Cooking oil"
+},
+{
+"id": 302510,
+"old": "Vitamin C exclusively",
+"new": "Vitamin C"
+},
+{
+"id": 302510,
+"old": "Vitamin D exclusively",
+"new": "Vitamin D"
+},
+{
+"id": 302510,
+"old": "Vitamin E exclusively",
+"new": "Vitamin E"
+},
+{
+"id": 302510,
+"old": "Vitamin K exclusively",
+"new": "Vitamin K"
+},
+{
+"id": 302015,
+"old": "Routine antibiotic treatment of every visitor",
+"new": "Routine antibiotic prophylaxis for inpatients"
+},
+{
+"id": 302015,
+"old": "Opening sterile packs in advance",
+"new": "Daily disinfection of ward floors"
+},
+{
+"id": 302015,
+"old": "Wearing the same gloves for multiple patients",
+"new": "Wearing a surgical mask in all ward areas"
+},
+{
+"id": 302015,
+"old": "Cleaning only at the end of the day",
+"new": "Terminal cleaning of the ward each evening"
+},
+{
+"id": 302286,
+"old": "Clear soft drink",
+"new": "Polished rice"
+},
+{
+"id": 302286,
+"old": "White bread without fortification",
+"new": "White bread"
+},
+{
+"id": 302468,
+"old": "Taking vitamin supplements alone",
+"new": "Taking vitamin supplements"
+},
+{
+"id": 302468,
+"old": "Wearing a mask alone",
+"new": "Wearing a surgical mask"
+},
+{
+"id": 302468,
+"old": "Handling ready-to-eat food with contaminated gloves",
+"new": "Handling ready-to-eat food with gloves"
+},
+{
+"id": 302468,
+"old": "Continuing food handling regardless of symptoms",
+"new": "Taking antibiotic prophylaxis"
+},
+{
+"id": 302485,
+"old": "Enter without precautions if the visit is brief",
+"new": "Enter without precautions for a brief visit"
+},
+{
+"id": 302485,
+"old": "Remove respiratory protection before entering",
+"new": "Put on PPE only at the bedside"
+},
+{
+"id": 302485,
+"old": "Wear contaminated gloves from another room",
+"new": "Keep the gloves worn in the previous room"
+},
+{
+"id": 302485,
+"old": "Use PPE only after patient contact",
+"new": "Perform hand hygiene only on leaving"
+},
+{
+"id": 301956,
+"old": "Universal resistance to infection",
+"new": "Resistance to infection"
+},
+{
+"id": 301956,
+"old": "Hypervitaminosis A necessarily",
+"new": "Hypervitaminosis A"
+},
+{
+"id": 301956,
+"old": "Enhanced vaccine responses in every case",
+"new": "Enhanced vaccine responses"
+},
+{
+"id": 302182,
+"old": "Increased neutrophil function in every patient",
+"new": "Increased neutrophil function"
+},
+{
+"id": 302182,
+"old": "Universal increase in protective antibody levels",
+"new": "Raised protective antibody levels"
+},
+{
+"id": 302182,
+"old": "Complete elimination of pathogen exposure",
+"new": "Reduced exposure to pathogens"
+},
+{
+"id": 302182,
+"old": "Acquired resistance to all respiratory viruses",
+"new": "Acquired resistance to respiratory viruses"
+},
+{
+"id": 302209,
+"old": "Parental blood glucose only",
+"new": "Parental blood glucose"
+},
+{
+"id": 302209,
+"old": "Serum ferritin alone",
+"new": "Parental serum ferritin"
+},
+{
+"id": 302484,
+"old": "Isolated vitamin D toxicity",
+"new": "Moderate acute malnutrition"
+},
+{
+"id": 302484,
+"old": "Normal nutritional status in every case",
+"new": "Normal nutritional status"
+},
+{
+"id": 302270,
+"old": "Serum calcium alone",
+"new": "Serum calcium"
+},
+{
+"id": 302373,
+"old": "Exclusive presence of fat droplets",
+"new": "Fat droplets in the stool"
+},
+{
+"id": 302373,
+"old": "Complete resolution during fasting in every case",
+"new": "Complete resolution during fasting"
+},
+{
+"id": 302311,
+"old": "Intraventricular hemorrhage exclusively",
+"new": "Intraventricular haemorrhage"
+},
+{
+"id": 302311,
+"old": "Subarachnoid hemorrhage exclusively",
+"new": "Subarachnoid haemorrhage"
+},
+{
+"id": 302311,
+"old": "Isolated cerebral edema exclusively",
+"new": "Acute subdural haematoma"
+},
+{
+"id": 302146,
+"old": "Greenstick fracture necessarily",
+"new": "Greenstick fracture"
+},
+{
+"id": 302146,
+"old": "Pathologic fracture necessarily",
+"new": "Pathological fracture"
+},
+{
+"id": 302146,
+"old": "Stress fracture necessarily",
+"new": "Stress fracture"
+},
+{
+"id": 302205,
+"old": "HBsAg alone",
+"new": "HBsAg"
+},
+{
+"id": 302205,
+"old": "Repeat serum sodium only",
+"new": "Serum bilirubin"
+},
+{
+"id": 302177,
+"old": "Delay resuscitation until all radiation records are re",
+"new": "Delay resuscitation until radiation records are checked"
+},
+{
+"id": 302177,
+"old": "Discharge the patient",
+"new": "Move the patient out of the department first"
+},
+{
+"id": 302177,
+"old": "Wait for family consent before any emergency care",
+"new": "Wait for the family's consent"
+},
+{
+"id": 302177,
+"old": "Withhold CPR merely because the patient has received e",
+"new": "Withhold CPR because the patient has had radiotherapy"
+},
+{
+"id": 302058,
+"old": "Subarachnoid hemorrhage exclusively",
+"new": "Subarachnoid haemorrhage"
+},
+{
+"id": 302058,
+"old": "Diffuse axonal injury exclusively",
+"new": "Diffuse axonal injury"
+},
+{
+"id": 302312,
+"old": "Delusion of reference exclusively",
+"new": "Delusion of reference"
+},
+{
+"id": 302474,
+"old": "Small skin abrasion",
+"new": "Skin abrasions"
+},
+{
+"id": 302474,
+"old": "Isolated nail-bed injury",
+"new": "Nail-bed injury"
+},
+{
+"id": 302474,
+"old": "Isolated superficial bruising",
+"new": "Superficial bruising"
+},
+{
+"id": 302474,
+"old": "Uncomplicated rib fracture",
+"new": "Rib fractures"
+},
+{
+"id": 302296,
+"old": "Mandibular alveolus exclusively",
+"new": "Mandible"
+},
+{
+"id": 302296,
+"old": "Isolated distal femur",
+"new": "Zygomatic arch"
+},
+{
+"id": 300812,
+"old": "Hepatotoxicity primarily",
+"new": "Hepatotoxicity"
+},
+{
+"id": 302180,
+"old": "Pig exclusively",
+"new": "Pig"
+},
+{
+"id": 302252,
+"old": "Schistosome egg only",
+"new": "Schistosome egg"
+},
+{
+"id": 302055,
+"old": "Nosocomial disease necessarily",
+"new": "Nosocomial disease"
+},
+{
+"id": 302354,
+"old": "K antigen of pneumococcus",
+"new": "K antigen"
+},
+{
+"id": 302354,
+"old": "Vi antigen only",
+"new": "Vi antigen"
+},
+{
+"id": 302354,
+"old": "H antigen only",
+"new": "H antigen"
+},
+{
+"id": 302106,
+"old": "Pancreatic islets exclusively",
+"new": "Pancreatic islets"
+},
+{
+"id": 302283,
+"old": "Omphalomesenteric vein exclusively",
+"new": "Omphalomesenteric vein"
+},
+{
+"id": 302060,
+"old": "Normal parietal cell hyperplasia exclusively",
+"new": "Parietal cell hyperplasia"
+},
+{
+"id": 302060,
+"old": "Physiologic squamous epithelium",
+"new": "Squamous metaplasia"
+},
+{
+"id": 302060,
+"old": "Acute self-limited gastritis alone",
+"new": "Acute self-limited gastritis"
+},
+{
+"id": 302140,
+"old": "Fourth part exclusively",
+"new": "Fourth part of the duodenum"
+},
+{
+"id": 302140,
+"old": "Third part exclusively",
+"new": "Third part of the duodenum"
+},
+{
+"id": 302357,
+"old": "Pure cholesterol only",
+"new": "Cholesterol monohydrate"
+},
+{
+"id": 302314,
+"old": "Isolated gastric parietal cell loss",
+"new": "Non-caseating granulomas in the submucosa"
+},
+{
+"id": 302314,
+"old": "Transmural skip lesions with deep fistulas exclusively",
+"new": "Transmural inflammation with skip lesions"
+},
+{
+"id": 302314,
+"old": "Villous blunting confined to the duodenum",
+"new": "Villous blunting of the colonic mucosa"
+},
+{
+"id": 302314,
+"old": "Malignant osteoid formation",
+"new": "Pseudomembranes of fibrin and neutrophils"
+},
+{
+"id": 302429,
+"old": "Irreversible deafness exclusively",
+"new": "Irreversible deafness"
+},
+{
+"id": 302429,
+"old": "Red-green color blindness exclusively",
+"new": "Red-green colour blindness"
+},
+{
+"id": 302034,
+"old": "Achalasia exclusively",
+"new": "Achalasia"
+},
+{
+"id": 302010,
+"old": "Psammoma bodies exclusively",
+"new": "Psammoma bodies"
+},
+{
+"id": 302406,
+"old": "Direct binding to all tumor DNA mutations",
+"new": "Direct binding to tumour DNA"
+},
+{
+"id": 302406,
+"old": "Direct detection of tumor antigens by MRI",
+"new": "Detection of tumour antigens"
+},
+{
+"id": 302406,
+"old": "Universal accumulation of iodine in cancer cells",
+"new": "Accumulation of iodine in cancer cells"
+},
+{
+"id": 302406,
+"old": "Measurement of blood oxygen alone",
+"new": "Measurement of tumour blood oxygen"
+},
+{
+"id": 302120,
+"old": "Distilled water",
+"new": "Polished rice"
+},
+{
+"id": 302120,
+"old": "Plain vegetable oil without fortification",
+"new": "Vegetable oil"
+},
+{
+"id": 302210,
+"old": "Measles vaccination",
+"new": "Mumps virus infection"
+},
+{
+"id": 302210,
+"old": "Isolated lactose intolerance",
+"new": "Lactose intolerance"
+},
+{
+"id": 302210,
+"old": "Short-term vitamin C supplementation",
+"new": "Vitamin C supplementation"
+},
+{
+"id": 302210,
+"old": "Mild seasonal allergy",
+"new": "Seasonal allergic rhinitis"
+},
+{
+"id": 302495,
+"old": "Excess production of albumin",
+"new": "Autoimmune destruction of red cells"
+},
+{
+"id": 302495,
+"old": "Autoantibody-mediated platelet destruction",
+"new": "Reduced erythropoietin production"
+},
+{
+"id": 302495,
+"old": "Deficiency of platelet glycoprotein Ib",
+"new": "Deficiency of a red cell membrane protein"
+},
+{
+"id": 302495,
+"old": "Reduced gastric acid secretion",
+"new": "Deficiency of a glycolytic enzyme"
+},
+{
+"id": 302298,
+"old": "An infectious disease transmission necessarily",
+"new": "An infectious disease event"
+},
+{
+"id": 302298,
+"old": "An intentionally inflicted injury by definition",
+"new": "An intentionally inflicted injury"
+},
+{
+"id": 302263,
+"old": "Isolated hypoglycemia in all patients",
+"new": "Hypoglycaemia"
+},
+{
+"id": 302263,
+"old": "Severe gingival overgrowth",
+"new": "Gingival hyperplasia"
+},
+{
+"id": 302263,
+"old": "Permanent blue discoloration of skin exclusively",
+"new": "Blue discolouration of the skin"
+},
+{
+"id": 302013,
+"old": "Worker's eye color",
+"new": "Source patient's eye colour"
+},
+{
+"id": 302013,
+"old": "Time of day exclusively",
+"new": "Time of day of the exposure"
+},
+{
+"id": 302013,
+"old": "Source patient's ABO group",
+"new": "The worker's ABO group"
+},
+{
+"id": 302013,
+"old": "Worker's body height",
+"new": "The worker's body weight"
+},
+{
+"id": 302143,
+"old": "Every child's pelvis has identical adult morphology",
+"new": "A child's pelvis has the same shape as an adult's"
+},
+{
+"id": 302143,
+"old": "Skeletal examination is always definitive in adults",
+"new": "Skeletal examination is definitive in adults"
+},
+{
+"id": 302143,
+"old": "All bones are absent before puberty",
+"new": "Children's bones are too small to measure"
+},
+{
+"id": 302143,
+"old": "DNA is never present in children's bones",
+"new": "DNA cannot be recovered from children's bones"
+},
+{
+"id": 302215,
+"old": "White",
+"new": "Blue"
+},
+{
+"id": 302486,
+"old": "Provide identical care immediately to everyone regardl",
+"new": "Give identical care to everyone at once"
+},
+{
+"id": 302486,
+"old": "Treat exclusively in order of arrival",
+"new": "Treat strictly in order of arrival"
+},
+{
+"id": 302486,
+"old": "Determine final insurance payments",
+"new": "Decide who pays for treatment"
+},
+{
+"id": 302486,
+"old": "Record only names of casualties",
+"new": "Record the names of casualties"
+},
+{
+"id": 301967,
+"old": "Sternum and coccyx exclusively",
+"new": "Sternum and coccyx"
+},
+{
+"id": 301967,
+"old": "Nasal and lacrimal bones exclusively",
+"new": "Nasal and lacrimal bones"
+},
+{
+"id": 301967,
+"old": "Carpal bones exclusively",
+"new": "Carpal bones"
+},
+{
+"id": 301983,
+"old": "Exclusive presence in skin",
+"new": "Arising only in the skin"
+},
+{
+"id": 301983,
+"old": "Universal malignant metastasis",
+"new": "Frequent distant metastasis"
+},
+{
+"id": 301983,
+"old": "Absence of any osteoid",
+"new": "Absence of osteoid"
+},
+{
+"id": 301983,
+"old": "Production of cartilage only",
+"new": "Production of cartilage matrix"
+},
+{
+"id": 302151,
+"old": "Osteosarcoma exclusively",
+"new": "Osteosarcoma"
+},
+{
+"id": 302151,
+"old": "Fibrosarcoma exclusively",
+"new": "Fibrosarcoma"
+},
+{
+"id": 302154,
+"old": "Acute septic arthritis necessarily",
+"new": "Acute septic arthritis"
+},
+{
+"id": 302077,
+"old": "Inhalation directly into bone",
+"new": "Inhalation of spores"
+},
+{
+"id": 302077,
+"old": "Direct spread from every case of otitis media",
+"new": "Direct spread from adjacent soft tissue"
+},
+{
+"id": 302077,
+"old": "Lymphatic spread exclusively",
+"new": "Lymphatic spread"
+},
+{
+"id": 302077,
+"old": "Transplacental transmission exclusively",
+"new": "Transplacental transmission"
+},
+{
+"id": 300958,
+"old": "Osteophyte formation only",
+"new": "Osteophyte formation"
+},
+{
+"id": 300958,
+"old": "Loose intra-articular bodies only",
+"new": "Loose intra-articular bodies"
+},
+{
+"id": 302042,
+"old": "Baker cyst exclusively",
+"new": "Baker cyst"
+},
+{
+"id": 302191,
+"old": "Acute osteomyelitis invariably",
+"new": "Acute osteomyelitis"
+},
+{
+"id": 302191,
+"old": "Congenital limb deformity after adult use",
+"new": "Congenital limb deformity"
+},
+{
+"id": 302191,
+"old": "Osteopetrosis in every patient",
+"new": "Osteopetrosis"
+},
+{
+"id": 302191,
+"old": "Rapid bone enlargement",
+"new": "Paget disease of bone"
+},
+{
+"id": 302374,
+"old": "Fresh neutrophilic infiltrate as the dominant finding",
+"new": "Dense neutrophilic infiltrate"
+},
+{
+"id": 302374,
+"old": "Acute fatty necrosis of pancreas",
+"new": "Granulation tissue with new capillaries"
+},
+{
+"id": 302374,
+"old": "Uninjured cardiomyocytes throughout the infarct",
+"new": "Coagulative necrosis of myocytes"
+},
+{
+"id": 302213,
+"old": "Bamboo spine exclusively",
+"new": "Bamboo spine"
+},
+{
+"id": 302213,
+"old": "Sunburst osteoid formation exclusively",
+"new": "Sunburst periosteal reaction"
+},
+{
+"id": 302213,
+"old": "Uniform loss of all vertebral bodies",
+"new": "Generalised loss of bone density"
+},
+{
+"id": 302014,
+"old": "Portal connective tissue only",
+"new": "Portal tracts"
+},
+{
+"id": 302014,
+"old": "Periportal zone 1 exclusively",
+"new": "Periportal zone 1"
+},
+{
+"id": 302014,
+"old": "Bile duct lumen exclusively",
+"new": "Bile ducts"
+},
+{
+"id": 302014,
+"old": "All hepatic zones uniformly at onset",
+"new": "All zones uniformly"
+},
+{
+"id": 302045,
+"old": "Acetaminophen at standard doses",
+"new": "Paracetamol"
+},
+{
+"id": 302045,
+"old": "Antitubercular drugs exclusively",
+"new": "Antitubercular drugs"
+},
+{
+"id": 302081,
+"old": "Chronic otitis media exclusively",
+"new": "Chronic otitis media"
+},
+{
+"id": 302081,
+"old": "Hyperthyroidism in every case",
+"new": "Hyperthyroidism"
+},
+{
+"id": 302081,
+"old": "Isolated cataract formation",
+"new": "Cataract formation"
+},
+{
+"id": 302365,
+"old": "Complement membrane attack complex exclusively",
+"new": "Complement activation"
+},
+{
+"id": 302410,
+"old": "Avoid all physical activity indefinitely",
+"new": "Avoid all physical activity"
+},
+{
+"id": 302410,
+"old": "Use antibiotics for every symptom",
+"new": "Take antibiotics at the first symptom"
+},
+{
+"id": 302410,
+"old": "Stop prescribed controller therapy unconditionally",
+"new": "Stop the prescribed controller inhaler"
+},
+{
+"id": 302126,
+"old": "Antigenic shift exclusively",
+"new": "Antigenic shift"
+},
+{
+"id": 302148,
+"old": "Roseola exclusively",
+"new": "Roseola infantum"
+},
+{
+"id": 302348,
+"old": "Measles vaccination alone",
+"new": "Measles vaccination"
+},
+{
+"id": 302496,
+"old": "Oceanic nitrogen layer",
+"new": "Tropospheric nitrogen layer"
+},
+{
+"id": 302496,
+"old": "Ionospheric hydrogen layer",
+"new": "Ionospheric hydrogen"
+},
+{
+"id": 302496,
+"old": "Cloud-free lower troposphere exclusively",
+"new": "The lower troposphere"
+},
+{
+"id": 302268,
+"old": "Using antibiotics instead of dust control",
+"new": "Antibiotic prophylaxis for exposed workers"
+},
+{
+"id": 302268,
+"old": "Increasing dust levels at the workplace",
+"new": "Annual chest radiography alone"
+},
+{
+"id": 302268,
+"old": "Routine exposure without ventilation",
+"new": "Rotation of workers between dusty areas"
+},
+{
+"id": 302268,
+"old": "Removing drinking water",
+"new": "Provision of free drinking water"
+},
+{
+"id": 302442,
+"old": "Healthy neonates with complete protection invariably",
+"new": "Healthy neonates"
+},
+{
+"id": 302442,
+"old": "Children with no immune deficiency exclusively",
+"new": "Children without immune deficiency"
+},
+{
+"id": 302442,
+"old": "People with resolved latent infection only",
+"new": "People with resolved latent infection"
+},
+{
+"id": 302442,
+"old": "All vaccinated children exclusively",
+"new": "Vaccinated children"
+},
+{
+"id": 302392,
+"old": "Urine exclusively",
+"new": "Urine"
+},
+{
+"id": 302392,
+"old": "Saliva exclusively",
+"new": "Saliva"
+},
+{
+"id": 302392,
+"old": "Stool exclusively",
+"new": "Stool"
+},
+{
+"id": 302000,
+"old": "Ordinary air with no special atmosphere in every case",
+"new": "Ordinary air with no special atmosphere"
+},
+{
+"id": 302000,
+"old": "Strictly oxygen-free conditions in every case",
+"new": "Strictly anaerobic conditions"
+},
+{
+"id": 302316,
+"old": "High-altitude sickness exclusively",
+"new": "High-altitude sickness"
+},
+{
+"id": 302316,
+"old": "Heat exhaustion exclusively",
+"new": "Heat exhaustion"
+},
+{
+"id": 302328,
+"old": "Direct oxygen deprivation from anemia alone",
+"new": "Oxygen deprivation from anaemia"
+},
+{
+"id": 302203,
+"old": "Distal alveoli exclusively",
+"new": "Distal alveoli"
+},
+{
+"id": 302203,
+"old": "Main bronchi exclusively",
+"new": "Main bronchi"
+},
+{
+"id": 302278,
+"old": "Simple acute bronchitis",
+"new": "Acute bronchitis"
+},
+{
+"id": 302278,
+"old": "Isolated pulmonary embolism",
+"new": "Pulmonary embolism"
+},
+{
+"id": 302278,
+"old": "Uncomplicated acute asthma",
+"new": "Acute asthma"
+},
+{
+"id": 302278,
+"old": "Upper airway obstruction only",
+"new": "Upper airway obstruction"
+},
+{
+"id": 302353,
+"old": "Reduced total body sodium in every patient",
+"new": "Reduced total body sodium"
+},
+{
+"id": 302411,
+"old": "Hematogenous fungal seeding necessarily",
+"new": "Haematogenous fungal seeding"
+},
+{
+"id": 302411,
+"old": "Pulmonary arterial embolism exclusively",
+"new": "Pulmonary arterial embolism"
+},
+{
+"id": 302200,
+"old": "Erythropoietin exclusively",
+"new": "Erythropoietin"
+},
+{
+"id": 302200,
+"old": "Insulin in every case",
+"new": "Insulin"
+},
+{
+"id": 302200,
+"old": "Parathyroid hormone-related peptide exclusively",
+"new": "Parathyroid hormone-related peptide"
+},
+{
+"id": 302449,
+"old": "Well-formed keratin pearls exclusively",
+"new": "Keratin pearls with intercellular bridges"
+},
+{
+"id": 302449,
+"old": "Large mucin-filled signet-ring cells exclusively",
+"new": "Mucin-filled signet-ring cells"
+},
+{
+"id": 302381,
+"old": "Coal dust alone",
+"new": "Coal dust"
+},
+{
+"id": 302227,
+"old": "Isolated basal atelectasis exclusively",
+"new": "Basal atelectasis"
+},
+{
+"id": 302227,
+"old": "Uniform pulmonary edema",
+"new": "Pulmonary oedema"
+},
+{
+"id": 302227,
+"old": "Pleural plaque without inflammation",
+"new": "Pleural plaques"
+},
+{
+"id": 302227,
+"old": "Diffuse emphysema alone",
+"new": "Diffuse emphysema"
+},
+{
+"id": 302459,
+"old": "Mitral stenosis exclusively",
+"new": "Mitral stenosis"
+},
+{
+"id": 302459,
+"old": "Isolated left ventricular hypertrophy necessarily",
+"new": "Left ventricular hypertrophy"
+},
+{
+"id": 302156,
+"old": "Hepatitis A exclusively",
+"new": "Hepatitis A"
+},
+{
+"id": 302194,
+"old": "Thiamine exclusively",
+"new": "Thiamine"
+},
+{
+"id": 301947,
+"old": "Stethoscope exclusively",
+"new": "Stethoscope"
+},
+{
+"id": 301947,
+"old": "Blood pressure cuff exclusively",
+"new": "Blood pressure cuff"
+},
+{
+"id": 301971,
+"old": "Shiga toxin exclusively",
+"new": "Shiga toxin"
+},
+{
+"id": 302113,
+"old": "Thrombin exclusively",
+"new": "Thrombin"
+},
+{
+"id": 302113,
+"old": "EDTA exclusively",
+"new": "EDTA"
+},
+{
+"id": 302136,
+"old": "Hyperplastic serration without dysplasia exclusively",
+"new": "Hyperplastic serrated architecture"
+},
+{
+"id": 302136,
+"old": "Juvenile hamartoma exclusively",
+"new": "Juvenile hamartomatous"
+},
+{
+"id": 302222,
+"old": "RNA polymerase II directly",
+"new": "RNA polymerase II"
+},
+{
+"id": 302225,
+"old": "School-age children exclusively",
+"new": "School-age children"
+},
+{
+"id": 302225,
+"old": "Elderly patients exclusively",
+"new": "Elderly patients"
+},
+{
+"id": 302257,
+"old": "Formation of new valves",
+"new": "Regression of the plaque"
+},
+{
+"id": 302257,
+"old": "Complete removal of the plaque",
+"new": "Complete clearance of the plaque"
+},
+{
+"id": 302257,
+"old": "Physiologic vasodilation exclusively",
+"new": "Compensatory vasodilation"
+},
+{
+"id": 302257,
+"old": "Calcification of pulmonary alveoli",
+"new": "Formation of a new collateral vessel"
+},
+{
+"id": 302360,
+"old": "Angiosarcoma exclusively",
+"new": "Angiosarcoma"
+},
+{
+"id": 302422,
+"old": "Glycoprotein IIb/IIIa exclusively",
+"new": "Glycoprotein IIb/IIIa"
+},
+{
+"id": 302334,
+"old": "Aortic valve exclusively",
+"new": "Aortic valve"
+},
+{
+"id": 302334,
+"old": "Inferior vena cava valve",
+"new": "Aortic and pulmonary valves together"
+},
+{
+"id": 302334,
+"old": "Tricuspid valve exclusively",
+"new": "Tricuspid valve"
+},
+{
+"id": 302489,
+"old": "Placental blood pressure",
+"new": "Placental weight and fetal weight"
+},
+{
+"id": 302489,
+"old": "Adult cranial circumference only",
+"new": "Fetal head circumference"
+},
+{
+"id": 302489,
+"old": "Maternal body weight exclusively",
+"new": "Maternal weight gain"
+},
+{
+"id": 302489,
+"old": "Fetal blood group",
+"new": "Fetal foot length"
+},
+{
+"id": 302199,
+"old": "An embryo from two unrelated donors",
+"new": "An anonymous sperm donor"
+},
+{
+"id": 302199,
+"old": "An unrelated donor exclusively",
+"new": "An unrelated donor"
+},
+{
+"id": 302199,
+"old": "A female partner's somatic cells",
+"new": "A relative of the male partner"
+},
+{
+"id": 302199,
+"old": "A nonhuman source",
+"new": "A sperm bank pool of several donors"
+},
+{
+"id": 302356,
+"old": "Adenoviridae exclusively",
+"new": "Adenoviridae"
+},
+{
+"id": 302078,
+"old": "Cardiac valves in every individual",
+"new": "Cardiac valves"
+},
+{
+"id": 302078,
+"old": "Sterile cerebrospinal fluid",
+"new": "Cerebrospinal fluid"
+},
+{
+"id": 302492,
+"old": "An isolated increase in respiratory rate",
+"new": "A raised respiratory rate alone"
+},
+{
+"id": 302492,
+"old": "Positive blood culture in every case",
+"new": "A positive blood culture"
+},
+{
+"id": 302492,
+"old": "Any two SIRS criteria irrespective of infection",
+"new": "Any two SIRS criteria"
+},
+{
+"id": 302407,
+"old": "Age alone in every patient",
+"new": "Age at presentation"
+},
+{
+"id": 302407,
+"old": "Presence of fever alone",
+"new": "Presence of fever"
+},
+{
+"id": 302407,
+"old": "Duration of jaundice alone",
+"new": "Duration of jaundice"
+},
+{
+"id": 302493,
+"old": "Restrictive cardiomyopathy exclusively",
+"new": "Restrictive cardiomyopathy"
+},
+{
+"id": 302114,
+"old": "Iron overload alone",
+"new": "Iron overload of the myocardium"
+},
+{
+"id": 302457,
+"old": "Iron overload in every case",
+"new": "Iron overload"
+},
+{
+"id": 302457,
+"old": "Acute appendicitis necessarily",
+"new": "Acute appendicitis"
+},
+{
+"id": 302457,
+"old": "Isolated cataract",
+"new": "Cataract formation"
+},
+{
+"id": 302233,
+"old": "Platelet mitochondria exclusively",
+"new": "Platelet granules"
+},
+{
+"id": 302233,
+"old": "Mature red-cell nuclei",
+"new": "Red cell membranes"
+},
+{
+"id": 302233,
+"old": "Peripheral myelin exclusively",
+"new": "Peripheral myelin"
+},
+{
+"id": 302079,
+"old": "Pulmonary fibrosis exclusively",
+"new": "Pulmonary fibrosis"
+},
+{
+"id": 302079,
+"old": "Aplastic anemia exclusively",
+"new": "Aplastic anaemia"
+},
+{
+"id": 302336,
+"old": "Prostacyclin exclusively",
+"new": "Prostacyclin"
+},
+{
+"id": 302336,
+"old": "Thromboxane A2 exclusively",
+"new": "Thromboxane A2"
+},
+{
+"id": 302288,
+"old": "Neprilysin exclusively",
+"new": "Neprilysin"
+},
+{
+"id": 302138,
+"old": "Acute bacterial cholangitis exclusively",
+"new": "Acute bacterial cholangitis"
+},
+{
+"id": 302138,
+"old": "Chronic hepatitis B necessarily",
+"new": "Chronic hepatitis B"
+}
+]
