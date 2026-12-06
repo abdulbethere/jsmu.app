@@ -1,0 +1,118 @@
+# Pause/resume of MCQ sessions and the Bookmarks page. Run after python3 fb/make_deploy.py
+import asyncio,subprocess,time,json,os
+from playwright.async_api import async_playwright
+ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+MOCK=open(ROOT+'/fb/mockfb.js').read()
+srv=subprocess.Popen(['python3','-m','http.server','8766','-d',ROOT+'/deploy'],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL);time.sleep(1)
+OK=[];BAD=[]
+def chk(c,m):(OK if c else BAD).append(m);print(('PASS ' if c else 'FAIL ')+m)
+async def main():
+  async with async_playwright() as p:
+    b=await p.chromium.launch(executable_path='/usr/bin/google-chrome',args=['--no-sandbox'])
+    async def mk(w=1366):
+      ctx=await b.new_context(viewport={'width':w,'height':860})
+      await ctx.route('https://www.gstatic.com/firebasejs/**',lambda r:r.fulfill(status=200,content_type='application/javascript',body=MOCK if 'app-compat' in r.request.url else '/*noop*/'))
+      await ctx.route('https://fonts.googleapis.com/**',lambda r:r.fulfill(status=200,content_type='text/css',body=''))
+      await ctx.route('wss://**',lambda r:r.abort())
+      pg=await ctx.new_page();errs=[];pg.on('pageerror',lambda e:errs.append('PE '+str(e)[:300]));pg.on('console',lambda m:m.type=='error' and 'WebSocket' not in m.text and errs.append('CE '+m.text[:200]))
+      return ctx,pg,errs
+    E=lambda pg,js:pg.evaluate(js)
+    ctx,pg,errs=await mk()
+    await pg.goto('http://localhost:8766/');await pg.wait_for_timeout(2500)
+    await pg.click('.gbtn');await pg.wait_for_timeout(3000)
+    await pg.click('.ycard.y1');await pg.wait_for_timeout(3500)
+    await E(pg,"S.form.uni=UNIS[0];S.form.session=SESSIONS[0];S.form.avatar='🧠';saveProfile(true)");await pg.wait_for_timeout(1500)
+    for year in [1,2,3]:
+      if year>1:
+        await E(pg,f"chooseYear({year})");await pg.wait_for_timeout(4500)
+        if await E(pg,"S.view")=='onboard':
+          await E(pg,"S.form.uni=UNIS[0];S.form.session=SESSIONS[0];S.form.avatar='🧠';saveProfile(true)");await pg.wait_for_timeout(1500)
+      Y=f'Y{year}'
+      # --- practice session: answer 3, go elsewhere, resume
+      await E(pg,"go('practice');startQuiz(MCQS.slice(0,20).map(q=>q.id),'practice')");await pg.wait_for_timeout(300)
+      ids=await E(pg,"S.quiz.qs.map(q=>q.id)")
+      for k in range(3):
+        await E(pg,"pick(S.quiz.qs[S.quiz.i].order[1]);S.quiz.i++;render()")
+      ans=await E(pg,"JSON.stringify(S.quiz.answers)")
+      await E(pg,"go('analytics')");await pg.wait_for_timeout(300)
+      chk(await E(pg,"!!pzGet()&&Object.keys(pzGet().a).length===3"),f'{Y} leaving the quiz keeps a paused copy')
+      await E(pg,"go('dash')");await pg.wait_for_timeout(200)
+      chk(await E(pg,"!!document.querySelector('.pzc')"),f'{Y} home shows Resume card')
+      await pg.click('.pzc .btn.pri');await pg.wait_for_timeout(400)
+      chk(await E(pg,"S.view")=='quiz' and await E(pg,"S.quiz.i")==3 and await E(pg,"JSON.stringify(S.quiz.answers)")==ans and await E(pg,"JSON.stringify(S.quiz.qs.map(q=>q.id))")==json.dumps(ids,separators=(',',':')),f'{Y} resume restores question, answers and order')
+      # --- reload mid-session (tab closed) then resume
+      await E(pg,"pick(S.quiz.qs[3].order[0])")
+      await pg.reload();await pg.wait_for_timeout(4000)
+      chk(await E(pg,"!!pzGet()&&Object.keys(pzGet().a).length===4"),f'{Y} session survives a reload')
+      # --- other device: wipe the local copy, rely on the synced progress doc
+      await E(pg,"pzResume()");await pg.wait_for_timeout(300)
+      await E(pg,"confirmQuit()");await pg.wait_for_timeout(200)
+      chk(await E(pg,"!!document.querySelector('#modal [onclick=\"pzExit()\"]')"),f'{Y} quit dialog offers Pause')
+      await E(pg,"pzExit()");await pg.wait_for_timeout(1500)
+      await E(pg,"localStorage.removeItem('pp2_'+lsK('pz'))");await pg.reload();await pg.wait_for_timeout(4000)
+      chk(await E(pg,"!!pzGet()&&Object.keys(pzGet().a).length===4"),f'{Y} paused session syncs through the progress doc')
+      # --- starting a new session asks first
+      await E(pg,"go('practice')");await pg.wait_for_timeout(200)
+      chk(await E(pg,"!!document.querySelector('.pzc')"),f'{Y} practice shows Resume card')
+      await E(pg,"quick()");await pg.wait_for_timeout(200)
+      chk(await E(pg,"S.view")=='practice' and await E(pg,"!!document.querySelector('#modal [onclick=\"pzStartNew()\"]')"),f'{Y} new session asks before discarding the paused one')
+      await E(pg,"pzResume()");await pg.wait_for_timeout(200)
+      chk(await E(pg,"S.quiz.qs.length")==20,f'{Y} resume from the prompt')
+      await E(pg,"finishQuiz()");await pg.wait_for_timeout(800)
+      chk(await E(pg,"!pzGet()")==True and await E(pg,"S.view")=='results',f'{Y} finishing clears the paused copy')
+      await pg.reload();await pg.wait_for_timeout(4000)
+      chk(await E(pg,"!pzGet()"),f'{Y} finished session stays cleared after reload')
+      # --- exam: timer pauses
+      await E(pg,"startQuiz(MCQS.slice(30,40).map(q=>q.id),'exam')");await pg.wait_for_timeout(2200)
+      left=await E(pg,"S.quiz.left");await E(pg,"pick(S.quiz.qs[0].order[0]);pzExit()");await pg.wait_for_timeout(2500)
+      z=await E(pg,"pzGet().left")
+      chk(abs(z-left)<=1,f'{Y} exam timer stops while paused ({left}->{z})')
+      await E(pg,"pzResume()");await pg.wait_for_timeout(2200)
+      l2=await E(pg,"S.quiz.left");chk(l2<z and l2>=z-3,f'{Y} exam timer runs again after resume ({l2})')
+      await E(pg,"confirmQuit()");await pg.wait_for_timeout(200);await E(pg,"pzLeave()");await pg.wait_for_timeout(300)
+      chk(await E(pg,"!pzGet()"),f'{Y} discard removes the paused exam')
+      # --- short sessions (Try again on one question) don't replace a paused one
+      await E(pg,"startQuiz(MCQS.slice(50,60).map(q=>q.id),'practice')");await E(pg,"pick(S.quiz.qs[0].order[0])");await E(pg,"go('mistakes')")
+      await E(pg,f"startQuiz([MCQS[70].id],'practice')");await pg.wait_for_timeout(200)
+      chk(await E(pg,"S.view")=='quiz' and await E(pg,"S.quiz.qs.length")==1,f'{Y} single-question retry opens straight away')
+      await E(pg,"pick(S.quiz.qs[0].order[0]);finishQuiz()");await pg.wait_for_timeout(300)
+      chk(await E(pg,"!!pzGet()&&pzGet().ids.length===10"),f'{Y} paused 10-question session kept')
+      await E(pg,"pzClear()")
+      # --- bookmarks page
+      await E(pg,"App.prog.bmq=[];[0,1,2].forEach(k=>togBm(MCQS[k].id))");await pg.wait_for_timeout(200)
+      await E(pg,"go('bookmarks')");await pg.wait_for_timeout(300)
+      chk(await E(pg,"S.view")=='bookmarks' and await E(pg,"document.querySelectorAll('details.mk').length")==3,f'{Y} Bookmarks page lists 3 questions')
+      chk(await E(pg,"[...document.querySelectorAll('.side .nav')].some(b=>b.textContent.includes('Bookmarks'))"),f'{Y} Bookmarks in the sidebar')
+      await E(pg,f"togBm(MCQS[1].id)");await pg.wait_for_timeout(200)
+      chk(await E(pg,"document.querySelectorAll('details.mk').length")==2,f'{Y} removing a bookmark updates the page')
+      await pg.click('.head .btn.pri');await pg.wait_for_timeout(300)
+      chk(await E(pg,"S.view")=='quiz' and await E(pg,"S.quiz.qs.length")==2,f'{Y} practise bookmarks')
+      await E(pg,"pzLeave()");await pg.wait_for_timeout(200)
+    # --- Back button stays inside the app
+    await E(pg,"go('dash')");await pg.wait_for_timeout(200);await E(pg,"go('practice')");await pg.wait_for_timeout(200);await E(pg,"go('analytics')");await pg.wait_for_timeout(200)
+    await pg.go_back();await pg.wait_for_timeout(400)
+    chk(await E(pg,"S.view")=='practice','Back goes to the previous page')
+    await E(pg,"yearModal()");await pg.go_back();await pg.wait_for_timeout(400)
+    chk(await E(pg,"S.view")=='practice' and await E(pg,"!$('modal').innerHTML"),'Back closes an open dialog')
+    await E(pg,"startQuiz(MCQS.slice(0,10).map(q=>q.id),'practice');pick(S.quiz.qs[0].order[0])");await pg.wait_for_timeout(200)
+    await pg.go_back();await pg.wait_for_timeout(400)
+    chk(await E(pg,"S.view")=='quiz' and await E(pg,"!!document.querySelector('#modal [onclick=\"pzExit()\"]')"),'Back during a quiz asks to pause or end')
+    await E(pg,"pzExit()");await pg.wait_for_timeout(300)
+    chk(await E(pg,"S.view")=='practice' and await E(pg,"!!pzGet()"),'pause from the Back prompt')
+    await E(pg,"pzClear()")
+    await pg.screenshot(path='/tmp/p_bm.png',full_page=True)
+    print('errors',errs);chk(not errs,'no page errors')
+    await ctx.close()
+    # mobile: bookmarks reachable from More
+    ctx,pg,errs=await mk(390)
+    await pg.goto('http://localhost:8766/');await pg.wait_for_timeout(2500)
+    await pg.click('.gbtn');await pg.wait_for_timeout(3000);await pg.click('.ycard.y1');await pg.wait_for_timeout(3500)
+    await E(pg,"S.form.uni=UNIS[0];S.form.session=SESSIONS[0];S.form.avatar='🧠';saveProfile(true)");await pg.wait_for_timeout(1500)
+    await E(pg,"startQuiz(MCQS.slice(0,10).map(q=>q.id),'practice');pick(S.quiz.qs[0].order[0]);go('dash')");await pg.wait_for_timeout(300)
+    await pg.screenshot(path='/tmp/m_pz.png',full_page=False)
+    await E(pg,"moreSheet()");await pg.wait_for_timeout(200)
+    chk(await E(pg,"[...document.querySelectorAll('.msheet button')].some(b=>b.textContent.includes('Bookmarks'))"),'mobile More sheet has Bookmarks')
+    chk(not errs,'no page errors (mobile) %s'%errs)
+    await b.close()
+asyncio.run(main());srv.kill()
+print(len(OK),'passed',len(BAD),'failed')

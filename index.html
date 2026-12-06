@@ -1346,6 +1346,11 @@ textarea.sainp{height:auto;padding:10px 12px;width:100%;resize:vertical}
 .dbars{display:flex;align-items:flex-end;gap:6px;height:120px}.dbars>div{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;gap:4px}.dbars i{display:block;width:100%;min-height:3px;border-radius:6px 6px 2px 2px;background:var(--g)}.dbars span{font-size:10.5px;color:var(--tx3);font-weight:600}
 .achs{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}.ach{display:flex;flex-direction:column;gap:3px;padding:12px;border-radius:14px;background:var(--s1);border:1px solid var(--bd);opacity:.55}.ach.on{opacity:1;border-color:var(--g)}.ach .ai{color:var(--g)}.ach b{font-size:13.5px}.ach small{font-size:11.5px;color:var(--tx3)}
 
+/* paused session card + bookmarks page */
+.pzc{display:flex;align-items:center;gap:14px;padding:16px 18px;margin-bottom:16px;border-color:var(--bd3)}
+.pzc .pzi{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;flex:none;background:var(--gl2);color:var(--g)}
+@media(max-width:640px){.pzc{flex-wrap:wrap}.pzc>.row{width:100%;justify-content:flex-end}}
+.mk .x.bm{background:var(--gl2);color:var(--g)}
 </style>
 </head>
 <body>
@@ -1640,6 +1645,7 @@ function cleanProfile(d){if(!d)return null;return{name:String(d.name||'').slice(
 function aliasProg(d){if(!d||typeof MCQ_ALIAS==='undefined')return d;const st=d.stats||{};let ch=0;
   for(const[o,k]of Object.entries(MCQ_ALIAS)){if(st[o]){const a=st[o],b=st[k]||[0,0];st[k]=[num(b[0])+num(a[0]),num(b[1])+num(a[1])];delete st[o];ch=1}}
   if(Array.isArray(d.wrong))d.wrong=[...new Set(d.wrong.map(x=>MCQ_ALIAS[x]??x))];
+  if(Array.isArray(d.bmq))d.bmq=[...new Set(d.bmq.map(x=>MCQ_ALIAS[x]??x))];
   if(d.wp)for(const[o,k]of Object.entries(MCQ_ALIAS))if(d.wp[o]!=null){if(d.wp[k]==null)d.wp[k]=d.wp[o];delete d.wp[o]}
   return d}
 function cleanProg(d){const p=blankProg();if(!d)return p;d=aliasProg(d);return{...p,...d,wrong:[...new Set([...(Array.isArray(d.wrong)?d.wrong:[]),...(Array.isArray(d.wrongX)?d.wrongX:[])])].filter(x=>QBY[x]),wrongX:[...new Set([...(Array.isArray(d.wrong)?d.wrong:[]),...(Array.isArray(d.wrongX)?d.wrongX:[])])].filter(x=>!QBY[x]).slice(0,5000),wp:d.wp||{},stats:d.stats||{},hist:Array.isArray(d.hist)?d.hist:[],syl:Array.isArray(d.sylList)?Object.fromEntries(d.sylList.filter(k=>typeof k==='string').map(k=>[k,1])):{},ospeBest:d.ospeV===2?(d.ospeBest||{}):Object.fromEntries(Object.entries(d.ospeBest||{}).filter(([k])=>+k>=20&&+k<42).map(([k,v])=>[String(k-20),v])),ospeV:2,streak:d.streak||{last:'',count:0},correct:num(d.correct),attempted:num(d.attempted),mk:Array.isArray(d.mk)?d.mk.filter(x=>Number.isFinite(x)).slice(-1500):[],mh:Array.isArray(d.mh)?d.mh.filter(x=>x&&typeof x==='object').slice(-50):[]}}
@@ -1726,12 +1732,27 @@ function subscribeBoard(){
 }
 
 /* ===================== ROUTER ===================== */
-const NAV=[['dash','Home','home'],['practice','Practice','book'],['battle','Battle','swords'],['study','Study Rooms','clock'],['trends','Trends','trend'],['notes','High-yield notes','note'],['flash','Flashcards','cards'],['ospe','OSPE','clip'],['viva','Viva','users'],['analytics','Analytics','chart'],['syllabus','Syllabus','list'],['mistakes','Mistakes','redo'],['board','Leaderboard','trophy']]
+const NAV=[['dash','Home','home'],['practice','Practice','book'],['battle','Battle','swords'],['study','Study Rooms','clock'],['trends','Trends','trend'],['notes','High-yield notes','note'],['flash','Flashcards','cards'],['ospe','OSPE','clip'],['viva','Viva','users'],['analytics','Analytics','chart'],['syllabus','Syllabus','list'],['mistakes','Mistakes','redo'],['bookmarks','Bookmarks','starf'],['board','Leaderboard','trophy']]
  .filter(([k])=>!(['battle','notes','flash'].includes(k)&&!FEAT[k])&&!(k==='viva'&&YEAR===1));/* Y1 viva cards live in Flashcards */
 const TABS=FEAT.battle?['dash','practice','battle','ospe']:['dash','practice','study','ospe'];
 function moreSheet(){const nm=App.prog.wrong.length;modal(`<div class="row between" style="margin-bottom:12px"><h3 style="margin:0">More</h3><button class="btn ghost icon" style="width:34px;height:34px" onclick="closeModal()">${ic('x','s')}</button></div><div class="msheet">${navItems().filter(([k])=>!TABS.includes(k)).concat([['profile','Profile','user']]).map(([k,l,i])=>`<button onclick="go('${k}')">${ic(i)}${l}${k==='mistakes'&&nm?`<span class="pill r cnt">${nm}</span>`:''}${k==='reports'&&openCount()?`<span class="pill a cnt">${openCount()}</span>`:''}</button>`).join('')}<button onclick="yearModal()">${ic('swap')}Switch year · ${YC.short}</button><button onclick="toggleTheme();closeModal()">${ic(isLight()?'moon':'sun')}${isLight()?'Dark mode':'Light mode'}</button><button onclick="closeModal();signOut()">${ic('logout')}Sign out</button></div><a class="msig" href="${IG_URL}" target="_blank" rel="noopener"><span class="igdot">${ic('ig','s')}</span><span style="flex:1"><b>Follow @jsmu.app</b><small>on Instagram</small></span><span class="arr">↗</span></a>`)}
 const navItems=()=>App.isOwner?[...NAV,['reports','Reports','flag'],['members','Members','users'],['qadmin','Question bank','edit'],...(YEAR!==1?[['syladmin','Edit syllabus','list']]:[])]:NAV;
-function go(v){if(v==='ask')v='dash';if((v==='battle'&&!FEAT.battle)||(['flash','fstudy'].includes(v)&&!FEAT.flash)||(v==='notes'&&!FEAT.notes))v='dash';stopTimer();$('modal').innerHTML='';if(App.ready&&!App.cloud){S.view='gate';render();return}if(App.ready&&App.cloud&&!App.memberYear&&!['year','gate'].includes(v))v='year';if(App.ready&&App.cloud&&needsOnboard()&&!['onboard','gate'].includes(v)){v='onboard';initForm()}S.view=v;if(v==='profile')initForm();if(v==='reports')loadInbox();if(v==='members')loadMembers();render();window.scrollTo(0,0)}
+function go(v){if(v==='ask')v='dash';if((v==='battle'&&!FEAT.battle)||(['flash','fstudy'].includes(v)&&!FEAT.flash)||(v==='notes'&&!FEAT.notes))v='dash';
+  if(S.view==='quiz'&&v!=='quiz'&&S.quiz&&!S.quiz.done&&!S.quiz.paused&&!S.quiz.eph){S.quiz.paused=1;pzPause(true);toast('Session paused. Resume it from Practice or Home')}
+  stopTimer();$('modal').innerHTML='';if(App.ready&&!App.cloud){S.view='gate';render();return}if(App.ready&&App.cloud&&!App.memberYear&&!['year','gate'].includes(v))v='year';if(App.ready&&App.cloud&&needsOnboard()&&!['onboard','gate'].includes(v)){v='onboard';initForm()}const from=S.view;S.view=v;if(v==='profile')initForm();if(v==='reports')loadInbox();if(v==='members')loadMembers();render();if(!NAV_POP)navPush(from,v);window.scrollTo(0,0)}
+/* Browser / phone Back button moves between pages inside the app instead of leaving the site.
+   Back on an open dialog closes it; Back during a quiz asks to pause or end, like the ✕ button. */
+let NAV_POP=false;const NAV_SKIP=['loading','gate','signedout','loaderr','onboard','year'];
+function navPush(from,v){try{if(!App.ready||NAV_SKIP.includes(v)||$('zoomv'))return;const st=history.state;
+  if(!st||!st.v){history.replaceState({v,y:0},'');return}
+  if(st.v===v)return;if(from===st.v)history.replaceState({...st,y:window.scrollY},'');history.pushState({v,y:0},'')}catch(e){}}
+function navOk(v){if(v==='quiz')return false;if(v==='results')return !!(S.quiz&&S.quiz.done&&S.quiz.counted);if(v==='station')return !!S.station;if(v==='fstudy')return !!S.fs;if(v==='sroom')return typeof ST!=='undefined'&&!!ST.room;if(v==='circres')return !!S.circ;return true}
+window.addEventListener('popstate',e=>{const st=e.state;if(!App.ready||!st||!st.v||$('zoomv')||NAV_SKIP.includes(S.view))return;
+  if($('modal').innerHTML){closeModal();history.pushState({v:S.view,y:window.scrollY},'');return}
+  if(S.view==='quiz'&&S.quiz&&!S.quiz.done&&!S.quiz.paused){history.pushState({v:'quiz',y:0},'');confirmQuit();return}
+  if(st.v===S.view)return;
+  const par={quiz:'practice',results:'practice',station:'ospe',circres:'ospe',fstudy:'flash',sroom:'study'};let v=st.v;if(!navOk(v))v=par[v]||'dash';
+  NAV_POP=true;try{go(v)}finally{NAV_POP=false}if(st.y)requestAnimationFrame(()=>window.scrollTo(0,st.y))});
 function keep(){const y=window.scrollY;render();window.scrollTo(0,y)}
 const VIEW_TITLES={year:'Choose your year',viva:'Viva',syladmin:'Edit syllabus',qadmin:'Question bank',study:'Study Rooms',sroom:'Study room',battle:'Battle Mode',profile:'Profile',members:'Members',reports:'Reports',privacy:'Privacy',quiz:'Practice',results:'Results',station:'OSPE station',circuit:'Mock OSPE',circres:'Mock OSPE results',fstudy:'Flashcards',gate:'Sign in',onboard:'Set up your profile',signedout:'Signed out',loaderr:'Reconnecting'};
 function setTitle(v){try{if(v==='loading')return;let t=v==='dash'?'':(VIEW_TITLES[v]||((NAV.find(n=>n[0]===v)||[])[1])||'');document.title=t?t+' · jsmu.app':'jsmu.app · prof szn'}catch(e){}}
@@ -1743,7 +1764,7 @@ function render(){
   if(v==='loaderr'){$('root').innerHTML=vLoadErr();return}
   if(v==='onboard'){$('root').innerHTML=vOnboard();return}
   if(v==='year'){$('root').innerHTML=vYear();return}
-  const views={study:vStudy,sroom:vSRoom,battle:vBattle,trends:vTrends,analytics:vAnalytics,circres:vCircRes,flash:vFlash,fstudy:vFStudy,syllabus:YEAR===1?vSyllabus:vTracker,viva:vViva,syladmin:vSylAdmin,qadmin:vQAdmin,reports:vReports,members:vMembers,dash:vDash,practice:vPractice,quiz:vQuiz,results:vResults,mistakes:vMistakes,ospe:vOspe,notes:vNotes,station:vStation,board:vBoard,profile:vProfile};
+  const views={study:vStudy,sroom:vSRoom,battle:vBattle,trends:vTrends,analytics:vAnalytics,circres:vCircRes,flash:vFlash,fstudy:vFStudy,syllabus:YEAR===1?vSyllabus:vTracker,viva:vViva,syladmin:vSylAdmin,qadmin:vQAdmin,reports:vReports,members:vMembers,dash:vDash,practice:vPractice,quiz:vQuiz,results:vResults,mistakes:vMistakes,bookmarks:vBookmarks,ospe:vOspe,notes:vNotes,station:vStation,board:vBoard,profile:vProfile};
   const active={sroom:'study',quiz:'practice',results:'practice',station:'ospe',circres:'ospe',fstudy:'flash'}[v]||v;if(!views[v]){S.view='dash';return render()}
   const nm=App.prog.wrong.length,p=App.profile,lv=level(calcXp());
   $('root').innerHTML=`<div class="shell">
@@ -1898,7 +1919,7 @@ function ago(t){const m=Math.round((Date.now()-t)/60000);if(m<1)return'just now'
 function vDash(){
   const p=App.prog,nm=p.wrong.length,xp=calcXp(),lv=level(xp),r=myRank();
   const hist=[...p.hist].reverse().slice(0,4);
-  return `
+  return `${pzCard()}
   <section class="hero"><div class="hero-in">
    <div>
     <div class="row wrap" style="gap:8px;margin-bottom:14px"><button class="pill yrtag" onclick="yearModal()" title="Switch academic year">${YC.name}</button><span class="pill g">${ic('bolt','s')}Level ${lv.n} · ${lv.name}</span>${p.streak.count?`<span class="pill a">${ic('flame','s')}${p.streak.count}-day streak</span>`:''}</div>
@@ -1995,12 +2016,12 @@ function togSrc(k){if(S.src.has(k)){if(S.src.size===1){toast('Keep at least one 
 function setCount(v){v=parseInt(v,10);if(!(v>0)){keep();return}S.count=Math.min(v,999);keep()}
 const ckChip=(on,label,n,fn,tip)=>`<span class="chip ckc ${on?'on':''}" role="checkbox" aria-checked="${on}" onclick="${fn}"${tip?` title="${esc(tip)}"`:''}><span class="cb">${on?ic('check','s'):''}</span>${label}${n!=null?`<span class="n">${n.toLocaleString()}</span>`:''}</span>`;
 function topicsFor(){const t={};MCQS.filter(baseOk).forEach(q=>{const k=q.subj+'\u0001'+q.topic;t[k]=(t[k]||0)+1});return t}
-function poolIds(){return MCQS.filter(q=>baseOk(q)&&(!S.topics.size||S.topics.has(q.subj+'\u0001'+q.topic))&&(!S.fresh||!App.prog.stats[q.id])).map(q=>q.id)}
+function poolIds(){return MCQS.filter(q=>!isHid(q.id)&&baseOk(q)&&(!S.topics.size||S.topics.has(q.subj+'\u0001'+q.topic))&&(!S.fresh||!App.prog.stats[q.id])).map(q=>q.id)}
 function vPractice(){
   const tp=topicsFor();[...S.topics].forEach(t=>{if(!tp[t])S.topics.delete(t)});
   const pool=poolIds(),n=S.count==='All'?pool.length:Math.min(S.count,pool.length);
   return `<div class="head"><h1>Practice</h1><p>${MCQS.length.toLocaleString()} MCQs. Filter by module, subject and topic, then set up your session.</p></div>
-  ${YEAR===1?mockCard():mockCard2()}
+  ${pzCard()}${YEAR===1?mockCard():mockCard2()}
   <div class="card">
    <div class="row between wrap" style="margin-bottom:14px"><h3>Modules</h3><div class="seg"><button class="${S.mods.size===CORE.length&&CORE.every(k=>S.mods.has(k))?'on':''}" onclick="setMods('all')">All</button><button class="${isPaper('Paper 1')?'on':''}" onclick="setMods('Paper 1')">Paper 1</button><button class="${isPaper('Paper 2')?'on':''}" onclick="setMods('Paper 2')">Paper 2</button><button class="${isPaper(XNAME)?'on':''}" onclick="setMods(XNAME)">${XNAME}</button></div></div>
    <div class="grid c3 modpick" style="gap:10px">${Object.entries(QMOD).map(([k,m])=>`<div class="subj pick ${S.mods.has(k)?'on':''}" onclick="togMod('${k}')"><div class="em">${m.icon}</div><div style="min-width:0"><div class="nm">${m.name}</div><div class="ct">${MCQS.filter(q=>q.mod===k).length.toLocaleString()} questions</div></div><span class="ck">${ic('check','s')}</span></div>`).join('')}</div>
@@ -2015,7 +2036,7 @@ function vPractice(){
     ${SRC_DEF.filter(([k])=>MCQS.some(q=>q[k])).length>1?`<div class="opt-row brow"><div class="lbl"><b>Question sources</b><span>Tick the kinds of questions you want. Untick to leave them out.</span></div><div class="chips">${SRC_DEF.filter(([k])=>MCQS.some(q=>q[k])).map(([k,l,t])=>{const c=MCQS.filter(q=>S.mods.has(q.mod)&&(!S.subjs.size||S.subjs.has(q.subj))&&!isHid(q.id)&&q[k]).length;return ckChip(S.src.has(k),l,c,`togSrc('${k}')`,t)}).join('')}</div></div>`:''}
     <div class="opt-row brow"><div class="lbl"><b>Exam year</b><span>${YEAR===1?"Past-paper questions from that year's JSMU papers: module, semester or prof":"Past-paper questions from that year's professional exam papers"}</span></div><div class="chips bchips"><span class="chip ${!S.year||S.year==='all'?'on':''}" onclick="S.year='all';keep()">All years</span>${YORDER.map(y=>{const c=MCQS.filter(q=>S.mods.has(q.mod)&&(!S.subjs.size||S.subjs.has(q.subj))&&!isHid(q.id)&&q.yrs.includes(y)).length;return c?`<span class="chip ${S.year===y?'on':''}" onclick="S.year='${y}';S.src.add('past');S.topics=new Set();keep()">${y}<span class="n">${c}</span></span>`:''}).join('')}</div></div>
     ${(()=>{const dc=k=>MCQS.filter(q=>q.diff===k&&S.mods.has(q.mod)&&!isHid(q.id)).length,any=DIFF.some(([k])=>dc(k));return any?`<div class="opt-row brow"><div class="lbl"><b>Difficulty</b><span>Only questions that have a difficulty label</span></div><div class="chips"><span class="chip ${!S.diff?'on':''}" onclick="S.diff='';S.topics=new Set();keep()">Any</span>${DIFF.map(([k,l])=>{const c=dc(k);return c?`<span class="chip ${S.diff===k?'on':''}" onclick="S.diff='${k}';S.topics=new Set();keep()">${l}<span class="n">${c}</span></span>`:''}).join('')}</div></div>`:''})()}
-    <div class="opt-row brow"><div class="lbl"><b>Extra filters</b><span>Optional</span></div><div class="chips">${MCQS.some(q=>q.clin)?ckChip(S.clinOnly,'Clinical scenarios only',null,"S.clinOnly=!S.clinOnly;S.topics=new Set();keep()"):''}${MCQS.some(q=>q.img)?ckChip(S.imgOnly,'Image-based only',null,"S.imgOnly=!S.imgOnly;S.topics=new Set();keep()"):''}${ckChip(S.fresh,'Unseen only',null,"S.fresh=!S.fresh;keep()")}${App.prog.wrong.length?ckChip(false,'Previously incorrect',App.prog.wrong.length,"go('mistakes')"):''}${(App.prog.bmq||[]).length?ckChip(false,'Bookmarked',(App.prog.bmq||[]).length,"startBookmarks()"):''}</div></div>
+    <div class="opt-row brow"><div class="lbl"><b>Extra filters</b><span>Optional</span></div><div class="chips">${MCQS.some(q=>q.clin)?ckChip(S.clinOnly,'Clinical scenarios only',null,"S.clinOnly=!S.clinOnly;S.topics=new Set();keep()"):''}${MCQS.some(q=>q.img)?ckChip(S.imgOnly,'Image-based only',null,"S.imgOnly=!S.imgOnly;S.topics=new Set();keep()"):''}${ckChip(S.fresh,'Unseen only',null,"S.fresh=!S.fresh;keep()")}${App.prog.wrong.length?ckChip(false,'Previously incorrect',App.prog.wrong.length,"go('mistakes')"):''}${(App.prog.bmq||[]).length?ckChip(false,'Bookmarked',bmList().length,"go('bookmarks')"):''}</div></div>
     <div class="opt-row" style="display:block"><div class="lbl" style="margin-bottom:12px"><b>Mode</b></div>
      <div class="grid c2" style="gap:10px">
       <div class="modecard ${S.mode==='practice'?'on':''}" onclick="S.mode='practice';keep()"><div class="mi">${ic('book')}</div><div><b>Practice</b><p>Answer and explanation after each question</p></div></div>
@@ -2035,12 +2056,52 @@ function togTopic(t){S.topics.has(t)?S.topics.delete(t):S.topics.add(t);keep()}
 /* ===================== QUIZ ===================== */
 function startQuiz(ids,mode,opt){
   if(!(App.isOwner&&ids.length===1))ids=ids.filter(id=>!isHid(id));
+  ids=[...new Set(ids)].filter(id=>QBY[id]);
   if(!ids.length){toast('No questions to show');return}
-  S.quiz={mode,mock:(opt&&opt.mock)||'',qs:ids.map(id=>({...QBY[id],order:shuffle(QBY[id].opts.map((_,i)=>i))})),i:0,answers:{},left:(opt&&opt.secs)||ids.length*60};
-  go('quiz');
-  if(mode==='exam')S.timer=setInterval(()=>{S.quiz.left--;const t=$('tmr');if(t){t.lastChild.textContent=fmt(Math.max(0,S.quiz.left));t.classList.toggle('low',S.quiz.left<60)}if(S.quiz.left<=0)finishQuiz()},1000);
+  const pz=pzGet();
+  if(pz&&ids.length>=PZ_MIN&&!(opt&&opt.force)&&Object.keys(pz.a).length){S.pendStart={ids,mode,opt:{...(opt||{}),force:1}};
+    modal(`<h3>You have a paused session</h3><p>${pzDesc(pz)}. Starting a new session will discard it.</p><div class="row wrap" style="justify-content:flex-end;gap:8px"><button class="btn ghost" onclick="closeModal()">Cancel</button><button class="btn" onclick="pzStartNew()">Discard and start new</button><button class="btn pri" onclick="pzResume()">${ic('play','s')}Resume paused</button></div>`);return}
+  S.quiz={mode,mock:(opt&&opt.mock)||'',qs:ids.map(id=>({...QBY[id],order:shuffle(QBY[id].opts.map((_,i)=>i))})),i:0,answers:{},left:(opt&&opt.secs)||ids.length*60,eph:ids.length<PZ_MIN};
+  if(!S.quiz.eph)pzClear(true);
+  go('quiz');qRunTimer();pzLocal();
 }
-function vQuiz(){qTick();
+function qRunTimer(){stopTimer();const Z=S.quiz;if(!Z||Z.mode!=='exam'||Z.done)return;
+  S.timer=setInterval(()=>{const Z=S.quiz;if(!Z||S.view!=='quiz'){stopTimer();return}Z.left--;const t=$('tmr');if(t){t.lastChild.textContent=fmt(Math.max(0,Z.left));t.classList.toggle('low',Z.left<60)}if(Z.left%10===0)pzLocal();if(Z.left<=0)finishQuiz()},1000)}
+
+/* ===================== PAUSE / RESUME =====================
+   A running session (5+ questions) is copied to localStorage after every answer and move, so a refresh, a closed tab or
+   leaving the page keeps it. Pausing also puts the copy in the progress doc (App.prog.pz), which syncs with the normal
+   progress save (no extra Firestore reads). pzClr marks when the last session ended, so an older copy on another device is ignored. */
+const PZ_MIN=5;
+function pzSnap(){const Z=S.quiz;if(!Z||Z.done||Z.eph||!Z.qs||!Z.qs.length)return null;
+  return{v:1,u:App.uid||'',t:Math.max(Date.now(),num(App.prog&&App.prog.pzClr)+1),mode:Z.mode,mock:Z.mock||'',ids:Z.qs.map(q=>q.id),ord:Z.qs.map(q=>q.order),i:Z.i,a:{...Z.answers},left:Z.left,rv:{...(Z.rv||{})},tm:{...(Z.tm||{})}}}
+function pzOk(z){return !!z&&typeof z==='object'&&z.v===1&&Array.isArray(z.ids)&&Array.isArray(z.ord)&&z.ids.length===z.ord.length&&z.ids.length>0&&['practice','exam'].includes(z.mode)&&z.a&&typeof z.a==='object'}
+function pzLocal(){const z=pzSnap();if(z)lsSet('pz',z)}
+function pzGet(){const clr=num(App.prog&&App.prog.pzClr);let best=null;
+  for(const z of [lsGet('pz',null),App.prog&&App.prog.pz]){if(!pzOk(z)||num(z.t)<=clr)continue;if(z.u&&App.uid&&z.u!==App.uid)continue;if(!z.ids.some(id=>QBY[id]))continue;if(!best||num(z.t)>num(best.t))best=z}
+  return best}
+function pzDesc(z){const n=z.ids.length,a=Object.keys(z.a).length,ago=Math.max(0,Date.now()-num(z.t)),m=Math.round(ago/60000);
+  return `${z.mock&&typeof MOCK_INFO!=='undefined'&&MOCK_INFO[z.mock]?MOCK_INFO[z.mock].name+' mock':z.mode==='exam'?'Timed exam':'Practice'} · ${a} of ${n} answered${z.mode==='exam'?' · '+fmt(Math.max(0,num(z.left)))+' left':''} · paused ${m<1?'just now':m<60?m+' min ago':m<1440?Math.round(m/60)+' h ago':Math.round(m/1440)+' d ago'}`}
+function pzPause(sync){const z=pzSnap();if(!z)return;qTick();z.tm={...(S.quiz.tm||{})};lsSet('pz',z);if(sync&&App.prog){App.prog.pz=z;saveAll()}}
+function pzClear(nosave){lsSet('pz',null);if(!App.prog)return;const had=!!App.prog.pz;delete App.prog.pz;App.prog.pzClr=Date.now();if(had&&!nosave)saveAll()}
+function pzResume(){closeModal();const z=pzGet();if(!z){toast('No paused session');return}
+  const ks=z.ids.map((id,k)=>k).filter(k=>QBY[z.ids[k]]&&(App.isOwner||!isHid(z.ids[k])));if(!ks.length){pzClear();toast('Those questions are no longer available');keep();return}
+  const ans={},rv={},tm={};ks.forEach((k,j)=>{const q=QBY[z.ids[k]],o=Array.isArray(z.ord[k])&&z.ord[k].length===q.opts.length&&z.ord[k].every(x=>q.opts[x]!==undefined)?z.ord[k]:null;
+    if(o&&z.a[k]!=null&&q.opts[z.a[k]]!==undefined)ans[j]=+z.a[k];if(z.rv&&z.rv[k])rv[j]=1;if(z.tm&&z.tm[k])tm[j]=num(z.tm[k])});
+  S.quiz={mode:z.mode,mock:z.mock||'',qs:ks.map(k=>{const q=QBY[z.ids[k]],o=z.ord[k];return{...q,order:Array.isArray(o)&&o.length===q.opts.length&&o.every(x=>q.opts[x]!==undefined)&&new Set(o).size===o.length?o.map(Number):shuffle(q.opts.map((_,i)=>i))}}),
+    i:Math.min(Math.max(0,num(z.i)),ks.length-1),answers:ans,rv,tm,left:z.mode==='exam'?Math.max(1,num(z.left)):ks.length*60};
+  /* practice: open on the first unanswered question at or after where they stopped */
+  const Z=S.quiz;if(Z.mode==='practice'&&Z.answers[Z.i]!==undefined){const nx=Z.qs.findIndex((_,j)=>j>=Z.i&&Z.answers[j]===undefined);if(nx>=0)Z.i=nx}
+  go('quiz');qRunTimer();pzLocal();toast('Resumed where you left off')}
+function pzStartNew(){const p=S.pendStart;S.pendStart=null;closeModal();pzClear();if(p)startQuiz(p.ids,p.mode,p.opt)}
+function pzDiscardAsk(){modal(`<h3>Discard paused session?</h3><p>${pzDesc(pzGet()||{ids:[],a:{},t:Date.now()})}. Answers in it won't be scored.</p><div class="row" style="justify-content:flex-end;gap:8px"><button class="btn ghost" onclick="closeModal()">Keep it</button><button class="btn danger" onclick="closeModal();pzClear();keep();toast('Paused session discarded')">Discard</button></div>`)}
+function pzCard(){const z=pzGet();if(!z)return '';return `<div class="card pzc"><div class="pzi">${ic('clock')}</div><div style="flex:1;min-width:0"><b>Continue your paused session</b><div class="sm t3">${esc(pzDesc(z))}</div></div><div class="row" style="gap:8px"><button class="btn ghost sm" onclick="pzDiscardAsk()">Discard</button><button class="btn pri" onclick="pzResume()">${ic('play','s')}Resume</button></div></div>`}
+let pzSyncT=0;
+document.addEventListener('visibilitychange',()=>{if(!document.hidden||S.view!=='quiz')return;const z=pzSnap();if(!z)return;lsSet('pz',z);
+  if(App.prog&&Date.now()-pzSyncT>60000){pzSyncT=Date.now();App.prog.pz=z;saveAll()}});
+window.addEventListener('pagehide',()=>{if(S.view==='quiz')pzLocal()});
+function pzExit(){closeModal();pzPause(true);S.quiz.paused=1;go('practice');toast('Session paused. Resume it any time from Practice or Home')}
+function vQuiz(){qTick();pzLocal();
   const Z=S.quiz,q=Z.qs[Z.i],a=Z.answers[Z.i],pr=Z.mode==='practice',rev=pr&&a!==undefined,L='ABCDE',last=Z.i===Z.qs.length-1;
   const segs=Z.qs.map((x,i)=>{const aa=Z.answers[i];let c='';if(pr&&aa!==undefined)c=aa===x.ans?'ok':'no';else if(aa!==undefined)c='ans';if(i===Z.i&&!c)c='cur';return `<i class="${c}"></i>`}).join('');
   const opts=q.order.map((oi,pos)=>{let c='',end='';if(rev){if(oi===q.ans){c='right';end=ic('check')}else if(oi===a){c='wrong';end=ic('x')}else c='dim'}else if(oi===a)c='sel';
@@ -2062,17 +2123,19 @@ function vQuiz(){qTick();
 }
 function pick(oi){const Z=S.quiz;if(Z.mode==='practice'&&Z.answers[Z.i]!==undefined)return;qTick();Z.answers[Z.i]=oi;render()}
 function confirmFinish(){const un=S.quiz.qs.length-Object.keys(S.quiz.answers).length,rv=Object.keys(S.quiz.rv||{}).length;modal(`<h3>Submit exam?</h3><p>${un?`${un} question${un>1?'s are':' is'} unanswered and will be marked wrong.`:'All questions answered. Nice work.'}${rv?` ${rv} question${rv>1?'s are':' is'} marked for review.`:''}</p><div class="row" style="justify-content:flex-end"><button class="btn ghost" onclick="closeModal()">Keep going</button><button class="btn pri" onclick="finishQuiz()">Submit</button></div>`)}
-function confirmQuit(){const Z=S.quiz,n=Object.keys(Z.answers).length;
-  if(Z.mode==='practice'&&n)modal(`<h3>End session?</h3><p>Your ${n} answered question${n>1?'s':''} will be scored and saved.</p><div class="row" style="justify-content:flex-end"><button class="btn ghost" onclick="closeModal()">Continue</button><button class="btn pri" onclick="finishQuiz()">End & save</button></div>`);
-  else modal(`<h3>Leave without saving?</h3><p>${Z.mode==='exam'?'Exam answers are only saved when you submit.':'You haven\'t answered anything yet.'}</p><div class="row" style="justify-content:flex-end"><button class="btn ghost" onclick="closeModal()">Stay</button><button class="btn danger" onclick="go('practice')">Leave</button></div>`)}
+function confirmQuit(){const Z=S.quiz,n=Object.keys(Z.answers).length,canP=!Z.eph&&Z.i<Z.qs.length&&(n<Z.qs.length||Z.mode==='exam');
+  const pz=canP?`<button class="btn" onclick="pzExit()">${ic('clock','s')}Pause</button>`:'';
+  if(Z.mode==='practice'&&n)modal(`<h3>Pause or end?</h3><p>${canP?'<b>Pause</b> keeps your place so you can continue later from this question. ':''}<b>End & save</b> scores your ${n} answered question${n>1?'s':''} now.</p><div class="row wrap" style="justify-content:flex-end;gap:8px"><button class="btn ghost" onclick="closeModal()">Continue</button>${pz}<button class="btn pri" onclick="finishQuiz()">End & save</button></div>`);
+  else modal(`<h3>${canP&&Z.mode==='exam'?'Pause the exam?':'Leave without saving?'}</h3><p>${Z.mode==='exam'?(canP?'<b>Pause</b> stops the timer and keeps your answers so you can continue later. Answers are only scored when you submit.':'Exam answers are only saved when you submit.'):'You haven\'t answered anything yet.'}</p><div class="row wrap" style="justify-content:flex-end;gap:8px"><button class="btn ghost" onclick="closeModal()">Stay</button>${Z.mode==='exam'?pz:''}<button class="btn danger" onclick="pzLeave()">${Z.mode==='exam'&&n?'Discard':'Leave'}</button></div>`)}
+function pzLeave(){const Z=S.quiz;if(Z&&!Z.eph){Z.done=1;pzClear()}closeModal();go('practice')}
 function bumpStreak(){const p=App.prog,t=today(),y=new Date();y.setDate(y.getDate()-1);if(p.streak.last===t)return;p.streak={last:t,count:p.streak.last===today(y)?p.streak.count+1:1}}
 function finishQuiz(){
   stopTimer();closeModal();const Z=S.quiz,p=App.prog;
   if(!Z||Z.done)return;            // a double tap or the timer firing at the same moment must not count the session twice
   const counted=Z.qs.map((q,i)=>i).filter(i=>Z.mode==='exam'||Z.answers[i]!==undefined);
   const answered=counted.filter(i=>Z.answers[i]!==undefined);
-  if(!counted.length){go('practice');return}
-  Z.done=true;anLogQuiz(Z,counted);const wrong=new Set(p.wrong);let c=0;
+  if(!counted.length){if(!Z.eph){Z.done=true;pzClear()}go('practice');return}
+  Z.done=true;if(!Z.eph)pzClear(true);anLogQuiz(Z,counted);const wrong=new Set(p.wrong);let c=0;
   // only answered questions count as attempted; blanks in an exam lower the exam score but are not "answered" or mistakes
   answered.forEach(i=>{const q=Z.qs[i],a=Z.answers[i],ok=a===q.ans;const s=p.stats[q.id]||[0,0];p.stats[q.id]=[s[0]+(ok?1:0),s[1]+1];
     if(ok){c++;wrong.delete(q.id);delete p.wp[q.id]}else{wrong.add(q.id);p.wp[q.id]=a}});
@@ -2121,6 +2184,19 @@ function vMistakes(){
    <div class="body">${w!==undefined&&q.opts[w]?`<div class="ans" style="color:var(--red)">${ic('x','s')}<span>You chose: ${q.opts[w]}</span></div>`:''}<div class="ans okc">${ic('check','s')}<span style="color:var(--tx)">${q.opts[q.ans]}</span></div><div class="explain" style="margin-top:10px"><div class="eb">${q.exp}</div></div>
    <div class="row" style="margin-top:14px;gap:6px"><button class="btn sm" onclick="startQuiz([${q.id}],'practice')">${ic('redo','s')}Try again</button>${repBtn('mcq',q.id)}</div></div></details>`}).join('')
   :`<div class="card empty"><div class="eic">${ic('check','l')}</div><h3>${all.length?'Nothing in this subject':'No mistakes yet'}</h3><p>${all.length?'Pick another subject above.':'Questions you get wrong will land here so you can come back to them.'}</p>${all.length?'':`<button class="btn pri" style="margin-top:18px" onclick="quick()">Start practising</button>`}</div>`}`;
+}
+
+/* ===================== BOOKMARKS ===================== */
+function bmList(){return [...new Set(App.prog.bmq||[])].map(id=>QBY[id]).filter(q=>q&&(App.isOwner||!isHid(q.id))).reverse()}
+function vBookmarks(){
+  const all=bmList(),f=S.bmMod||'all',list=all.filter(q=>f==='all'||q.mod===f),cnt=k=>all.filter(q=>q.mod===k).length;
+  return `<div class="head row between wrap" style="align-items:flex-end;gap:16px"><div><h1>Bookmarks</h1><p>Questions you starred with ☆. Newest first.</p></div>
+   ${list.length?`<div class="row wrap" style="gap:8px"><button class="btn pri" onclick="startQuiz(shuffle([${list.map(q=>q.id)}]),'practice')">${ic('play','s')}Practise ${list.length}</button></div>`:''}</div>
+  ${all.length?`<div class="chips" style="margin-bottom:18px"><span class="chip ${f==='all'?'on':''}" onclick="S.bmMod='all';keep()">All<span class="n">${all.length}</span></span>${Object.entries(QMOD).filter(([k])=>cnt(k)).map(([k,m])=>`<span class="chip ${f===k?'on':''}" onclick="S.bmMod=${jsArg(k)};keep()">${m.icon} ${esc(m.name)}<span class="n">${cnt(k)}</span></span>`).join('')}</div>`:''}
+  ${list.length?list.map(q=>`<details class="mk"><summary><span class="x bm">${ic('starf','s')}</span><div style="flex:1;min-width:0"><div style="font-weight:700;line-height:1.45">${q.q}</div><div class="row wrap" style="gap:6px;margin-top:8px"><span class="pill g">${esc(QMOD[q.mod]?QMOD[q.mod].name:q.mod)}</span><span class="pill">${esc(q.topic)}</span>${App.prog.wrong.includes(q.id)?'<span class="pill r">In mistakes</span>':''}</div></div><span class="chev">${ic('chev')}</span></summary>
+   <div class="body">${q.img?`<figure class="qimg"><img src="${esc(q.img)}" alt="Question image" loading="lazy"></figure>`:''}<div class="ans okc">${ic('check','s')}<span style="color:var(--tx)">${q.opts[q.ans]}</span></div><div class="explain" style="margin-top:10px"><div class="eb">${q.exp}</div></div>
+   <div class="row wrap" style="margin-top:14px;gap:6px"><button class="btn sm" onclick="startQuiz([${q.id}],'practice')">${ic('redo','s')}Try it</button><button class="btn sm ghost" onclick="togBm(${q.id})">${ic('x','s')}Remove bookmark</button>${repBtn('mcq',q.id)}</div></div></details>`).join('')
+  :`<div class="card empty"><div class="eic">${ic('star','l')}</div><h3>${all.length?'Nothing in this module':'No bookmarks yet'}</h3><p>${all.length?'Pick another module above.':'Tap the ☆ at the top of any question while practising to save it here.'}</p>${all.length?'':`<button class="btn pri" style="margin-top:18px" onclick="quick()">Start practising</button>`}</div>`}`;
 }
 
 /* ===================== OSPE ===================== */
