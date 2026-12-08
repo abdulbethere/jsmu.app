@@ -1648,25 +1648,53 @@ function aliasProg(d){if(!d||typeof MCQ_ALIAS==='undefined')return d;const st=d.
   if(Array.isArray(d.bmq))d.bmq=[...new Set(d.bmq.map(x=>MCQ_ALIAS[x]??x))];
   if(d.wp)for(const[o,k]of Object.entries(MCQ_ALIAS))if(d.wp[o]!=null){if(d.wp[k]==null)d.wp[k]=d.wp[o];delete d.wp[o]}
   return d}
-function cleanProg(d){const p=blankProg();if(!d)return p;d=aliasProg(d);return{...p,...d,wrong:[...new Set([...(Array.isArray(d.wrong)?d.wrong:[]),...(Array.isArray(d.wrongX)?d.wrongX:[])])].filter(x=>QBY[x]),wrongX:[...new Set([...(Array.isArray(d.wrong)?d.wrong:[]),...(Array.isArray(d.wrongX)?d.wrongX:[])])].filter(x=>!QBY[x]).slice(0,5000),wp:d.wp||{},stats:d.stats||{},hist:Array.isArray(d.hist)?d.hist:[],syl:Array.isArray(d.sylList)?Object.fromEntries(d.sylList.filter(k=>typeof k==='string').map(k=>[k,1])):{},ospeBest:d.ospeV===2?(d.ospeBest||{}):Object.fromEntries(Object.entries(d.ospeBest||{}).filter(([k])=>+k>=20&&+k<42).map(([k,v])=>[String(k-20),v])),ospeV:2,streak:d.streak||{last:'',count:0},correct:num(d.correct),attempted:num(d.attempted),mk:Array.isArray(d.mk)?d.mk.filter(x=>Number.isFinite(x)).slice(-1500):[],mh:Array.isArray(d.mh)?d.mh.filter(x=>x&&typeof x==='object').slice(-50):[]}}
+function cleanProg(d){const p=blankProg();if(!d)return p;d=aliasProg({...d});delete d.sv;return{...p,...d,wrong:[...new Set([...(Array.isArray(d.wrong)?d.wrong:[]),...(Array.isArray(d.wrongX)?d.wrongX:[])])].filter(x=>QBY[x]),wrongX:[...new Set([...(Array.isArray(d.wrong)?d.wrong:[]),...(Array.isArray(d.wrongX)?d.wrongX:[])])].filter(x=>!QBY[x]).slice(0,5000),wp:d.wp||{},stats:d.stats||{},hist:Array.isArray(d.hist)?d.hist:[],syl:Array.isArray(d.sylList)?Object.fromEntries(d.sylList.filter(k=>typeof k==='string').map(k=>[k,1])):{},ospeBest:d.ospeV===2?(d.ospeBest||{}):Object.fromEntries(Object.entries(d.ospeBest||{}).filter(([k])=>+k>=20&&+k<42).map(([k,v])=>[String(k-20),v])),ospeV:2,streak:d.streak||{last:'',count:0},correct:num(d.correct),attempted:num(d.attempted),mk:Array.isArray(d.mk)?d.mk.filter(x=>Number.isFinite(x)).slice(-1500):[],mh:Array.isArray(d.mh)?d.mh.filter(x=>x&&typeof x==='object').slice(-50):[]}}
 function profileDoc(){const p=App.profile;return{name:p.name,avatar:avOk(p.avatar)?p.avatar:'',color:COLORS.includes(p.color)?p.color:'',college:'',batch:'',bio:'',xp:calcXp(),correct:App.prog.correct,attempted:App.prog.attempted,ospe:ospeSum(),streak:App.prog.streak.count,updatedAt:Date.now()}}
-let saveChain=Promise.resolve();
+/* Progress sync.
+   Every save first writes the whole progress doc to this device (pp2_progPend, with a save number "sv"), then to Firestore.
+   The device copy is removed once Firestore accepts that save. If the cloud save fails (quota, offline, closed tab), the
+   device copy is still there on the next load, wins over the older cloud copy, and is pushed again. Other tabs in the same
+   browser pick up a newer save at once (storage event); another device's newer save is fetched when the tab comes back. */
+let saveChain=Promise.resolve(),saveT=0,syncRetryT=0,syncFails=0,lastPd='';
+function progDoc(){const gd=JSON.parse(JSON.stringify(App.prog));gd.sylList=Object.keys(gd.syl||{});delete gd.syl;delete gd.sv;return gd}
+function nextSv(){App.progSv=Math.max(Date.now(),num(App.progSv)+1);return App.progSv}
+function progPend(gd){lsSet('progPend',{u:App.uid,sv:gd.sv,d:gd})}
+function saveSoon(ms){if(!App.cloud||!App.progOk){saveAll();return}const gd=progDoc();gd.sv=nextSv();progPend(gd);clearTimeout(saveT);saveT=setTimeout(saveAll,ms||1500)}
+function saveFlush(){if(saveT){clearTimeout(saveT);saveT=0;saveAll()}}
+function syncFail(){syncFails++;if(!App.syncErr){App.syncErr=true;toast("Couldn't sync. Saved on this device, will retry")}
+  clearTimeout(syncRetryT);syncRetryT=setTimeout(()=>{if(App.syncErr)saveAll()},Math.min(600000,20000*Math.pow(3,syncFails-1)))}
+function syncOk(sv){syncFails=0;clearTimeout(syncRetryT);if(App.syncErr){App.syncErr=false;toast('Progress synced')}
+  const pd=lsGet('progPend',null);if(pd&&num(pd.sv)<=sv)lsSet('progPend',null)}
+/* a newer copy saved by another tab or device replaces this tab's copy (nothing in it is lost: it was saved before) */
+function progAdopt(d,sv){if(!d||num(sv)<=num(App.progSv))return false;App.prog=cleanProg(d);App.progSv=num(sv);
+  if(!['quiz','station','fstudy','onboard','loading'].includes(S.view))keep();return true}
+window.addEventListener('storage',e=>{try{if(!App.cloud||!App.progOk||e.key!=='pp2_'+lsK('progPend')||!e.newValue)return;const pd=JSON.parse(e.newValue);
+  if(pd&&pd.u===App.uid&&pd.d){clearTimeout(saveT);saveT=0;progAdopt(pd.d,pd.sv)}}catch(_){}});
+let progHidAt=0;
+document.addEventListener('visibilitychange',()=>{if(!App.cloud||!App.progOk)return;
+  if(document.hidden){progHidAt=Date.now();saveFlush();return}
+  if(App.syncErr)saveAll();
+  if(progHidAt&&Date.now()-progHidAt>120000&&!saveT){progHidAt=0;withTimeout(gRef().get(),10000).then(s=>{const d=s.exists?s.data():null;if(d&&!saveT)progAdopt(d,d.sv)}).catch(()=>{})}});
+window.addEventListener('pagehide',()=>{try{saveFlush()}catch(e){}});
+window.addEventListener('online',()=>{if(App.syncErr)saveAll()});
 function saveAll(){
   if(!App.profile)return;
   Object.assign(App.profile,{xp:calcXp(),correct:App.prog.correct,attempted:App.prog.attempted,ospe:ospeSum(),streak:App.prog.streak.count});
   if(!App.cloud){const lp=JSON.parse(JSON.stringify(App.prog));lp.sylList=Object.keys(lp.syl||{});delete lp.syl;lsSet('profile',App.profile);lsSet('prog',lp);return}
   if(!App.progOk)return;
-  const pd=profileDoc(),gd=JSON.parse(JSON.stringify(App.prog));gd.sylList=Object.keys(gd.syl||{});delete gd.syl;
+  clearTimeout(saveT);saveT=0;
+  const pd=profileDoc(),gd=progDoc(),sv=gd.sv=nextSv();progPend(gd);
   saveChain=saveChain.then(async()=>{
-    try{await gRef().set(gd)}catch(e){lsSet('prog',gd)}
+    try{await gRef().set(gd);syncOk(sv)}catch(e){syncFail()}
     if(App.readOnly)return;
-    try{await pRef().set(pd)}catch(e){
+    /* the leaderboard row only changes when the scores, name or avatar do (saves a Firestore write per syllabus tick) */
+    const pk=JSON.stringify({...pd,updatedAt:0});if(pk===lastPd)return;
+    try{await pRef().set(pd);lastPd=pk}catch(e){
       if(e&&e.code==='unavailable'){try{await new Promise(r=>setTimeout(r,800+Math.random()*800));await pRef().set(pd);return}catch(_){}}
       if(e&&e.code==='permission-denied'){}
       else if(e&&e.code==='invalid_argument'){App.readOnly=true;toast("Can't post to the leaderboard: ask the owner for edit access")}
       else if(e&&e.code==='quota_exceeded')toast('Leaderboard storage is full');
-      else toast("Couldn't sync. Saved on this device");
-      lsSet('prog',gd);
+      else if(!App.syncErr)toast("Couldn't update the leaderboard. Your progress is saved");
     }
   });
 }
@@ -1697,7 +1725,12 @@ async function init(){
     }
     if(!okLoad){ldDone(()=>{App.ready=false;S.view='loaderr';render()});return}
     App.progOk=true;
+    let pend=lsGet('progPend',null),push=false;
+    if(pend&&(pend.u!==uid||!pend.d||num(pend.sv)<=num(g&&g.sv))){lsSet('progPend',null);pend=null}
+    if(pend){g=pend.d;push=true}
+    App.progSv=num(g&&g.sv);
     App.profile=cleanProfile(p);App.prog=cleanProg(g);ldSet(.82);
+    if(push&&App.profile)setTimeout(()=>saveAll(),300);
     try{const ms=await withTimeout(App.db.doc('members/'+uid).get(),20000);App.member=ms.exists?cleanMember(ms.data()):null;
       const md=ms.exists?(ms.data()||{}):null,em=(App.me&&App.me.email)||'';App.memberYear=md&&YEARS[+md.year]?+md.year:0;
       if(md&&App.profile&&App.profile.name&&!App.readOnly&&(md.name!==App.profile.name||(em&&md.email!==em)))App.db.doc('members/'+uid).set({...md,name:App.profile.name,...(em?{email:em}:{}),updatedAt:num(md.updatedAt)||Date.now()}).catch(()=>{});
@@ -1715,6 +1748,7 @@ async function init(){
     for(const y of Object.keys(YEARS).map(Number).filter(y=>y!==YEAR)){try{const s=await withTimeout(rawDb().doc(profCol(y)+'/'+uid).get(),15000);if(s.exists){const d=cleanProfile(s.data());if(d&&d.name){App.profile={...d,xp:0,correct:0,attempted:0,ospe:0,streak:0};break}}}catch(e){}}}
   try{await withTimeout(loadYearContent(),15000)}catch(e){}
   FC.loaded=false;fcLoad();anLoad();
+  try{if(App.profile)pzSettle()}catch(e){}
   App.ready=true;S.view=!App.memberYear?'year':needsOnboard()?'onboard':'dash';
   try{const sp=mySpecial();if(sp&&App.profile&&!localStorage.getItem('spav_'+App.uid)){localStorage.setItem('spav_'+App.uid,'1');if(App.profile.avatar!==sp){App.profile.avatar=sp;saveAll()}}}catch(e){}
   setTimeout(()=>{stBoot();stRestore();const sh=(location.hash.match(/study=([A-Za-z0-9]{6})/)||[])[1];if(sh&&!needsOnboard()){history.replaceState(null,'',location.pathname);setTimeout(()=>stJoin(sh.toUpperCase()),1500)}},1600);
@@ -1738,7 +1772,9 @@ const TABS=FEAT.battle?['dash','practice','battle','ospe']:['dash','practice','s
 function moreSheet(){const nm=App.prog.wrong.length;modal(`<div class="row between" style="margin-bottom:12px"><h3 style="margin:0">More</h3><button class="btn ghost icon" style="width:34px;height:34px" onclick="closeModal()">${ic('x','s')}</button></div><div class="msheet">${navItems().filter(([k])=>!TABS.includes(k)).concat([['profile','Profile','user']]).map(([k,l,i])=>`<button onclick="go('${k}')">${ic(i)}${l}${k==='mistakes'&&nm?`<span class="pill r cnt">${nm}</span>`:''}${k==='reports'&&openCount()?`<span class="pill a cnt">${openCount()}</span>`:''}</button>`).join('')}<button onclick="yearModal()">${ic('swap')}Switch year · ${YC.short}</button><button onclick="toggleTheme();closeModal()">${ic(isLight()?'moon':'sun')}${isLight()?'Dark mode':'Light mode'}</button><button onclick="closeModal();signOut()">${ic('logout')}Sign out</button></div><a class="msig" href="${IG_URL}" target="_blank" rel="noopener"><span class="igdot">${ic('ig','s')}</span><span style="flex:1"><b>Follow @jsmu.app</b><small>on Instagram</small></span><span class="arr">↗</span></a>`)}
 const navItems=()=>App.isOwner?[...NAV,['reports','Reports','flag'],['members','Members','users'],['qadmin','Question bank','edit'],...(YEAR!==1?[['syladmin','Edit syllabus','list']]:[])]:NAV;
 function go(v){if(v==='ask')v='dash';if((v==='battle'&&!FEAT.battle)||(['flash','fstudy'].includes(v)&&!FEAT.flash)||(v==='notes'&&!FEAT.notes))v='dash';
-  if(S.view==='quiz'&&v!=='quiz'&&S.quiz&&!S.quiz.done&&!S.quiz.paused&&!S.quiz.eph){S.quiz.paused=1;pzPause(true);toast('Session paused. Resume it from Practice or Home')}
+  if(S.view==='quiz'&&v!=='quiz'&&S.quiz&&!S.quiz.done&&!S.quiz.paused){const Z=S.quiz;
+    if(Z.mode==='practice'&&Z.qs.every((_,i)=>Z.answers[i]!==undefined)){finishQuiz(true);toast('Session saved')}
+    else if(!Z.eph){Z.paused=1;pzPause(true);toast('Session paused. Resume it from Practice or Home')}}
   stopTimer();$('modal').innerHTML='';if(App.ready&&!App.cloud){S.view='gate';render();return}if(App.ready&&App.cloud&&!App.memberYear&&!['year','gate'].includes(v))v='year';if(App.ready&&App.cloud&&needsOnboard()&&!['onboard','gate'].includes(v)){v='onboard';initForm()}const from=S.view;S.view=v;if(v==='profile')initForm();if(v==='reports')loadInbox();if(v==='members')loadMembers();render();if(!NAV_POP)navPush(from,v);window.scrollTo(0,0)}
 /* Browser / phone Back button moves between pages inside the app instead of leaving the site.
    Back on an open dialog closes it; Back during a quiz asks to pause or end, like the ✕ button. */
@@ -2061,7 +2097,7 @@ function startQuiz(ids,mode,opt){
   const pz=pzGet();
   if(pz&&ids.length>=PZ_MIN&&!(opt&&opt.force)&&Object.keys(pz.a).length){S.pendStart={ids,mode,opt:{...(opt||{}),force:1}};
     modal(`<h3>You have a paused session</h3><p>${pzDesc(pz)}. Starting a new session will discard it.</p><div class="row wrap" style="justify-content:flex-end;gap:8px"><button class="btn ghost" onclick="closeModal()">Cancel</button><button class="btn" onclick="pzStartNew()">Discard and start new</button><button class="btn pri" onclick="pzResume()">${ic('play','s')}Resume paused</button></div>`);return}
-  S.quiz={mode,mock:(opt&&opt.mock)||'',qs:ids.map(id=>({...QBY[id],order:shuffle(QBY[id].opts.map((_,i)=>i))})),i:0,answers:{},left:(opt&&opt.secs)||ids.length*60,eph:ids.length<PZ_MIN};
+  S.quiz={mode,mock:(opt&&opt.mock)||'',qs:ids.map(id=>({...QBY[id],order:shuffle(QBY[id].opts.map((_,i)=>i))})),i:0,answers:{},left:(opt&&opt.secs)||ids.length*60,eph:ids.length<PZ_MIN,sc:{},lv0:level(calcXp()).n};
   if(!S.quiz.eph)pzClear(true);
   go('quiz');qRunTimer();pzLocal();
 }
@@ -2074,27 +2110,28 @@ function qRunTimer(){stopTimer();const Z=S.quiz;if(!Z||Z.mode!=='exam'||Z.done)r
    progress save (no extra Firestore reads). pzClr marks when the last session ended, so an older copy on another device is ignored. */
 const PZ_MIN=5;
 function pzSnap(){const Z=S.quiz;if(!Z||Z.done||Z.eph||!Z.qs||!Z.qs.length)return null;
-  return{v:1,u:App.uid||'',t:Math.max(Date.now(),num(App.prog&&App.prog.pzClr)+1),mode:Z.mode,mock:Z.mock||'',ids:Z.qs.map(q=>q.id),ord:Z.qs.map(q=>q.order),i:Z.i,a:{...Z.answers},left:Z.left,rv:{...(Z.rv||{})},tm:{...(Z.tm||{})}}}
+  return{v:1,u:App.uid||'',t:Math.max(Date.now(),num(App.prog&&App.prog.pzClr)+1),mode:Z.mode,mock:Z.mock||'',ids:Z.qs.map(q=>q.id),ord:Z.qs.map(q=>q.order),i:Z.i,a:{...Z.answers},left:Z.left,rv:{...(Z.rv||{})},tm:{...(Z.tm||{})},sc:{...(Z.sc||{})}}}
 function pzOk(z){return !!z&&typeof z==='object'&&z.v===1&&Array.isArray(z.ids)&&Array.isArray(z.ord)&&z.ids.length===z.ord.length&&z.ids.length>0&&['practice','exam'].includes(z.mode)&&z.a&&typeof z.a==='object'}
 function pzLocal(){const z=pzSnap();if(z)lsSet('pz',z)}
-function pzGet(){const clr=num(App.prog&&App.prog.pzClr);let best=null;
-  for(const z of [lsGet('pz',null),App.prog&&App.prog.pz]){if(!pzOk(z)||num(z.t)<=clr)continue;if(z.u&&App.uid&&z.u!==App.uid)continue;if(!z.ids.some(id=>QBY[id]))continue;if(!best||num(z.t)>num(best.t))best=z}
+function pzGet(raw){const clr=num(App.prog&&App.prog.pzClr);let best=null;
+  for(const z of [lsGet('pz',null),App.prog&&App.prog.pz]){if(!pzOk(z)||num(z.t)<=clr)continue;if(z.u&&App.uid&&z.u!==App.uid)continue;if(!z.ids.some(id=>QBY[id]))continue;if(!raw&&pzFull(z))continue;if(!best||num(z.t)>num(best.t))best=z}
   return best}
 function pzDesc(z){const n=z.ids.length,a=Object.keys(z.a).length,ago=Math.max(0,Date.now()-num(z.t)),m=Math.round(ago/60000);
   return `${z.mock&&typeof MOCK_INFO!=='undefined'&&MOCK_INFO[z.mock]?MOCK_INFO[z.mock].name+' mock':z.mode==='exam'?'Timed exam':'Practice'} · ${a} of ${n} answered${z.mode==='exam'?' · '+fmt(Math.max(0,num(z.left)))+' left':''} · paused ${m<1?'just now':m<60?m+' min ago':m<1440?Math.round(m/60)+' h ago':Math.round(m/1440)+' d ago'}`}
 function pzPause(sync){const z=pzSnap();if(!z)return;qTick();z.tm={...(S.quiz.tm||{})};lsSet('pz',z);if(sync&&App.prog){App.prog.pz=z;saveAll()}}
+function pzDrop(){const z=pzGet(true);if(z&&App.prog)pzScore(z);pzClear(true);if(App.prog)saveAll()}
 function pzClear(nosave){lsSet('pz',null);if(!App.prog)return;const had=!!App.prog.pz;delete App.prog.pz;App.prog.pzClr=Date.now();if(had&&!nosave)saveAll()}
 function pzResume(){closeModal();const z=pzGet();if(!z){toast('No paused session');return}
   const ks=z.ids.map((id,k)=>k).filter(k=>QBY[z.ids[k]]&&(App.isOwner||!isHid(z.ids[k])));if(!ks.length){pzClear();toast('Those questions are no longer available');keep();return}
-  const ans={},rv={},tm={};ks.forEach((k,j)=>{const q=QBY[z.ids[k]],o=Array.isArray(z.ord[k])&&z.ord[k].length===q.opts.length&&z.ord[k].every(x=>q.opts[x]!==undefined)?z.ord[k]:null;
+  const ans={},rv={},tm={},sc={};ks.forEach((k,j)=>{if(z.sc&&z.sc[k])sc[j]=1;const q=QBY[z.ids[k]],o=Array.isArray(z.ord[k])&&z.ord[k].length===q.opts.length&&z.ord[k].every(x=>q.opts[x]!==undefined)?z.ord[k]:null;
     if(o&&z.a[k]!=null&&q.opts[z.a[k]]!==undefined)ans[j]=+z.a[k];if(z.rv&&z.rv[k])rv[j]=1;if(z.tm&&z.tm[k])tm[j]=num(z.tm[k])});
   S.quiz={mode:z.mode,mock:z.mock||'',qs:ks.map(k=>{const q=QBY[z.ids[k]],o=z.ord[k];return{...q,order:Array.isArray(o)&&o.length===q.opts.length&&o.every(x=>q.opts[x]!==undefined)&&new Set(o).size===o.length?o.map(Number):shuffle(q.opts.map((_,i)=>i))}}),
-    i:Math.min(Math.max(0,num(z.i)),ks.length-1),answers:ans,rv,tm,left:z.mode==='exam'?Math.max(1,num(z.left)):ks.length*60};
+    i:Math.min(Math.max(0,num(z.i)),ks.length-1),answers:ans,rv,tm,sc,lv0:level(calcXp()).n,left:z.mode==='exam'?Math.max(1,num(z.left)):ks.length*60};
   /* practice: open on the first unanswered question at or after where they stopped */
   const Z=S.quiz;if(Z.mode==='practice'&&Z.answers[Z.i]!==undefined){const nx=Z.qs.findIndex((_,j)=>j>=Z.i&&Z.answers[j]===undefined);if(nx>=0)Z.i=nx}
   go('quiz');qRunTimer();pzLocal();toast('Resumed where you left off')}
-function pzStartNew(){const p=S.pendStart;S.pendStart=null;closeModal();pzClear();if(p)startQuiz(p.ids,p.mode,p.opt)}
-function pzDiscardAsk(){modal(`<h3>Discard paused session?</h3><p>${pzDesc(pzGet()||{ids:[],a:{},t:Date.now()})}. Answers in it won't be scored.</p><div class="row" style="justify-content:flex-end;gap:8px"><button class="btn ghost" onclick="closeModal()">Keep it</button><button class="btn danger" onclick="closeModal();pzClear();keep();toast('Paused session discarded')">Discard</button></div>`)}
+function pzStartNew(){const p=S.pendStart;S.pendStart=null;closeModal();pzDrop();if(p)startQuiz(p.ids,p.mode,p.opt)}
+function pzDiscardAsk(){modal(`<h3>Discard paused session?</h3><p>${pzDesc(pzGet()||{ids:[],a:{},t:Date.now()})}. ${(pzGet()||{}).mode==='exam'?"Answers in it won't be scored.":'Answers you already checked stay in your stats and Mistakes.'}</p><div class="row" style="justify-content:flex-end;gap:8px"><button class="btn ghost" onclick="closeModal()">Keep it</button><button class="btn danger" onclick="closeModal();pzDrop();keep();toast('Paused session discarded')">Discard</button></div>`)}
 function pzCard(){const z=pzGet();if(!z)return '';return `<div class="card pzc"><div class="pzi">${ic('clock')}</div><div style="flex:1;min-width:0"><b>Continue your paused session</b><div class="sm t3">${esc(pzDesc(z))}</div></div><div class="row" style="gap:8px"><button class="btn ghost sm" onclick="pzDiscardAsk()">Discard</button><button class="btn pri" onclick="pzResume()">${ic('play','s')}Resume</button></div></div>`}
 let pzSyncT=0;
 document.addEventListener('visibilitychange',()=>{if(!document.hidden||S.view!=='quiz')return;const z=pzSnap();if(!z)return;lsSet('pz',z);
@@ -2121,7 +2158,24 @@ function vQuiz(){qTick();pzLocal();
   ${!pr?`<div class="dots">${Z.qs.map((_,i)=>`<button class="dot ${Z.answers[i]!==undefined?'a':''} ${i===Z.i?'c':''} ${Z.rv&&Z.rv[i]?'rv':''}" onclick="S.quiz.i=${i};render()">${i+1}</button>`).join('')}</div>`:''}
   </div>`;
 }
-function pick(oi){const Z=S.quiz;if(Z.mode==='practice'&&Z.answers[Z.i]!==undefined)return;qTick();Z.answers[Z.i]=oi;render()}
+function pick(oi){const Z=S.quiz;if(Z.mode==='practice'&&Z.answers[Z.i]!==undefined)return;qTick();Z.answers[Z.i]=oi;
+  if(Z.mode==='practice'&&scoreAns(Z.qs[Z.i].id,oi)){Z.sc=Z.sc||{};Z.sc[Z.i]=1;saveSoon(10000)}render()}
+/* Practice: each answer goes into stats, Mistakes and XP as soon as it is checked ("saved to Mistakes" is shown right away),
+   so leaving, closing the tab or discarding a paused session never loses it. Z.sc marks the answers already scored.
+   Exam answers are scored on submit only. */
+function scoreAns(id,a){const p=App.prog,q=QBY[id];if(!p||!q||a==null)return false;const ok=+a===q.ans,s=p.stats[id]||[0,0];p.stats[id]=[num(s[0])+(ok?1:0),num(s[1])+1];
+  if(ok){p.wrong=p.wrong.filter(x=>x!==id);delete p.wp[id];p.correct++}else{if(!p.wrong.includes(id))p.wrong=[...p.wrong,id];p.wp[id]=+a}
+  p.attempted++;bumpStreak();return true}
+/* score what a practice snapshot still has unscored (old paused sessions, or discarding one) */
+function pzScore(z){if(!pzOk(z)||z.mode!=='practice')return 0;let n=0,c=0;
+  Object.keys(z.a).forEach(k=>{if(z.sc&&z.sc[k])return;const id=z.ids[k];if(!QBY[id])return;const q=QBY[id],a=+z.a[k],o=z.ord[k];
+    if(!Array.isArray(o)||q.opts[a]===undefined)return;if(scoreAns(id,a)){n++;if(a===q.ans)c++}z.sc=z.sc||{};z.sc[k]=1});
+  return n}
+const pzFull=z=>z.mode==='practice'&&z.ids.every((_,k)=>z.a[k]!=null);
+/* a practice session with every question answered is finished, not paused: score it and drop it (no "paused session" popup) */
+function pzSettle(){const z=pzGet(true);if(!z||!pzFull(z))return false;pzScore(z);
+  const n=z.ids.length,c=z.ids.filter((id,k)=>QBY[id]&&+z.a[k]===QBY[id].ans).length;App.prog.hist=[...App.prog.hist,{t:Date.now(),c,n,m:'practice',tot:n}].slice(-30);
+  pzClear(true);saveAll();return true}
 function confirmFinish(){const un=S.quiz.qs.length-Object.keys(S.quiz.answers).length,rv=Object.keys(S.quiz.rv||{}).length;modal(`<h3>Submit exam?</h3><p>${un?`${un} question${un>1?'s are':' is'} unanswered and will be marked wrong.`:'All questions answered. Nice work.'}${rv?` ${rv} question${rv>1?'s are':' is'} marked for review.`:''}</p><div class="row" style="justify-content:flex-end"><button class="btn ghost" onclick="closeModal()">Keep going</button><button class="btn pri" onclick="finishQuiz()">Submit</button></div>`)}
 function confirmQuit(){const Z=S.quiz,n=Object.keys(Z.answers).length,canP=!Z.eph&&Z.i<Z.qs.length&&(n<Z.qs.length||Z.mode==='exam');
   const pz=canP?`<button class="btn" onclick="pzExit()">${ic('clock','s')}Pause</button>`:'';
@@ -2129,20 +2183,19 @@ function confirmQuit(){const Z=S.quiz,n=Object.keys(Z.answers).length,canP=!Z.ep
   else modal(`<h3>${canP&&Z.mode==='exam'?'Pause the exam?':'Leave without saving?'}</h3><p>${Z.mode==='exam'?(canP?'<b>Pause</b> stops the timer and keeps your answers so you can continue later. Answers are only scored when you submit.':'Exam answers are only saved when you submit.'):'You haven\'t answered anything yet.'}</p><div class="row wrap" style="justify-content:flex-end;gap:8px"><button class="btn ghost" onclick="closeModal()">Stay</button>${Z.mode==='exam'?pz:''}<button class="btn danger" onclick="pzLeave()">${Z.mode==='exam'&&n?'Discard':'Leave'}</button></div>`)}
 function pzLeave(){const Z=S.quiz;if(Z&&!Z.eph){Z.done=1;pzClear()}closeModal();go('practice')}
 function bumpStreak(){const p=App.prog,t=today(),y=new Date();y.setDate(y.getDate()-1);if(p.streak.last===t)return;p.streak={last:t,count:p.streak.last===today(y)?p.streak.count+1:1}}
-function finishQuiz(){
-  stopTimer();closeModal();const Z=S.quiz,p=App.prog;
+function finishQuiz(silent){
+  stopTimer();if(!silent)closeModal();const Z=S.quiz,p=App.prog;
   if(!Z||Z.done)return;            // a double tap or the timer firing at the same moment must not count the session twice
   const counted=Z.qs.map((q,i)=>i).filter(i=>Z.mode==='exam'||Z.answers[i]!==undefined);
   const answered=counted.filter(i=>Z.answers[i]!==undefined);
-  if(!counted.length){if(!Z.eph){Z.done=true;pzClear()}go('practice');return}
-  Z.done=true;if(!Z.eph)pzClear(true);anLogQuiz(Z,counted);const wrong=new Set(p.wrong);let c=0;
-  // only answered questions count as attempted; blanks in an exam lower the exam score but are not "answered" or mistakes
-  answered.forEach(i=>{const q=Z.qs[i],a=Z.answers[i],ok=a===q.ans;const s=p.stats[q.id]||[0,0];p.stats[q.id]=[s[0]+(ok?1:0),s[1]+1];
-    if(ok){c++;wrong.delete(q.id);delete p.wp[q.id]}else{wrong.add(q.id);p.wp[q.id]=a}});
-  const before=level(calcXp()).n;
-  p.wrong=[...wrong];p.correct+=c;p.attempted+=answered.length;
+  if(!counted.length){if(!Z.eph){Z.done=true;pzClear()}if(!silent)go('practice');return}
+  Z.done=true;if(!Z.eph)pzClear(true);anLogQuiz(Z,counted);let c=0;
+  // only answered questions count as attempted; blanks in an exam lower the exam score but are not "answered" or mistakes.
+  // Practice answers were scored when they were checked (Z.sc); only the rest is scored here.
+  const before=num(Z.lv0)||level(calcXp()).n;
+  answered.forEach(i=>{const q=Z.qs[i],a=Z.answers[i];if(a===q.ans)c++;if(!(Z.sc&&Z.sc[i])){scoreAns(q.id,a);Z.sc=Z.sc||{};Z.sc[i]=1}});
   p.hist=[...p.hist,{t:Date.now(),c,n:answered.length,m:Z.mode,tot:counted.length}].slice(-30);bumpStreak();
-  Z.counted=counted;Z.correct=c;Z.xp=c*10;Z.levelUp=level(calcXp()).n>before;if(Z.mock){const P=App.prog;P.mk=[...(P.mk||[]),...Z.qs.map(q=>q.id)].slice(-1500);P.mh=[...(P.mh||[]),{p:Z.mock,t:Date.now(),s:Math.round(c/Z.qs.length*100),n:Z.qs.length}].slice(-50)}saveAll();go('results');
+  Z.counted=counted;Z.correct=c;Z.xp=c*10;Z.levelUp=level(calcXp()).n>before;if(Z.mock){const P=App.prog;P.mk=[...(P.mk||[]),...Z.qs.map(q=>q.id)].slice(-1500);P.mh=[...(P.mh||[]),{p:Z.mock,t:Date.now(),s:Math.round(c/Z.qs.length*100),n:Z.qs.length}].slice(-50)}saveAll();if(!silent)go('results');
 }
 function vResults(){
   const Z=S.quiz,n=Z.counted.length,pct=Math.round(Z.correct/n*100);
@@ -3305,7 +3358,7 @@ const sylDone=k=>!!(App.prog.syl&&App.prog.syl[k]);
 function sylStats(m){if(YEAR!==1)return trStats(m);let d=0,n=0;(SYL[m]||[]).forEach((G,gi)=>G.t.forEach((_,ti)=>{n++;if(sylDone(sylKey(m,gi,ti)))d++}));return{d,n,p:n?Math.round(d/n*100):0}}
 function sylAll(){let d=0,n=0;Object.keys(YEAR!==1?QMOD:MODULES).forEach(m=>{const s=sylStats(m);d+=s.d;n+=s.n});return{d,n,p:n?Math.round(d/n*100):0}}
 let sylT=null;
-function sylSave(){clearTimeout(sylT);sylT=setTimeout(()=>saveAll(),1200)}
+function sylSave(){saveSoon(1500)}
 function togTopicDone(k,el){App.prog.syl=App.prog.syl||{};if(App.prog.syl[k])delete App.prog.syl[k];else App.prog.syl[k]=1;sylSave();if(el&&!S.sylHide){el.classList.toggle('done',!!App.prog.syl[k]);sylCounts()}else keep()}
 function sylCounts(){const y=window.scrollY;const m=S.sylMod;document.querySelectorAll('[data-sylg]').forEach(n=>{const gi=+n.dataset.sylg,G=SYL[m][gi],dn=G.t.filter((_,ti)=>sylDone(sylKey(m,gi,ti))).length;n.textContent=dn+'/'+G.t.length+' done'});const ms=sylStats(m),a=sylAll();const h=$('sylhead');if(h)h.textContent=MODULES[m].paper+' · '+ms.d+'/'+ms.n+' topics done';const bar=$('sylbar');if(bar)bar.style.width=ms.p+'%';const ov=$('sylov');if(ov)ov.innerHTML=a.d+' of '+a.n;const r=$('sylring');if(r){r.style.setProperty('--p',a.p);r.firstChild.textContent=a.p+'%'}document.querySelectorAll('[data-sylm]').forEach(n=>{const s=sylStats(n.dataset.sylm);n.querySelector('i').style.width=s.p+'%';n.querySelector('.xs').textContent=s.p+'%'})}
 function togGroup(m,gi){App.prog.syl=App.prog.syl||{};const G=SYL[m][gi],all=G.t.every((_,ti)=>sylDone(sylKey(m,gi,ti)));G.t.forEach((_,ti)=>{const k=sylKey(m,gi,ti);if(all)delete App.prog.syl[k];else App.prog.syl[k]=1});sylSave();keep()}
