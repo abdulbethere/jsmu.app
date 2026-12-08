@@ -34,6 +34,7 @@ async def main():
     b=await p.chromium.launch(executable_path='/usr/bin/google-chrome',args=['--no-sandbox'])
     async def mk(email,uid,seed=None):
       ctx=await b.new_context(viewport={'width':1366,'height':860})
+      await ctx.add_init_script("localStorage.setItem('jsmu_igpop',JSON.stringify({t:Date.now(),f:1}))")  # no Instagram popup here (tests/test_igpop.py covers it)
       await ctx.route('https://www.gstatic.com/firebasejs/**',lambda r:r.fulfill(status=200,content_type='application/javascript',body=MOCK if 'app-compat' in r.request.url else '/*noop*/'))
       await ctx.route('https://fonts.googleapis.com/**',lambda r:r.fulfill(status=200,content_type='text/css',body=''))
       await ctx.route('wss://**',lambda r:r.abort())

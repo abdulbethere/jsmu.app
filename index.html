@@ -1298,6 +1298,30 @@ a.nav{text-decoration:none}
 .msig .igdot{width:36px;height:36px;background:linear-gradient(135deg,#F6E7CC,#D9B98C);color:#3E1726}
 @media(min-width:760px){.igban{display:grid;grid-template-columns:1fr auto;grid-template-areas:"k cta" "t cta" "p cta";column-gap:28px;align-items:center;padding:22px 26px 22px 26px}.igban .igk{grid-area:k}.igban h3{grid-area:t}.igban p{grid-area:p;margin:0;max-width:52ch}.igban .igcta{grid-area:cta;height:46px;padding:0 20px;font-size:15px}.igban .igbg{right:auto;left:62%;bottom:-40px}}
 .dash-top+.igban,.igban{margin-top:16px}
+/* ---- Instagram follow popup (once per visitor, see igPop*) ---- */
+#modal .modal .card.igpop{position:relative;overflow:hidden;max-width:400px;padding:26px 24px 20px;text-align:center;color:#FBF3E8;border:0!important;
+  background:radial-gradient(120% 120% at 100% 0%,rgba(217,185,140,.36) 0%,rgba(217,185,140,0) 55%),linear-gradient(150deg,#2A0D18 0%,#48202F 50%,#6B2A3C 100%)!important;
+  box-shadow:0 30px 70px -30px rgba(20,5,10,.9),inset 0 1px 0 rgba(255,255,255,.08)}
+.igpop .igbg{position:absolute;left:-18px;bottom:-40px;width:110px;height:300px;opacity:.10;transform:rotate(10deg);pointer-events:none}
+.igpop .igbg svg{width:100%;height:100%}.igpop .igbg path{fill:#F5E6CF!important;stroke:#F5E6CF!important}
+.igpop .igpx{position:absolute;top:12px;right:12px;width:34px;height:34px;border-radius:50%;border:0;display:grid;place-items:center;cursor:pointer;color:rgba(251,243,232,.8);background:rgba(255,255,255,.09)}
+.igpop .igpx:hover{background:rgba(255,255,255,.18);color:#fff}
+.igpop .logo{justify-content:center;cursor:default;margin:2px 0 18px}
+.igpop .logo .wm{color:#FFF8EE!important;font-size:24px!important}.igpop .logo .wm em{color:#D9C5A5!important}
+.igpop .logo .mk{height:34px}
+.igpop .logo .mk svg.rod path:first-child{fill:#F2EAE0!important;stroke:#F2EAE0!important}.igpop .logo .mk svg.rod path:last-child{fill:#6FA87B!important;stroke:#6FA87B!important}
+.igpop .igav{width:74px;height:74px;margin:0 auto 14px;border-radius:50%;padding:3px;background:linear-gradient(135deg,#F6E3C2,#E2B79E 50%,#B26A6F)}
+.igpop .igav span{width:100%;height:100%;border-radius:50%;display:grid;place-items:center;background:#3E1726;color:#F6E3C2}
+.igpop .igav svg{width:32px;height:32px}
+.igpop .igk{font-size:10.5px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:#D9B98C;margin-bottom:6px}
+.modal .igpop h3{font-family:Outfit,Inter,sans-serif;font-size:26px;line-height:1.15;margin:0 0 8px;color:#FFF8EE;letter-spacing:-.02em;font-weight:700}
+.igpop h3 span{background:linear-gradient(90deg,#F2D7AE,#E7B9A6);-webkit-background-clip:text;background-clip:text;color:transparent}
+.modal .igpop p{margin:0 auto 16px;font-size:14px;line-height:1.5;color:rgba(251,243,232,.8);max-width:30ch}
+.igpop .igchips{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin:0 0 20px}
+.igpop .igchips span{font-size:12px;font-weight:650;padding:5px 10px;border-radius:99px;color:#F6E3C2;background:rgba(255,255,255,.08);border:1px solid rgba(246,227,194,.18)}
+.igpop .igcta{display:flex;justify-content:center;width:100%;height:48px;font-size:15.5px;border-radius:14px}
+.igpop .iglater{display:block;width:100%;margin-top:8px;padding:10px;border:0;background:none;cursor:pointer;font:inherit;font-size:13.5px;font-weight:600;color:rgba(251,243,232,.62)}
+.igpop .iglater:hover{color:#FFF8EE}
 /* ---- mobile browser fixes ---- */
 html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 @media (hover:none) and (pointer:coarse){input:not([type=checkbox]):not([type=radio]):not([type=range]),select,textarea{font-size:16px!important}}
@@ -1755,6 +1779,7 @@ async function init(){
   if(FEAT.battle)setTimeout(()=>{btBoot();const h=(location.hash.match(/battle=([A-Za-z0-9]{6})/)||[])[1];if(h&&!needsOnboard()){history.replaceState(null,'',location.pathname);btJoin(h.toUpperCase())}},1200);
   if(S.view==='onboard')initForm();
   ldDone(render);
+  igPopArm();
 }
 function subscribeBoard(){
   const t=setTimeout(()=>{if(App.boardState==='loading'){App.boardState='slow';if(['dash','board'].includes(S.view))render()}},10000);
@@ -1831,6 +1856,36 @@ function igCard(){return `<div class="igban">
   <p>New MCQs, OSPE stations and exam-week tips, posted there first.</p>
   <a class="igcta" href="${IG_URL}" target="_blank" rel="noopener">${ic('ig','s')}Follow on Instagram<span class="arr">↗</span></a>
  </div>`}
+/* Instagram follow popup: shown once per browser (all years), a few seconds after the app opens.
+   Never over a quiz, OSPE station, flashcard study, battle, study room, sign-in/onboarding, or another popup.
+   Stored in localStorage jsmu_igpop {t: last shown, f: 1 if they tapped Follow}. Comes back after IGPOP_GAP if they didn't follow. */
+const IGPOP_KEY='jsmu_igpop',IGPOP_GAP=30*864e5,IGPOP_VIEWS=['dash','practice','board','profile','syllabus','bookmarks','mistakes','analytics','trends','notes','ospe','flash','viva','results','circres'];
+function igPopDue(){try{const r=JSON.parse(localStorage.getItem(IGPOP_KEY)||'null');if(!r)return true;if(r.f)return false;return Date.now()-(+r.t||0)>IGPOP_GAP}catch(e){return true}}
+function igPopMark(f){try{const r=JSON.parse(localStorage.getItem(IGPOP_KEY)||'null')||{};localStorage.setItem(IGPOP_KEY,JSON.stringify({t:Date.now(),f:f?1:(r.f||0)}))}catch(e){}}
+function igPopSafe(){if(!App.ready||!App.profile||document.hidden||!IGPOP_VIEWS.includes(S.view))return false;
+  if($('modal')&&$('modal').innerHTML.trim())return false;if($('zoomv'))return false;
+  if(S.quiz&&!S.quiz.done&&!S.quiz.paused&&S.view==='quiz')return false;
+  try{if(typeof ST!=='undefined'&&ST.code&&ST.room)return false}catch(e){}
+  return true}
+function igPopArm(){if(igPopArm.on||!igPopDue())return;igPopArm.on=1;let n=0;
+  const tick=()=>{if(!igPopDue())return;if(igPopSafe()){igPopShow();return}if(++n<40)igPopArm.t=setTimeout(tick,3000)};
+  igPopArm.t=setTimeout(tick,4000)}
+function igPopShow(){igPopMark(0);
+  modal(`<div class="igbg" aria-hidden="true">${ROD}</div>
+  <button class="igpx" onclick="igPopClose()" aria-label="Close">${ic('x','s')}</button>
+  <div class="logo" aria-label="jsmu.app">${LOGO}</div>
+  <div class="igav" aria-hidden="true"><span>${ic('ig')}</span></div>
+  <div class="igk">We're on Instagram</div>
+  <h3 id="igpt">Follow <span>@jsmu.app</span></h3>
+  <p>New MCQs, OSPE stations and exam-week tips go up there first. It's free, like the site.</p>
+  <div class="igchips"><span>Past-paper drops</span><span>Exam-week tips</span><span>New features</span></div>
+  <a class="igcta" href="${IG_URL}" target="_blank" rel="noopener" onclick="igPopFollow()">${ic('ig','s')}Follow on Instagram<span class="arr">↗</span></a>
+  <button class="iglater" onclick="igPopClose()">Maybe later</button>`,'igpop');
+  const c=document.querySelector('#modal .card');if(c){c.setAttribute('role','dialog');c.setAttribute('aria-modal','true');c.setAttribute('aria-labelledby','igpt')}
+  const b=document.querySelector('#modal .igcta');if(b)try{b.focus({preventScroll:true})}catch(e){}}
+function igPopFollow(){igPopMark(1);setTimeout(closeModal,150)}
+function igPopClose(){closeModal()}
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&document.querySelector('#modal .igpop'))igPopClose()});
 const FOOTER=()=>`<footer class="foot"><div class="figp">${igIc('soft')}</div><p class="ftag"><b>jsmu.app</b> · The app to ace your exams. Made for JSMU students.</p><p>jsmu.app is an independent student project and is <b>not affiliated with Jinnah Sindh Medical University</b> or jsmu.edu.pk.</p>
 <details><summary>Disclaimer</summary><p>jsmu.app is run by students and is not endorsed by, sponsored by, or officially connected to Jinnah Sindh Medical University (JSMU). "JSMU" is used only to describe the syllabus this site helps students revise. All questions, OSPE stations and explanations are prepared independently for revision only. They are not official university material and may contain errors, so always check your lectures, study guides and faculty. Spotted a mistake? Tap <b>Report</b> on any question.</p></details>
 <p class="cp">© ${new Date().getFullYear()} jsmu.app</p></footer>`;
