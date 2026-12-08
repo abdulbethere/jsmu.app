@@ -2,7 +2,7 @@ import shutil,os,re,json
 SRC=os.environ.get('JSMU_SRC') or os.path.dirname(os.path.dirname(os.path.abspath(__file__)));OUT=os.environ.get('JSMU_OUT') or SRC+'/deploy'
 if os.path.exists(OUT):shutil.rmtree(OUT)
 os.makedirs(OUT)
-for d in ['img','data','js']:shutil.copytree(f'{SRC}/{d}',f'{OUT}/{d}')
+for d in ['img','data','js','atlas']:shutil.copytree(f'{SRC}/{d}',f'{OUT}/{d}')
 shutil.copy(SRC+'/fb/firebase-adapter.js',f'{OUT}/js/firebase-adapter.js')
 shutil.copy(SRC+'/fb/config.js',f'{OUT}/js/config.js')
 h=open(f'{SRC}/index.html').read()
