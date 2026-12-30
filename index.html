@@ -1236,6 +1236,7 @@ button.ank{cursor:pointer;transition:border-color .15s,transform .15s}button.ank
 @keyframes ldpre{from{height:4%}to{height:32%}}
 .lds path{fill:#2F5D3A;stroke:#2F5D3A}
 [data-theme=dark] .lds path{fill:#6FA87B;stroke:#6FA87B}
+.yrgo{font-size:15px;font-weight:650;color:var(--tx2,var(--tx,#141414));margin:0;text-align:center;padding:0 20px}
 .ldn{font-family:Outfit,Inter,system-ui,sans-serif;font-weight:700;font-size:19px;letter-spacing:-.01em;color:var(--tx,#141414);display:flex;gap:4px}
 .ldn em{font-style:normal;color:var(--g,#6B1E2E)}
 @media (prefers-reduced-motion:reduce){.ldf,.ldf.pre{transition:none;animation:none}}
@@ -1387,6 +1388,8 @@ textarea.sainp{height:auto;padding:10px 12px;width:100%;resize:vertical}
 window.JSMU_YEARS={1:['data/mcqs.js','data/mock.js','data/notes.js','data/fc_clin.js'],2:['data/y2/mcqs.js','data/y2/syllabus.js'],3:['data/y3/mcqs.js','data/y3/syllabus.js','data/y3/ospe.js'],4:['data/y4/mcqs.js']};
 window.JSMU_YEAR=(function(){try{var v=JSON.parse(localStorage.getItem('pp2_year'));return JSMU_YEARS[v]?+v:1}catch(e){return 1}})();
 JSMU_YEARS[JSMU_YEAR].forEach(function(f){var v=(window.JSMU_V||{})[f];document.write('<script src="'+f+(v?'?v='+v:'')+'"><\/script>')});
+/* arriving from a year switch: the loader keeps the same caption across the reload (see chooseYear) */
+try{var _ys=JSON.parse(sessionStorage.getItem('jsmu_ysw'));if(_ys&&_ys.y===JSMU_YEAR){var _yp=document.createElement('p');_yp.className='yrgo';_yp.textContent=_ys.n;document.getElementById('ldw').appendChild(_yp)}}catch(e){}
 </script>
 <script>
 
@@ -1752,13 +1755,17 @@ async function init(){
     try{App.me=await user.me()}catch(e){}ldSet(.65);
     try{if(user.can){const c=await user.can('data.write');if(c===false)App.readOnly=true}}catch(e){}
     try{App.isOwner=!!(await user.isOwner())}catch(e){}
-    try{const rs=await withTimeout(App.db.doc('reports/'+uid).get());if(rs.exists&&Array.isArray(rs.data().items))App.myReports=rs.data().items}catch(e){}
+    /* these reads don't depend on each other, so they run together (each one alone costs a round trip on every load and year switch) */
+    const quiet=p=>{p.catch(()=>{});return p};
+    const repP=quiet(withTimeout(App.db.doc('reports/'+uid).get())),memP=quiet(withTimeout(App.db.doc('members/'+uid).get(),20000)),yrP=quiet(withTimeout(loadYearContent(),15000));
     let p=null,g=null,okLoad=false;
     for(let a=0;a<3&&!okLoad;a++){
       try{const [ps,gs]=await withTimeout(Promise.all([pRef().get(),gRef().get()]),20000);p=ps.exists?ps.data():null;g=gs.exists?gs.data():null;okLoad=true}
       catch(e){if(a<2)await new Promise(r=>setTimeout(r,1500*(a+1)))}
     }
     if(!okLoad){ldDone(()=>{App.ready=false;S.view='loaderr';render()});return}
+    try{const rs=await repP;if(rs.exists&&Array.isArray(rs.data().items))App.myReports=rs.data().items}catch(e){}
+    try{await yrP}catch(e){}/* before cleanProg: it needs to know the admin-added questions */
     App.progOk=true;
     let pend=lsGet('progPend',null),push=false;
     if(pend&&(pend.u!==uid||!pend.d||num(pend.sv)<=num(g&&g.sv))){lsSet('progPend',null);pend=null}
@@ -1766,10 +1773,13 @@ async function init(){
     App.progSv=num(g&&g.sv);
     App.profile=cleanProfile(p);App.prog=cleanProg(g);ldSet(.82);
     if(push&&App.profile)setTimeout(()=>saveAll(),300);
-    try{const ms=await withTimeout(App.db.doc('members/'+uid).get(),20000);App.member=ms.exists?cleanMember(ms.data()):null;
+    try{const ms=await memP;App.member=ms.exists?cleanMember(ms.data()):null;
       const md=ms.exists?(ms.data()||{}):null,em=(App.me&&App.me.email)||'';App.memberYear=md&&YEARS[+md.year]?+md.year:0;
-      if(md&&App.profile&&App.profile.name&&!App.readOnly&&(md.name!==App.profile.name||(em&&md.email!==em)))App.db.doc('members/'+uid).set({...md,name:App.profile.name,...(em?{email:em}:{}),updatedAt:num(md.updatedAt)||Date.now()}).catch(()=>{});
-    }catch(e){App.member=cleanMember(lsGet('member_'+uid,null))}
+      /* a year picked on this device that the account hasn't taken yet wins, unless a later switch was saved from another device */
+      const yp=yearTo();let ny=0;if(yp){if(App.memberYear===yp.y||num(md&&md.yearAt)>num(yp.t))lsSet('yearTo',null);else ny=App.memberYear=yp.y}
+      const nn=md&&App.profile&&App.profile.name&&(md.name!==App.profile.name||(em&&md.email!==em));
+      if(!App.readOnly){if(ny)saveYear(ny,yp.t);else if(nn)memWrite(d=>({...d,name:App.profile.name,...(em?{email:em}:{}),updatedAt:num(d.updatedAt)||Date.now()}))}
+    }catch(e){App.member=cleanMember(lsGet('member_'+uid,null));const yp=yearTo();App.memberYear=yp?yp.y:YEARS[+lsGet('year',0)]?+lsGet('year',0):0}
     subscribeBoard();loadHidden();
     if(App.isOwner)loadInbox();
   }else{
@@ -1778,13 +1788,12 @@ async function init(){
   if(App.guest)return;
   /* the year saved on the account wins (e.g. switched on another device) */
   if(App.memberYear&&App.memberYear!==YEAR){lsSet('year',App.memberYear);location.reload();return}
-  if(YEAR!==1&&App.memberYear)lsSet('year',YEAR);
+  if(App.memberYear)lsSet('year',YEAR);
   if(!App.profile){/* first visit to this year: carry over name and avatar from another year, start with 0 XP */
     for(const y of Object.keys(YEARS).map(Number).filter(y=>y!==YEAR)){try{const s=await withTimeout(rawDb().doc(profCol(y)+'/'+uid).get(),15000);if(s.exists){const d=cleanProfile(s.data());if(d&&d.name){App.profile={...d,xp:0,correct:0,attempted:0,ospe:0,streak:0};break}}}catch(e){}}}
-  try{await withTimeout(loadYearContent(),15000)}catch(e){}
   FC.loaded=false;fcLoad();anLoad();
   try{if(App.profile)pzSettle()}catch(e){}
-  App.ready=true;S.view=!App.memberYear?'year':needsOnboard()?'onboard':'dash';
+  App.ready=true;S.view=!App.memberYear?'year':needsOnboard()?'onboard':yearView();
   try{const sp=mySpecial();if(sp&&App.profile&&!localStorage.getItem('spav_'+App.uid)){localStorage.setItem('spav_'+App.uid,'1');if(App.profile.avatar!==sp){App.profile.avatar=sp;saveAll()}}}catch(e){}
   setTimeout(()=>{stBoot();stRestore();const sh=(location.hash.match(/study=([A-Za-z0-9]{6})/)||[])[1];if(sh&&!needsOnboard()){history.replaceState(null,'',location.pathname);setTimeout(()=>stJoin(sh.toUpperCase()),1500)}},1600);
   if(FEAT.battle)setTimeout(()=>{btBoot();const h=(location.hash.match(/battle=([A-Za-z0-9]{6})/)||[])[1];if(h&&!needsOnboard()){history.replaceState(null,'',location.pathname);btJoin(h.toUpperCase())}},1200);
@@ -2007,7 +2016,7 @@ function saveProfile(first){
   if(!SESSIONS.includes(session)){toast('Please select your batch');$('fsess')?.focus();return}
   App.profile={...(App.profile||{}),name,avatar:avOk(f.avatar)?f.avatar:'',color:COLORS.includes(f.color)?f.color:''};App.member={uni,session};
   lsSet('member_'+App.uid,App.member);
-  if(App.cloud)App.db.doc('members/'+App.uid).set({uni,session,name,year:App.memberYear||YEAR,updatedAt:Date.now()}).catch(()=>toast("Couldn't save your university details. Please try again later"));
+  if(App.cloud)memChain=memChain.then(()=>App.db.doc('members/'+App.uid).set({uni,session,name,year:App.memberYear||YEAR,updatedAt:Date.now()})).catch(()=>toast("Couldn't save your university details. Please try again later"));
   saveAll();if(!first)syncIdentity();toast(first?`Welcome, ${name.split(' ')[0]}!`:'Profile saved');go('dash');btReauth();stReauth();
 }
 function vProfile(){
@@ -4083,13 +4092,30 @@ function vYear(){
   </div></div>`}
 function yearModal(){modal(`<h3>Switch academic year</h3><p class="sm t2">Each year keeps its own progress, bookmarks, MCQ history, analytics and leaderboard. Nothing is lost when you switch.</p><div class="ymini">${Object.values(YEARS).map(Y=>`<button class="ycard sm y${Y.n} ${Y.n===YEAR?'cur':''}" onclick="${Y.n===YEAR?'closeModal()':`chooseYear(${Y.n})`}"><span class="yico" aria-hidden="true">${YMETA[Y.n].ic}</span><span class="ymid"><b class="ytt">${Y.name}</b><span class="ydesc">${YMETA[Y.n].mods}</span></span>${Y.n===YEAR?'<span class="pill g">Current</span>':ic('arrow','s')}</button>`).join('')}</div><div class="row" style="justify-content:flex-end;margin-top:14px"><button class="btn ghost" onclick="closeModal()">Close</button></div>`)}
 let yearBusy=false;
+/* The year picked on this device is kept in pp2_yearTo {u,y,t} until the account (members/<uid>.year) has it.
+   So a slow or failed write can't undo a switch: the next load uses this copy and sends it again. */
+const yearTo=()=>{const p=lsGet('yearTo',null);return p&&p.u===App.uid&&YEARS[p.y]?p:null};
+let memChain=Promise.resolve();/* one write to members/<uid> at a time, each on top of the last */
+function memWrite(f){memChain=memChain.then(async()=>{const r=App.db.doc('members/'+App.uid),s=await withTimeout(r.get(),10000);await r.set(f(s.exists?(s.data()||{}):{}));return true}).catch(()=>false);return memChain}
+function saveYear(y,t){return memWrite(d=>({...d,year:y,yearAt:t,updatedAt:num(d.updatedAt)||Date.now()})).then(ok=>{const p=yearTo();if(ok&&p&&p.y===y&&p.t===t)lsSet('yearTo',null)})}
+/* fetch the next year's files while the last answers are being saved, so the reload finds them in the browser cache */
+function yearPrefetch(y){try{(window.JSMU_YEARS[y]||[]).forEach(f=>{const v=(window.JSMU_V||{})[f],l=document.createElement('link');l.rel='prefetch';l.as='script';l.href=f+(v?'?v='+v:'');document.head.appendChild(l)})}catch(e){}}
+/* open the page the student was on before the switch, if this year has it */
+function yearView(){let v='';try{v=(JSON.parse(sessionStorage.getItem('jsmu_ysw'))||{}).v||'';sessionStorage.removeItem('jsmu_ysw')}catch(e){}
+  if(v==='profile'){initForm();return v}if(!navItems().some(n=>n[0]===v))return 'dash';if(v==='members')loadMembers();return v}
 async function chooseYear(y){y=+y;if(!YEARS[y]||yearBusy)return;yearBusy=true;closeModal();
-  const prev=App.memberYear;App.memberYear=y;lsSet('year',y);
-  if(App.cloud&&!App.readOnly){try{const r=App.db.doc('members/'+App.uid),s=await withTimeout(r.get(),10000),d=s.exists?(s.data()||{}):{};await withTimeout(r.set({...d,year:y,updatedAt:num(d.updatedAt)||Date.now()}),10000)}catch(e){}}
+  const prev=App.memberYear,t=Date.now();App.memberYear=y;lsSet('year',y);
+  let yw=null;if(App.cloud&&!(prev===y&&!yearTo())){lsSet('yearTo',{u:App.uid,y,t});if(!App.readOnly)yw=saveYear(y,t)}
   if(y===YEAR){yearBusy=false;if(needsOnboard()&&!S.form)initForm();go(needsOnboard()?'onboard':'dash');if(!prev&&!needsOnboard())toast(`Welcome to ${YC.name}`);return}
-  toast(`Opening ${YEARS[y].name}…`);
-  try{if(App.profile&&App.progOk&&!needsOnboard())saveAll();if(AN.dirty.size)anFlush();if(fcT){clearTimeout(fcT);fcSave(true)}}catch(e){}
-  try{await withTimeout(Promise.all([saveChain,AN.chain,fcChain]),8000)}catch(e){}
+  const from={quiz:'practice',results:'practice',station:'ospe',circuit:'ospe',circres:'ospe',fstudy:'flash',sroom:'study'}[S.view]||S.view,cap=`Opening ${YEARS[y].name}…`;
+  try{const Z=S.quiz;if(S.view==='quiz'&&Z&&!Z.done&&!Z.paused&&!Z.eph){Z.paused=1;pzPause(false)}stopTimer();
+    if(App.profile&&App.progOk&&!needsOnboard())saveAll();if(AN.dirty.size)anFlush();if(fcT){clearTimeout(fcT);fcT=null;fcSave(true)}}catch(e){}
+  try{sessionStorage.setItem('jsmu_ysw',JSON.stringify({y,v:from,n:cap}))}catch(e){}
+  S.view=S.last='loading';/* so a late re-render can't cover it */$('root').innerHTML=LD_HTML;ldCur=0;const c=document.createElement('p');c.className='yrgo';c.id='yrgo';c.setAttribute('role','status');c.textContent=cap;$('ldw').appendChild(c);window.scrollTo(0,0);
+  yearPrefetch(y);
+  /* progress and the year are already safe on this device, so they get a short wait; flashcards and analytics have no device copy */
+  const q=p=>Promise.resolve(p).catch(()=>{});
+  await Promise.all([withTimeout(Promise.all([q(saveChain),q(yw)]),2500).catch(()=>{}),withTimeout(Promise.all([q(AN.chain),q(fcChain),q(mineChain)]),8000).catch(()=>{})]);
   location.reload()}
 /* name, avatar and colour are shared by all years; XP and progress are not */
 async function syncIdentity(){if(!App.cloud||App.readOnly||!App.profile)return;const p=App.profile;
