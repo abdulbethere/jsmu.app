@@ -49,6 +49,11 @@ function url(n){var k=IX[n];return (P[k]||(P[k]=fetch('img/pack'+k+'.json').then
 window.addEventListener('error',function(e){var t=e.target;if(!t||t.tagName!=='IMG')return;var n=(t.getAttribute('src')||'').split('?')[0];if(IX[n]===undefined)return;e.stopImmediatePropagation();
   url(n).then(function(u){if((t.getAttribute('src')||'').split('?')[0]===n)t.src=u}).catch(function(x){console.error(x)})},true)})();
 ''')
+# --- 3D atlas models as JSON (base64), because binary files may not load inside an Artifact
+for n in ['arm','leg']:
+    b=open(f'{OUT}/atlas/{n}.bin','rb').read();json.dump([base64.b64encode(b).decode()],open(f'{OUT}/atlas/{n}.json','w'));os.remove(f'{OUT}/atlas/{n}.bin')
+edit('atlas/atlas.js',[(r"upper:'arm\.bin',lower:'leg\.bin'","upper:'arm.json',lower:'leg.json'",1),
+  (r"(async function getBin\(limb,onp\)\{\n.*?throw new Error\('http '\+r\.status\);)",r"\1{const b=Uint8Array.from(atob((await r.json())[0]),c=>c.charCodeAt(0));onp(1);return b}",1)])
 edit('index.html',[(r'<script src="js/preview-account\.js">','<script src="js/preview-images.js"></script>\n<script src="js/preview-account.js">',1)])
 print(len(ix),'images in',len(pk),'packs')
 print(sum(len(f) for _,_,f in os.walk(OUT)),'files')
