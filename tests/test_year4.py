@@ -52,6 +52,18 @@ async def main():
       await pg.screenshot(path=f'/tmp/s4_{v}.png',full_page=True)
       chk(await pg.evaluate('S.view')==v,f'Y4 {v} opens')
       chk(not await pg.evaluate("/undefined|NaN|\\[object/.test(document.getElementById('app')?document.getElementById('app').innerText:document.body.innerText)"),f'Y4 {v} has no broken text')
+    await pg.evaluate("go('syllabus')");await pg.wait_for_timeout(400)
+    src={m:open(f'tools/y4_syllabus/{m}.txt',encoding='utf-8').read().split('\n') for m in ['D','E','O','N','R','P','RM']}
+    for m,ls in src.items():
+      r=await pg.evaluate(f"(()=>{{const t=trTopics('{m}');return [t.length,t.reduce((a,x)=>a+x.lo.length,0),t.reduce((a,x)=>a+x.sub.length,0),t.flatMap(x=>[...x.lo,...x.sub,x.name])]}})()")
+      w=[sum(l.startswith(p) for l in ls) for p in ('# ','- ','-- ')]
+      chk(r[:3]==w and set(r[3])=={l.split(' ',1)[1] for l in ls if l and not l.startswith('## ')},f'Y4 syllabus {m}: {w} topics, objectives, subtopics all on the site')
+    chk(await pg.locator('#trguides a[href$="/view"]').count()==11 and await pg.locator('#trguides a[href*="export=download"]').count()==11,'11 study guides, each with View and Download')
+    await pg.locator('.sylmods .subj',has_text='Research').click();await pg.wait_for_timeout(300)
+    chk(await pg.locator('#trguides a[href$="/view"]').count()==2 and await pg.locator('.trow').count()==len([l for l in src['RM'] if l.startswith('# ')]),'Research Methodology filter shows its topics and 2 guides')
+    await pg.locator('.trow .trck').first.click();await pg.locator('.trow .tx').first.click();await pg.wait_for_timeout(300)
+    chk('LEARNING OBJECTIVES' in await pg.locator('.trdet').first.inner_text() and await pg.evaluate('sylAll().d')==1,'topic opens and ticks off')
+    chk(not await pg.evaluate("MCQS.some(q=>q.mod==='RM')||'RM' in QMOD"),'research is syllabus only')
     for v in ['ospe','viva']:
       await pg.evaluate(f"go('{v}')");await pg.wait_for_timeout(200);chk('Coming soon' in await pg.evaluate('document.body.innerText'),f'Y4 {v} says Coming soon')
     for v in ['flash','notes','battle','fstudy']:
@@ -68,6 +80,7 @@ async def main():
     chk('profiles_y4' in st and 'y4_' in st,'Y4 writes its own docs + leaderboard row')
     await pg.reload();await pg.wait_for_timeout(3500)
     chk(await pg.evaluate('YEAR')==4 and await pg.evaluate('App.prog.correct')==a1[1],'Y4 progress persisted after reload')
+    chk(await pg.evaluate('sylAll().d')==1,'Y4 syllabus tick persisted after reload')
     await pg.set_viewport_size({'width':390,'height':844})
     for v in ['dash','practice','trends','ospe','year','syllabus','analytics','board']:
       await pg.evaluate(f"go('{v}')");await pg.wait_for_timeout(300);await pg.screenshot(path=f'/tmp/m4_{v}.png',full_page=True)

@@ -1,0 +1,165 @@
+## Research Methodology 1: Lectures
+# Importance of Research in Health
+- Discuss the importance of research in health care provision
+- Identify the problems related to health in the community
+# Formulating a Research Question
+- Formulate scientifically correct research questions
+# Hypothesis, its types and Errors in Hypothesis Testing
+- Classify hypotheses
+- Explain types of errors in hypothesis testing
+- Discuss how these errors can be prevented
+# Literature Search
+- Describe the terminology and Boolean Search
+- List the common search engines
+- List the steps of effective and efficient literature search
+# Writing background and rationale of study
+- Explain the importance and characteristics of a scientifically acceptable background and rationale of the study
+- Write the background which should lead to the rationale for the study
+# Writing Research Objectives, Inclusion and Exclusion Criteria and Operational Definitions
+- Explain the basic study designs used in research
+- Justify the selection of study designs for their own research questions
+# Observational Analytical Study designs: Cross sectional studies
+- Explain the concept and purpose of cross-sectional study designs.
+- Identify the main characteristics of cross-sectional studies.
+- Analyze the advantages and disadvantages of cross-sectional studies
+- Interpret measures of association
+# Observational Analytical Study designs: Case Control Studies and Odds Ratio
+- Explain the concept and purpose of Case Control Studies
+- Identify the main characteristics of Case Control Studies.
+- Analyze the advantages and disadvantages of Case Control Studies
+- Interpret measures of association
+# Observational Analytical Study designs: Cohort Studies and Relative Risk
+- Explain the concept and purpose of Cohort Studies
+- Identify the main characteristics of Cohort Studies.
+- Analyze the advantages and disadvantages of Cohort Studies
+- Interpret measures of association
+# Experimental Studies: Randomized Control Trials
+- Explain the concept and purpose of Randomized Control Trials
+- Identify the main characteristics of Randomized Control Trials
+- Analyze the advantages and disadvantages Randomized Control Trials
+- Interpret measures of association
+# Experimental Studies: Quasi-Experimental Studies
+- Explain the concept and purpose of Quasi-Experimental Studies
+- Identify the main characteristics of Quasi-Experimental Studies
+- Analyze the advantages and disadvantages Quasi-Experimental Studies
+- Interpret measures of association
+# Estimating Sample Size
+- Describe the importance and methods of calculating sample size
+- Calculate sample size based on prescribed guidelines
+- Demonstrate the use of appropriate software for sample size estimation
+# Sampling Techniques
+- Explain the Importance of Sampling
+- Differentiate between Probability and Non-Probability sampling
+- Describe types of Probability Sampling and Non Probability Sampling with Examples
+# Designing a Questionnaire
+- Discuss steps of developing and using a questionnaire
+- Define validation and the most common methods of questionnaire validation
+# Data Collection
+- Discuss various methods of data collection along with their advantages and disadvantages
+- Collect data by using the data collection instrument within the given timeline
+# Project Timeline and Budget
+- Enlist essential activities for the project timeline
+- Enlist budget items and provide justification for a research project budget
+- Prepare a timeline and budget for their research project
+# Guidelines on filling IRB Form
+- Explain the role and importance of the IRB in protecting research participants
+- Identify key components of the IRB application form.
+# Introduction to Biostatistics & SPSS / Types of Data
+- Describe Biostatistics
+- Discuss types of variables and data
+- Identify the main variables and the data types
+# Basic concepts of Descriptive statistics
+- Define Descriptive statistics
+- Explain Central Tendency and the measures of Central Tendency
+- Discuss Dispersion and the measures of Dispersion
+- Describe Normal Distribution with Example
+- Define Skewness and Kurtosis
+# Basic concepts of Inferential statistics
+- Explain Inferential Statistics
+- Explain sampling distributions, standard error, and confidence intervals.
+# Writing Plan of Analysis
+- Revise the basic knowledge of Biostatistics
+- Apply the knowledge to develop a plan of analysis for different study designs
+# Research Synopsis
+- Identify the essential components of a research synopsis
+- Understand the structure and formatting requirements for writing a research synopsis.
+## Research Methodology 1: Tutorials
+# Literature Search
+- Perform literature search by using Boolean Search
+# Writing methodology and appropriate study design
+- Construct a methodology for the proposed study
+- Select a study design based on the research question
+# Introduction to SPSS : Data entry and coding of variables
+- Describe the use of SPSS
+- Demonstrate data entry and coding on SPSS
+# Computing and summarizing categorical data : Frequency Tables and Graphs
+- Define categorical data and differentiate between nominal and ordinal data.
+- Identify appropriate graphical representations for categorical data
+- Computing data on SPSS (Descriptive statistics)
+# Computing, summarizing quantitative data : Concept of Normality and skewed distribution
+- Computing data on SPSS (Inferential statistics)
+- Check normality
+- Define scale data (interval and ratio) and explain its key characteristics
+- Identify appropriate graphs for scale data
+- Recognize the significance of normal distribution in inferential statistics
+# Measures of Central tendency and measures of dispersion
+- Compute measures of central tendency with the help of examples
+- Compute measures of dispersion with the help of examples
+- Export and format SPSS dispersion statistics output
+## Research Methodology 2: Lectures
+# Introduction of Hypothesis Testing
+- Explain the concept of p-value in deciding about a hypothesis
+- List commonly used statistical tests when comparison in groups is based on quantitative data (comparison of mean) and qualitative data (comparison of proportions)
+- Describe the assumptions of applying non-parametric tests while comparing mean scores
+# Hypothesis Testing for One Sample Mean
+- Describe the assumptions of applying T-Test for one sample mean
+- Interpret the findings of these tests using p-value
+# Non Parametric Alternative for One Sample Mean (Wilcoxon Sign Rank Test)
+- Describe the assumptions of applying T-Test for one sample mean (Wilcoxon Sign Rank Test)
+- Interpret the findings of these tests using p-value
+# Hypothesis Testing for One Sample Proportion
+- Describe the assumptions of applying T-Test for one sample proportion
+- Interpret the findings of these tests using p-value
+# Hypothesis Testing for Means of 2 observations Paired Samples: Paired T Test
+- Describe the assumptions of applying Paired T Test for paired samples
+- Interpret the findings of these tests using p-value
+# Non Parametric Alternative for Paired T Test (Wilcoxon Sign Rank Test)
+- Describe the assumptions of applying paired samples (Wilcoxon Sign Rank Test)
+- Interpret the findings of these tests using p-value
+# Hypothesis Testing for Means of 2 Independent Samples: Independent T Test
+- Describe the assumptions of applying 2 sample Independent T Test
+- Interpret the findings of the test using p-value
+# Non Parametric Alternative for Means 2 Independent Samples: Mann Whitney U Test
+- Describe the assumptions of applying Mann Whitney U Test
+- Interpret the findings of the test using p-value
+# Hypothesis Testing for Proportions of Independent Samples: Chi-Square Test
+- Describe the assumptions of applying Chi-Square Test
+- Interpret the findings of the test using p-value
+# Hypothesis Testing for Means of >2 Independent Samples: One Way ANOVA
+- Describe the assumptions of applying One Way ANOVA
+- Interpret the findings of the test using p-value
+# Non-Parametric Alternative for Means of >2 Independent Samples: Kruskal Wallis Test
+- Describe the assumptions of applying Kruskal Wallis Test
+- Interpret the findings of the test using p-value
+# Developing Tables
+- Describe the rationale of developing tables and graphs
+- Develop relevant tables and graphs for data summarization
+# Writing Results. Limitations & Discussion sections
+- Discuss the principles of writing results, limitations and discussion sections
+# Threats to validity
+- Identify threats to internal and external validity in research projects
+# Ethical Considerations in Research
+- Discuss ethical principles relevant to research
+- Write down the ethical consideration section for the synopsis and manuscript (e.g. confidentiality and anonymity)
+- Describe the process of taking informed written consent (where applicable) for their project
+# Critical analysis of a Research paper: Checklist
+- Explain the importance of critical appraisal of medical literature
+- Describe the guidelines of making a step wise Critical appraisal of published research
+## Research Methodology 2: Practicals and Tutorials
+# Referencing
+- Cite references according to standard format by using software
+# Data Analysis and Inferential Statistics
+- Analyze data by using relevant inferential statistics to test the hypotheses
+- Compute central tendency and dispersion of data
+# Writing Results. Limitations & Discussion sections
+- Write results, discussion, limitations and conclusion sections for the manuscript based on prescribed guidelines

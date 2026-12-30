@@ -1,0 +1,230 @@
+## Community Medicine (Dermatology)
+# Scabies
+- Define Scabies.
+- Discuss the common risk factors for scabies transmission in the community.
+- Explain the management and treatment of scabies.
+- Discuss community-based prevention and control strategies.
+- Describe the public health impact of scabies.
+# Burns & Prevention
+- Define burns
+- Classify burns by depth & cause
+- Identify risk factors for burn injuries in different age groups.
+- List common complications of burns and their management.
+- Discuss the psychosocial impact of burns on patients and their families.
+- Explain the importance of burn prevention strategies
+- Identify effective prevention measures for different settings
+# Personal Hygiene
+- Define personal hygiene and its significance for overall health and well-being.
+- List common hygiene practices
+- Explain the connection between personal hygiene and the prevention of diseases
+- Explain the proper techniques for hand-washing and when it is most important
+- Describe policies and practices that promote good personal hygiene in public settings
+# Viral Zoonotic diseases & prevention
+- Define "zoonosis" with examples of viral zoonotic diseases.
+- Describe the different modes of transmission for viral zoonotic diseases.
+- Analyze the ecological factors that contribute to the emergence and spread of viral zoonosis
+- Discuss the public health significance of viral zoonosis
+- Explain the strategies for preventing and controlling viral zoonosis
+## Dermatology
+# Basic terminologies of skin
+- Classify skin lesions.
+- Define common terminologies including primary and secondary dermal and epidermal lesions, and histopathological terms, Macule, patch, papule, plaque, vesicle, bullae, pustule, nodule, wheal, excoriation, exfoliation, erosion, ulcer, erythema, purpura, lichenification, Telangiectasia, ecchymosis granulosis, spongiosis and hyperkeratosis.
+- Diagnose common dermatologic conditions based on information provided in written scenarios, photographs or by simulated patients.
+# Bacterial infections
+- Classify Impetigo, Ecthyma, Cellulitis, Foliculitis, Furuncle, Carbuncle, Erysipelas, and Necrotising Fasciitis, according to the depth of skin layers and causative organisms.
+- Discuss their clinical presentation and epidemiology
+# Viral infections
+- Classify viral skin infections.
+- Discuss Herpes Simplex and Zoster, Chicken Pox, Viral warts, and Molluscum Contagiosum.
+# Fungal Infections
+- Define fungal skin infections.
+- Classify fungal infection.
+- Discuss Dermatophyte infections, Candida Albicans, and Pityriasis Versicolor.
+# Parasitic Infections
+- Discuss the clinical presentation and treatment of Scabies, Pediculosis and Leishmaniasis
+# Sexually Transmitted Diseases (STD)
+- Define STD.
+- Discuss the clinical presentation of Gonorrhoea, Chancroid, Syphilis, Lymphogranuloma Venereum (LGV) and Granuloma Inguinale.
+# Acne
+- Define Acne.
+- Classify the types of Acne.
+- Discuss the pathogenesis and treatment of Acne.
+# Eczema
+- Define eczema.
+- Classify the different types of Eczema.
+- Discuss their pathogenesis and treatment
+# Psoriasis
+- Define Psoriasis.
+- Classify the causative factors of psoriasis.
+- Discuss its associated disorders, complications and treatment
+# Lichen Planus
+- Define Lichenoid lesions.
+- Discuss clinical presentation and treatment of lichen planus
+# Leprosy
+- Discuss Leprosy.
+- Classify Leprosy disease
+- Discuss the clinical presentation and diagnosis
+# Cutaneous drug reactions
+- Define Stevens-Johnson Syndrome, Toxic Epidermal Necrolysis and Erythema Multiforme.
+- Discuss the clinical presentation and treatment of these lesions
+# Urticaria
+- Define urticaria
+- Classify urticarial diseases
+- Discuss the clinical presentation and treatment of these lesions
+# Bullous Disorders
+- Define bullous disorders
+- Classify bullous disorders
+- Discuss clinical presentation and treatment of Pemphigus Vulgaris, Bullous Pemphigoid, Dermatitis Herpetiformis and Epidermolysis Bullosa
+# Cutaneous manifestations of systemic diseases
+- Discuss skin changes associated with SLE, Thyroid disorders, Diabetes Mellitus, Hepatic disorders, Kidney disorders, and Malignancies (e.g. Para-Neoplastic Syndrome)
+## Paediatrics (Dermatology)
+# Atopic Dermatitis
+- Discuss the risk factors, etiology and management of Atopic Dermatitis
+# Bacterial, viral and fungal, protozoal infections of the skin
+- Differentiate among bacterial, viral, fungal and protozoal skin infections in the Paediatric population based on clinical presentations, etiologies
+- Discuss management of common conditions of each type
+# Stevens-Johnson Syndrome
+- Describe the clinical presentation and management of the syndrome
+# Scabies, Ectodermal Dysplasia
+- Describe the risk factors, etiologies, clinical presentations and management of these conditions in the Paediatric population
+# Urticaria
+- Discuss the clinical presentation and management of Urticaria in children
+## Pathology (Dermatology)
+# Infectious diseases of skin
+- Discuss common infections of skin including Verrucae (warts), Molluscum Contagiosum, Impetigo, and superficial fungal infection
+# Cutaneous and Subcutaneous fungi
+- Classify fungi causing cutaneous and subcutaneous mycoses.
+- Discuss the properties, transmission, pathogenesis and lab diagnosis of fungi causing dermatophytoses.
+# Systemic and opportunistic fungi
+- Classify systemic and opportunistic fungi.
+- Discuss the properties, transmission, pathogenesis and lab diagnosis of Histoplasma capsulatum, Blastomycosis dermatitidis.
+# Acute and chronic inflammatory dermatoses
+- Explain the pathogenesis and clinical presentations of various acute & chronic inflammatory dermatoses including Urticaria, Acute Eczematous Dermatitis, Erythema Multiforme, Psoriasis, Seborrheic Dermatitis, and Lichen Planus
+# Disorders of pigmentation and vesicular (Bullous) diseases I & II
+- Discuss pigmentation disorders including Freckle, Lentigo, Nevi and Melanoma.
+- Describe pathogenesis and clinical features of various blistering disorders of skin.
+# Tumors of Dermis and Epidermis
+- Classify tumors of skin and subcutis
+- Describe important types of skin tumors with pathogenesis, morphology and clinical features (Actinic Keratosis, Squamous Cell Carcinoma, Basal Cell Carcinoma, Dermatofibroma, Dermatofibrosarcoma protuberans)
+# Soft Tissue tumors
+- Classify soft tissue tumors according to their tissue of origin.
+- Discuss the location, pathogenesis, morphology and prognosis of soft tissue tumors including lipoma, liposarcoma, Nodular Fasciitis, Superficial Fibromatosis, Rhabdomyosarcoma, Leiomyoma, Leiomyosarcoma, and Synovial Sarcoma.
+- History Taking
+- Examination and diagnosis of Dermatologic Diseases
+- Treatment of Dermatologic Disorders
+## Clinical Skills (Dermatology)
+# History Taking
+# Examination and diagnosis of Dermatologic Diseases
+# Treatment of Dermatologic Disorders
+## Community Medicine (Orthopaedics)
+# Leadership-Health Planning
+- Describe the Planning Cycle
+- Discuss the health planning process in Pakistan
+- Explain the types of health planning.
+## Orthopaedics
+# Presenting problems and investigations of Musculoskeletal diseases
+- Describe the presenting problems and investigations of Musculoskeletal diseases
+# Fractures
+- Classify the different types of fractures
+- Describe the specific types of fractures (hip, Colles’, and pelvic fractures)
+- Discuss the general principles of management of fractures
+- Describe the therapeutic measures for different fractures, the principles of fracture treatment in children, and common complications of fractures
+- Discuss the principles of fracture fixation
+# Back pain
+- Identify the most common conditions causing back pain
+- Develop a plan for diagnosis and management of non-traumatic neck and back problems
+# Septic Arthritis
+- Discuss the etiology, clinical features and investigations for the condition
+- Describe the plan of treatment and complications relevant to the condition
+## Radiology (Orthopaedics)
+# Imaging of the musculoskeletal system
+- Explain the role of radiologic imaging in musculoskeletal system diseases
+- Describe the principles of MRI, isotope bone scans, and CT scans
+# Imaging of bone tumors & Other
+- List the techniques involved in the diagnosis of bone tumors
+- Identify common skeletal injuries on radiographic films (e.g. fractures and dislocations)
+## Surgery (Orthopaedics)
+# Maxillo-facial injuries
+- Describe the mechanisms, assessment, and management of maxillofacial injuries
+## Tutorial: Community Medicine (Orthopaedics)
+# Planning cycle
+- Identify the various stages of the planning cycle in a particular scenario
+- Recognize common planning tools and techniques
+- Develop the ability to apply planning principles to real-world scenarios. Procedures (Observe):
+- Splinting
+- Intra-articular injections
+- Management of fractures
+## Clinical Skills (Orthopaedics)
+# Procedures to observe
+-- Splinting
+-- Intra-articular injections
+-- Management of fractures
+## Community Medicine (Rehabilitation)
+# Medical Anthropology
+- Describe the key concepts and theories in medical anthropology
+- Explain the historical development of medical anthropology and its relationship to other fields
+- Identify the role of medical anthropology in Pakistan
+- Compare social marketing & anthropology
+# Medical Ethics
+- Describe Ethics with its various branches
+- Discuss the historical events of ethical evolution
+- Explain the principles of Medical Ethics
+- Determine the guidelines by PMDC
+# Geriatric Health
+- Differentiate Between Geriatrics and Gerontology
+- Describe physiological & pathological aging
+- Identify common age-related diseases and their risk factors
+- Promote healthy ageing and independence in older adults.
+- Discuss the ethical considerations in end-of-life care.
+# Health program in Pakistan
+- Differentiate between Program & Project
+- Discuss the horizontal & vertical health Program in Pakistan
+- Describe the Program Evaluation
+# Leadership in health
+- Describe leadership
+- Explain different theories of Leadership
+- Identify the different styles of Leadership
+- Differentiate between Leadership & management roles
+## Rehabilitation
+# Rehabilitation medicine: Introduction
+- Define concepts of primary, secondary and tertiary prevention in the context of rehabilitation medicine
+- Describe the potentially disabling consequences of disease, disorders and injury
+# Community-based rehabilitation
+- Define community-based rehabilitation
+- Describe the strategies for incorporating rehabilitation in the community
+- List the benefits of community-based rehabilitation
+# Impairment and disability and handicap
+- Explain the purpose of rehabilitation
+- Describe the phases of rehabilitation after amputation.
+- Discuss concepts of impairment, disability, activity limitation and participation restriction
+- Describe the epidemiology, pathophysiology, clinical features and complications of diseases, disorders and injuries that may lead to impairment and disability
+# Rehabilitation evaluation
+- Describe current tools and systems for the measurement of impairment, disability and activity limitation or participation restriction.
+# Assessment of disabilities
+- Describe the potential role and benefit of specific medical and rehabilitation therapies in the assessment and management of disability
+- Interpret relevant diagnostic investigations, including radiological and electro-diagnostic tests.
+# Rehabilitative management of common musculoskeletal disorders
+- Describe the rehabilitation protocols for the following disorders: Cervical spondylitis, Sciatica, Low back Pain, Adhesive capsulitis, Impingement, Epicondylitis, Carpal tunnel syndrome, DeQuervain’s synovitis, Groin region pain, ligament tear, meniscal tear, Plantar Fasciitis & Ankle Sprain.
+- Formulate differential diagnosis and therapeutic interventions for musculoskeletal conditions
+# Management of Arthritis
+- Diagnose patient presenting with complications of arthritis
+- Discuss rehabilitation interventions to improve joint range of movement (ROM), muscular strength, pain relief, balance and coordination
+# Rehabilitative Management of Osteoporosis
+- Discuss Rehabilitative Management of Osteoporosis
+- Justify a rehabilitation management plan for osteoporosis
+# Management of Fractures
+- Summarize rehabilitation methods following surgical intervention for fractures
+# Pediatric Rehabilitation
+- Summarize the theories of development and normal developmental milestones
+- Describe assessment methods and rehab interventions for pediatric patients (Cerebral Palsy, Talipes Equino Varus, Duchenne muscular dystrophy, Myopathies, Spina Bifida)
+# Rehabilitative management of common neurological disorders
+- Discuss Common neurological conditions including Spinal cord injuries, Traumatic brain injuries, and Parkinson’s disease
+- Describe a comprehensive assessment plan for a patient presenting with a neurological disease
+- Formulate differential diagnosis and therapeutic interventions for neurological conditions
+- Justify a rehabilitation management plan that specifies appropriate modalities of assessment and treatment
+# Rehabilitative Management of Stroke
+- Explain the process of assessment and management of rehabilitation of a patient with cerebrovascular disease
+- Summarize rehabilitation management of stroke deficit
+# Rehabilitative management of common cardiac conditions
+- Describe a comprehensive assessment of a patient presenting with common cardiac conditions and evaluate the potential for rehabilitation
+- Formulate differential diagnosis and therapeutic interventions for common cardiac conditions

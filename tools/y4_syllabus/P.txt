@@ -1,0 +1,386 @@
+## Behavioral Sciences and Psychiatry
+# Management of male & female sexual and reproductive dysfunction
+- Describe the psychosocial issues associated with infertility
+- Describe ethical issues confronted by patients with infertility
+# Sexual and domestic violence
+- List characteristics of people at increased risk for sexual assault
+- Describe the medical and psychosocial management of a victim of sexual assault
+## Community Medicine
+# Introduction to Reproductive health
+- Describe Reproductive Health
+- Explain the phases of Reproductive Health
+- Identify the components of Reproductive Health
+- Discuss Reproductive Health in Islam
+# Maternal care
+- Describe maternal care
+- Describe maternal mortality
+- Explain three delay model
+- Discuss safe motherhood initiative
+- Identify the interventions to reduce maternal mortality
+# Infant Care & weaning
+- Describe infant care
+- Identification of “at risk” infant
+- Describe infant mortality
+- Define weaning and its importance for infant development
+- List appropriate first foods for infants and their nutritional value.
+- Describe preventive measures of infant mortality
+# Integrated Management of Neonatal & Childhood Illness (IMNCI)- I
+- Describe the components of IMNCI
+- Discuss the role of community and family practice in IMNCI
+- Explain the process of assessment of danger signs in IMNCI
+- Describe the IMNCI approach to assessing, classifying, and managing pneumonia
+# Integrated Management of Neonatal & Childhood Illness (IMNCI) -II
+- Explain the integration of case management in managing diarrheal diseases.
+- Classify dehydration using IMNCI criteria.
+- Discuss the role of community and family practice in IMNCI to prevent diarrheal diseases.
+- Identify and classify other diseases managed under IMNCI.
+# Family Planning
+- Describe family planning
+- Explain methods used in family planning
+- List the common reasons for unmet need of Family Planning (UMNFP)
+# Reproductive Tract Infections
+- Classify reproductive tract infections
+- Discuss epidemiology of Reproductive Tract Infections
+- Discuss the syndromic management of reproductive tract infections
+- Describe the preventive measures of HIV/AIDs
+- Describe HIV/AIDS control Programme in Pakistan
+# Fertility determinants
+- Differentiate between fertility and fecundability
+- Describe determinants of fertility
+- Calculate the measures of fertility
+# Diet in Pregnancy and Lactation management
+- Describe the nutritional requirements during pregnancy and lactation and their role in maternal and child health.
+- Identify key macronutrients and micronutrients essential for healthy fetal growth and milk production.
+- Recognize the consequences of inadequate or excessive nutrition during pregnancy and lactation.
+- Explain the importance of breastfeeding
+# Baby Friendly Hospital Initiative (BFHI)
+- Describe BFHI and its purpose in promoting breastfeeding.
+- Explain the Ten Steps to Successful Breastfeeding proposed by WHO/UNICEF
+- Identify Common breastfeeding challenges
+## Gynaecology
+# Female hormones in the menstrual cycle
+- Define primary & secondary amenorrhea, oligo menorrhea, menorrhagia, dysmenorrhea, dyspareunia, post-menopausal bleeding, post-coital bleeding, pre-menstrual syndrome
+- Describe symptoms and signs of primary and secondary amenorrhea, and oligomenorrhea
+- Differentiate among the three types of amenorrhea
+- Define primary & secondary dysmenorrhea
+- Interpret the clinical abnormalities of the menstrual cycle and its biochemical investigations
+# Bleeding PV and early pregnancy complications
+- List the most common pregnancy complications
+- Define ectopic pregnancy
+- Discuss differential diagnosis of acute abdomen in women
+- Diagnose ectopic pregnancy, based on provided data (history, examination findings, investigation reports)
+- Define abortion according to WHO criteria
+- Differentiate among the various types of abortions based on data provided (history, examination findings, investigation reports)
+- Describe the treatment options for each type of abortion
+- Discuss the definition, etiology, risk factors and the classification of GTN
+- Discuss Gestational Trophoblastic diseases/ neoplasia (molar) GTD/GTN
+# Physiology of normal puerperium, Puerperal disorder & Postnatal care
+- Define puerperium
+- Describe signs and symptoms, and management of normal and abnormal puerperium, including puerperal pyrexia and puerperal sepsis
+- Recognize the risk factors for depression (postpartum blues) and the role of psychosocial support
+- Identify the capacity of mother to take care of her newborn
+- Discuss the issues in postnatal care effectively with patient
+# Lactation management and breast care
+- Discuss the benefits & complications of breastfeeding for the baby, mother, family, and country
+- Discuss the role of health care provider about counseling breast feeding at term
+- Explain the significance of self-breast examination and clinical examination
+# Poly-Cystic Ovary Syndrome (PCOS)
+- Interpret the hormone profile report for PCOS
+- Discuss the etiology, pathophysiology, diagnosis, and management options for PCOS
+# Vulvo-vaginal infections
+- List the causes of vaginal discharge (candida, bacterial vaginosis, trichomonas)
+- Differentiate between a normal vaginal discharge and pathological vaginal discharge (Leucorrhea) on the basis of clinical history
+- Describe symptoms, signs, investigations and treatment options for vaginal discharge due to infection
+- Discuss steps of prevention and recurrence of vaginal discharge
+# Pelvic Inflammatory Disease
+- Define Pelvic Inflammatory disease (PID, Post-delivery PID, Post abortion PID, Post-Surgical PID)
+- Diagnose PID based on symptoms, signs and investigation findings
+- Discuss the differential diagnosis of PID and its possible complications
+- Discuss the management options for acute and chronic PID
+# Sexually transmitted diseases
+- Classify STD
+- Differentiate among the various types based on their etiology, modes of infections, clinical features, investigations and treatment option for each.
+# Human Immunodeficiency Virus (HIV)
+- Differentiate between HIV and AIDS
+- Discuss the etiology, modes of infection, clinical features, investigations and principles of management of patients infected with HIV
+# UTI in Gynecology
+- Diagnose UTI in pregnant women with relation to Cystitis, Lower Urinary Tract Symptoms
+- Discuss the principles for their effective investigation and treatment
+# Infertility
+- Define infertility and sub-fertility
+- Discuss the causes and relevant investigations of anovulation in women
+- Interpret the reports of Semen analysis in males and fertility-related hormone profiles in female
+# Benign vulval disorders
+- Identify the clinical features and risk factors of various vulvovaginal conditions including Warts, Bartholin cysts, and Abscess.
+# Benign tumors of the genital tract I
+- Explain benign tumors of female genital tract
+- Differentiate among the various types of ovarian cysts, polyps & fibroids based on their etiology, symptoms, signs and pathophysiology
+- Justify the selection of investigations for ovarian cysts, polyps & fibroid uterus
+# Gynecological Investigations
+- Describe the role of Hysteroscopy & Hystrosalpangiogram
+- Interpret the lab investigation X-Rays & laparoscopic views of different disorders
+- Identify the hard and soft copy views of X-rays and contrast X-rays
+- Identify the laparoscopic views of adnexal mass, ruptured and unruptured ectopic pregnancy, PID and TO mass, endometriosis, and pelvic adhesions
+- Identify the hysteroscopy views (endometrial polyp, normal uterine cavity, sub mucous fibroid, septate uterus) including Colposcopy views of the cervix
+- Describe the role of ultrasound in the evaluation & diagnosis of different disorders in gynae
+- Discuss Point of care ultrasound (POCUS) in gynae
+- Discuss Doppler ultrasound in gynae
+# Public health issues related to reproductive health
+- Discuss the maternal health situation in Pakistan (Total fertility, maternal mortality, perinatal mortality, contraceptive prevalence rate)
+- Discuss the important causes of maternal mortality and morbidity
+- Describe maternal health services
+- Describe the levels of obstetric care including obstetric first aid, basic EmNOC, comprehensive EmNOC
+- List the basic steps of counselling in reproductive health, with emphasis on family planning
+- Discuss the role of contraception in population dynamics
+# Family planning (contraceptive) methods
+- Describe the commonly used methods of family planning and their indications
+- Explain their significance
+## Obstetrics
+# Antenatal Care & Assessment
+- Explain the importance of routine prenatal laboratory investigations, prenatal diagnostic options (IPS, Quad screen, amniocentesis, CVS) and fetal ultrasound assessment
+- Explain the process/schedule of antenatal care and investigations (GDM screening, Rh prophylaxis, GBS screening, term cervical assessment) and its importance in ensuring maternal health and normal fetal growth and well-being
+# Antenatal investigation
+- Explain the importance and process of antenatal care and investigations
+- Interpret Rh prophylaxis, GBS screening, and term cervical assessment to ensure maternal health and normal fetal growth and well-being
+# Normal Labor
+- Define labour
+- Explain the stages of normal labor
+- Describe the basic mechanisms of labor evaluation
+- Describe the seven cardinal movements of labor
+- Explain the technique of delivery, traction, and handling of the infant after delivery
+- Define the WHO Labor Guide and CTG
+- List the uses of partograph and CTG in the management of normal labor
+- Interpret the result of the WHO Labor Guide
+# Anemia in pregnancy
+- Discuss the causes, signs and symptoms, investigations & management.
+- Discuss fetal and maternal complications of anemia in pregnancy.
+# Preterm Labor
+- Define preterm labor
+- Explain indications, contraindications and complications of induction of labor
+- Discuss the advantages, and disadvantages of augmentation of labor
+- Discuss the monitoring and management of induced and augmented labor
+- Differentiate between Threatened preterm labor, Preterm pre-labor rupture of membranes and preterm labor
+- Discuss the clinical features, diagnosis and management of preterm labor and preterm pre-labor rupture of membranes
+- Appraise the principles of diagnosis and management of Threatened preterm labor, Preterm pre-labor rupture of membranes and Preterm labor
+- List the causes of IUD
+# Abnormal Labor-I (Fetal malpresentation and malposition)
+- Define mal-presentation & malposition
+- List the different types of mal-presentation & malposition
+- Describe the causes of Breech, Transverse lie and other mal-presentations and malposition
+- Describe the management options for mal-presentation and abnormal labor.
+# Abnormal Labor-II (Obstructed Labor)
+- Define obstructed labor
+- List the main causes of obstructed labor
+- Describe how each cause contributes to the development of this complication
+- Describe the clinical signs of obstructed labor and the common maternal and fetal complications that result from uterine obstruction
+- Describe the management of obstructed labor
+# Induction of Labor
+- Define induction and augmentation of labor
+- Explain indications, contraindications, advantages and disadvantages of induction and augmentation of labor
+- Discuss the advantages, and disadvantages of augmentation of labor
+- Discuss the monitoring and management of induced and augmented labor
+- Discuss the management of abnormal partograph and CTG
+# Analgesia & Anesthesia in Obstetrics
+- Describe analgesic techniques used in labour and cesarean delivery
+- Describe different anaesthetic options used in labor and cesarean delivery including the risks and benefits of general, spinal, & epidural anaesthesia, pudendal nerve block, and narcotics
+# Role of ultrasound in Obstetrics
+- Describe the role of Ultrasound, point of care ultrasound (POCUS), and Doppler ultrasound in Obstetrics including antepartum fetal surveillance in normal and high-risk pregnancy & evaluation of fetal growth restriction
+# Safe Motherhood
+- Define Pillars of safe motherhood
+- Discuss components of safe motherhood
+- Discuss WHO strategies for safe motherhood
+# Respectful maternity care
+- Discuss the seven principles of RMC
+## Pathology and Microbiology
+# Congenital anomalies of the female and male genital tract; Epididymo-orchitis
+- Describe the various congenital anomalies of the female genital tract with their important salient features
+- Discuss developmental abnormalities and related features of the hypospadias, epispadias, phimosis & Cryptorchidism.
+- Discuss the microorganism, pathogenesis and morphology of specific and non-specific types of epididymo-orchitis
+# Infectious agents causing genital ulcer disease
+- List the important microorganism causing genital ulcer disease
+- Discuss in detail the pathophysiology, clinical manifestation, Laboratory diagnosis, treatment and prevention of: i. HSV 2 infection ii. HPV infection
+-- HSV 2 infection
+-- HPV infection
+# Infectious agents causing vaginitis
+- List the important microorganisms causing vaginitis
+- Briefly discuss candida infections
+- Discuss in detail the important properties, pathophysiology, clinical manifestation, diagnosis, treatment and prevention of: i. Trichomonas vaginalis infection ii. Gardnerella vaginalis infection
+-- Trichomonas vaginalis infection
+-- Gardnerella vaginalis infection
+# Pelvic Inflammatory Disease (PID)
+- Define Pelvic Inflammatory Disease
+- List the important microorganisms causing cervicitis and PID
+- Discuss the risk factors, pathophysiology, morphology clinical presentation and complications of PID
+- Discuss the role of Staphylococcus in causing toxic shock syndrome
+- Discuss in detail the important properties, pathophysiology, clinical manifestation, laboratory diagnosis, treatment and prevention of Neisseria gonorrhoea infection
+# Sexually Transmitted Infections (STI)
+- Define STI
+- List the important microorganisms causing STI
+- Discuss the risk factors, pathophysiology, morphology and clinical presentation of STIs
+- Discuss in detail the pathophysiology, clinical manifestation, laboratory diagnosis, and treatment of: i. CMV Chlamydial infection ii. Syphilis (Treponema pallidum)
+- Briefly discuss the role of HIV as a sexually transmitted infection
+-- CMV Chlamydial infection
+-- Syphilis (Treponema pallidum)
+# Non-neoplastic and neoplastic conditions of the vulva and vagina
+- Discuss the morphology, pathogenesis and clinical presentation of Bartholin cyst, Lichen Sclerosis, Squamous Cell Hyperplasia, Condyloma Acuminatum, Papillary Hidradenoma and Extramammary Paget Disease, Vulvar Intraepithelial Neoplasia and vulvar carcinoma
+- Discuss the pathogenesis and morphology of Vaginal Intraepithelial Neoplasia and squamous cell carcinoma, Embryonal rhabdomyosarcoma
+# Non-neoplastic and neoplastic conditions of the cervix
+- Discuss the infections of the cervix including acute & chronic cervicitis, and Endocervical Polyps
+- Discuss the risk factors, pathogenesis and morphology of cervical intraepithelial lesions and cervical carcinoma
+- Elaborate the role of HPV in cervical cancer
+- Discuss cervical screening methods and pap smear
+# Endometrial Hyperplasia & Functional Endometrial Disorders
+- Define dysfunctional uterine bleeding (DUB)
+- Classify abnormal uterine bleeding according to age group and etiology
+- Discuss the etiology, pathogenesis, morphology and clinical features of abnormal uterine bleeding and Anovulatory Cycle
+- Discuss the etiology, pathogenesis, morphology and clinical features of acute and chronic Endometritis, Endometriosis, adenomyosis and Endometrial Polyps
+- Classify Endometrial hyperplasia
+- Discuss the etiology, pathogenesis, morphology and clinical features of Endometrial hyperplasia
+# Tumors of Uterine corpus (Benign and Malignant endometrial tumors)
+- Classify tumors of the uterus/endometrium
+- Discuss the etiology, pathogenesis, morphology and clinical features of Carcinoma of the Endometrium, Tumors of Endometrial Stroma & mixed Mullerian tumors
+# Non-neoplastic cysts and functional cysts of ovary and Poly Cystic Ovaries
+- Discuss the follicular and luteal cysts and their morphology
+- Define Polycystic Ovaries (PCOs)
+- Discuss its etiology, pathogenesis, morphology and complications
+# Ovarian Tumors - I (Tumors of ovary & fallopian tube)
+- Classify Ovarian tumors
+- Discuss the etiology, pathogenesis, morphology and clinical features of Serous tumors, Mucinous tumors, Endometrioid tumors, Clear cell tumors, Transitional cell tumors, Adenosarcoma and Malignant mixed Müllerian tumor, and tumors of the fallopian tube
+# Ovarian Tumors - II
+- Discuss the etiology, pathogenesis, morphology and clinical features of Sex Cord-Stromal Tumors, Teratoma, Dysgerminoma, Yolk sac tumor, Mixed germ cell tumors and Metastatic Cancer
+# Testicular Tumors
+- Classify testicular tumors
+- Discuss the etiology, pathogenesis, morphology and clinical features of various types of testicular cancer
+# Early and late disorders of Pregnancy/ Placenta; pre-eclampsia & eclampsia
+- Discuss the etiology, pathogenesis, morphology and clinical features of: Spontaneous abortion, Ectopic pregnancy, Twin Placenta, Abnormalities of placental insertion, the disorders of placenta viz. Placenta Previa, Placental Abruption, Placental Insufficiency, Placental Infarcts, Placenta Accreta, Placental infection, Preeclampsia and eclampsia
+# Gestational Trophoblastic Diseases
+- Discuss the etiology, pathogenesis and morphology of hydatiform mole including complete, partial and invasive mole
+- Explain the pathogenesis and morphology of choriocarcinoma and placental site trophoblastic tumor
+# Non-proliferative & proliferative breast diseases
+# Tumors of breast
+- Classify Breast tumors
+- Discuss the etiology, risk factors, pathogenesis, morphology, molecular profile and clinical features of various types of breast cancer
+- Discuss risk factors, pathogenesis, morphology and clinical features of stromal tumors of breast (Fibroadenoma, Phyllodes)
+## Pharmacology
+# Androgens & Anti-androgens
+- Discuss classification of Androgens & Anti-androgens with their basic & Clinical pharmacology of these agents
+# Estrogens & Anti-estrogens
+- Discuss classification of estrogens & anti-estrogens
+- Explain the basic & clinical pharmacology of these agents
+# Progestins & Anti-progestins
+- Discuss classification of Progestins, Anti-progestins
+- Explain the basic & clinical pharmacology of these agents
+# Drugs used in pregnancy & lactation
+- Discuss the contraindicated and safer drugs in pregnancy & lactation
+# Contraceptive Drugs
+- Discuss the classification, kinetics and dynamics of different hormonal contraceptive drugs
+## Surgery
+# Breast Lump
+- Discuss the clinical features and investigations of breast lumps
+- Discuss the differential diagnosis of breast lump
+- Describe the Triple assessment of breast lump
+# Diseases of the Nipple and Areola
+- Describe the etiology, clinical presentation, investigations and plan of treatment of diseases of Nipple and Areola
+# Benign breast diseases (Gynecomastia, Bacterial infections, Fibrocystic disease, Cyst, Fibroadenoma, Periductal mastitis, Primary breast cancer)
+- Describe the surgical Anatomy of the breast
+- Discuss the clinical features, investigations and treatment plans of Benign Breast diseases
+- Discuss the differential diagnosis
+## Urology
+# STIs in the male genital tract; including epididymitis, orchitis, prostatitis
+- Describe the etiology, pathophysiology, symptoms and signs, investigations and treatment plan for STIs in males (viz. Epididymitis, orchitis, prostatitis gonorrhoea, non-specific urethritis, genital herpes, genital warts, syphilis and HIV)
+# Male sexual dysfunction
+- Explain the anatomy and physiology of penile erection
+- Classify the causes of erectile dysfunction
+- Discuss the various investigations for diagnosis of erectile dysfunction
+- Discuss the treatment options for Erectile dysfunction including penile implant
+# Male Infertility
+- Define infertility
+- Describe the stages of spermatogenesis and fertilization
+- List the causes of male infertility
+- Discuss steps of evaluation of male infertility including history, examination and investigations
+- Describe the treatment options for the common conditions causing male infertility
+## Tutorials: Community Medicine
+# IMNCI
+- Perform a systematic assessment to identify danger signs and symptoms based on IMNCI guidelines.
+- Accurately classify conditions based on observed signs and symptoms.
+- Formulate appropriate treatment strategies for each classification
+# IUCD insertion
+- Identify the different types of IUCDs available
+- Demonstrate the procedure for IUCD insertion and removal on a mannequin
+# Fertility Determinants
+- Discuss the concepts of age-specific fertility rates (ASFR), total fertility rate (TFR), and crude birth rate (CBR)
+- Calculate ASFR, TFR, and CBR using the relevant formulas and data provided
+- Interpret the results of ASFR, TFR, and CBR calculations and mention their significance
+## Tutorials: Pathology and Microbiology
+# Ovarian tumors
+- Discuss the etiology and morphological features of ovarian tumors
+# Testicular tumors
+- Discuss the etiology and morphological features of testicular tumors
+# Breast tumors
+- Discuss the etiology and morphological features of breast tumors
+# Lesions of Cervix
+- Discuss histopathology of premalignant and malignant lesions of the cervix
+- Discuss screening methods for cervical lesions
+# Lab diagnosis related to genital infection
+- Discuss high vaginal swab
+- Discuss pH test and Whiff test
+## Tutorials: Pharmacology
+# Androgens & Anti-androgens
+- Explain the clinical importance of Androgen and Anti-androgens with their basic and clinical pharmacology
+# Estrogens & Anti-estrogens
+- Explain the clinical importance of Estrogens & Anti-estrogens with their basic and clinical pharmacology
+# Progestin’s & Anti-progestin’s
+- Explain the clinical importance of Progestin & Anti-progestin with their basic and clinical pharmacology
+# Drugs used in Pregnancy & Lactation
+- Explain contraindicated and safer drugs in pregnancy & lactation
+# Contraceptive Preparations
+- Explain the clinical importance of Contraceptive Preparations
+## Practical: Pharmacology
+# Effects of different drugs on the rat uterus
+- Observe the effects of the drug oxytocin on rat uterus by using a power lab
+## Clinical Skills: Gynaecology
+# History taking
+# Perform on patient
+-- Per abdominal examination
+# Perform on manikin (Skill lab & video)
+-- Per abdominal examination
+-- Per speculum examination
+-- Pap smear
+-- High vaginal swab
+-- D&C (on manikin)
+-- Manual vacuum aspiration (MVA)
+-- Forceps delivery
+-- Foleys
+# Observe on patient (Ward)
+-- Mechanism of labor & normal Vaginal delivery
+-- Pap smear
+-- High vaginal swab
+-- D&C
+-- Examination of Breast
+# Instruments in Gynecology
+- Identify the instruments listed and discuss their uses, indications and contraindications, and complications
+-- Cusco speculum
+-- Sims speculum
+-- Ayers spatula
+-- Instruments of D&C & MVA
+-- Forceps & vacuum
+-- Family planning tray
+# Investigations in Gynae: Hysteroscopy, X-Rays & Laparoscopic views of different disorders
+- Identify the hard and soft copy views listed
+-- X-rays and contrast X-rays
+-- Laparoscopic views (adnexal mass, ruptured and unruptured ectopic pregnancy, PID and TO mass, endometriosis, pelvic adhesions)
+-- Hysteroscopy views (endometrial polyp, normal uterine cavity, sub mucus fibroid, septate uterus) including Colposcopy views of cervix
+## Clinical Skills: Obstetrics
+# Obstetrics history taking
+# Obstetric examination (Perform on patient/manikin)
+# P/A & antenatal investigations
+# Antenatal card
+# Discharge card
+# Interpretation of normal and abnormal CTG & WHO Labor guide
+# Instruments related to obstetrics
+- Identify the instruments listed and discuss their uses, indications and contraindications, and complications
+-- Instruments of C/section
+-- Outlet forceps
+-- Vacuum
+-- Episiotomy scissors
+-- Fetoscope

@@ -1,0 +1,231 @@
+## Community Medicine
+# Noise Pollution
+- Describe Noise & Vibration
+- Identify Noise sources & measurements
+- Explain adverse health effects of noise
+- Discuss Noise Management
+# Cancers related to Head and Neck
+- Describe various cancers of Head & neck
+- Identify risk factors of head & neck cancers
+- Explain the control & prevention of head & neck cancers EAR
+## ENT: Ear
+# Congenital Disorders of External Ear
+- Define Anotia, Microtia & Atresia of external Auditory canal
+- Discuss the clinical presentation, investigations and treatment for pre-auricular cyst/ sinus
+# Diseases of External Ear (wax/ foreign body)
+- Describe the etiology, clinical presentation, investigations, treatment and complications of impacted wax, furunculosis and foreign body
+- Discuss the etiology, clinical presentation, investigations, treatment and complications for: pre-auricular cyst/ sinus, Myringitis bullosa and Perichondritis
+# Trauma to external ear
+- Describe etiology, clinical presentation, investigations, treatment and complications of trauma to pinna and traumatic rupture of tympanic membrane
+- Discuss the etiology, clinical presentation and management for Frostbite and Haematoma Auris.
+# Acute Otitis externa
+- Discuss the etiology, clinical presentation, investigations, treatment and complications for-Acute & Diffuse Otitis Externa
+- Discuss the etiology, clinical presentation, investigations, treatment and complications for Otomycosis & Herpes Zoster Oticus
+# Malignant Otitis Externa (I & II)
+- Discuss the etiology, clinical presentation, investigations, treatment and complications for Malignant Otitis Externa
+# Benign tumors of external ear
+- Discuss the etiology, clinical presentation, investigations, treatment and complications for Benign tumors of external ear
+# Malignant tumors of external ear
+- Discuss the etiology, clinical presentation, investigations, treatment and complications for Malignant tumors of external ear
+# Acute Otitis Media (I & II)
+- Discuss the etiology, clinical presentation, investigations, treatment and complications of Acute Otitis Media, Chronic Otitis Media & Glue ear/ Otitis Media with effusion.
+- Discuss the etiology, pathophysiology, clinical presentation, examination findings, investigations and treatment plan for: Acute Necrotizing Otitis Media
+# Chronic Suppurative Otitis Media (CSOM)- I & II
+- Discuss the etiology, clinical presentation, investigations, treatment and complications of CSOM
+- Describe the diagnosis and management of the complications of otitis media
+- Discuss the etiology, pathophysiology, clinical presentations, examination findings, investigations and treatment plans for Serous Otitis Media.
+- Describe the diagnosis and management of the complications of Otitis Media and Mastoiditis
+# Otosclerosis
+- Discuss the etiology, pathophysiology, clinical presentations, examination findings, investigations and treatment plans for Otosclerosis
+# Deafness & Investigations (I & II)
+- List the investigations and their indications relevant to diagnose deafness
+- Interpret PTA and Tympanometry reports
+- Identify BERA report
+# Congenital Diseases of Inner Ear
+- Explain the etiology and management of Pre-lingual sensori-neural hearing loss
+# Hearing Loss
+- Define deafness
+- List causes of deafness
+- Describe the etiology, investigations and principles of treatment for sensori-neural hearing loss (i.e. Presbycusis, Noise-induced hearing loss and Ototoxicity)
+- Describe the etiology, investigations and principles of treatment for conductive hearing loss
+# Acquired Vestibular Disorders
+- Describe the etiology, investigations and principles of treatment for Benign Paroxysmal Positional Vertigo, Vestibular Neuritis, Meniere’s disease & Acoustic neuroma
+## ENT: Face and Oral Cavity
+# Facial Nerve Paralysis
+- Discuss the surgical anatomy of the facial nerve
+- List the causes of facial nerve paralysis
+- Diagnose Bell’s Palsy and Ramsay Hunt syndrome based on given patient information
+- Describe the principles of Management of facial paralysis in Acute and Chronic Otitis Media and traumatic facial nerve paralysis
+# Diseases of Salivary glands
+- Diagnose diseases of salivary gland (inflammatory, benign and malignant) based on clinical presentations and investigation findings
+- Justify selection of treatment options for these salivary gland conditions
+# Oral cavity ulcers
+- Justify diagnosis, investigations, differential diagnosis and treatment plans for oral cavity ulcers (Aphthus ulcers, Thrush & Leukoplakia)
+- Justify diagnosis, investigations, differential diagnosis and treatment plans for oral cavity ulcers (Traumatic, Vincent’s Angina, Agranulocytic, Tuberculous, Behcet’s Syndrome and Ulcerative lesions of Oral Cavity)
+# Neoplastic conditions of Oral cavity
+- Classify Neoplastic conditions of Oral cavity
+- Justify diagnosis, investigations, differential diagnosis and treatment plans for Neoplastic conditions of Oral cavity
+- Diagnosis, investigations, differential diagnosis and treatment plans for Oral Malignant Ulcers.
+## ENT: Nose and Paranasal Sinuses
+# Epistaxis
+- Discuss the etiology, clinical presentation, investigations, treatment and complications of Epistaxis
+# Furunculosis
+- Diagnose Furunculosis based on history, clinical findings and investigation findings
+- Discuss treatment plans for Furunculosis
+# Deviated Nasal Septum
+- Discuss the etiology, clinical presentation, investigations, treatment and complications of Deviated Nasal Septum
+# Nasal Polyps
+- Define Polyps
+- Diagnose Ethmoidal and Antrochoanal Polyps based on history, clinical findings and investigation findings
+- Discuss management plans for Ethmoidal and Antrochoanal Polyps
+- Diagnose Bleeding Polyps based on data provided
+- Discuss management plan for Bleeding Polyps
+# Nasal Septal diseases
+- Classify Nasal Septal diseases
+- Discuss the etiology, clinical presentation, investigations, treatment and differential diagnosis of Nasal Septal diseases
+- Describe etiology and pathophysiology for syphilis and leprosy.
+- Diagnose syphilis and leprosy based on symptoms and signs and investigation findings
+# Acute and chronic sinusitis
+- Discuss the etiology, pathophysiology, clinical presentation, examination findings, investigations, differential diagnosis and treatment plans for: Acute Sinusitis and Chronic Sinusitis.
+- Based on data provided, diagnose complications of the above mentioned conditions
+- Suggest treatment plan for these conditions
+# Nasal Trauma and Rhinoliths
+- Discuss types of foreign bodies in nose and principles of their management
+- Discuss the diagnosis and management of Rhinoliths
+- Diagnose nasal fractures based on history and clinical presentations
+- Discuss the basics of management plan for nasal fractures
+# Granulomatous Disorders
+- Discuss the differential diagnosis of Granulomatous disorders
+- Explain the diagnostic features and principles of management of: i. Invasive Aspergillosis ii. Mucormycosis iii. Wegener’s Granulomatosis
+-- Invasive Aspergillosis
+-- Mucormycosis
+-- Wegener’s Granulomatosis
+# Sino-Nasal Tumors
+- Explain the diagnostic features and principles of management of: i. Inverted Papilloma ii. Malignant tumors of nose and Paranasal sinuses
+-- Inverted Papilloma
+-- Malignant tumors of nose and Paranasal sinuses
+# Fungal sinusitis
+- Diagnose Fungal sinusitis based on data provided
+- Discuss management plan for Fungal sinusitis
+## ENT: Pharynx
+# Malignant Conditions of Nasopharynx
+- Describe the diagnosis and treatment plan for Juvenile Nasopharyngeal Angiofibroma and Nasopharyngeal carcinoma.
+# Inflammatory Conditions of Oropharynx
+- Justify diagnosis, investigations, differential diagnosis and treatment plans for Acute and Chronic Pharyngitis.
+# Tonsils
+- Justify diagnosis, investigations, differential diagnosis and treatment plans for Tonsillitis, Peri-tonsillitis and abscess.
+# Adenoids
+- Justify diagnosis, investigations, differential diagnosis, treatment plans and complications for Adenoid Hyperplasia
+# Malignant Conditions of Oropharynx
+- Explain the diagnostic features, investigations and outline of treatment plan for Squamous cell carcinoma
+# Conditions of Nasopharynx
+- Describe the diagnosis and treatment plan for Plummer-Vinson syndrome & Hypopharyngeal Carcinoma
+## ENT: Larynx
+# Acute and chronic inflammations of larynx
+- Describe the etiology, pathophysiology, clinical presentation, investigation findings and treatment plans for Supraglottitis and laryngitis, vocal polyp and Acute Laryngo-Tracheobronchitis
+# Vocal Nodules and Paralysis
+- Describe the etiology, pathophysiology, investigations and principles of treatment for Vocal Nodules and Vocal cord paralysis
+# Benign & Malignant laryngeal tumors
+- Classify Laryngeal tumors
+- Diagnose Papilloma Larynx, Laryngeal Polyps based on symptoms and signs, and investigation findings
+- Discuss the etiology, clinical features, investigation findings and differential diagnosis of Laryngeal Carcinoma
+- Justify diagnosis, investigations, and differential diagnosis for Pyriform Fossa Carcinoma, and Post-Cricoid Carcinoma
+# Diphtheria
+- Describe the etiology and pathophysiology of Diphtheria
+- Diagnose Diphtheria based on symptoms and signs and, investigation findings
+- Develop treatment and follow-up plans for the above mentioned condition
+# Congenital Conditions of Larynx
+- Describe the diagnosis and principles of treatment for Laryngomalacia and Juvenile recurrent laryngeal Papillomatosis
+## ENT: Oesophagus
+# Aero-Digestive tract
+- Discuss foreign bodies in the aero-digestive tract and the principles of their management
+# Dysphagia
+- Describe etiology, pathophysiology, differential diagnosis and investigations for dysphagia (oral, pharyngeal and esophageal)
+- Justify diagnosis, investigations, and differential diagnosis for common conditions of the hypo-pharynx (including Plummer-Vinson or Paterson-Kelly syndrome, pharyngeal pouch (zenker diverticulum)
+- Describe indications, contraindications and complication of Esophagostomy
+## ENT: Neck
+# Neck masses and fistulas
+- Classify Neck masses
+- Justify diagnosis, differential diagnosis, investigations and treatment plans for Neck masses
+- Justify diagnosis, investigations, differential diagnosis and treatment plans for Ludwig’s angina, ParaPharyngeal and Acute and Chronic Retropharyngeal abscesses
+# Neck fistulas
+- Classify fistulas
+- Justify diagnosis, differential diagnosis, investigations and treatment plans for Neck fistulas
+- Diagnose Hypoglossal cyst/ sinus, Branchial Cyst and Branchial Fistula
+# Tracheostomy
+- Describe the indications, contraindications, complications, operation steps and post-operative care for tracheostomy
+# Diseases of Thyroid and Parathyroid
+- Classify benign and malignant conditions of Thyroid and Para-Thyroid
+- Explain the diagnostic features, Pathophysiology, investigation findings and treatment plans for benign conditions of Thyroid and ParaThyroid glands
+- Explain the diagnostic features, Pathophysiology, investigation findings and treatment plans for malignant conditions of Thyroid and ParaThyroid glands
+# Sleep Apnea Syndrome
+- Justify diagnosis, investigations, differential diagnosis and treatment plans for Sleep Apnea and Sleep apnea syndrome
+## Pathology
+# Pathogens causing infections of the ear
+- List the pathogens causing infections of the ear
+- Discuss the pathophysiology and clinical features of the infections.
+# Pathogens causing infections of the nose
+- List the pathogens causing infections of the nose
+- Discuss the pathophysiology and clinical features of the infections.
+# Pathogens causing infections of the throat
+- List the pathogens causing infections of the throat
+- Discuss the pathophysiology and clinical features of the infections. By the end of the rotation in ENT, student should be able to identify the instruments listed below and discuss their indications and contraindications (where applicable):
+## Clinical Skills
+# ENT Instrument Identification
+- Identify the instruments listed and discuss their indications and contraindications (where applicable)
+-- Adenoid curette
+-- Asch’s and Walsham’s Forceps
+-- Ashe’s Forceps
+-- Ballenger Swivel Knife
+-- Boyle-Davis mouth gag
+-- Bronchoscopes (Rigid/flexible)
+-- Ear speculum
+-- Ear Syringing instruments
+-- Endotracheal Tube, Cuffed/Non-cuffed
+-- Fibro-optic Direct Laryngoscope
+-- Freer elevator
+-- Head lights
+-- Indirect laryngoscopic mirror
+-- Jobson’s Horne probe
+-- Laryngoscope Macintosh
+-- Luc’s forceps
+-- Metallic and Nonmetallic Tracheostomy Tubes
+-- Metallic Tongue depressor
+-- Nasal Snare
+-- Nasal Speculum: Thudicum and Killian
+-- Nasopharyngoscope
+-- Negus Knot Tier or Knot pusher
+-- Oesophagoscopes
+-- Otoscope
+-- Pharyngeal Sucker
+-- Posterior Rhinoscopy mirror
+-- Suction nozzle
+-- Suction Tube
+-- Tilly’s Nasal Dressing Forceps
+-- Tonsil holding forceps
+-- Tonsil snare
+-- Tonsillar artery forceps
+-- Tonsillar Dissector
+-- Tracheal Dilator
+-- Trocar and Cannula
+-- Tuning forks
+# Skills to be learnt during ENT rotation
+- Examine Cranial nerves relevant to ENT (Olfactory nerve, Trigeminal nerve, Facial nerve, Vestibulocochlear nerve, Glossopharyngeal nerve, Hypoglossal nerve)
+- Examine ear for foreign body and of posterior nasal space by posterior Rhinoscopy
+- Examine the oropharynx and the neck of real patients under direct supervision
+- Palpate the neck to assess the lymph-nodes and salivary glands in the neck
+- Perform a complete regional examination on real patients correctly
+- Perform Otoscopy as per protocol on real patients, under direct supervision
+- Take history appropriately from a patient with an ENT related condition
+- Use nasal speculum appropriately for examination
+- Use otoscope to aid in examination of the external auditory canal and the tympanic membrane
+- Use the finger palpation method for examination of oral cavity and tongue
+- Use the tongue blade to aid inspection of the buccal cavity
+- Use tuning forks for hearing tests and interpretation of the findings
+- Write clear and focused histories legibly in order to make correct provisional diagnoses
+# Professional Behavior
+- Demonstrate punctuality and regularity in all teaching sessions
+- Deal with colleagues (peers, seniors and juniors), other members of the health care team and patients and their attendants with respect
+- Demonstrate compassion and ethical behavior while dealing with patients (i.e. during history taking, examinations and discussions)
+- Demonstrate empathy towards the health care team members and patients (along with their attendants) through verbal and non-verbal communication
+- Demonstrate clarity in verbal and written communications at all times

@@ -1,0 +1,110 @@
+## Community Medicine
+# Blindness and its prevention
+- Describe blindness and visual impairment
+- Classify visual impairment
+- Discuss the epidemiology of blindness
+- Explain prevention and control of blindness
+- Discuss the national health vision program of Pakistan
+# Trachoma
+- Describe Trachoma (Treatment and Complications)
+- Discuss the epidemiology of Trachoma
+- Classify the WHO trachoma grading System
+- Describe the control & prevention of Trachoma
+## Ophthalmology
+# Orbit
+- Diagnose Orbital cellulitis and Proptosis based on clinical features and investigation findings
+- Justify suitable treatment plans for the above-mentioned conditions
+# Lids
+- Justify diagnosis, investigations, differential diagnosis, and treatment plans for Blepharitis, Stye, Chalazion, Trichiasis, Entropion, Ectropion, and Ptosis.
+- Develop diagnosis for Basal cell carcinoma, squamous cell carcinoma, Sebaceous carcinoma and Melanoma
+- Describe clinical features for diagnosis of Nevus, Capillary Hemangioma and Papilloma.
+# Cornea
+- Define common corneal pathological conditions
+- Justify the diagnosis, investigations (including corneal topography & keratometry), differential diagnosis, and treatment plans for keratitis, corneal ulcers, corneal trauma, infections, and Keratoconus
+# Conjunctiva
+- Justify diagnosis, investigations, differential diagnosis, and treatment plans for Dry Eye, Infective and Allergic Conjunctivitis and Pterygium
+# Sclera
+- Justify diagnosis, investigations, differential diagnosis, and treatment plans for Episcleritis and Scleritis
+# Lacrimal apparatus
+- Justify diagnosis, investigations, differential diagnosis, and treatment plans for Epiphora, Acute and Chronic Dacryocystitis
+# Uveal tract
+- Discuss differential diagnoses for red eye along with their etiology, investigations, and treatment plans
+- Justify diagnosis, investigations, differential diagnosis, and treatment plans for Uveitis
+- Explain the main clinical features of Horner’s Syndrome and Relative Afferent Pupillary Defect (RAPD)
+# Lens
+- Define Cataract
+- Classify cataract
+- Describe cataracts due to systemic diseases
+- Explain the symptoms, signs, investigations, and management of congenital cataracts
+- Diagnose acquired cataract based on symptoms, signs, and investigation findings
+- Justify the selection of treatment options for acquired cataracts
+- Define congenital cataracts and its different types.
+# Glaucoma
+- Define Glaucoma
+- Classify glaucoma
+- Discuss the etiology, differential diagnosis and investigations for Glaucoma
+- Justify diagnosis and treatment plan for angle-closure glaucoma
+- Justify treatment plans for Glaucoma (other than angle closure)
+# Vitreo-Retina
+- Explain the management (including clinical features, investigations, diagnosis and treatment) of retinal vascular occlusion
+- Discuss the clinical presentations, investigations (including FFA & OCT), and treatment options for Retinitis Pigmentosa, Retinoblastoma, Age-Related Macular Degeneration (ARMD) and Retinopathy of Prematurity
+- Explain the signs, symptoms investigations (including FFA & OCT) and principles of management for posterior vitreous hemorrhage and Rhegmatogenous Retinal Detachment (RRD)
+# Neuro-Ophthalmology
+- Justify differential diagnosis, investigations and treatment plans for Papilledema, Optic Neuritis and Optic Atrophy
+- Discuss diagnostic and management plans for 3rd, 4th and 6th cranial nerve palsies
+# Visual pathway
+- Predict the effects of lesions in the optic chiasma and visual pathway on the visual field.
+# Injuries
+- Classify injuries to the eye based on etiology
+- Describe the management plan for extra-ocular foreign bodies (corneal, conjunctival) and burns and chemical injuries
+- Develop management plans for all other types of injuries to the eye
+# Squint and amblyopia
+- Define Squint and Amblyopia
+- Classify Squint
+- Discuss the relationship between and principles of management of squint and amblyopia
+# Errors of refraction
+- Define Emmetropia, Myopia, Hypermetropia, Astigmatism, Presbyopia, Aphakia, Pseudophakia and Anisometropia
+- Discuss the etiology and corrective measures for each type of error of refraction including the principles involved, use and procedure of pinhole test.
+# Ocular trauma
+- Explain the principles of management of ocular trauma.
+# Systemic diseases
+- Discuss the effects of Diabetes Mellitus and Hypertension on eye and vision
+- Discuss the pathophysiology, diagnosis and management of Diabetic and Hypertensive Retinopathy
+- Justify diagnosis, investigations and treatment plan for ocular conditions due to vitamin A deficiency
+- Discuss the effects of abnormal thyroid hormone levels on eye and vision
+- Justify diagnosis, investigations and treatment plan for conditions due to abnormal thyroid hormone levels (e.g. Grave’s disease, Thyroid Ophthalmopathy)
+# Blindness
+- List the six most common causes of blindness worldwide according to WHO criteria
+- Discuss etiology, preventive measures, and principles of management for blindness
+## Pathology
+# Pathology of Eye diseases 1
+- Define proptosis, conjunctival scarring, pinguecula and pterygium
+- List the causes of Cataract, Proptosis&Blue Sclera
+- Discuss the neoplasms of the orbit and eyelid
+- Discuss the squamous and melanocytic neoplasms of conjunctiva.
+- Briefly discuss the pathogenesis of cataract, corneal inflammation, corneal ulcers, corneal degeneration and dystrophies
+# Pathology of Eye Diseases 2
+- Define Glaucoma, Retinal Detachment & Uveitis
+- Define Retro-lental Fibroplasia, Sickle Retinopathy, Radiation Retinopathy, Retinitis Pigmentosa, Age-Related Macular Degeneration (ARMD), Papilledema and Optic Neuritis
+- Classify Glaucoma according to its types
+- Discuss the causes and pathogenesis of various types of glaucoma.
+- List the causes of uveitis
+- Briefly discuss uveal neoplasms
+- Discuss the causes and pathogenesis of retinal vascular diseases with reference to hypertension and diabetes mellitus.
+- Discuss the causes and effects of retinal artery and vein occlusion
+- Discuss the pathogenesis and morphology of retinoblastoma
+# Pathogens causing Eye infections
+- List the pathogens causing eye infections
+- Discuss the pathophysiology and clinical manifestations of eye infections
+## Clinical Skills
+# Ophthalmoscopy (Skills Lab)
+- Perform direct ophthalmoscopy according to standard protocol on a mannequin or simulated patient
+# Skills to be learnt during ward rotations
+- Take a detailed focused history from a patient with Ophthalmology related conditions (e.g. defects in vision, pain in and around the eye, discharge from eyes, abnormal appearance of eye and orbit, and blurred vision or disturbance in colored vision)
+- Examine the adnexa and anterior segment of the eye based on prescribed methods
+- Examine the eye for ocular movements (cranial nerve examination)
+- Perform visual acuity examination for distant and near vision
+- Perform gross examination of deviation of eye
+- Perform pupillary reflexes, Confrontation Test for visual field and Torchlight exam
+- Perform a pinhole test
+- Perform Ophthalmoscopy on real patients under direct supervision

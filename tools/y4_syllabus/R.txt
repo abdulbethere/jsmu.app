@@ -1,0 +1,333 @@
+## Community Medicine (Endocrine)
+# Diabetes Mellitus (DM) & its prevention
+- Describe Diabetes mellitus
+- Discuss the epidemiology of Diabetes Mellitus
+- Explain the risk factors and complications of Diabetes Mellitus
+- Discuss preventive measures for Diabetes Mellitus
+# Iodine deficiency disorders & their prevention
+- Describe iodine deficiency
+- Explain the effects of iodine deficiency
+- Discuss the preventive measures of iodine deficiency
+- Explain the fortification of iodine in food
+# Obesity & its prevention
+- Describe Obesity
+- Discuss the epidemiology of Obesity
+- Enumerate the different methods to measure Obesity
+- Explain control measures of Obesity
+# Non-communicable diseases
+- Define non-communicable diseases (NCDs) and differentiate them from communicable diseases
+- Identify the four major types of NCDs
+- Explain the risk factors for NCDs
+- Describe the impact of NCDs on global health
+- Discuss the prevention and control strategies for NCDs
+- Analyze the role of public health interventions in addressing the NCD epidemic
+- Describe the effectiveness of different NCD prevention programs
+# Metabolic Syndrome in South Asia
+- Describe Metabolic Syndrome and its associated risk factors
+- Identify the diagnostic criteria for metabolic syndrome
+- Recognize the potential complications of metabolic syndrome
+- Identify effective strategies for the prevention and management of Metabolic syndrome
+# Leadership-Health Management
+- Describe management
+- Explain the elements of management
+- Describe the Scalar Principle
+- Describe Health care quality
+## Medicine (Endocrine)
+# Hypopituitarism
+- Discuss etiology, pathophysiology, risk factors and clinical features
+- List the differential diagnoses.
+- Interpret the relevant investigations.
+- Discuss the plan of management for the condition
+# Hyperpituitarism and Acromegaly
+- Discuss etiology, pathophysiology, risk factors and clinical features
+- List the differential diagnoses.
+- Interpret the relevant investigations.
+- Discuss the plan of management for the condition
+# Hyperthyroidism
+- Discuss etiology, pathophysiology, risk factors and clinical features
+- List the differential diagnoses.
+- Interpret the relevant investigations.
+- Discuss the plan of management for the condition
+- Explain the complications of the condition
+# Hypothyroidism
+- Discuss etiology, pathophysiology, risk factors and clinical features
+- List the differential diagnoses.
+- Interpret the relevant investigations.
+- Discuss the plan of management for the condition
+- Explain the complications of the condition
+# Cushing’s Syndrome
+- Discuss etiology, pathophysiology, risk factors and clinical features
+- List the differential diagnoses.
+- Interpret the relevant investigations.
+- Discuss the plan of management for the condition
+- Explain the complications of the condition
+# Addison’s disease
+- Discuss etiology, pathophysiology, risk factors and clinical features
+- List the differential diagnoses.
+- Interpret the relevant investigations.
+- Discuss the plan of management for the condition
+- Explain the complications of the condition
+# Diabetes Mellitus
+- Discuss etiology, pathophysiology, risk factors and clinical features
+- List the differential diagnoses.
+- Interpret the relevant investigations
+- Discuss the plan of management for the condition
+## Pathology and Microbiology (Endocrine)
+# Overview of pituitary pathology
+- Discuss the pituitary gland function and hormone secretion
+- Discuss the hypothalamus-pituitary axis
+- Discuss the clinical manifestations of Pituitary diseases
+- Discuss the etiology and clinical manifestations of hypopituitarism
+- Discuss the posterior pituitary syndrome including Diabetes Insipidus & SIADH
+# Tumors of Pituitary
+- Classify anterior pituitary tumors.
+- Discuss the etiology, genetic alterations, morphology, and clinical manifestations of different types of adenomas
+- Discuss Hypothalamic suprasellar tumors
+# Hyperthyroidism, Graves’ disease & Goiters
+- Define hyperthyroidism & thyrotoxicosis
+- Discuss important causes of thyrotoxicosis
+- Classify disorders associated with thyrotoxicosis
+- Discuss clinical features and lab diagnosis of thyrotoxicosis
+- Define Graves’ disease
+- Discuss the pathogenesis, morphology and clinical course of Graves’ disease
+- Define Goiters
+- Classify Goiters
+- Discuss the etiology, pathogenesis and clinical aspects of diffuse and multinodular goitres
+# Hypothyroidism & Thyroiditis
+- Define hypothyroidism
+- Discuss congenital, autoimmune and iatrogenic hypothyroidism
+- Differentiate between cretinism & myxedema concerning etiology, pathogenesis, clinical features & lab diagnosis
+- Define thyroiditis and list different types of thyroiditis
+- Discuss the etiology, pathophysiology, morphology & clinical features of various types of clinically significant thyroiditis
+# Tumors of Thyroid gland
+- Classify Thyroid tumors
+- Discuss the etiology, pathogenesis, genetic alterations, morphology and diagnostic features of follicular, papillary, anaplastic and medullary thyroid carcinomas
+# Pathology of Parathyroid gland
+- Discuss the functions of the parathyroid gland
+- Discuss primary hyperparathyroidism concerning parathyroid adenoma, primary hyperplasia and parathyroid carcinoma
+- Discuss the causes, pathogenesis, morphology and clinical features of primary hyperparathyroidism
+- Discuss the causes of hypercalcemia concerning parathyroid levels
+- Discuss the diagnostic features of asymptomatic and symptomatic hyperparathyroidism
+- Discuss the causes, pathogenesis, morphology and clinical features of secondary hyperparathyroidism
+# Pathogenesis of Diabetes Mellitus (DM)
+- Define Diabetes Mellitus (DM)
+- Classify DM
+- Discuss the diagnostic criteria of type I & II Diabetes Mellitus
+- Differentiate between salient features of type I & II Diabetes Mellitus
+- Discuss glucose homeostasis & regulation of insulin release
+- Explain the pathogenesis of Type I & type II diabetes, related to beta cell dysfunction, genetic susceptibility, environmental factors
+- Discuss Diabetes in pregnancy
+# Diabetes Mellitus: Pathogenesis of complications
+- Discuss the morphology & clinical features of type I & II Diabetes including classic triad & chronic manifestations
+- Elaborate the acute metabolic complications & Ketoacidosis.
+- Explain the morphology and clinical features of chronic complications of Diabetes, including lesions of Pancreas, diabetic macrovascular disease, diabetic microangiopathy, nephropathy, neuropathy, diabetic ocular complications & susceptibility to infections
+# Adrenal gland-I
+- Discuss the function and hormone secretion of the adrenal cortex and medulla
+- Discuss the etiology, pathophysiology and histopathology of hypercortisolism, hyperaldosteronism and adrenal adenoma
+- Discuss adrenogenital syndrome
+# Adrenal gland-II
+- Discuss the etiology, pathophysiology and histopathology of adrenocortical insufficiency including Primary acute adrenocortical insufficiency, Waterhouse-Friderichsen syndrome & Addison disease & secondary adrenocortical insufficiency.
+- Discuss pathogenesis, morphology, and clinical presentation of tumors of the adrenal cortex and adrenal medulla.
+- Discuss MEN syndrome Type I & Type II
+## Paediatrics (Endocrine)
+# Diabetes Mellitus (DM) & DKA
+- List the causes of diabetes mellitus in infants and children
+- Describe the etiology, risk factors, signs and symptoms, investigations, management and complications of DM in infants and children
+# Hypo & Hyperthyroidism
+- Describe the etiology, clinical presentation, investigations, management and complications of hypothyroidism and hyperthyroidism in infants and children
+# Short stature & stunting
+- Define short stature and stunting
+- Describe the etiology, risk factors, signs and symptoms, investigations, management and complications of short stature and stunting
+## Pharmacology (Endocrine)
+# Pharmacology of Hypothalamic and Pituitary hormones
+- Discuss the basic & clinical aspects of the relevant drugs, leading to clarification of the concepts
+# Drugs used to treat hyperthyroidism
+- Classify anti-thyroid drugs.
+- Discuss the basic & clinical pharmacology of the anti-thyroid drugs
+# Drug used to treat hypothyroidism and parathyroidism diseases
+- Explain the kinetics & dynamics of the drugs used to treat hypothyroidism and parathyroidism diseases
+# Pharmacology of Adrenocorticoids
+- Classify corticosteroids
+- Explain their functions
+- Distinguish kinetics and dynamics of glucocorticoids and mineralocorticoids
+- Discuss their inhibitors of glucocorticoids and mineralocorticoids
+# Pharmacology of Oral Anti-Diabetic Drugs
+- Classify Anti-Diabetic drugs
+- Explain the basic & clinical pharmacology of the Anti-Diabetic drugs
+# Insulin preparations
+- Discuss basic and clinical pharmacology of insulin preparations including new ones
+## Surgery (Endocrine)
+# Benign Thyroid Disorders (Hyperthyroidism, Hypothyroidism, Thyroiditis)
+- Describe the surgical Anatomy of the Thyroid Gland
+- Discuss in detail the classification and clinical presentations of the conditions
+- Suggest the diagnostic modalities for these conditions
+- Discuss the treatment options, common complications and prognoses
+# Parathyroid diseases
+- Describe the surgical Anatomy of the Parathyroid Gland
+- Classify Benign Parathyroid conditions
+- Differentiate among the etiology, clinical features, investigations and treatment plans for the types of Hyperparathyroidism
+- Describe the etiology, clinical features, pathophysiology, investigations and treatment plans for: i. Hypoparathyroidism ii. Multiple Endocrine Neoplasia syndrome iii. Parathyroid carcinoma
+-- Hypoparathyroidism
+-- Multiple Endocrine Neoplasia syndrome
+-- Parathyroid carcinoma
+# Diseases of Adrenal Glands
+- Describe the surgical Anatomy of the Adrenal Gland
+- Differentiate among the etiology, clinical features, investigations and treatment plans for conditions of the Adrenal Cortex (Incidentaloma, Primary hyperaldosteronism – Conn’s syndrome, Cushing’s syndrome, Adrenocortical carcinoma, Congenital adrenal hyperplasia, Adrenal insufficiency)
+- Differentiate among the etiology, clinical features, investigations and treatment plans for conditions of the Adrenal Medulla (Pheochromocytoma and paraganglioma, Neuroblastoma, Ganglioneuroma)
+## Tutorials: Pathology (Endocrine)
+# Histopathology of Thyroid
+- Discuss morphological aspects of different types of goitres, cretinism, myxedema, thyrotoxicosis, Graves’ disease, thyroiditis, and thyroid tumors
+# Lab evaluation of endocrine disease
+- Interpret the lab tests associated with diseases of the Hypothalamus, Thyroid, Parathyroid, Pancreas and adrenal glands
+## Tutorials: Pharmacology (Endocrine)
+# Drugs used in hyper and hypothyroidism
+- Discuss the basic and clinical aspects of hyper and hypothyroidism
+# Adrenocorticoids and their clinical uses
+- Discuss the basic and clinical aspects of the relevant drugs
+# Oral Anti-Diabetics drugs
+- Discuss the basic and clinical aspects of the Anti-Diabetic drugs
+# Insulin preparations (interactive sessions, see lecture for objectives)
+- General Physical Examination
+- Interpretation of investigations related to benign Endocrine conditions
+- Professional behaviour
+- Relevant history taking
+- Thyroid Examination
+## Clinical Skills (Endocrine)
+# General Physical Examination
+# Interpretation of investigations related to benign Endocrine conditions
+# Professional behaviour
+# Relevant history taking
+# Thyroid Examination
+## Community Medicine (Urinary)
+# Renal diseases and prevention
+- Describe common renal diseases
+- Discuss the epidemiology of Renal diseases
+- Identify environmental risk factors of renal diseases
+- Explain preventive measures for renal diseases
+# Chronic kidney disease & Kidney failure
+- Describe Chronic Kidney Diseases & its associated risk factors
+- Discuss the Global Burden of Chronic Kidney Diseases
+- Describe the diagnostic tests used to assess kidney function.
+- Identify strategies for preventing kidney failure and promoting kidney health
+# Bacterial Zoonotic diseases & prevention
+- Identify common bacterial pathogens that cause zoonotic diseases
+- Describe the various modes of transmission for bacterial zoonotic diseases
+- Recognize the potential public health significance of zoonotic diseases.
+- Discuss prevention and control strategies for zoonotic diseases
+- Explain the role of antimicrobial resistance in the context of zoonotic diseases.
+- Discuss ethical considerations related to zoonotic disease research and control efforts.
+# Parasitic Zoonotic diseases & prevention
+- Describe the major groups of parasitic organisms that cause zoonotic diseases
+- Explain the transmission routes of parasitic zoonotic diseases
+- Identify key factors contributing to their emergence and spread
+- Explain the importance of the One Health approach in addressing parasitic zoonotic diseases
+- Describe the prevention and control strategies for parasitic zoonotic diseases
+# Health Management Information System
+- Describe HMIS & its essential elements
+- Explain the Intelligence Hierarchy Pyramid
+- Identify components of HMIS
+- List the various sources of health information
+- Discuss the importance of HMIS
+## Medicine (Urinary)
+# Urinary tract infections
+- Describe the etiology, pathophysiology, risk factors and clinical features of UTIs
+- Discuss the differential diagnosis
+- Discuss related radiological and laboratory investigations
+- Explain the principles of treatment
+## Pathology (Urinary)
+# Cysts: Congenital and acquired cystic conditions of the kidney
+- Classify cystic diseases of the kidneys
+- Discuss genetics, pathogenesis, morphology and clinical features of autosomal dominant, autosomal recessive polycystic kidney disease.
+- Discuss cystic diseases of the renal medulla and acquired (Dialysis associated) cystic disease
+# Obstructive Uropathy I: Urinary outflow Obstruction (Urolithiasis, Hydronephrosis)
+- Discuss the causes, pathogenesis, morphology and clinical features of Hydronephrosis
+- Explain the types, pathogenesis and clinical presentation of renal stones
+- Explain the major causes of Ureteral obstruction
+# Obstructive Uropathy II: Urinary outflow Obstruction (Prostate)
+- Discuss acute and chronic Prostatitis
+- Explain the etiology, pathogenesis, morphological and clinical features of Benign Prostatic Hyperplasia
+# Obstructive Uropathy III: Carcinoma of Prostate
+- Discuss the etiology, genetic alterations, pathogenesis, morphology and clinical features of Prostatic Adenocarcinoma
+- Explain the grading, staging and laboratory diagnostics of carcinoma of Prostate
+# Urinary Tract Infections
+- Describe the etiological factors and pathophysiology of upper and lower urinary infections
+# Pathogenesis of glomerular disorders
+- Classify Glomerular Diseases
+- Name the Glomerular syndromes
+- Explain various pathological responses to glomerular injury
+- Discuss the pathogenesis of glomerular injury and mediators of glomerular injury
+- Explain the underlying immune mechanism in the development of various glomerular diseases
+# Nephritic syndrome
+- Define nephritic syndrome
+- Summarize major primary Glomerulonephritis
+- Discuss the etiology, pathogenesis and clinical features of Acute proliferative, Glomerulonephritis, & Rapidly Progressive Glomerulonephritis.
+# Nephrotic syndrome
+- Define nephrotic syndrome
+- List the common causes of Nephrotic syndrome
+- Discuss etiology, pathogenesis, microscopic morphology of Membranous Nephropathy, Minimal-Change Disease, Focal Segmental Glomerulosclerosis (FSGS), HIV-Associated Nephropathy, Membranoproliferative Glomerulonephritis (MPGN)
+# Acute tubular necrosis
+- Define tubulointerstitial diseases
+- Classify tubulointerstitial diseases
+- Discuss etiology, pathogenesis, morphology and clinical features of Acute Tubular Injury/Necrosis & Tubulointerstitial Nephritis
+# Glomerular conditions associated with systemic disorders & Isolated Glomerular Abnormalities
+- Discuss the pathophysiology, morphology and clinical features of glomerular conditions associated with systemic diseases
+- Explain isolated glomerular abnormalities including IgA Nephropathy (Berger's Disease), Hereditary Nephritis and Alport Syndrome
+# Pyelonephritis
+- Define Pyelonephritis
+- List the causes and organisms of urinary tract infections
+- Discuss the mechanism of ascending infection involving the upper urinary tract and kidneys
+- Discuss pathogenesis, morphological & clinical features of Acute & Chronic Pyelonephritis and Reflux Nephropathy
+- Describe morphological features and complications of pyelonephritis
+# Tumors of renal system I
+- Classify renal neoplasms
+- Discuss benign neoplasms of the kidney
+- Explain the risk factors, pathogenesis, molecular alterations, morphology & clinical features of malignant renal neoplasms
+# Tumors of renal system II
+- Classify Urothelial tumors
+- Discuss the etiology, pathogenesis, morphology, clinical features and diagnosis of urothelial tumors & non-neoplastic lesions of the urinary bladder
+# Renal Vascular Diseases
+- Classify renal vascular diseases
+- Discuss the etiology, pathogenesis, morphology and clinical features of Nephrosclerosis, Malignant Nephrosclerosis, Renal Artery stenosis, Thrombotic Microangiopathies and other vascular disorders
+## Pharmacology (Urinary)
+# Diuretics I & II
+- Classify Diuretics
+- Discuss the basic & clinical pharmacology of those classes with their clinical uses, side effects & contraindications
+## Urology
+# UTI and ureteric trauma
+- Describe the embryology, surgical anatomy, and congenital anomalies of kidneys and ureters
+- Discuss the risk factors, etiology, clinical features, investigations, prevention and management plan for urinary tract infections
+- Discuss the etiology, grades, investigations and treatment plans for renal and ureteric trauma
+# Renal Calculi
+- Discuss the risk factors, etiology, clinical features, investigations, prevention and management plan for common kidney stones
+# Benign renal Tumors
+- Diagnose renal calculi based on risk factors, clinical features and investigation findings
+- Formulate a management plan for renal calculi based on the patient's presentation and imaging findings.
+- Diagnose benign renal tumors based on histopathological features
+- Describe outlines of management of benign renal tumors
+# The urinary bladder
+- Describe the surgical anatomy of the urinary bladder.
+- Explain the etiology, investigations, treatment plan and complications for: I. bladder trauma II. congenital defects of the bladder, including neurogenic bladder and bladder exstrophy
+- Discuss the etiology, risk factors, preventive measures, clinical features, investigations and urological management of: I. Acute and Chronic retention of urine II. Benign & malignant tumors of the urinary bladder III. Urinary bladder calculi IV. Urinary bladder fistulae V. Urinary incontinence
+-- bladder trauma
+-- congenital defects of the bladder, including neurogenic bladder and bladder exstrophy
+-- Acute and Chronic retention of urine
+-- Benign & malignant tumors of the urinary bladder
+-- Urinary bladder calculi
+-- Urinary bladder fistulae
+-- Urinary incontinence
+## Tutorials: Pathology (Urinary)
+# Urinary Analysis, Culture & Sensitivity
+- Interpret urine detailed report
+- Discuss the Lab/Dipsticks method of urine analysis
+- Discuss the procedure of performing urine C/S
+- Identify the culture media and growth of different organisms of UTI on culture plates
+# Histopathology of Glomerular Diseases
+- Discuss morphology (light microscopic, electron microscopic and immunofluorescent microscopic features) of important diseases related to Nephritic and nephrotic syndromes
+# Histopathology of kidney, urinary bladder and Prostatic tumors
+- Briefly discuss the morphology of renal, urinary bladder and prostatic tumors
+## Tutorial: Pharmacology (Urinary)
+# Role of Diuretics
+- Justify management of clinical conditions with different classes of diuretics along with the pharmacokinetics and dynamics of those classes of drugs
+- Pass a Foley’s catheter in male and female mannequins according to the given protocols
+## Skills Lab (Urinary)
+# Pass a Foley’s catheter in male and female mannequins according to the given protocols
