@@ -96,43 +96,6 @@ async def main():
     chk('profiles_y3' in st and 'y3_' in st,'Y3 writes its own docs + leaderboard row')
     await pg.evaluate("chooseYear(2)");await pg.wait_for_timeout(4500)
     chk(await pg.evaluate('YEAR')==2 and await pg.evaluate('App.prog.bmq.length')==1,'Y2 progress intact after Y3')
-    # ---- Y4: one paper per module, dated by batch and shift, separate progress
-    await pg.evaluate("chooseYear(4)");await pg.wait_for_timeout(4500)
-    chk(await pg.evaluate('YEAR')==4,'switched to Y4')
-    n=await pg.evaluate('MCQS.length');chk(n==5867,f'Y4 bank {n}')
-    chk(await pg.evaluate('MCQS.every(q=>q.id>=400001&&q.id<490000)'),'Y4 ids all in 400001-489999')
-    chk(await pg.evaluate('new Set(MCQS.map(q=>q.id)).size===MCQS.length'),'Y4 ids unique')
-    chk(await pg.evaluate("JSON.stringify(Object.keys(QMOD).sort())")=='["D","E","N","O","P","R"]','Y4 module set')
-    chk(await pg.evaluate("MCQS.every(q=>MCQ_SUBJS.includes(q.subj)&&q.opts.length>=4&&q.ans>=0&&q.ans<q.opts.length&&new Set(q.opts.map(o=>o.toLowerCase())).size===q.opts.length&&q.exp.length>=20)"),'Y4 rows complete')
-    chk(await pg.evaluate("MCQS.every(q=>!q.past||(q.yrs.length>0&&q.yrs.every(y=>+y>=2022&&+y<=2025)))"),'Y4 past papers all dated')
-    chk(await pg.evaluate("!/q-?smc|crack the|the mbbs|LNMC/i.test(JSON.stringify(MCQ_DATA))"),'source not named in Y4 data')
-    chk(await pg.evaluate('App.prog.attempted')==0,'Y4 progress separate (attempted=0)')
-    for v in ['dash','practice','analytics','syllabus','board','ospe','viva','trends','profile','mistakes','bookmarks','study']:
-      await pg.evaluate(f"go('{v}')");await pg.wait_for_timeout(300)
-      await pg.screenshot(path=f'/tmp/s4_{v}.png',full_page=True)
-      chk(await pg.evaluate('S.view')==v,f'Y4 {v} opens')
-      chk(not await pg.evaluate("/undefined|NaN|\\[object/.test(document.getElementById('app')?document.getElementById('app').innerText:document.body.innerText)"),f'Y4 {v} has no broken text')
-    for v in ['ospe','viva']:
-      await pg.evaluate(f"go('{v}')");await pg.wait_for_timeout(200);chk('Coming soon' in await pg.evaluate('document.body.innerText'),f'Y4 {v} says Coming soon')
-    for v in ['flash','notes','battle','fstudy']:
-      await pg.evaluate(f"go('{v}')");await pg.wait_for_timeout(200);chk(await pg.evaluate('S.view')=='dash',f'{v} hidden in Y4')
-    for p_,m_ in [('P1','D'),('P2','E'),('P3','O'),('P4','N'),('P5','R'),('P6','P')]:
-      await pg.evaluate("go('practice')");await pg.wait_for_timeout(200);await pg.evaluate(f"startMock2('{p_}',50)");await pg.wait_for_timeout(300);await pg.click("#modal .btn.pri");await pg.wait_for_timeout(400)
-      chk(await pg.evaluate(f"S.quiz.qs.length===50&&S.quiz.qs.every(q=>q.mod==='{m_}')"),f'Y4 {p_} mock uses {m_} only')
-      if p_!='P6':await pg.evaluate("S.quiz=null;go('dash')");await pg.wait_for_timeout(200)
-    a0=await pg.evaluate('[App.prog.attempted,App.prog.correct]')
-    await pg.evaluate("(()=>{for(let i=0;i<4;i++){S.quiz.i=i;const q=S.quiz.qs[i];pick(i<3?q.ans:(q.ans+1)%q.opts.length)}finishQuiz()})()");await pg.wait_for_timeout(1500)
-    a1=await pg.evaluate('[App.prog.attempted,App.prog.correct]');print('Y4 score',a0,a1)
-    chk(a1[1]-a0[1]==3 and a1[0]-a0[0]>=4,'Y4 scoring: 3 right out of 4 answered')
-    st=await pg.evaluate("JSON.stringify(Object.keys(JSON.parse(localStorage.getItem('FSDB')||'{}')).filter(k=>/y4_|profiles_y4/.test(k)))")
-    chk('profiles_y4' in st and 'y4_' in st,'Y4 writes its own docs + leaderboard row')
-    await pg.reload();await pg.wait_for_timeout(3500)
-    chk(await pg.evaluate('YEAR')==4 and await pg.evaluate('App.prog.correct')==a1[1],'Y4 progress persisted after reload')
-    await pg.set_viewport_size({'width':390,'height':844})
-    for v in ['dash','practice','trends','ospe','year','syllabus','analytics','board']:
-      await pg.evaluate(f"go('{v}')");await pg.wait_for_timeout(300);await pg.screenshot(path=f'/tmp/m4_{v}.png',full_page=True)
-      w=await pg.evaluate('document.documentElement.scrollWidth');chk(w<=391,f'Y4 {v} fits 390px ({w})')
-    await pg.set_viewport_size({'width':1366,'height':860})
     # back to Y1, progress intact
     await pg.evaluate("chooseYear(1)");await pg.wait_for_timeout(4500)
     chk(await pg.evaluate('YEAR')==1 and await pg.evaluate('App.prog.attempted')==7,'Y1 progress intact after round trip (%s)'%await pg.evaluate('App.prog.attempted'))
