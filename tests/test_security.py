@@ -5,7 +5,7 @@
 import asyncio,subprocess,time,json,os,sys
 from playwright.async_api import async_playwright
 ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));MOCK=open(ROOT+'/fb/mockfb.js').read()
-OUT=os.environ.get('JSMU_OUT') or ROOT+'/deploy';PORT=int(os.environ.get('PORT','8766'))
+OUT=os.environ.get('JSMU_OUT') or ROOT+'/deploy';PORT=int(os.environ.get('PORT','8770'))
 srv=subprocess.Popen(['python3','-m','http.server',str(PORT),'-d',OUT],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL);time.sleep(1)
 R=[]
 import re as _re

@@ -2,7 +2,7 @@ import asyncio,subprocess,time,sys,json
 from playwright.async_api import async_playwright
 import os;ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 MOCK=open(ROOT+'/fb/mockfb.js').read()
-srv=subprocess.Popen(['python3','-m','http.server','8771','-d',ROOT+'/deploy'],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL);time.sleep(1)
+srv=subprocess.Popen(['python3','-m','http.server','8773','-d',ROOT+'/deploy'],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL);time.sleep(1)
 OK=[];BAD=[]
 def chk(c,m):(OK if c else BAD).append(m);print(('PASS ' if c else 'FAIL ')+m)
 async def main():
@@ -18,7 +18,7 @@ async def main():
       pg=await ctx.new_page();errs=[];pg.on('pageerror',lambda e:errs.append('PE '+str(e)[:300]));pg.on('console',lambda m:m.type=='error' and 'WebSocket' not in m.text and errs.append('CE '+m.text[:200]))
       return ctx,pg,errs
     ctx,pg,errs=await mk()
-    await pg.goto('http://localhost:8771/');await pg.wait_for_timeout(2500)
+    await pg.goto('http://localhost:8773/');await pg.wait_for_timeout(2500)
     await pg.click('.gbtn');await pg.wait_for_timeout(3000)
     v=await pg.evaluate('S.view');chk(v=='year',f'new user sees year selection (view={v})')
     await pg.screenshot(path='/tmp/s_year.png')
@@ -38,6 +38,15 @@ async def main():
     chk(await pg.evaluate("MCQS.every(q=>!q.past||(q.yrs.length>0&&q.yrs.every(y=>+y>=2022&&+y<=2025)))"),'Y4 past papers all dated')
     chk(await pg.evaluate("!/q-?smc|crack the|the mbbs|LNMC/i.test(JSON.stringify(MCQ_DATA))"),'source not named in Y4 data')
     chk(await pg.evaluate('App.prog.attempted')==0,'Y4 progress separate (attempted=0)')
+    # every option and stem renders as written (some contain < or >), and the right answer stays right after shuffling
+    r=await pg.evaluate("""(()=>{const bad=[],d=document.createElement('div'),raw={};MCQ_DATA.forEach(r=>raw[r[9]]=r);
+      for(const q of MCQS){const r=raw[q.id];const t=h=>{d.innerHTML=h;return d.textContent};
+        if(t(q.q)!==r[3]||t(q.exp)!==r[6]||q.opts.some((o,i)=>t(o)!==r[4][i])||q.ans!==r[5])bad.push(q.id)}return bad})()""")
+    chk(not r,f'Y4 text and answers render exactly as in the bank ({len(r)} differ: {r[:8]})')
+    r=await pg.evaluate("""(()=>{const bad=[],n=MCQS.filter(q=>/&lt;|&gt;|[<>]/.test(q.q+q.opts.join())).map(q=>q.id).slice(0,20).concat(shuffle(MCQS.map(q=>q.id)).slice(0,180));
+      startQuiz(n,'practice');S.quiz.qs.forEach((q,i)=>{S.quiz.i=i;pick(q.ans);const e=document.querySelector('.opt.right span:nth-child(2)');const r=MCQ_DATA.find(r=>r[9]===q.id);if(!e||e.textContent!==r[4][r[5]]||!document.querySelector('.explain.ok'))bad.push(q.id)});return bad})()""")
+    chk(not r,f'200 questions answered on screen, all marked right ({r[:8]})')
+    await pg.screenshot(path='/tmp/s4_quiz.png')
     for v in ['dash','practice','analytics','syllabus','board','ospe','viva','trends','profile','mistakes','bookmarks','study']:
       await pg.evaluate(f"go('{v}')");await pg.wait_for_timeout(300)
       await pg.screenshot(path=f'/tmp/s4_{v}.png',full_page=True)

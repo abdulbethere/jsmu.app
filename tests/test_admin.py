@@ -1,7 +1,7 @@
 import asyncio,subprocess,time,json
 from playwright.async_api import async_playwright
 import os;ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));MOCK=open(ROOT+'/fb/mockfb.js').read()
-srv=subprocess.Popen(['python3','-m','http.server','8765','-d',ROOT+'/deploy'],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL);time.sleep(1)
+srv=subprocess.Popen(['python3','-m','http.server','8772','-d',ROOT+'/deploy'],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL);time.sleep(1)
 R=[]
 def chk(c,m):R.append(c);print(('PASS ' if c else 'FAIL ')+m)
 async def main():
@@ -14,7 +14,7 @@ async def main():
     await ctx.route('wss://**',lambda r:r.abort())
     await ctx.add_init_script("window.__email='abdulbethere@gmail.com'")
     pg=await ctx.new_page();errs=[];pg.on('pageerror',lambda e:errs.append('PE '+str(e)[:300]));pg.on('console',lambda m:m.type=='error' and 'WebSocket' not in m.text and errs.append('CE '+m.text[:200]))
-    await pg.goto('http://localhost:8765/');await pg.wait_for_timeout(2500)
+    await pg.goto('http://localhost:8772/');await pg.wait_for_timeout(2500)
     await pg.click('.gbtn');await pg.wait_for_timeout(3000)
     await pg.click('.ycard.y2');await pg.wait_for_timeout(4500)
     await pg.evaluate("S.form.uni=UNIS[0];S.form.session=SESSIONS[0];S.form.avatar='🧠';saveProfile(true)");await pg.wait_for_timeout(1500)

@@ -4,8 +4,8 @@ import asyncio,subprocess,time,json,os
 from playwright.async_api import async_playwright
 ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 MOCK=open(ROOT+'/fb/mockfb.js').read()
-srv=subprocess.Popen(['python3','-m','http.server','8767','-d',ROOT+'/deploy'],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL);time.sleep(1)
-URL='http://localhost:8767/'
+srv=subprocess.Popen(['python3','-m','http.server','8768','-d',ROOT+'/deploy'],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL);time.sleep(1)
+URL='http://localhost:8768/'
 OK=[];BAD=[]
 def chk(c,m):(OK if c else BAD).append(m);print(('PASS ' if c else 'FAIL ')+m)
 PROG="App.db.doc('data/users/'+App.uid+'/progress')"
