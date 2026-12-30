@@ -12,10 +12,11 @@
     b.innerHTML='<span>A new version of jsmu.app is ready.</span><button type="button">Update</button>';
     b.querySelector('button').onclick=apply;document.body.appendChild(b)}
   async function apply(){var btn=document.querySelector('#updbar button');if(btn){btn.disabled=true;btn.textContent='Saving…'}
-    try{if(window.S&&S.view==='quiz'&&S.quiz&&!confirm('Your current quiz will close. Your answers so far in this quiz will not be saved. Update now?')){if(btn){btn.disabled=false;btn.textContent='Update'}return}}catch(e){}
+    // S, AN and fcT are top-level consts of the page, not window properties. A running quiz is paused, so it can be resumed.
+    try{if(S.view==='quiz'&&S.quiz&&!S.quiz.done)pzPause(false)}catch(e){}
     try{saveAll()}catch(e){}
     try{if(typeof fcSave==='function')fcSave(true)}catch(e){}
-    try{if(window.AN&&AN.dirty&&AN.dirty.size)anFlush()}catch(e){}
+    try{if(AN.dirty.size)anFlush()}catch(e){}
     var chains=[];try{chains=[saveChain,fcChain,mineChain,AN.chain]}catch(e){}
     await Promise.race([Promise.all(chains.map(function(p){return Promise.resolve(p).catch(function(){})})),new Promise(function(r){setTimeout(r,8000)})]);
     location.reload()}

@@ -239,7 +239,7 @@ function anRecs(){const recs=[],T=AN.meta.th,A=mcqAgg({f:0,t:Date.now()+1,all:1}
   const F=fcAgg({f:0,t:Date.now()+1,all:1});
   if(F.over)recs.push({k:'fc',t:`${F.over} flashcard${F.over>1?'s are':' is'} overdue`,d:`Plus ${F.C.due-F.over>0?F.C.due-F.over:0} due today. Overdue cards are the ones you are most likely to have forgotten.`,a:'Review due cards',fn:`fsStart('daily',fcAll().map(c=>c.id))`});
   if(F.C.w>=5)recs.push({k:'fc',t:`${F.C.w} weak flashcards`,d:`Cards you have forgotten twice or more, or rated hard repeatedly.`,a:'Drill weak cards',fn:`fsStart('weak',fcAll().map(c=>c.id))`});
-  const nw=App.prog.wrong.length;if(nw>=5)recs.push({k:'mcq',t:`${nw} MCQs still marked wrong`,d:`Questions you got wrong and have not yet answered correctly since.`,a:'Retry 20 of them',fn:`anPractice(App.prog.wrong.slice(),20)`});
+  const nw=wrongIds().length;if(nw>=5)recs.push({k:'mcq',t:`${nw} MCQs still marked wrong`,d:`Questions you got wrong and have not yet answered correctly since.`,a:'Retry 20 of them',fn:`anPractice(App.prog.wrong.slice(),20)`});
   const now=Date.now(),act=new Set(Object.keys(A.tree));const neg=tp.filter(t=>act.has(t.m)&&t.n>=T.minN&&t.last&&now-t.last>21*AN_DAY&&t.cls!=='str').sort((a,b)=>a.last-b.last)[0];
   if(neg)recs.push({k:'mcq',t:`Not practised for ${Math.floor((now-neg.last)/AN_DAY)} days: ${esc(neg.t)}`,d:`${neg.acc}% across ${neg.n} attempts when you last practised it.`,a:'Practise again',fn:`anPractice(AN_IDS[${anIdx(neg.ids)}],15)`});
   const un=tp.filter(t=>act.has(t.m)&&!t.n&&t.bank>=10).sort((a,b)=>b.bank-a.bank)[0];
