@@ -69,6 +69,13 @@ service cloud.firestore {
       allow delete: if isOwner();
     }
 
+    // Fourth year leaderboard rows: same rules.
+    match /profiles_y4/{uid} {
+      allow read: if signedIn();
+      allow create, update: if isMe(uid) && profileOk() && xpPaceOk();
+      allow delete: if isOwner();
+    }
+
     // Private university / batch / email: the student and the admin only.
     // The email saved here must be the signed-in account's own, so the admin's Members list can be trusted.
     function memberOk() {

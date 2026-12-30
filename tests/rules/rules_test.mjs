@@ -13,7 +13,7 @@ const nw=env.authenticatedContext('u9',{email:'n@gmail.com',email_verified:true}
 const P0={name:'Ayesha',avatar:'🧠',color:'#783C50',college:'',batch:'',bio:'',xp:10,correct:1,attempted:2,ospe:0,streak:1,updatedAt:1};
 const P={...P0,get ts(){return TS()}};
 let ok=0,bad=0;const t=async(n,p)=>{try{await p;ok++;console.log('PASS',n)}catch(e){bad++;console.log('FAIL',n,e.message.slice(0,120))}};
-for(const c of ['profiles','profiles_y2','profiles_y3']){
+for(const c of ['profiles','profiles_y2','profiles_y3','profiles_y4']){
  await t(c+' own write',assertSucceeds(stu.doc(c+'/u1').set(P)));
  await t(c+' others cannot write',assertFails(oth.doc(c+'/u1').set(P)));
  await t(c+' signed-in read',assertSucceeds(oth.doc(c+'/u1').get()));
@@ -26,7 +26,7 @@ for(const c of ['profiles','profiles_y2','profiles_y3']){
 // ---- XP pace (leaderboard cheating)
 const seed=async(path,data)=>env.withSecurityRulesDisabled(async c=>{await c.firestore().doc(path).set(data)});
 const ago=ms=>firebase.firestore.Timestamp.fromMillis(Date.now()-ms);
-for(const c of ['profiles','profiles_y2','profiles_y3']){
+for(const c of ['profiles','profiles_y2','profiles_y3','profiles_y4']){
  await t(c+' write without server time blocked',assertFails(stu.doc(c+'/u1').set(P0)));
  await t(c+' student cannot delete own row',assertFails(stu.doc(c+'/u1').delete()));
  await t(c+' console jump to 99,999,999 blocked',assertFails(stu.doc(c+'/u1').set({...P,xp:99999999})));

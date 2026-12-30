@@ -1340,6 +1340,7 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 .ycard:before{content:"";position:absolute;inset:-40% -20% auto auto;width:240px;height:240px;border-radius:50%;background:radial-gradient(circle,rgba(var(--gr),.22),transparent 70%);pointer-events:none}
 .ycard.y2:before{background:radial-gradient(circle,rgba(120,110,255,.22),transparent 70%)}
 .ycard.y3:before{background:radial-gradient(circle,rgba(70,190,160,.22),transparent 70%)}
+.ycard.y4:before{background:radial-gradient(circle,rgba(226,160,70,.22),transparent 70%)}
 .ycard:hover{transform:translateY(-3px);border-color:var(--g);box-shadow:0 18px 40px -18px rgba(0,0,0,.5)}
 .ycard.cur{border-color:var(--g)}
 .ytop{display:flex;align-items:center;justify-content:space-between}.ynum{font-size:54px;font-weight:800;letter-spacing:-.05em;line-height:1}.ynum sup{font-size:18px;letter-spacing:0;margin-left:2px}
@@ -1383,7 +1384,7 @@ textarea.sainp{height:auto;padding:10px 12px;width:100%;resize:vertical}
 <div id="modal"></div>
 <div class="toast" id="toast"></div>
 <script id="yearboot">/* Academic year: decides which content files load. Add a year = add an entry here + its data files. */
-window.JSMU_YEARS={1:['data/mcqs.js','data/mock.js','data/notes.js','data/fc_clin.js'],2:['data/y2/mcqs.js','data/y2/syllabus.js'],3:['data/y3/mcqs.js','data/y3/syllabus.js','data/y3/ospe.js']};
+window.JSMU_YEARS={1:['data/mcqs.js','data/mock.js','data/notes.js','data/fc_clin.js'],2:['data/y2/mcqs.js','data/y2/syllabus.js'],3:['data/y3/mcqs.js','data/y3/syllabus.js','data/y3/ospe.js'],4:['data/y4/mcqs.js']};
 window.JSMU_YEAR=(function(){try{var v=JSON.parse(localStorage.getItem('pp2_year'));return JSMU_YEARS[v]?+v:1}catch(e){return 1}})();
 JSMU_YEARS[JSMU_YEAR].forEach(function(f){var v=(window.JSMU_V||{})[f];document.write('<script src="'+f+(v?'?v='+v:'')+'"><\/script>')});
 </script>
@@ -1407,7 +1408,9 @@ const YEAR=window.JSMU_YEAR||1;
 const YEARS={
  1:{n:1,name:'First Year MBBS',short:'First Year',tag:'1st year',desc:'Foundation, Locomotor, Blood, CVS, Respiratory, Islamiat and Ethics, with past papers, OSPE, notes and flashcards.',papers:[['P1','Paper 1',['F','L']],['P2','Paper 2',['H','C','R']]],extra:['I','X'],qbase:190001,subjs:['Anatomy','Embryology','Physiology','Biochemistry','Islamiat','Ethics'],feat:{ospe:1,flash:1,notes:1,battle:1,viva:1}},
  2:{n:2,name:'Second Year MBBS',short:'Second Year',tag:'2nd year',desc:'GIT, Neuro, Reproduction, Head & Neck, Endocrine, Urinary and Pakistan Studies, with past-paper MCQs and a full syllabus tracker.',papers:[['P1','Paper 1',['G','N','P']],['P2','Paper 2',['S','E','U']]],extra:'K',qbase:290001,subjs:['Anatomy','Histology','Physiology','Biochemistry','Pharmacology','Pathology','Microbiology','Community Medicine','Medicine','Pakistan Studies'],feat:{}},
- 3:{n:3,name:'Third Year MBBS',short:'Third Year',tag:'3rd year',desc:'Foundation-II, Blood-II, Locomotor-II, Respiratory-II, CVS-II and GIT-II, with past-paper MCQs, image OSPE and a syllabus tracker.',papers:[['P1','Paper 1',['A','B']],['P2','Paper 2',['M','T','V','D']]],extra:'',qbase:390001,subjs:['Pathology','Microbiology','Pharmacology','Forensic Medicine','Community Medicine','Biochemistry'],feat:{ospe:1}}};
+ 3:{n:3,name:'Third Year MBBS',short:'Third Year',tag:'3rd year',desc:'Foundation-II, Blood-II, Locomotor-II, Respiratory-II, CVS-II and GIT-II, with past-paper MCQs, image OSPE and a syllabus tracker.',papers:[['P1','Paper 1',['A','B']],['P2','Paper 2',['M','T','V','D']]],extra:'',qbase:390001,subjs:['Pathology','Microbiology','Pharmacology','Forensic Medicine','Community Medicine','Biochemistry'],feat:{ospe:1}},
+ /* in fourth year every module is sat as its own paper */
+ 4:{n:4,name:'Fourth Year MBBS',short:'Fourth Year',tag:'4th year',desc:'Derma, Rehab & Ortho, ENT, Eye, Neurosciences & Psychiatry, Endocrine & Renal and Reproductive, with past papers by exam year.',papers:[['P1','Derma, Rehab & Ortho',['D']],['P2','ENT',['E']],['P3','Eye',['O']],['P4','Neuro & Psychiatry',['N']],['P5','Endocrine & Renal',['R']],['P6','Reproductive',['P']]],extra:'',qbase:490001,subjs:['Dermatology','Orthopaedics','Rheumatology','Rehabilitation','ENT','Ophthalmology','Neurology','Psychiatry','Endocrinology','Nephrology','Urology','Obstetrics','Gynaecology','Breast and Male Reproductive','Pharmacology','Community Medicine'],feat:{}}};
 const YC=YEARS[YEAR],FEAT=YC.feat||{};
 /* ===================== CONTENT ===================== */
 const _mi=(d,c)=>`<svg class="mic" style="color:${c}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">${d}</svg>`;
@@ -1430,17 +1433,24 @@ M:{name:"Locomotor-II",full:"Locomotor System-II",short:"Locomotor",paper:"Paper
 T:{name:"Respiratory-II",full:"Respiratory System-II",short:"Resp",paper:"Paper 2",c:"var(--mR)",icon:_mi('<path d="M3 8h11a3 3 0 1 0-3-3M3 12h15a3 3 0 1 1-3 3M3 16h7"/>',"var(--mR)")},
 V:{name:"Cardiovascular-II",full:"Cardiovascular System-II",short:"CVS",paper:"Paper 2",c:"var(--mC)",icon:_mi('<path d="M12 20s-8-5-8-11a4.5 4.5 0 0 1 8-2.6A4.5 4.5 0 0 1 20 9c0 6-8 11-8 11z"/>',"var(--mC)")},
 D:{name:"GIT & Hepatobiliary-II",full:"GIT & Hepatobiliary System-II",short:"GIT",paper:"Paper 2",c:"var(--mU)",icon:_mi('<path d="M8 3v4a4 4 0 0 0 4 4h1a4 4 0 0 1 4 4v0a5 5 0 0 1-5 5H9a3 3 0 0 1-3-3v-1"/><path d="M14 3v2"/>',"var(--mU)")}};
-const MODULES={1:MODULES_Y1,2:MODULES_Y2,3:MODULES_Y3}[YEAR];
+/* Fourth Year MBBS modules */
+const MODULES_Y4={D:{name:"Derma, Rehab & Ortho",full:"Dermatology, Rehabilitation & Orthopaedics",short:"Derma/Ortho",paper:"Module paper",c:"var(--mF)",icon:_mi('<path d="M8.5 15.5 15.5 8.5"/><circle cx="17.5" cy="5" r="2.2"/><circle cx="19" cy="7.2" r="2.2"/><circle cx="5" cy="16.8" r="2.2"/><circle cx="6.5" cy="19" r="2.2"/>',"var(--mF)")},
+E:{name:"ENT",full:"Ear, Nose & Throat",short:"ENT",paper:"Module paper",c:"var(--mL)",icon:_mi('<path d="M7 9a5 5 0 0 1 10 0c0 3-2 4-3 5.5S13 20 10 20a3 3 0 0 1-3-3"/><path d="M10 9.5a2 2 0 1 1 3.5 1.3c-.7.8-1.5 1.2-1.5 2.4"/>',"var(--mL)")},
+O:{name:"Eye",full:"Ophthalmology",short:"Eye",paper:"Module paper",c:"var(--mR)",icon:_mi('<path d="M2 12s3.6-6 10-6 10 6 10 6-3.6 6-10 6S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>',"var(--mR)")},
+N:{name:"Neurosciences & Psychiatry",full:"Neurosciences & Psychiatry",short:"Neuro/Psych",paper:"Module paper",c:"var(--mH)",icon:_mi('<path d="M9 4a3 3 0 0 0-3 3 3 3 0 0 0-2 5 3 3 0 0 0 2 5 3 3 0 0 0 6 1V5a2 2 0 0 0-3-1z"/><path d="M15 4a3 3 0 0 1 3 3 3 3 0 0 1 2 5 3 3 0 0 1-2 5 3 3 0 0 1-6 1"/>',"var(--mH)")},
+R:{name:"Endocrine & Renal",full:"Endocrine & Renal",short:"Endo/Renal",paper:"Module paper",c:"var(--mC)",icon:_mi('<path d="M8.5 3C5 3 4 7 4 10s1.5 6 4.5 6c2 0 2.5-1.5 2.5-3s-1.5-2-1.5-3.5S11 7 11 5.5 10 3 8.5 3z"/><path d="M11 12h2v5l2 4"/>',"var(--mC)")},
+P:{name:"Reproductive",full:"Reproductive System, Gynaecology & Obstetrics",short:"Repro",paper:"Module paper",c:"var(--mU)",icon:_mi('<circle cx="9" cy="9" r="4.5"/><path d="M9 13.5V21M6 18h6"/><path d="M14 4h5v5M19 4l-6.5 6.5"/>',"var(--mU)")}};
+const MODULES={1:MODULES_Y1,2:MODULES_Y2,3:MODULES_Y3,4:MODULES_Y4}[YEAR];
 const mcqRow=(q,i)=>({id:q[9]??i,diff:(q[10]&&q[10].d)||'',img:(q[10]&&q[10].img)||'',org:(q[10]&&q[10].o)||'',mod:q[0],subj:q[1],topic:titleCase(q[2]),q:q[3],opts:q[4],ans:q[5],exp:q[6],past:!!(q[7]&1)||!!q[8],clin:!!(q[7]&2),slide:!!(q[7]&4),remade:!!(q[7]&8),bt:(q[8]||'').split('|').filter((x,j)=>j%2===0).filter(Boolean),bp:q[8]||''});
 const MCQS=MCQ_DATA.map(mcqRow);
 const QBY={};MCQS.forEach(q=>QBY[q.id]=q);
 const BYEAR=YEAR!==1?MCQ_BYEAR:{B18:'2013',B19:'2014',B20:'2015',B21:'2016',B22:'2017',B27:'2022',B28:'2023',B28R:'2024',B29:'2024',B29R:'2025',B30:'2025',B31:'2026',K27:'2023',K28:'2024',K29:'2025',K30:'2026',FM19:'2019',Y2013:'2013',Y2014:'2014',Y2015:'2015',Y2016:'2016',Y2017:'2017',Y2018:'2018',Y2019:'2019'};
 const YORDER=[...new Set(Object.values(BYEAR))].sort((a,b)=>b-a);
-function bLabel(q){if(!q.bp)return '';const p=q.bp.split('|');const out=[];for(let i=0;i<p.length;i+=2){const y=BYEAR[p[i]];if(!y)continue;const pp=p[i+1];const t=y+(pp==='1'?' · Paper 1':pp==='2'?' · Paper 2':pp==='M'?' · Module test':pp==='S'?' · Semester test':pp==='I'?' · Islamiat':'');if(!out.includes(t))out.push(t)}return out.length?'Past paper '+out.join(' / '):'Past paper'}
+function bLabel(q){if(!q.bp)return '';const p=q.bp.split('|');const out=[];for(let i=0;i<p.length;i+=2){const y=BYEAR[p[i]];if(!y)continue;const pp=p[i+1];const t=y+(pp==='1'?' · Paper 1':pp==='2'?' · Paper 2':pp==='M'?' · Module test':pp==='S'?' · Semester test':pp==='I'?' · Islamiat':pp&&pp.length>2?' · '+pp:'');if(!out.includes(t))out.push(t)}return out.length?'Past paper '+out.join(' / '):'Past paper'}
 const mcqPost=q=>{q.yrs=[...new Set(q.bt.map(b=>BYEAR[b]).filter(Boolean))];q.made=!q.past&&!q.remade&&!q.slide};MCQS.forEach(mcqPost);
 /* year 1: difficulty from the hand-labelled mock pool */
 if(YEAR===1&&typeof MOCK!=='undefined')for(const x of MOCK.items)if(QBY[x[0]]&&!QBY[x[0]].diff)QBY[x[0]].diff=x[3];
-const QMOD=YEAR===3?Object.assign({},MODULES):YEAR===2?Object.assign({},MODULES,{K:{name:"Pakistan Studies",short:"Pak St.",paper:"Pakistan Studies",c:"var(--mI)",icon:_mi('<path d="M5 21V4"/><path d="M5 4h12l-2 4 2 4H5"/>',"var(--mI)")}}):Object.assign({},MODULES,{I:{name:"Islamiat",paper:"Islamiat",c:"var(--mI)",icon:_mi('<path d="M4 4.5A1.5 1.5 0 0 1 5.5 3H20v15H5.5A1.5 1.5 0 0 0 4 19.5z"/><path d="M4 19.5A1.5 1.5 0 0 0 5.5 21H20v-3"/><path d="M12 7v6M9 10h6"/>',"var(--mI)")},X:{name:"Ethics",paper:"Ethics",c:"var(--mL)",icon:_mi('<path d="M12 3v18"/><path d="M5 7h14"/><path d="M5 7l-3 6a3 3 0 0 0 6 0z"/><path d="M19 7l-3 6a3 3 0 0 0 6 0z"/><path d="M8 21h8"/>',"var(--mL)")}});
+const QMOD=YEAR>=3?Object.assign({},MODULES):YEAR===2?Object.assign({},MODULES,{K:{name:"Pakistan Studies",short:"Pak St.",paper:"Pakistan Studies",c:"var(--mI)",icon:_mi('<path d="M5 21V4"/><path d="M5 4h12l-2 4 2 4H5"/>',"var(--mI)")}}):Object.assign({},MODULES,{I:{name:"Islamiat",paper:"Islamiat",c:"var(--mI)",icon:_mi('<path d="M4 4.5A1.5 1.5 0 0 1 5.5 3H20v15H5.5A1.5 1.5 0 0 0 4 19.5z"/><path d="M4 19.5A1.5 1.5 0 0 0 5.5 21H20v-3"/><path d="M12 7v6M9 10h6"/>',"var(--mI)")},X:{name:"Ethics",paper:"Ethics",c:"var(--mL)",icon:_mi('<path d="M12 3v18"/><path d="M5 7h14"/><path d="M5 7l-3 6a3 3 0 0 0 6 0z"/><path d="M19 7l-3 6a3 3 0 0 0 6 0z"/><path d="M8 21h8"/>',"var(--mL)")}});
 const CORE=Object.keys(MODULES);
 const MCQ_SUBJS=YC.subjs;
 const XMODS=[].concat(YC.extra||[]),XMOD=XMODS[0]||'',XNAME=XMOD?QMOD[XMOD].paper:'';
@@ -2127,7 +2137,7 @@ function vPractice(){
   return `<div class="head"><h1>Practice</h1><p>${MCQS.length.toLocaleString()} MCQs. Filter by module, subject and topic, then set up your session.</p></div>
   ${pzCard()}${YEAR===1?mockCard():mockCard2()}
   <div class="card">
-   <div class="row between wrap" style="margin-bottom:14px"><h3>Modules</h3><div class="seg"><button class="${S.mods.size===CORE.length&&CORE.every(k=>S.mods.has(k))?'on':''}" onclick="setMods('all')">All</button><button class="${isPaper('Paper 1')?'on':''}" onclick="setMods('Paper 1')">Paper 1</button><button class="${isPaper('Paper 2')?'on':''}" onclick="setMods('Paper 2')">Paper 2</button>${XMODS.map(k=>`<button class="${isPaper(QMOD[k].paper)?'on':''}" onclick="setMods('${QMOD[k].paper}')">${QMOD[k].paper}</button>`).join('')}</div></div>
+   <div class="row between wrap" style="margin-bottom:14px"><h3>Modules</h3><div class="seg"><button class="${S.mods.size===CORE.length&&CORE.every(k=>S.mods.has(k))?'on':''}" onclick="setMods('all')">All</button>${['Paper 1','Paper 2'].filter(p=>CORE.some(k=>MODULES[k].paper===p)).map(p=>`<button class="${isPaper(p)?'on':''}" onclick="setMods('${p}')">${p}</button>`).join('')}${XMODS.map(k=>`<button class="${isPaper(QMOD[k].paper)?'on':''}" onclick="setMods('${QMOD[k].paper}')">${QMOD[k].paper}</button>`).join('')}</div></div>
    <div class="grid c3 modpick" style="gap:10px">${Object.entries(QMOD).map(([k,m])=>`<div class="subj pick ${S.mods.has(k)?'on':''}" onclick="togMod('${k}')"><div class="em">${m.icon}</div><div style="min-width:0"><div class="nm">${m.name}</div><div class="ct">${MCQS.filter(q=>q.mod===k).length.toLocaleString()} questions</div></div><span class="ck">${ic('check','s')}</span></div>`).join('')}</div>
    <h3 style="margin:26px 0 12px">Subjects</h3>
    <div class="chips"><span class="chip ${!S.subjs.size?'on':''}" onclick="S.subjs=new Set();S.topics=new Set();keep()">All subjects</span>${MCQ_SUBJS.map(x=>{const c=MCQS.filter(q=>S.mods.has(q.mod)&&q.subj===x&&(!S.clinOnly||q.clin)&&bOk(q)).length;return c?`<span class="chip ${S.subjs.has(x)?'on':''}" onclick="togSubj('${x}')">${x}<span class="n">${c}</span></span>`:''}).join('')}</div>
@@ -2923,7 +2933,7 @@ function stRestore(){if(!stOk()||ST.code)return;let o=null;try{o=JSON.parse(loca
 
 /* ===================== TRENDS ===================== */
 const TR_SCOPES=[...YC.papers,...(XMOD?[[XMOD,XNAME,[XMOD]]]:[])];
-const TR_SUBJ_C={Anatomy:'var(--g)',Physiology:'var(--rose)',Biochemistry:'var(--ch)',Embryology:'var(--g-2)',Islamiat:'var(--mI)',Ethics:'var(--mL)',Pharmacology:'var(--g-2)','Pakistan Studies':'var(--mI)'};
+const TR_SUBJ_C={Anatomy:'var(--g)',Physiology:'var(--rose)',Biochemistry:'var(--ch)',Embryology:'var(--g-2)',Islamiat:'var(--mI)',Ethics:'var(--mL)',Pharmacology:'var(--g-2)','Pakistan Studies':'var(--mI)',Dermatology:'var(--mF)',Orthopaedics:'var(--mL)',Rheumatology:'var(--mH)',Rehabilitation:'var(--mR)',ENT:'var(--mL)',Ophthalmology:'var(--mR)',Neurology:'var(--mH)',Psychiatry:'var(--mR)',Endocrinology:'var(--mC)',Nephrology:'var(--mU)',Urology:'var(--mL)',Obstetrics:'var(--mU)',Gynaecology:'var(--mF)','Breast and Male Reproductive':'var(--mR)'};
 let TRC={};
 function trData(scope,mod){const k=scope+'|'+mod+'|'+App.hidden.size;if(TRC[k])return TRC[k];
   const mods=(TR_SCOPES.find(s=>s[0]===scope)||TR_SCOPES[0])[2];
@@ -4056,7 +4066,7 @@ function vFcStats(){
 
 
 /* ===================== ACADEMIC YEARS: selection, switching, year content ===================== */
-const YMETA={1:{ic:'🫀',mods:'Foundation · Locomotor · Blood · CVS · Respiratory · Islamiat · Ethics'},2:{ic:'🧠',mods:'GIT · Neuro · Reproduction · Head & Neck · Endocrine · Urinary · Pakistan Studies'},3:{ic:'🔬',mods:'Foundation-II · Blood-II · Locomotor-II · Respiratory-II · CVS-II · GIT-II'}};
+const YMETA={1:{ic:'🫀',mods:'Foundation · Locomotor · Blood · CVS · Respiratory · Islamiat · Ethics'},2:{ic:'🧠',mods:'GIT · Neuro · Reproduction · Head & Neck · Endocrine · Urinary · Pakistan Studies'},3:{ic:'🔬',mods:'Foundation-II · Blood-II · Locomotor-II · Respiratory-II · CVS-II · GIT-II'},4:{ic:'🩺',mods:'Derma, Rehab & Ortho · ENT · Eye · Neuro & Psychiatry · Endocrine & Renal · Reproductive'}};
 const ordS=n=>n+(n===1?'st':n===2?'nd':n===3?'rd':'th');
 function vYear(){
   const first=!App.memberYear,nm=App.profile&&App.profile.name?App.profile.name.split(' ')[0]:'';

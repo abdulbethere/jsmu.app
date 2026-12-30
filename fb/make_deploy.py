@@ -54,7 +54,7 @@ rep('<p class="cp">© ${new Date().getFullYear()} jsmu.app</p></footer>`;','<p c
 # --- link previews, icons and install metadata
 for f in ['og.jpg','icon-192.png','icon-512.png']:shutil.copy(SRC+'/brand/'+f,f'{OUT}/'+f)
 shutil.copy(SRC+'/brand/icon-180.png',f'{OUT}/apple-touch-icon.png');shutil.copy(SRC+'/brand/icon-32.png',f'{OUT}/favicon-32.png')
-json.dump({"name":"jsmu.app","short_name":"jsmu.app","description":"Past-paper MCQs, OSPE stations, flashcards and high-yield notes for JSMU first, second and third year MBBS.","start_url":"/","scope":"/","display":"standalone","background_color":"#FBF7F1","theme_color":"#3E1726","icons":[{"src":"/icon-192.png","sizes":"192x192","type":"image/png"},{"src":"/icon-512.png","sizes":"512x512","type":"image/png"},{"src":"/icon-512.png","sizes":"512x512","type":"image/png","purpose":"maskable"}]},open(f'{OUT}/site.webmanifest','w'))
+json.dump({"name":"jsmu.app","short_name":"jsmu.app","description":"Past-paper MCQs, OSPE stations, flashcards and high-yield notes for JSMU first to fourth year MBBS.","start_url":"/","scope":"/","display":"standalone","background_color":"#FBF7F1","theme_color":"#3E1726","icons":[{"src":"/icon-192.png","sizes":"192x192","type":"image/png"},{"src":"/icon-512.png","sizes":"512x512","type":"image/png"},{"src":"/icon-512.png","sizes":"512x512","type":"image/png","purpose":"maskable"}]},open(f'{OUT}/site.webmanifest','w'))
 D='All in one app made for JSMU exams: past-paper MCQs, OSPE stations, flashcards, high-yield notes and analytics.'
 OGD='All in one app made for JSMU exams.'
 meta=f'''<meta name="description" content="{D}">
