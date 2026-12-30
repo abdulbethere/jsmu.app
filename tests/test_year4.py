@@ -61,6 +61,7 @@ async def main():
     chk(await pg.locator('#trguides a[href$="/view"]').count()==11 and await pg.locator('#trguides a[href*="export=download"]').count()==11,'11 study guides, each with View and Download')
     await pg.locator('.sylmods .subj',has_text='Research').click();await pg.wait_for_timeout(300)
     chk(await pg.locator('#trguides a[href$="/view"]').count()==2 and await pg.locator('.trow').count()==len([l for l in src['RM'] if l.startswith('# ')]),'Research Methodology filter shows its topics and 2 guides')
+    await pg.screenshot(path='/tmp/s4_sylrm.png')
     await pg.locator('.trow .trck').first.click();await pg.locator('.trow .tx').first.click();await pg.wait_for_timeout(300)
     chk('LEARNING OBJECTIVES' in await pg.locator('.trdet').first.inner_text() and await pg.evaluate('sylAll().d')==1,'topic opens and ticks off')
     chk(not await pg.evaluate("MCQS.some(q=>q.mod==='RM')||'RM' in QMOD"),'research is syllabus only')
@@ -85,6 +86,9 @@ async def main():
     for v in ['dash','practice','trends','ospe','year','syllabus','analytics','board']:
       await pg.evaluate(f"go('{v}')");await pg.wait_for_timeout(300);await pg.screenshot(path=f'/tmp/m4_{v}.png',full_page=True)
       w=await pg.evaluate('document.documentElement.scrollWidth');chk(w<=391,f'Y4 {v} fits 390px ({w})')
+    await pg.evaluate("go('syllabus')");await pg.wait_for_timeout(300);await pg.locator('.sylmods .subj').first.click();await pg.wait_for_timeout(300)
+    chk(await pg.locator('#trguides a[href$="/view"]').count()==3 and await pg.evaluate('document.documentElement.scrollWidth')<=391,'phone: Derma, Rehab & Ortho shows its 3 guides and fits')
+    await pg.locator('.trow .tx').first.click();await pg.wait_for_timeout(300);await pg.locator('#trguides').scroll_into_view_if_needed();await pg.evaluate("document.getElementById('trguides').scrollIntoView()");await pg.screenshot(path='/tmp/m4_sylmod.png')
     await pg.set_viewport_size({'width':1366,'height':860})
     await pg.evaluate("chooseYear(1)");await pg.wait_for_timeout(4500)
     chk(await pg.evaluate('YEAR')==1 and await pg.evaluate('App.prog.correct')==y1,'Y1 progress intact after Y4')

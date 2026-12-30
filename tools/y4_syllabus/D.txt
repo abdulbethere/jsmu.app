@@ -1,4 +1,4 @@
-## Community Medicine (Dermatology)
+## Community Medicine (Derma)
 # Scabies
 - Define Scabies.
 - Discuss the common risk factors for scabies transmission in the community.
@@ -77,7 +77,7 @@
 - Discuss clinical presentation and treatment of Pemphigus Vulgaris, Bullous Pemphigoid, Dermatitis Herpetiformis and Epidermolysis Bullosa
 # Cutaneous manifestations of systemic diseases
 - Discuss skin changes associated with SLE, Thyroid disorders, Diabetes Mellitus, Hepatic disorders, Kidney disorders, and Malignancies (e.g. Para-Neoplastic Syndrome)
-## Paediatrics (Dermatology)
+## Paediatrics (Derma)
 # Atopic Dermatitis
 - Discuss the risk factors, etiology and management of Atopic Dermatitis
 # Bacterial, viral and fungal, protozoal infections of the skin
@@ -89,7 +89,7 @@
 - Describe the risk factors, etiologies, clinical presentations and management of these conditions in the Paediatric population
 # Urticaria
 - Discuss the clinical presentation and management of Urticaria in children
-## Pathology (Dermatology)
+## Pathology (Derma)
 # Infectious diseases of skin
 - Discuss common infections of skin including Verrucae (warts), Molluscum Contagiosum, Impetigo, and superficial fungal infection
 # Cutaneous and Subcutaneous fungi
@@ -112,11 +112,11 @@
 - History Taking
 - Examination and diagnosis of Dermatologic Diseases
 - Treatment of Dermatologic Disorders
-## Clinical Skills (Dermatology)
+## Clinical Skills (Derma)
 # History Taking
 # Examination and diagnosis of Dermatologic Diseases
 # Treatment of Dermatologic Disorders
-## Community Medicine (Orthopaedics)
+## Community Medicine (Ortho)
 # Leadership-Health Planning
 - Describe the Planning Cycle
 - Discuss the health planning process in Pakistan
@@ -136,17 +136,17 @@
 # Septic Arthritis
 - Discuss the etiology, clinical features and investigations for the condition
 - Describe the plan of treatment and complications relevant to the condition
-## Radiology (Orthopaedics)
+## Radiology (Ortho)
 # Imaging of the musculoskeletal system
 - Explain the role of radiologic imaging in musculoskeletal system diseases
 - Describe the principles of MRI, isotope bone scans, and CT scans
 # Imaging of bone tumors & Other
 - List the techniques involved in the diagnosis of bone tumors
 - Identify common skeletal injuries on radiographic films (e.g. fractures and dislocations)
-## Surgery (Orthopaedics)
+## Surgery (Ortho)
 # Maxillo-facial injuries
 - Describe the mechanisms, assessment, and management of maxillofacial injuries
-## Tutorial: Community Medicine (Orthopaedics)
+## Tutorial: Community Medicine (Ortho)
 # Planning cycle
 - Identify the various stages of the planning cycle in a particular scenario
 - Recognize common planning tools and techniques
@@ -154,12 +154,12 @@
 - Splinting
 - Intra-articular injections
 - Management of fractures
-## Clinical Skills (Orthopaedics)
+## Clinical Skills (Ortho)
 # Procedures to observe
 -- Splinting
 -- Intra-articular injections
 -- Management of fractures
-## Community Medicine (Rehabilitation)
+## Community Medicine (Rehab)
 # Medical Anthropology
 - Describe the key concepts and theories in medical anthropology
 - Explain the historical development of medical anthropology and its relationship to other fields
