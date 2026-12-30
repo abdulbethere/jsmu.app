@@ -24,8 +24,12 @@ assert g2!=gate and 'claude.ai' not in g2;h=h.replace(gate,g2)
 # --- sign out: real sign-out
 i=h.index('function signOut(){');j=h.index('function vLoadErr(){')
 h=h[:i]+'''function signOut(){modal(`<h3>Sign out of jsmu.app?</h3><p>Your progress is saved to your account, so nothing is lost. Next time, sign in with the same Google account to carry on.</p><div class="row" style="justify-content:flex-end;gap:8px;flex-wrap:wrap"><button class="btn ghost" onclick="closeModal()">Cancel</button><button class="btn pri" onclick="doSignOut()">${ic('logout','s')}Sign out</button></div>`)}
-function doSignOut(){try{saveAll()}catch(e){}try{if(AN.dirty.size)anFlush()}catch(e){}closeModal();toast('Signing out…');
-  const keep=lsGet('theme',null);setTimeout(()=>{try{Object.keys(localStorage).filter(k=>k.startsWith('pp2_')).forEach(k=>localStorage.removeItem(k));if(keep)lsSet('theme',keep)}catch(e){}fbSignOut()},1200)}
+async function doSignOut(){if(doSignOut.on)return;doSignOut.on=1;closeModal();toast('Signing out…');
+  try{saveAll()}catch(e){}try{if(AN.dirty.size)anFlush()}catch(e){}try{if(fcT){clearTimeout(fcT);fcT=null;fcSave(true)}}catch(e){}
+  const q=p=>Promise.resolve(p).catch(()=>{});await withTimeout(Promise.all([saveChain,memChain,AN.chain,fcChain,mineChain].map(q)),8000).catch(()=>{});
+  /* clear this device, except answers and a year choice the account hasn't accepted yet: they are tied to this account and are sent at its next sign-in */
+  try{Object.keys(localStorage).filter(k=>k.startsWith('pp2_')&&!/^pp2_(theme|year|yearTo|(y\\d+_)?progPend)$/.test(k)).forEach(k=>localStorage.removeItem(k))}catch(e){}
+  fbSignOut()}
 '''+h[j:]
 # --- wording
 rep("Your email is verified through your Claude sign-in. Only your name is shown to other students.","Your email is verified through your Google sign-in. Only your name is shown to other students.")

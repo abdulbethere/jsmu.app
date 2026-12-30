@@ -210,8 +210,8 @@ textarea{resize:vertical;min-height:48px;line-height:1.5}
 /* ---------- quiz ---------- */
 .qwrap{max-width:780px;margin:0 auto}
 .qbar{display:flex;align-items:center;gap:14px;margin-bottom:18px}
-.segbar{flex:1;display:flex;gap:4px}
-.segbar i{flex:1;height:6px;border-radius:99px;background:rgba(255,255,255,.07)}
+.segbar{flex:1;min-width:0;display:flex;gap:4px;overflow:hidden}.segbar.many{gap:1px}.segbar.max{gap:0}
+.segbar i{flex:1;min-width:0;height:6px;border-radius:99px;background:rgba(255,255,255,.07)}
 .segbar i.ok{background:var(--g)}.segbar i.no{background:var(--red)}.segbar i.ans{background:var(--g-3)}.segbar i.cur{background:var(--tx2)}
 .timer{display:inline-flex;align-items:center;gap:7px;height:36px;padding:0 13px;border-radius:11px;background:var(--s2);border:1px solid var(--bd2);font-family:var(--mono);font-weight:700;font-size:14px}
 .timer.low{color:var(--red);border-color:rgba(239,138,122,.4);background:var(--rl)}
@@ -944,6 +944,8 @@ html[data-theme=light] .btn:hover:not(:disabled){background:#F5EFE7!important;bo
 .chip.on .n,.chip.on .mic{color:var(--on-g)!important;opacity:.75}
 .seg,html[data-theme=light] .seg{background:var(--s2);border-color:var(--bd)}
 .pill,html[data-theme=light] .pill{background:var(--s2);color:var(--tx2)}
+.mk .pill,.qcard .pill,.rv .pill{height:auto;min-height:26px;padding-top:3px;padding-bottom:3px;white-space:normal;line-height:1.35;max-width:100%;overflow-wrap:anywhere}
+.trrow .tt>.row>b{min-width:0;overflow-wrap:anywhere}
 .pill.g,html[data-theme=light] .pill.g{background:var(--chl2);color:var(--chtx)}
 .pill.ok{background:var(--okl);color:var(--ok)}
 .pill.a{background:var(--al);color:var(--amb)}.pill.r{background:var(--rl);color:var(--red)}
@@ -1764,7 +1766,7 @@ async function init(){
       catch(e){if(a<2)await new Promise(r=>setTimeout(r,1500*(a+1)))}
     }
     if(!okLoad){ldDone(()=>{App.ready=false;S.view='loaderr';render()});return}
-    try{const rs=await repP;if(rs.exists&&Array.isArray(rs.data().items))App.myReports=rs.data().items}catch(e){}
+    try{const rs=await repP;if(rs.exists&&Array.isArray(rs.data().items))App.myReports=rs.data().items}catch(e){App.repBad=true}
     try{await yrP}catch(e){}/* before cleanProg: it needs to know the admin-added questions */
     App.progOk=true;
     let pend=lsGet('progPend',null),push=false;
@@ -1814,7 +1816,7 @@ function subscribeBoard(){
 const NAV=[['dash','Home','home'],['practice','Practice','book'],['battle','Battle','swords'],['study','Study Rooms','clock'],['trends','Trends','trend'],['notes','High-yield notes','note'],['flash','Flashcards','cards'],['ospe','OSPE','clip'],['atlas','3D Atlas','cube'],['viva','Viva','users'],['analytics','Analytics','chart'],['syllabus','Syllabus','list'],['mistakes','Mistakes','redo'],['bookmarks','Bookmarks','starf'],['board','Leaderboard','trophy']]
  .filter(([k])=>!(['battle','notes','flash'].includes(k)&&!FEAT[k])&&!(k==='viva'&&YEAR===1));/* Y1 viva cards live in Flashcards */
 const TABS=FEAT.battle?['dash','practice','battle','ospe']:['dash','practice','study','ospe'];
-function moreSheet(){const nm=App.prog.wrong.length;modal(`<div class="row between" style="margin-bottom:12px"><h3 style="margin:0">More</h3><button class="btn ghost icon" style="width:34px;height:34px" onclick="closeModal()">${ic('x','s')}</button></div><div class="msheet">${navItems().filter(([k])=>!TABS.includes(k)).concat([['profile','Profile','user']]).map(([k,l,i])=>`<button onclick="go('${k}')">${ic(i)}${l}${k==='mistakes'&&nm?`<span class="pill r cnt">${nm}</span>`:''}${k==='reports'&&openCount()?`<span class="pill a cnt">${openCount()}</span>`:''}</button>`).join('')}<button onclick="yearModal()">${ic('swap')}Switch year · ${YC.short}</button><button onclick="toggleTheme();closeModal()">${ic(isLight()?'moon':'sun')}${isLight()?'Dark mode':'Light mode'}</button><button onclick="closeModal();signOut()">${ic('logout')}Sign out</button></div><a class="msig" href="${IG_URL}" target="_blank" rel="noopener"><span class="igdot">${ic('ig','s')}</span><span style="flex:1"><b>Follow @jsmu.app</b><small>on Instagram</small></span><span class="arr">↗</span></a>`)}
+function moreSheet(){const nm=wrongIds().length;modal(`<div class="row between" style="margin-bottom:12px"><h3 style="margin:0">More</h3><button class="btn ghost icon" style="width:34px;height:34px" onclick="closeModal()">${ic('x','s')}</button></div><div class="msheet">${navItems().filter(([k])=>!TABS.includes(k)).concat([['profile','Profile','user']]).map(([k,l,i])=>`<button onclick="go('${k}')">${ic(i)}${l}${k==='mistakes'&&nm?`<span class="pill r cnt">${nm}</span>`:''}${k==='reports'&&openCount()?`<span class="pill a cnt">${openCount()}</span>`:''}</button>`).join('')}<button onclick="yearModal()">${ic('swap')}Switch year · ${YC.short}</button><button onclick="toggleTheme();closeModal()">${ic(isLight()?'moon':'sun')}${isLight()?'Dark mode':'Light mode'}</button><button onclick="closeModal();signOut()">${ic('logout')}Sign out</button></div><a class="msig" href="${IG_URL}" target="_blank" rel="noopener"><span class="igdot">${ic('ig','s')}</span><span style="flex:1"><b>Follow @jsmu.app</b><small>on Instagram</small></span><span class="arr">↗</span></a>`)}
 const navItems=()=>App.isOwner?[...NAV,['reports','Reports','flag'],['members','Members','users'],['qadmin','Question bank','edit'],...(YEAR!==1?[['syladmin','Edit syllabus','list']]:[])]:NAV;
 function go(v){if(v==='ask')v='dash';if((v==='battle'&&!FEAT.battle)||(['flash','fstudy'].includes(v)&&!FEAT.flash)||(v==='notes'&&!FEAT.notes))v='dash';
   if(S.view==='quiz'&&v!=='quiz'&&S.quiz&&!S.quiz.done&&!S.quiz.paused){const Z=S.quiz;
@@ -1847,7 +1849,7 @@ function render(){
   if(v==='year'){$('root').innerHTML=vYear();return}
   const views={atlas:vAtlas,study:vStudy,sroom:vSRoom,battle:vBattle,trends:vTrends,analytics:vAnalytics,circres:vCircRes,flash:vFlash,fstudy:vFStudy,syllabus:YEAR===1?vSyllabus:vTracker,viva:vViva,syladmin:vSylAdmin,qadmin:vQAdmin,reports:vReports,members:vMembers,dash:vDash,practice:vPractice,quiz:vQuiz,results:vResults,mistakes:vMistakes,bookmarks:vBookmarks,ospe:vOspe,notes:vNotes,station:vStation,board:vBoard,profile:vProfile};
   const active={sroom:'study',quiz:'practice',results:'practice',station:'ospe',circres:'ospe',fstudy:'flash'}[v]||v;if(!views[v]){S.view='dash';return render()}
-  const nm=App.prog.wrong.length,p=App.profile,lv=level(calcXp());
+  const nm=wrongIds().length,p=App.profile,lv=level(calcXp());
   $('root').innerHTML=`<div class="shell">
   <aside class="side">
     <div class="logo" onclick="go('dash')">${LOGO}</div>
@@ -1864,7 +1866,7 @@ function render(){
     <div class="mtop"><div class="logo" onclick="go('dash')">${LOGO}</div><div class="row" style="gap:10px"><button class="yrpill y${YEAR}" onclick="yearModal()" aria-label="Switch academic year">${YC.tag} ${ic('swap','s')}</button>${thmIc()}<div onclick="go('profile')" style="cursor:pointer">${avatar(p,'s')}</div></div></div>
     <main class="main ${anim?'enter':''}">${views[v]()}${FOOTER()}</main>
   </div></div>
-  <nav class="tabbar">${TABS.map(k=>{const [,l,i]=NAV.find(x=>x[0]===k);return `<button class="${active===k?'on':''}" onclick="go('${k}')">${ic(i)}${l==='Flashcards'?'Cards':l}</button>`}).join('')}<button class="${!TABS.includes(active)?'on':''}" onclick="moreSheet()">${ic('more')}More${nm||(App.isOwner&&openCount())?'<span class="pip"></span>':''}</button></nav>`;
+  <nav class="tabbar">${TABS.map(k=>{const [,l,i]=NAV.find(x=>x[0]===k);return `<button class="${active===k?'on':''}" onclick="go('${k}')">${ic(i)}${l==='Flashcards'?'Cards':l==='Study Rooms'?'Study':l}</button>`}).join('')}<button class="${!TABS.includes(active)?'on':''}" onclick="moreSheet()">${ic('more')}More${nm||(App.isOwner&&openCount())?'<span class="pip"></span>':''}</button></nav>`;
   if(v==='atlas')atlasMount();
 }
 /* ===================== 3D ATLAS =====================
@@ -1965,9 +1967,9 @@ function heroL(){const n=(()=>{const pr=App.prog;try{if(!App.prog)App.prog=blank
    <div class="hx-c">
     <div class="hx-k">Made for JSMU students</div>
     <h1>Ace your<br><em>exams.</em></h1>
-    <p class="lead">Everything for the first-year prof in one place: MCQs, OSPE stations, flashcards and the full syllabus.</p>
+    <p class="lead">Everything for your MBBS profs in one place: past-paper MCQs, OSPE stations, flashcards and the full syllabus.</p>
    </div>
-   <div class="hx-s one"><div><b>4,900+</b><span>MCQs</span></div></div>
+   <div class="hx-s one"><div><b>12,600+</b><span>MCQs</span></div></div>
   </section>`}
 
 function signOut(){modal(`<h3>Sign out of jsmu.app?</h3><p>Your progress is saved to your account, so nothing is lost. jsmu.app signs you in with your Google account through Claude, so signing out is finished on the Claude account page: open <b>Settings → Account</b> and tap <b>Log out</b>.</p><div class="row" style="justify-content:flex-end;gap:8px;flex-wrap:wrap"><button class="btn ghost" onclick="closeModal()">Cancel</button><button class="btn pri" onclick="doSignOut()">${ic('logout','s')}Sign out</button></div>`)}
@@ -2040,7 +2042,7 @@ function modStats(k){const qs=MCQS.filter(q=>q.mod===k);let seen=0,c=0,n=0;qs.fo
 function myRank(){if(!App.cloud)return null;const i=App.board.findIndex(b=>b.id===App.uid);return i<0?null:i+1}
 function ago(t){const m=Math.round((Date.now()-t)/60000);if(m<1)return'just now';if(m<60)return m+'m ago';const h=Math.round(m/60);if(h<24)return h+'h ago';return Math.round(h/24)+'d ago'}
 function vDash(){
-  const p=App.prog,nm=p.wrong.length,xp=calcXp(),lv=level(xp),r=myRank();
+  const p=App.prog,nm=wrongIds().length,xp=calcXp(),lv=level(xp),r=myRank();
   const hist=[...p.hist].reverse().slice(0,4);
   return `${pzCard()}
   <section class="hero"><div class="hero-in">
@@ -2141,6 +2143,11 @@ const ckChip=(on,label,n,fn,tip)=>`<span class="chip ckc ${on?'on':''}" role="ch
 function topicsFor(){const t={};MCQS.filter(baseOk).forEach(q=>{const k=q.subj+'\u0001'+q.topic;t[k]=(t[k]||0)+1});return t}
 function poolIds(){return MCQS.filter(q=>!isHid(q.id)&&baseOk(q)&&(!S.topics.size||S.topics.has(q.subj+'\u0001'+q.topic))&&(!S.fresh||!App.prog.stats[q.id])).map(q=>q.id)}
 function vPractice(){
+  /* after changing modules, drop a subject, exam year or difficulty that has no questions there (its chip is gone, so it can't be unticked) */
+  const inM=MCQS.filter(q=>S.mods.has(q.mod)&&!isHid(q.id));
+  if(inM.length){[...S.subjs].forEach(x=>{if(!inM.some(q=>q.subj===x))S.subjs.delete(x)});
+    if(S.year&&S.year!=='all'&&!inM.some(q=>(!S.subjs.size||S.subjs.has(q.subj))&&q.yrs.includes(S.year)))S.year='all';
+    if(S.diff&&!inM.some(q=>q.diff===S.diff))S.diff=''}
   const tp=topicsFor();[...S.topics].forEach(t=>{if(!tp[t])S.topics.delete(t)});
   const pool=poolIds(),n=S.count==='All'?pool.length:Math.min(S.count,pool.length);
   return `<div class="head"><h1>Practice</h1><p>${MCQS.length.toLocaleString()} MCQs. Filter by module, subject and topic, then set up your session.</p></div>
@@ -2151,7 +2158,7 @@ function vPractice(){
    <h3 style="margin:26px 0 12px">Subjects</h3>
    <div class="chips"><span class="chip ${!S.subjs.size?'on':''}" onclick="S.subjs=new Set();S.topics=new Set();keep()">All subjects</span>${MCQ_SUBJS.map(x=>{const c=MCQS.filter(q=>S.mods.has(q.mod)&&q.subj===x&&(!S.clinOnly||q.clin)&&bOk(q)).length;return c?`<span class="chip ${S.subjs.has(x)?'on':''}" onclick="togSubj('${x}')">${x}<span class="n">${c}</span></span>`:''}).join('')}</div>
    <div class="row between wrap" style="margin:26px 0 12px;gap:10px"><h3>Topics <span class="sm t3" style="font-weight:600">${S.topics.size?S.topics.size+' selected':'all included'}</span></h3><input class="tsearch" placeholder="Search topics…" value="${esc(S.tq||'')}" oninput="S.tq=this.value;filterTopics()"></div>
-   ${(()=>{const groups={};Object.entries(tp).forEach(([k,c])=>{const [sj,t]=k.split('\u0001');(groups[sj]=groups[sj]||[]).push([k,t,c])});const gs=MCQ_SUBJS.filter(x=>groups[x]);if(!gs.length)return '<span class="sm t3">Select at least one module</span>';
+   ${(()=>{const groups={};Object.entries(tp).forEach(([k,c])=>{const [sj,t]=k.split('\u0001');(groups[sj]=groups[sj]||[]).push([k,t,c])});const gs=MCQ_SUBJS.filter(x=>groups[x]);if(!gs.length)return `<span class="sm t3">${S.mods.size?'No questions match these filters. Try removing one.':'Select at least one module'}</span>`;
      const all=gs.reduce((a,x)=>a+groups[x].length,0),lim=!S.topicOpen&&all>24;let shown=0;
      return `<div id="tbox" class="tbox ${lim?'lim':''}"><div class="chips" style="margin-bottom:10px"><span class="chip ${!S.topics.size?'on':''}" onclick="S.topics=new Set();keep()">All topics</span></div>${gs.map(x=>`<div class="tgrp"><div class="xs t3 b tgh">${x.toUpperCase()}</div><div class="chips">${groups[x].sort((a,b)=>a[1].localeCompare(b[1])).map(([k,t,c])=>`<span class="chip ${S.topics.has(k)?'on':''}" data-t="${esc(k)}" data-s="${esc(t.toLowerCase())}" onclick="togTopic(this.dataset.t)">${esc(t)}<span class="n">${c}</span></span>`).join('')}</div></div>`).join('')}</div>${all>24?`<button class="btn ghost sm" style="margin-top:8px" onclick="S.topicOpen=!S.topicOpen;keep()">${S.topicOpen?'Show fewer topics':'Show all '+all+' topics'}</button>`:''}`})()}
    <div style="margin-top:26px">
@@ -2159,7 +2166,7 @@ function vPractice(){
     ${SRC_DEF.filter(([k])=>MCQS.some(q=>q[k])).length>1?`<div class="opt-row brow"><div class="lbl"><b>Question sources</b><span>Tick the kinds of questions you want. Untick to leave them out.</span></div><div class="chips">${SRC_DEF.filter(([k])=>MCQS.some(q=>q[k])).map(([k,l,t])=>{const c=MCQS.filter(q=>S.mods.has(q.mod)&&(!S.subjs.size||S.subjs.has(q.subj))&&!isHid(q.id)&&q[k]).length;return ckChip(S.src.has(k),l,c,`togSrc('${k}')`,t)}).join('')}</div></div>`:''}
     <div class="opt-row brow"><div class="lbl"><b>Exam year</b><span>${YEAR===1?"Past-paper questions from that year's JSMU papers: module, semester or prof":"Past-paper questions from that year's professional exam papers"}</span></div><div class="chips bchips"><span class="chip ${!S.year||S.year==='all'?'on':''}" onclick="S.year='all';keep()">All years</span>${YORDER.map(y=>{const c=MCQS.filter(q=>S.mods.has(q.mod)&&(!S.subjs.size||S.subjs.has(q.subj))&&!isHid(q.id)&&q.yrs.includes(y)).length;return c?`<span class="chip ${S.year===y?'on':''}" onclick="S.year='${y}';S.src.add('past');S.topics=new Set();keep()">${y}<span class="n">${c}</span></span>`:''}).join('')}</div></div>
     ${(()=>{const dc=k=>MCQS.filter(q=>q.diff===k&&S.mods.has(q.mod)&&!isHid(q.id)).length,any=DIFF.some(([k])=>dc(k));return any?`<div class="opt-row brow"><div class="lbl"><b>Difficulty</b><span>Only questions that have a difficulty label</span></div><div class="chips"><span class="chip ${!S.diff?'on':''}" onclick="S.diff='';S.topics=new Set();keep()">Any</span>${DIFF.map(([k,l])=>{const c=dc(k);return c?`<span class="chip ${S.diff===k?'on':''}" onclick="S.diff='${k}';S.topics=new Set();keep()">${l}<span class="n">${c}</span></span>`:''}).join('')}</div></div>`:''})()}
-    <div class="opt-row brow"><div class="lbl"><b>Extra filters</b><span>Optional</span></div><div class="chips">${MCQS.some(q=>q.clin)?ckChip(S.clinOnly,'Clinical scenarios only',null,"S.clinOnly=!S.clinOnly;S.topics=new Set();keep()"):''}${MCQS.some(q=>q.img)?ckChip(S.imgOnly,'Image-based only',null,"S.imgOnly=!S.imgOnly;S.topics=new Set();keep()"):''}${ckChip(S.fresh,'Unseen only',null,"S.fresh=!S.fresh;keep()")}${App.prog.wrong.length?ckChip(false,'Previously incorrect',App.prog.wrong.length,"go('mistakes')"):''}${(App.prog.bmq||[]).length?ckChip(false,'Bookmarked',bmList().length,"go('bookmarks')"):''}</div></div>
+    <div class="opt-row brow"><div class="lbl"><b>Extra filters</b><span>Optional</span></div><div class="chips">${MCQS.some(q=>q.clin)?ckChip(S.clinOnly,'Clinical scenarios only',null,"S.clinOnly=!S.clinOnly;S.topics=new Set();keep()"):''}${MCQS.some(q=>q.img)?ckChip(S.imgOnly,'Image-based only',null,"S.imgOnly=!S.imgOnly;S.topics=new Set();keep()"):''}${ckChip(S.fresh,'Unseen only',null,"S.fresh=!S.fresh;keep()")}${wrongIds().length?ckChip(false,'Previously incorrect',wrongIds().length,"go('mistakes')"):''}${(App.prog.bmq||[]).length?ckChip(false,'Bookmarked',bmList().length,"go('bookmarks')"):''}</div></div>
     <div class="opt-row" style="display:block"><div class="lbl" style="margin-bottom:12px"><b>Mode</b></div>
      <div class="grid c2" style="gap:10px">
       <div class="modecard ${S.mode==='practice'?'on':''}" onclick="S.mode='practice';keep()"><div class="mi">${ic('book')}</div><div><b>Practice</b><p>Answer and explanation after each question</p></div></div>
@@ -2226,12 +2233,12 @@ document.addEventListener('visibilitychange',()=>{if(!document.hidden||S.view!==
 window.addEventListener('pagehide',()=>{if(S.view==='quiz')pzLocal()});
 function pzExit(){closeModal();pzPause(true);S.quiz.paused=1;go('practice');toast('Session paused. Resume it any time from Practice or Home')}
 function vQuiz(){qTick();pzLocal();
-  const Z=S.quiz,q=Z.qs[Z.i],a=Z.answers[Z.i],pr=Z.mode==='practice',rev=pr&&a!==undefined,L='ABCDE',last=Z.i===Z.qs.length-1;
+  const Z=S.quiz,q=Z.qs[Z.i],a=Z.answers[Z.i],pr=Z.mode==='practice',rev=pr&&a!==undefined,L='ABCDEFGH',last=Z.i===Z.qs.length-1;
   const segs=Z.qs.map((x,i)=>{const aa=Z.answers[i];let c='';if(pr&&aa!==undefined)c=aa===x.ans?'ok':'no';else if(aa!==undefined)c='ans';if(i===Z.i&&!c)c='cur';return `<i class="${c}"></i>`}).join('');
   const opts=q.order.map((oi,pos)=>{let c='',end='';if(rev){if(oi===q.ans){c='right';end=ic('check')}else if(oi===a){c='wrong';end=ic('x')}else c='dim'}else if(oi===a)c='sel';
     return `<button class="opt ${c}" ${rev?'disabled':''} onclick="pick(${oi})"><span class="l">${L[pos]}</span><span>${q.opts[oi]}</span><span class="end">${end}</span></button>`}).join('');
   return `<div class="qwrap">
-  <div class="qbar"><button class="btn ghost icon" onclick="confirmQuit()" title="Exit">${ic('x')}</button><div class="segbar">${segs}</div>${pr?`<span class="sm b t2" style="white-space:nowrap">${Z.i+1}/${Z.qs.length}</span>`:`<span class="timer ${Z.left<60?'low':''}" id="tmr">${ic('clock','s')}<span>${fmt(Z.left)}</span></span>`}</div>
+  <div class="qbar"><button class="btn ghost icon" onclick="confirmQuit()" title="Exit">${ic('x')}</button><div class="segbar ${Z.qs.length>120?'max':Z.qs.length>40?'many':''}">${segs}</div>${pr?`<span class="sm b t2" style="white-space:nowrap">${Z.i+1}/${Z.qs.length}</span>`:`<span class="timer ${Z.left<60?'low':''}" id="tmr">${ic('clock','s')}<span>${fmt(Z.left)}</span></span>`}</div>
   <div class="card qcard">
    <div class="row wrap" style="gap:8px"><span class="pill g">${QMOD[q.mod].icon} ${QMOD[q.mod].name}</span><span class="pill">${esc(q.subj)} · ${esc(q.topic)}</span>${q.bp?`<span class="pill pp">${esc(bLabel(q))}</span>`:q.past?'<span class="pill pp">Past paper</span>':q.org?`<span class="pill">${esc(q.org)}</span>`:''}${q.slide?'<span class="pill pp">JSMU slide question</span>':''}${!pr?`<span class="pill">Q${Z.i+1} of ${Z.qs.length}</span>`:''}<span style="margin-left:auto" class="row" ><button class="btn ghost icon qbm ${(App.prog.bmq||[]).includes(q.id)?'on':''}" title="Bookmark" onclick="togBm(${q.id})">${ic((App.prog.bmq||[]).includes(q.id)?'starf':'star','s')}</button>${!pr?`<button class="btn ghost icon qrv ${Z.rv&&Z.rv[Z.i]?'on':''}" title="Mark for review" onclick="togRev()">${ic('flag','s')}</button>`:''}${repBtn('mcq',q.id)}</span></div>
    <div class="qtext">${q.q}</div>${q.img?`<figure class="qimg"><img src="${esc(q.img)}" alt="Question image" loading="lazy"></figure>`:''}${opts}
@@ -2306,8 +2313,9 @@ function vResults(){
    <div class="explain" style="margin-top:10px"><div class="eb">${q.exp}</div></div></div>`}).join('')}</div></div>`;
 }
 document.addEventListener('keydown',e=>{
+  if(e.ctrlKey||e.metaKey||e.altKey)return;/* Ctrl/Cmd+C copies text, it is not an answer */
   if(S.view!=='quiz'||$('modal').innerHTML||/INPUT|TEXTAREA/.test(document.activeElement?.tagName))return;
-  const Z=S.quiz,q=Z.qs[Z.i],k=e.key.toLowerCase();let idx='abcde'.indexOf(k);if(idx<0)idx='12345'.indexOf(k);
+  const Z=S.quiz,q=Z.qs[Z.i],k=e.key.toLowerCase();let idx='abcdefgh'.indexOf(k);if(idx<0)idx='12345678'.indexOf(k);
   if(idx>=0&&idx<q.order.length){pick(q.order[idx]);return}
   const rev=Z.mode==='exam'||Z.answers[Z.i]!==undefined;
   if((k==='enter'||k==='arrowright')&&rev){e.preventDefault();if(Z.i<Z.qs.length-1){Z.i++;render()}else if(Z.mode==='practice')finishQuiz();else confirmFinish()}
@@ -2315,8 +2323,9 @@ document.addEventListener('keydown',e=>{
 });
 
 /* ===================== MISTAKES ===================== */
+const wrongIds=()=>App.prog.wrong.filter(id=>QBY[id]&&!isHid(id));
 function vMistakes(){
-  const all=App.prog.wrong.map(id=>QBY[id]).filter(Boolean),list=all.filter(q=>S.mistMod==='all'||q.mod===S.mistMod),cnt=k=>all.filter(q=>q.mod===k).length;
+  const all=wrongIds().map(id=>QBY[id]),list=all.filter(q=>S.mistMod==='all'||q.mod===S.mistMod),cnt=k=>all.filter(q=>q.mod===k).length;
   return `<div class="head row between wrap" style="align-items:flex-end;gap:16px"><div><h1>Mistakes</h1><p>Every question you got wrong. Answer it correctly to clear it.</p></div>
    ${list.length?`<button class="btn pri" onclick="startQuiz(shuffle([${list.map(q=>q.id)}]),'practice')">${ic('redo')}Practice ${list.length}</button>`:''}</div>
   <div class="chips" style="margin-bottom:18px"><span class="chip ${S.mistMod==='all'?'on':''}" onclick="S.mistMod='all';keep()">All<span class="n">${all.length}</span></span>${Object.entries(QMOD).filter(([k])=>!XMODS.includes(k)||cnt(k)).map(([k,m])=>`<span class="chip ${S.mistMod===k?'on':''}" onclick="S.mistMod='${k}';keep()">${m.icon} ${m.name}<span class="n">${cnt(k)}</span></span>`).join('')}</div>
@@ -2350,7 +2359,7 @@ function vOspe(){if(!FEAT.ospe||!OSPE.length)return vSoon('OSPE');
   const C=S.circSet;const pool=OSPV().filter(s=>C.scope==='all'||(C.scope==='P1'?MODULES[s.mod].paper==='Paper 1':C.scope==='P2'?MODULES[s.mod].paper==='Paper 2':s.mod===C.scope));
   const n=Math.min(C.n,pool.length);
   return `<div class="head row between wrap" style="align-items:flex-end;gap:16px"><div><h1>OSPE practice</h1><p>Timed stations built on real images from past JSMU OSPE papers: slides, specimens, dissections and practical results. Write your answers, reveal the key, then mark yourself. Each mark earns 5 XP.</p></div>
-   <div class="row" style="gap:14px"><div class="ring" style="--p:${Math.round(done/OSPV().length*100)};--sz:58px"><span>${done}</span></div><div><b style="font-size:15px">${done} of ${OSPE.length}</b><div class="xs t3 b">stations attempted</div></div></div></div>
+   <div class="row" style="gap:14px"><div class="ring" style="--p:${Math.round(done/OSPV().length*100)};--sz:58px"><span>${done}</span></div><div><b style="font-size:15px">${done} of ${OSPV().length}</b><div class="xs t3 b">stations attempted</div></div></div></div>
   <section class="hero" style="margin-bottom:18px"><div class="hero-in">
    <div><div class="row wrap" style="gap:8px;margin-bottom:12px"><span class="pill g">${ic('clock','s')}Mock OSPE</span></div>
     <h1 style="font-size:28px">Run a full OSPE circuit</h1>
@@ -3093,8 +3102,9 @@ function submitReport(){
   const it={id:Date.now().toString(36)+Math.random().toString(36).slice(2,6),t:Date.now(),y:YEAR,kind:RP.kind,qid:RP.id,reason:RP.reason||'Other',note:RP.note.trim().slice(0,500),ref:RP.ref.trim().slice(0,140),status:'open'};
   App.myReports=[...App.myReports,it].slice(-100);closeModal();keep();
   if(!App.cloud){lsSet('reports',App.myReports);toast('Saved on this device. Use the shared link to send reports');return}
-  const items=JSON.parse(JSON.stringify(App.myReports));
-  repChain=repChain.then(()=>App.db.doc('reports/'+App.uid).set({items,updatedAt:Date.now()})).then(()=>toast('Thanks! Report sent'),e=>toast(e&&e.code==='invalid_argument'?"Can't send reports without edit access":"Couldn't send. Please try again"));
+  /* if the earlier reports didn't load at start, read them now so this save adds to them instead of replacing them */
+  repChain=repChain.then(async()=>{if(App.repBad){const s=await withTimeout(App.db.doc('reports/'+App.uid).get()),old=s.exists&&Array.isArray((s.data()||{}).items)?s.data().items:[],ids=new Set(App.myReports.map(r=>r.id));App.myReports=[...old.filter(r=>r&&!ids.has(r.id)),...App.myReports].slice(-100);App.repBad=false}
+    return App.db.doc('reports/'+App.uid).set({items:JSON.parse(JSON.stringify(App.myReports)),updatedAt:Date.now()})}).then(()=>toast('Thanks! Report sent'),e=>toast(e&&e.code==='invalid_argument'?"Can't send reports without edit access":"Couldn't send. Please try again"));
 }
 /* owner inbox */
 function openCount(){return Array.isArray(App.inbox)?App.inbox.reduce((a,d)=>a+d.items.filter(i=>i.status!=='resolved').length,0):0}
