@@ -36,22 +36,19 @@ m=m.replace('Ayesha Khan','Preview Student').replace('ayesha@gmail.com','preview
 open(f'{OUT}/js/preview-account.js','w').write('/* Preview only: a local account and database in this browser, in place of Google sign-in and Firestore. */\n'+m)
 open(f'{OUT}/js/config.js','w').write('/* Preview settings: no live services. */\nwindow.JSMU_FIREBASE_CONFIG={};window.JSMU_OWNER_EMAILS=[];window.JSMU_BATTLE_URL="wss://preview.invalid";window.JSMU_SPECIAL_AV={};window.JSMU_APPCHECK_SITE_KEY="";\n')
 # --- study images: packs + a small loader that fills in each picture when it is first shown
-import json,glob,shutil
-ix={};buf=b'';k=0
-def flush():
-    global buf,k
-    if buf: open(f'{OUT}/img/pack{k}.bin','wb').write(buf);k+=1;buf=b''
+import json,glob,shutil,base64
+ix={};pk=[{}];size=0
 for f in sorted(glob.glob(f'{OUT}/img/notes/**/*.jpg',recursive=True)+glob.glob(f'{OUT}/img/ospe/**/*.jpg',recursive=True)):
-    b=open(f,'rb').read()
-    if len(buf)+len(b)>1500000: flush()
-    ix[os.path.relpath(f,OUT)]=[k,len(buf),len(b)];buf+=b
-flush()
+    b=open(f,'rb').read();n=os.path.relpath(f,OUT)
+    if size+len(b)>1500000: pk.append({});size=0
+    pk[-1][n]='data:image/jpeg;base64,'+base64.b64encode(b).decode();ix[n]=len(pk)-1;size+=len(b)
+for k,d in enumerate(pk): json.dump(d,open(f'{OUT}/img/pack{k}.json','w'),indent=0)
 for d in ['notes','ospe']: shutil.rmtree(f'{OUT}/img/{d}')
-open(f'{OUT}/js/preview-images.js','w').write('/* Preview only: study images are served from bundled packs. */\n(function(){var IX='+json.dumps(ix,separators=(',',':'))+''',P={},U={};
-function url(n){return U[n]||(U[n]=(P[IX[n][0]]||(P[IX[n][0]]=fetch('img/pack'+IX[n][0]+'.bin').then(function(r){if(!r.ok)throw new Error('pack '+r.status);return r.arrayBuffer()}))).then(function(b){return URL.createObjectURL(new Blob([b.slice(IX[n][1],IX[n][1]+IX[n][2])],{type:'image/jpeg'}))}))}
-window.addEventListener('error',function(e){var t=e.target;if(!t||t.tagName!=='IMG')return;var n=(t.getAttribute('src')||'').split('?')[0];if(!IX[n])return;e.stopImmediatePropagation();
+open(f'{OUT}/js/preview-images.js','w').write('/* Preview only: study images are data URIs in img/pack*.json, loaded when a picture is first shown. */\n(function(){var IX='+json.dumps(ix,separators=(',',':'))+''',P={};
+function url(n){var k=IX[n];return (P[k]||(P[k]=fetch('img/pack'+k+'.json').then(function(r){if(!r.ok)throw new Error('pack '+r.status);return r.json()}))).then(function(d){return d[n]})}
+window.addEventListener('error',function(e){var t=e.target;if(!t||t.tagName!=='IMG')return;var n=(t.getAttribute('src')||'').split('?')[0];if(IX[n]===undefined)return;e.stopImmediatePropagation();
   url(n).then(function(u){if((t.getAttribute('src')||'').split('?')[0]===n)t.src=u}).catch(function(x){console.error(x)})},true)})();
 ''')
 edit('index.html',[(r'<script src="js/preview-account\.js">','<script src="js/preview-images.js"></script>\n<script src="js/preview-account.js">',1)])
-print(len(ix),'images in',k,'packs')
+print(len(ix),'images in',len(pk),'packs')
 print(sum(len(f) for _,_,f in os.walk(OUT)),'files')
