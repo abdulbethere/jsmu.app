@@ -38,7 +38,7 @@ async def main():
       ctx,pg,errs=await mk()
       await signin(pg,5)
       chk(await E(pg,'YEAR')==5,'new user picks Final Year')
-      n=await E(pg,'[MCQS.length,MCQS.filter(q=>q.past).length,new Set(MCQS.map(q=>q.id)).size]');chk(n==[9996,3951,9996],f'bank {n}')
+      n=await E(pg,'[MCQS.length,MCQS.filter(q=>q.past).length,new Set(MCQS.map(q=>q.id)).size]');chk(n==[10061,4049,10061],f'bank {n}')
       chk(set(map(str,await E(pg,'MCQS.map(q=>q.id)')))==set(RAW),'every index question has its text file entry and the reverse')
       ans=await E(pg,'Object.fromEntries(MCQS.map(q=>[q.id,q.ans]))');chk(all(0<=ans[k]<5 and len(v[1])==5 and len(v[2])>=20 for k,v in RAW.items()),'5 options, a valid answer and an explanation each')
       chk(await E(pg,"MCQS.every(q=>MCQ_SUBJS.includes(q.subj)&&QMOD[q.mod])&&JSON.stringify(Object.keys(QMOD))==='[\"M\",\"S\",\"G\",\"C\",\"L\"]'"),'modules and subjects known')
@@ -47,7 +47,7 @@ async def main():
         if v=='trends':chk(net['n']==0,f'no question files loaded before a question is shown ({net["n"]})')
         await E(pg,f"go('{v}')");await pg.wait_for_timeout(500);await pg.screenshot(path=SHOT+f'/d_{v}.png',full_page=True)
         t=await E(pg,'document.body.innerText');chk(await E(pg,'S.view')==v and not any(x in t for x in ['undefined','NaN','[object']),f'{v} opens clean')
-        if v in('ospe','viva','syllabus'):chk('Coming soon' in t,f'{v} says Coming soon')
+        if v in('viva','syllabus'):chk('Coming soon' in t,f'{v} says Coming soon')
       chk(net['n']<=12,f'trends loads only the questions it shows ({net["n"]} files)')
       for v in ['flash','notes','battle']:await E(pg,f"go('{v}')");chk(await E(pg,'S.view')=='dash',f'{v} hidden')
       # filters
@@ -108,7 +108,7 @@ async def main():
           x=await E(pg,'document.documentElement.scrollWidth');chk(x<=w+1,f'{v} fits {w}px ({x})')
       await E(pg,"S.quiz.done=1;pzClear();go('dash')");await pg.set_viewport_size({'width':1366,'height':860})
       c=await E(pg,'App.prog.correct')
-      for y,n in ((4,5867),(1,None),(5,9996)):
+      for y,n in ((4,5867),(1,None),(5,10061)):
         await E(pg,f'chooseYear({y})');await pg.wait_for_function(f"typeof App!=='undefined'&&YEAR==={y}&&App.ready&&S.view!=='loading'",timeout=20000);r=await E(pg,"[MCQS.length,App.prog.correct,TX?1:0,MCQS.every(q=>TX||(q.q&&q.opts.length>1))]")
         chk((n is None or r[0]==n) and r[1]==(c if y==5 else 0) and r[2]==(y==5) and r[3],f'switch to year {y}: {r}')
       chk(not errs,f'no page errors {errs[:4]}');await ctx.close()

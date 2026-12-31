@@ -6,6 +6,8 @@ Inputs, all in tools/y5/:
   rows.json    10,175 source rows as [paper, n, chapter, sitting, question, options, answer, explanation]; paper "PM"/"PL" = undated practice sets
   topics.json  one 'subject|chapter' per row (practice rows: as supplied; past-paper rows: closest practice topic, see topics.py)
   groups.json  [[row to show, other rows asking the same question...], ...]: a repeated question appears once and keeps every exam reference
+  extra.txt    questions recalled by students that rows.json lacks; they become rows 10175 onwards, so only ever add lines at the end
+  extra_refs.json  [[first row of a group, paper, shift letters], ...]: exams in which students recalled a question the bank already had
   fixes.py     hand corrections and notes; topics.py  display names
 Question ids are permanent: 500001-589999 (admin-added start at 590001), kept in tools/y5_idmap.json by row number.
 Exam year = batch year minus 1 (Batch 2026 sat the 2025 annual exam); a retake, quiz or longitudinal exam dated 2026 is 2026.
@@ -25,19 +27,28 @@ D=L('rows.json');G=L('groups.json');TP=L('topics.json')
 from moves import MOVES
 for i,t in MOVES.items():TP[i]=t
 MAP=os.path.join(HERE,'y5_idmap.json');idmap=json.load(open(MAP)) if os.path.exists(MAP) else {}
-assert len(D)==len(TP)==10175 and sorted(i for g in G for i in g)==list(range(len(D))),'every source row must be in exactly one group'
+N0=len(D);assert N0==len(TP)==10175
+XR=collections.defaultdict(list);REC=' <i>Recalled by students after the exam; the wording and options were rebuilt.</i>'
+for r,c,l in L('extra_refs.json'): XR[r].append((c,l))
+for ln in open(os.path.join(Y5,'extra.txt')):
+    if ln.startswith('#') or not ln.strip(): continue
+    c,t,q,o,x=[z.strip() for z in ln.split(' | ')];c,l=c.split(';');c=c.split(',');o=o.split(' / ');k=len(D);assert t in TP[:N0] and len(o)==5,ln
+    a=int(hashlib.md5(q.encode()).hexdigest(),16)%5;o=o[1:a+1]+o[:1]+o[a+1:] # correct option is written first; its place is fixed by the question
+    D.append([c[0],0,'','Shift '+l if l else '',q,o,a,[x,[]]]);TP.append(t);G.append([k]);XR[k]+=[(z,l) for z in c[1:]]
+assert sorted(i for g in G for i in g)==list(range(len(D))),'every source row must be in exactly one group'
 # paper code -> (batch, exam year, name on the site, module)
 PAPERS={'B23M1':(2023,2022,'Paper 1A Medicine 1','M'),'B23OB':(2023,2022,'Paper 3B Obstetrics','G'),'B23P':(2023,2022,'Paper 4A Paediatrics','C'),
 'B24M1':(2024,2023,'Paper 1A Medicine 1','M'),'B24M2':(2024,2023,'Paper 2A Medicine 2','M'),'B24S1':(2024,2023,'Paper 1B Surgery 1','S'),'B24S2':(2024,2023,'Paper 2B Surgery 2','S'),'B24GY':(2024,2023,'Paper 3B Gynaecology','G'),'B24OB':(2024,2023,'Paper 3B Obstetrics','G'),'B24P':(2024,2023,'Paper 4A Paediatrics','C'),
 'B25M1':(2025,2024,'Paper 1A Medicine 1','M'),'B25M2':(2025,2024,'Paper 1B Medicine 2','M'),'B25S1':(2025,2024,'Paper 2A Surgery 1','S'),'B25S2':(2025,2024,'Paper 2B Surgery 2','S'),'B25GY':(2025,2024,'Paper 3B Gynaecology','G'),'B25OB':(2025,2024,'Paper 3B Obstetrics','G'),'B25P':(2025,2024,'Paper 4A Paediatrics','C'),
 'B26M1':(2026,2025,'Paper 1A Medicine 1','M'),'B26M2':(2026,2025,'Paper 1B Medicine 2','M'),'B26S1':(2026,2025,'Paper 2A Surgery 1','S'),'B26S2':(2026,2025,'Paper 2B Surgery 2','S'),'B26GY':(2026,2025,'Paper 3B Gynaecology','G'),'B26OB':(2026,2025,'Paper 4B Obstetrics','G'),'B26P':(2026,2025,'Paper 4A Paediatrics','C'),
-'B26OBR':(2026,2026,'Obstetrics Retake','G'),'B26GQ':(2026,2026,'Gynaecology Quiz','G'),'L26':(2026,2026,'Longitudinal Exam','L')}
+'B26OBR':(2026,2026,'Obstetrics Retake','G'),'B26GQ':(2026,2026,'Gynaecology Quiz','G'),'L26':(2026,2026,'Longitudinal Exam','L'),
+'B22S2':(2022,2021,'Surgery 2','S'),'B21S1':(2021,2020,'Surgery 1','S'),'B19S1':(2019,2018,'Surgery 1','S'),'B19S2':(2019,2018,'Surgery 2','S')}
 MODN={v:k for k,v in T.MOD.items()}
 esc=lambda s:re.sub(r'<(?=[A-Za-z/!])','&lt;',s)
 tidy=lambda s:re.sub(r'\s+',' ',s.replace('✓','')).strip().replace(' -- ',', ').replace(' --',':')
-def shifts(js,p):
+def shifts(js,p,more=''):
     """'Shifts A, B' from every merged row of the same paper -> one label"""
-    s=set();y=set()
+    s=set(more);y=set()
     for j in js:
         r=D[j][3]
         m=re.fullmatch(r'Shifts? ([A-D](?:, [A-D])*)',r)
@@ -56,18 +67,21 @@ for g in G:
     assert not items or sorted(k for k,_ in items)==[k for k in range(5) if k!=a],i
     x=re.sub(r'\s*\bWhy not:$','',re.sub(r'^Why correct: ?','',main))
     if i in F.NOTE: x+=' '+F.NOTE[i];log['note']+=1
-    x=esc(x)+''.join('<br>• <b>%s:</b> %s'%(esc(o[k]),esc(t)) for k,t in items)
+    x=esc(x)+''.join('<br>• <b>%s:</b> %s'%(esc(o[k]),esc(t)) for k,t in items)+(REC if i>=N0 else '')
     sj,ch=TP[i].split('|',1);mod=PAPERS[p][3] if p in PAPERS else ('L' if p=='PL' else T.SMOD[sj])
     ref=collections.defaultdict(list)
     for j in g:
         if D[j][0] in PAPERS: ref[D[j][0]].append(j)
+    xl=collections.defaultdict(str)
+    for c,l in XR.pop(i,[]): ref[c];xl[c]+=l
     parts=[]
-    for c in sorted(ref,key=lambda c:(-PAPERS[c][1],-PAPERS[c][0],list(PAPERS).index(c))): parts+=[c,shifts(ref[c],c)]
+    for c in sorted(ref,key=lambda c:(-PAPERS[c][1],-PAPERS[c][0],list(PAPERS).index(c))): parts+=[c,shifts(ref[c],c,xl[c])]
     assert '|' not in ''.join(parts)
     rows.append([mod,T.SUBJ.get(sj,sj),T.clean(ch),esc(q),[esc(z) for z in o],a,x,1 if parts else 0,'|'.join(parts),0,g])
+assert not XR,('not the first row of a group',list(XR))
 # ids: follow module > subject > topic, so one topic's questions share text files
 order={m:k for k,m in enumerate('MSGCL')}
-rows.sort(key=lambda r:(order[r[0]],r[1],r[2],r[10][0]))
+rows.sort(key=lambda r:(r[10][0]>=N0,order[r[0]],r[1],r[2],r[10][0]))
 nxt=max([BASE-1]+list(idmap.values()))+1
 for r in rows:
     old=[idmap[str(j)] for j in r[10] if str(j) in idmap]
@@ -103,6 +117,6 @@ with open(OUT+'/index.js','w') as f:
     f.write('const MCQ_DATA=[];for(const[m,s,t,r,a,b]of MCQ_IDX){let k=0;for(let i=0;i<r.length;i+=2)for(let j=0;j<r[i+1];j++,k++){const f=b?MCQ_REFS[b[k]]:"";MCQ_DATA.push([m,s,t,null,null,+a[k],null,f?1:0,f,r[i]+j])}}\n')
     f.write('const MCQ_ALIAS={};\nconst BYEAR_Y5='+J({c:str(PAPERS[c][1]) for c in PAPERS})+';\nconst MCQ_BYEAR=BYEAR_Y5;\nconst MCQ_PAPERS='+J({c:PAPERS[c][2] for c in PAPERS})+';\nconst MCQ_BATCH='+J({c:PAPERS[c][0] for c in PAPERS})+';\nconst NOTES=[],FC_CLIN=[];\n')
 json.dump([[r[9],r[10]] for r in rows if len(r[10])>1],open('/tmp/fy/merged.json','w')) if os.path.isdir('/tmp/fy') else 0
-print(len(D),'rows ->',len(rows),'questions +',len(D)-len(rows),'repeats merged;',sum(r[7] for r in rows),'past paper;',dict(log),len(ch),'text files')
+print(N0,'+',len(D)-N0,'rows ->',len(rows),'questions +',len(D)-len(rows),'repeats merged;',sum(r[7] for r in rows),'past paper;',dict(log),len(ch),'text files')
 for m in 'MSGCL': print(m,sum(r[0]==m for r in rows),len({r[1] for r in rows if r[0]==m}),'subjects',sorted({r[1] for r in rows if r[0]==m}))
 print(len(idx),'topics;',len(refs),'refs; index bytes',os.path.getsize(OUT+'/index.js'))
