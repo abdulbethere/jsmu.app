@@ -22,6 +22,8 @@ import fixes as F, topics as T
 SIZE=25;BASE=500001
 L=lambda f:json.load(open(os.path.join(Y5,f)))
 D=L('rows.json');G=L('groups.json');TP=L('topics.json')
+from moves import MOVES
+for i,t in MOVES.items():TP[i]=t
 MAP=os.path.join(HERE,'y5_idmap.json');idmap=json.load(open(MAP)) if os.path.exists(MAP) else {}
 assert len(D)==len(TP)==10175 and sorted(i for g in G for i in g)==list(range(len(D))),'every source row must be in exactly one group'
 # paper code -> (batch, exam year, name on the site, module)

@@ -1354,6 +1354,7 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 .ycard.y2:before{background:radial-gradient(circle,rgba(120,110,255,.22),transparent 70%)}
 .ycard.y3:before{background:radial-gradient(circle,rgba(70,190,160,.22),transparent 70%)}
 .ycard.y4:before{background:radial-gradient(circle,rgba(226,160,70,.22),transparent 70%)}
+.ycard.y5:before{background:radial-gradient(circle,rgba(90,160,235,.22),transparent 70%)}
 .ycard:hover{transform:translateY(-3px);border-color:var(--g);box-shadow:0 18px 40px -18px rgba(0,0,0,.5)}
 .ycard.cur{border-color:var(--g)}
 .ytop{display:flex;align-items:center;justify-content:space-between}.ynum{font-size:54px;font-weight:800;letter-spacing:-.05em;line-height:1}.ynum sup{font-size:18px;letter-spacing:0;margin-left:2px}
@@ -1397,7 +1398,7 @@ textarea.sainp{height:auto;padding:10px 12px;width:100%;resize:vertical}
 <div id="modal"></div>
 <div class="toast" id="toast"></div>
 <script id="yearboot">/* Academic year: decides which content files load. Add a year = add an entry here + its data files. */
-window.JSMU_YEARS={1:['data/mcqs.js','data/mock.js','data/notes.js','data/fc_clin.js'],2:['data/y2/mcqs.js','data/y2/syllabus.js'],3:['data/y3/mcqs.js','data/y3/syllabus.js','data/y3/ospe.js'],4:['data/y4/mcqs.js','data/y4/syllabus.js','data/y4/ospe.js']};
+window.JSMU_YEARS={1:['data/mcqs.js','data/mock.js','data/notes.js','data/fc_clin.js'],2:['data/y2/mcqs.js','data/y2/syllabus.js'],3:['data/y3/mcqs.js','data/y3/syllabus.js','data/y3/ospe.js'],4:['data/y4/mcqs.js','data/y4/syllabus.js','data/y4/ospe.js'],5:['data/y5/index.js']};
 window.JSMU_YEAR=(function(){try{var v=JSON.parse(localStorage.getItem('pp2_year'));return JSMU_YEARS[v]?+v:1}catch(e){return 1}})();
 JSMU_YEARS[JSMU_YEAR].forEach(function(f){var v=(window.JSMU_V||{})[f];document.write('<script src="'+f+(v?'?v='+v:'')+'"><\/script>')});
 /* arriving from a year switch: the loader keeps the same caption across the reload (see chooseYear) */
@@ -1428,7 +1429,9 @@ const YEARS={
  4:{n:4,name:'Fourth Year MBBS',short:'Fourth Year',tag:'4th year',desc:'Derma, Rehab & Ortho, ENT, Eye, Neurosciences & Psychiatry, Endocrine & Renal and Reproductive, with past papers by exam year and OSPE stations.',papers:[['P1','Derma, Rehab & Ortho',['D']],['P2','ENT',['E']],['P3','Eye',['O']],['P4','Neuro & Psychiatry',['N']],['P5','Endocrine & Renal',['R']],['P6','Reproductive',['P']]],extra:'',qbase:490001,subjs:['Dermatology','Orthopaedics','Rheumatology','Rehabilitation','ENT','Ophthalmology','Neurology','Psychiatry','Endocrinology','Nephrology','Urology','Obstetrics','Gynaecology','Breast and Male Reproductive','Pharmacology','Community Medicine'],feat:{ospe:1},
   /* syllabus-only modules (no MCQs) and the official study guide PDFs on Google Drive */
   smod:{RM:['Research Methodology','Research']},
-  guides:{"D":[["Dermatology","1DPyfx-K8TTmKvO1ecsX6Cl5L2DXb_RWG"],["Orthopaedics","1vZl1LrfaVNvndqmWYNCaoo7DP6407JCD"],["Rehabilitation","1Stjzf3RXElfPqjj_HoRNpyTkz7pWSOKK"]],"E":[["Head and Neck & Special Senses-II (ENT)","1-nKqFNg6a30x4b-_nOlDQD2JDsPQ60To"]],"O":[["Head and Neck & Special Senses-2 (Ophthalmology)","1I6pX2krJg6a9O2Afd-e8pqo7fPv4YsoI"]],"N":[["Nervous System 2 & Psychiatry","1V2SvvY58hxqhdl9u1pfaeyzZZW68VmAk"]],"R":[["Endocrine System-2","145UA-TBv4uydNMoOVl4Mjg2e7LDF31Zy"],["Urinary System 2","1eSA7iOEnv2z5uEBTT5Wo3ep615GqCVXW"]],"P":[["Reproductive System-2","1nkPtJI43JRU2fSuieYhn16KsdcniimtF"]],"RM":[["Research Methodology-1 (taught in 3rd year, also in the 4th year exam)","13WYfsUgtabzejOqXEQfZEA4gOa92TMQT"],["Research Methodology-2","10rMDbnNXEnQn5uKLGdTQiHN-ENLiYuwJ"]]}}};
+  guides:{"D":[["Dermatology","1DPyfx-K8TTmKvO1ecsX6Cl5L2DXb_RWG"],["Orthopaedics","1vZl1LrfaVNvndqmWYNCaoo7DP6407JCD"],["Rehabilitation","1Stjzf3RXElfPqjj_HoRNpyTkz7pWSOKK"]],"E":[["Head and Neck & Special Senses-II (ENT)","1-nKqFNg6a30x4b-_nOlDQD2JDsPQ60To"]],"O":[["Head and Neck & Special Senses-2 (Ophthalmology)","1I6pX2krJg6a9O2Afd-e8pqo7fPv4YsoI"]],"N":[["Nervous System 2 & Psychiatry","1V2SvvY58hxqhdl9u1pfaeyzZZW68VmAk"]],"R":[["Endocrine System-2","145UA-TBv4uydNMoOVl4Mjg2e7LDF31Zy"],["Urinary System 2","1eSA7iOEnv2z5uEBTT5Wo3ep615GqCVXW"]],"P":[["Reproductive System-2","1nkPtJI43JRU2fSuieYhn16KsdcniimtF"]],"RM":[["Research Methodology-1 (taught in 3rd year, also in the 4th year exam)","13WYfsUgtabzejOqXEQfZEA4gOa92TMQT"],["Research Methodology-2","10rMDbnNXEnQn5uKLGdTQiHN-ENLiYuwJ"]]}},
+ /* large bank: data/y5/index.js holds everything except the question text, which loads in small files (see QUESTION TEXT ON DEMAND) */
+ 5:{n:5,name:'Final Year MBBS',short:'Final Year',tag:'Final year',desc:'Medicine, Surgery, Gynaecology & Obstetrics, Paediatrics and Longitudinal Studies, with past papers by exam year and paper.',papers:[['P1','Medicine',['M']],['P2','Surgery',['S']],['P3','Gynae & Obs',['G']],['P4','Paediatrics',['C']],['P5','Longitudinal',['L']]],extra:'',qbase:590001,subjs:['Cardiology','Pulmonology','Gastroenterology','Hepatology','Nephrology','Neurology','Psychiatry','Endocrinology','Metabolic Medicine','Haematology','Medical Oncology','Rheumatology','Dermatology','Infectious Diseases','Clinical Immunology','Clinical Genetics','Clinical Pharmacology','Fluid & Electrolyte Disorders','Acid-Base Disorders','Nutritional Medicine','Environmental Medicine','Poisoning','Basic Principles of Surgery','Perioperative Care','Trauma','Abdominal Surgery','Breast & Endocrine Surgery','Head & Neck','Cardiothoracic Surgery','Vascular Surgery','Genitourinary Surgery','Elective Orthopaedics','Skin, Burns & Plastic Surgery','Transplantation & Oncology','Introduction to Obstetrics','Antenatal Obstetrics','Maternal Medicine','Labour & Intrapartum Care','Obstetric Emergencies & Deliveries','Postnatal Obstetrics','Safe Motherhood','Genitourinary Disorders & Basic Gynaecology','Menstruation & Fertility','Gynaecological Malignancies','Paediatrics','Communication Skills','Leadership, Ethics & Professionalism','Patient Safety & Infection Control'],feat:{}}};
 const YC=YEARS[YEAR],FEAT=YC.feat||{};
 /* ===================== CONTENT ===================== */
 const _mi=(d,c)=>`<svg class="mic" style="color:${c}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">${d}</svg>`;
@@ -1458,13 +1461,50 @@ O:{name:"Eye",full:"Ophthalmology",short:"Eye",paper:"Module paper",c:"var(--mR)
 N:{name:"Neurosciences & Psychiatry",full:"Neurosciences & Psychiatry",short:"Neuro/Psych",paper:"Module paper",c:"var(--mH)",icon:_mi('<path d="M9 4a3 3 0 0 0-3 3 3 3 0 0 0-2 5 3 3 0 0 0 2 5 3 3 0 0 0 6 1V5a2 2 0 0 0-3-1z"/><path d="M15 4a3 3 0 0 1 3 3 3 3 0 0 1 2 5 3 3 0 0 1-2 5 3 3 0 0 1-6 1"/>',"var(--mH)")},
 R:{name:"Endocrine & Renal",full:"Endocrine & Renal",short:"Endo/Renal",paper:"Module paper",c:"var(--mC)",icon:_mi('<path d="M8.5 3C5 3 4 7 4 10s1.5 6 4.5 6c2 0 2.5-1.5 2.5-3s-1.5-2-1.5-3.5S11 7 11 5.5 10 3 8.5 3z"/><path d="M11 12h2v5l2 4"/>',"var(--mC)")},
 P:{name:"Reproductive",full:"Reproductive System, Gynaecology & Obstetrics",short:"Repro",paper:"Module paper",c:"var(--mU)",icon:_mi('<circle cx="9" cy="9" r="4.5"/><path d="M9 13.5V21M6 18h6"/><path d="M14 4h5v5M19 4l-6.5 6.5"/>',"var(--mU)")}};
-const MODULES={1:MODULES_Y1,2:MODULES_Y2,3:MODULES_Y3,4:MODULES_Y4}[YEAR];
+/* Final Year MBBS modules */
+const MODULES_Y5={M:{name:"Medicine",full:"Medicine & Allied",short:"Medicine",paper:"Module paper",c:"var(--mF)",icon:_mi('<path d="M6 3v6a4 4 0 0 0 8 0V3"/><path d="M10 13v3a5 5 0 0 0 10 0v-2"/><circle cx="20" cy="12" r="2"/>',"var(--mF)")},
+S:{name:"Surgery",full:"Surgery & Allied",short:"Surgery",paper:"Module paper",c:"var(--mL)",icon:_mi('<path d="M20 4 9.5 14.5"/><path d="M20 4c.6 4-2.5 8-7 9"/><path d="M9.5 14.5 4 20"/><path d="m8 13 3 3"/>',"var(--mL)")},
+G:{name:"Gynae & Obs",full:"Gynaecology & Obstetrics",short:"Gynae/Obs",paper:"Module paper",c:"var(--mU)",icon:_mi('<circle cx="12" cy="8" r="5"/><path d="M12 13v8M9 18h6"/>',"var(--mU)")},
+C:{name:"Paediatrics",full:"Paediatrics",short:"Paeds",paper:"Module paper",c:"var(--mR)",icon:_mi('<circle cx="12" cy="13" r="8"/><path d="M12 5c0-2 2-3 3-2"/><path d="M9 12h.01M15 12h.01M9.5 16a3.5 3.5 0 0 0 5 0"/>',"var(--mR)")},
+L:{name:"Longitudinal Studies",full:"Longitudinal Studies: communication, ethics, leadership and patient safety",short:"Longitudinal",paper:"Module paper",c:"var(--mH)",icon:_mi('<path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12h5"/>',"var(--mH)")}};
+const MODULES={1:MODULES_Y1,2:MODULES_Y2,3:MODULES_Y3,4:MODULES_Y4,5:MODULES_Y5}[YEAR];
 const mcqRow=(q,i)=>({id:q[9]??i,diff:(q[10]&&q[10].d)||'',img:(q[10]&&q[10].img)||'',org:(q[10]&&q[10].o)||'',mod:q[0],subj:q[1],topic:titleCase(q[2]),q:q[3],opts:q[4],ans:q[5],exp:q[6],past:!!(q[7]&1)||!!q[8],clin:!!(q[7]&2),slide:!!(q[7]&4),remade:!!(q[7]&8),bt:(q[8]||'').split('|').filter((x,j)=>j%2===0).filter(Boolean),bp:q[8]||''});
-const MCQS=MCQ_DATA.map(mcqRow);
+/* ---------- QUESTION TEXT ON DEMAND (years whose index file defines MCQ_TX) ----------
+   There MCQ_DATA has no text (question, options and explanation are null). The text is in MCQ_TX.dir+N.json, MCQ_TX.size questions
+   per file: {id:[question,options,explanation]}. A question object gets it through the getters below: reading .q, .opts or .exp of a
+   question that isn't loaded gives a placeholder, fetches its file and draws the page again when it arrives. Text set directly on a
+   question (an admin edit) wins over the file. Every question in these files has 5 options, so the placeholder has 5 too.
+   Copy a question with qCopy(q): {...q} would lose the getters. */
+const TX=typeof MCQ_TX!=='undefined'?MCQ_TX:null,TXD={txt:{},busy:{},fail:{},queue:[],run:0,want:new Set(),draw:0};
+const TX_WAIT=['Loading question…',['…','…','…','…','…'],'Loading…'],TX_ERR=["This question couldn't load. Check your connection.",['…','…','…','…','…'],''];
+const txK=id=>TX&&id>=TX.base&&id<YC.qbase?Math.floor((id-TX.base)/TX.size):-1;
+/* has the text? (always true in years that load everything at the start) */
+const txHas=q=>!TX||!!TXD.txt[q.id]||Object.prototype.hasOwnProperty.call(q,'q');
+const txFailed=q=>!txHas(q)&&!!TXD.fail[txK(q.id)];
+function txFetch(k,first){if(k<0||TXD.busy[k])return;TXD.busy[k]=1;first?TXD.queue.unshift(k):TXD.queue.push(k);txPump()}
+function txPump(){while(TXD.run<8&&TXD.queue.length){const k=TXD.queue.shift();TXD.run++;txLoad(k,0).then(ok=>{TXD.run--;delete TXD.busy[k];if(ok)delete TXD.fail[k];else TXD.fail[k]=Date.now();
+  if(TXD.want.delete(k))TXD.draw=1;if(TXD.draw&&!TXD.want.size){TXD.draw=0;txDraw()}txPump()})}}
+async function txLoad(k,n){const c=new AbortController(),t=setTimeout(()=>c.abort(),15000);
+  try{const r=await fetch(TX.dir+k+'.json?v='+TX.v,{signal:c.signal});if(!r.ok)throw 0;Object.assign(TXD.txt,await r.json());clearTimeout(t);return true}
+  catch(e){clearTimeout(t);if(n>=2)return false;await new Promise(r=>setTimeout(r,600*(n+1)));return txLoad(k,n+1)}}
+function txDraw(){if(!App.ready||S.view==='loading'||(S.view==='qadmin'&&QA.form))return;keep()}
+/* load ahead without drawing the page again */
+function txAhead(ids){if(TX)for(const k of new Set(ids.map(id=>QBY[id]).filter(q=>q&&!txHas(q)).map(q=>txK(q.id))))txFetch(k)}
+function txRetry(){TXD.fail={};keep()}
+if(TX)addEventListener('online',()=>{if(Object.keys(TXD.fail).length)txRetry()});
+const txGet=(q,i)=>{const t=TXD.txt[q.id];if(t)return t[i];const k=txK(q.id);if(k<0||TXD.fail[k])return TX_ERR[i];TXD.want.add(k);txFetch(k,true);return TX_WAIT[i]};
+const LAZYQ={};['q','opts','exp'].forEach((f,i)=>Object.defineProperty(LAZYQ,f,{get(){return txGet(this,i)},set(v){Object.defineProperty(this,f,{value:v,writable:true,enumerable:true,configurable:true})}}));
+const qLazy=q=>{if(q.q!==null)return q;const{q:_q,opts:_o,exp:_e,...r}=q;return Object.assign(Object.create(LAZYQ),r)};
+const qCopy=(q,x)=>Object.assign(TX?Object.create(LAZYQ):{},q,x);
+/* long lists show LIST_N questions at a time in these years, so opening a page never loads hundreds of them */
+const LIST_N=25,listN=k=>TX?((S.lim=S.lim||{})[k]||LIST_N):Infinity;
+const listMore=(k,n)=>n>listN(k)?`<button class="btn" style="margin:14px auto;display:flex" onclick="S.lim['${k}']=listN('${k}')+LIST_N;keep()">Show more (${(n-listN(k)).toLocaleString()} left)</button>`:'';
+const MCQS=TX?MCQ_DATA.map((r,i)=>qLazy(mcqRow(r,i))):MCQ_DATA.map(mcqRow);
 const QBY={};MCQS.forEach(q=>QBY[q.id]=q);
 const BYEAR=YEAR!==1?MCQ_BYEAR:{B18:'2013',B19:'2014',B20:'2015',B21:'2016',B22:'2017',B27:'2022',B28:'2023',B28R:'2024',B29:'2024',B29R:'2025',B30:'2025',B31:'2026',K27:'2023',K28:'2024',K29:'2025',K30:'2026',FM19:'2019',Y2013:'2013',Y2014:'2014',Y2015:'2015',Y2016:'2016',Y2017:'2017',Y2018:'2018',Y2019:'2019'};
 const YORDER=[...new Set(Object.values(BYEAR))].sort((a,b)=>b-a);
-function bLabel(q){if(!q.bp)return '';const p=q.bp.split('|');const out=[];for(let i=0;i<p.length;i+=2){const y=BYEAR[p[i]];if(!y)continue;const pp=p[i+1];const t=y+(pp==='1'?' · Paper 1':pp==='2'?' · Paper 2':pp==='M'?' · Module test':pp==='S'?' · Semester test':pp==='I'?' · Islamiat':pp&&pp.length>2?' · '+pp:'');if(!out.includes(t))out.push(t)}return out.length?'Past paper '+out.join(' / '):'Past paper'}
+const PAPERS=typeof MCQ_PAPERS!=='undefined'?MCQ_PAPERS:null;
+function bLabel(q){if(!q.bp)return '';const p=q.bp.split('|');const out=[];if(PAPERS){for(let i=0;i<p.length;i+=2)if(PAPERS[p[i]])out.push(BYEAR[p[i]]+(MCQ_BATCH[p[i]]?' (Batch '+MCQ_BATCH[p[i]]+')':'')+' · '+PAPERS[p[i]]+(p[i+1]?' · '+p[i+1]:''));if(out.length)return 'Past paper '+out.join(' / ')}for(let i=0;i<p.length;i+=2){const y=BYEAR[p[i]];if(!y)continue;const pp=p[i+1];const t=y+(pp==='1'?' · Paper 1':pp==='2'?' · Paper 2':pp==='M'?' · Module test':pp==='S'?' · Semester test':pp==='I'?' · Islamiat':pp&&pp.length>2?' · '+pp:'');if(!out.includes(t))out.push(t)}return out.length?'Past paper '+out.join(' / '):'Past paper'}
 const mcqPost=q=>{q.yrs=[...new Set(q.bt.map(b=>BYEAR[b]).filter(Boolean))];q.made=!q.past&&!q.remade&&!q.slide};MCQS.forEach(mcqPost);
 /* year 1: difficulty from the hand-labelled mock pool */
 if(YEAR===1&&typeof MOCK!=='undefined')for(const x of MOCK.items)if(QBY[x[0]]&&!QBY[x[0]].diff)QBY[x[0]].diff=x[3];
@@ -1991,7 +2031,7 @@ function heroL(){const n=(()=>{const pr=App.prog;try{if(!App.prog)App.prog=blank
     <h1>Ace your<br><em>exams.</em></h1>
     <p class="lead">Everything for your MBBS profs in one place: past-paper MCQs, OSPE stations, flashcards and the full syllabus.</p>
    </div>
-   <div class="hx-s one"><div><b>18,500+</b><span>MCQs</span></div></div>
+   <div class="hx-s one"><div><b>28,500+</b><span>MCQs</span></div></div>
   </section>`}
 
 function signOut(){modal(`<h3>Sign out of jsmu.app?</h3><p>Your progress is saved to your account, so nothing is lost. jsmu.app signs you in with your Google account through Claude, so signing out is finished on the Claude account page: open <b>Settings → Account</b> and tap <b>Log out</b>.</p><div class="row" style="justify-content:flex-end;gap:8px;flex-wrap:wrap"><button class="btn ghost" onclick="closeModal()">Cancel</button><button class="btn pri" onclick="doSignOut()">${ic('logout','s')}Sign out</button></div>`)}
@@ -2157,7 +2197,11 @@ function practiceMod(k){S.mods=new Set([k]);S.topics=new Set();go('practice')}
 
 /* ===================== PRACTICE SETUP ===================== */
 const srcOk=q=>(S.src.has('past')&&q.past)||(S.src.has('remade')&&q.remade)||(S.src.has('slide')&&q.slide)||(S.src.has('made')&&q.made);
-const bOk=q=>!isHid(q.id)&&(!S.year||S.year==='all'||q.yrs.includes(S.year))&&srcOk(q);
+const bOk=q=>!isHid(q.id)&&(!S.year||S.year==='all'||q.yrs.includes(S.year))&&(!S.paper||q.bt.includes(S.paper))&&srcOk(q);
+function setPaper(c){S.paper=c;if(c){S.year='all';S.src.add('past')}S.topics=new Set();keep()}
+/* one entry per real exam paper, for years whose data names the papers */
+function paperRow(){if(!PAPERS)return '';const n={};MCQS.forEach(q=>{if(S.mods.has(q.mod)&&(!S.subjs.size||S.subjs.has(q.subj))&&!isHid(q.id))q.bt.forEach(b=>n[b]=(n[b]||0)+1)});
+  return `<div class="opt-row brow"><div class="lbl"><b>Exam paper</b><span>Practise one past paper on its own</span></div><select class="fsel" style="max-width:100%" aria-label="Exam paper" onchange="setPaper(this.value)"><option value="">All papers</option>${YORDER.map(y=>{const cs=Object.keys(PAPERS).filter(c=>BYEAR[c]===y&&n[c]);return cs.length?`<optgroup label="${y}">${cs.map(c=>`<option value="${c}" ${S.paper===c?'selected':''}>${y} · ${esc(PAPERS[c])} (${n[c]})</option>`).join('')}</optgroup>`:''}).join('')}</select></div>`}
 const baseOk=q=>S.mods.has(q.mod)&&(!S.subjs.size||S.subjs.has(q.subj))&&(!S.clinOnly||q.clin)&&(!S.diff||q.diff===S.diff)&&(!S.imgOnly||q.img)&&bOk(q);
 function togSrc(k){if(S.src.has(k)){if(S.src.size===1){toast('Keep at least one source ticked');return}S.src.delete(k)}else S.src.add(k);S.topics=new Set();keep()}
 function setCount(v){v=parseInt(v,10);if(!(v>0)){keep();return}S.count=Math.min(v,999);keep()}
@@ -2169,6 +2213,7 @@ function vPractice(){
   const inM=MCQS.filter(q=>S.mods.has(q.mod)&&!isHid(q.id));
   if(inM.length){[...S.subjs].forEach(x=>{if(!inM.some(q=>q.subj===x))S.subjs.delete(x)});
     if(S.year&&S.year!=='all'&&!inM.some(q=>(!S.subjs.size||S.subjs.has(q.subj))&&q.yrs.includes(S.year)))S.year='all';
+    if(S.paper&&!inM.some(q=>(!S.subjs.size||S.subjs.has(q.subj))&&q.bt.includes(S.paper)))S.paper='';
     if(S.diff&&!inM.some(q=>q.diff===S.diff))S.diff=''}
   const tp=topicsFor();[...S.topics].forEach(t=>{if(!tp[t])S.topics.delete(t)});
   const pool=poolIds(),n=S.count==='All'?pool.length:Math.min(S.count,pool.length);
@@ -2186,7 +2231,8 @@ function vPractice(){
    <div style="margin-top:26px">
     <div class="opt-row brow"><div class="lbl"><b>Questions</b><span>How many to attempt · up to ${pool.length.toLocaleString()} match your filters</span></div><div class="row wrap" style="gap:8px"><div class="seg">${[10,20,50,100,'All'].map(c=>`<button class="${S.count===c?'on':''}" onclick="S.count=${c==='All'?"'All'":c};keep()">${c}</button>`).join('')}</div><input class="cnum" type="number" min="1" max="999" inputmode="numeric" placeholder="Custom" aria-label="Custom number of questions" value="${typeof S.count==='number'&&![10,20,50,100].includes(S.count)?S.count:''}" onchange="setCount(this.value)" onkeydown="if(event.key==='Enter')setCount(this.value)"></div></div>
     ${SRC_DEF.filter(([k])=>MCQS.some(q=>q[k])).length>1?`<div class="opt-row brow"><div class="lbl"><b>Question sources</b><span>Tick the kinds of questions you want. Untick to leave them out.</span></div><div class="chips">${SRC_DEF.filter(([k])=>MCQS.some(q=>q[k])).map(([k,l,t])=>{const c=MCQS.filter(q=>S.mods.has(q.mod)&&(!S.subjs.size||S.subjs.has(q.subj))&&!isHid(q.id)&&q[k]).length;return ckChip(S.src.has(k),l,c,`togSrc('${k}')`,t)}).join('')}</div></div>`:''}
-    <div class="opt-row brow"><div class="lbl"><b>Exam year</b><span>${YEAR===1?"Past-paper questions from that year's JSMU papers: module, semester or prof":"Past-paper questions from that year's professional exam papers"}</span></div><div class="chips bchips"><span class="chip ${!S.year||S.year==='all'?'on':''}" onclick="S.year='all';keep()">All years</span>${YORDER.map(y=>{const c=MCQS.filter(q=>S.mods.has(q.mod)&&(!S.subjs.size||S.subjs.has(q.subj))&&!isHid(q.id)&&q.yrs.includes(y)).length;return c?`<span class="chip ${S.year===y?'on':''}" onclick="S.year='${y}';S.src.add('past');S.topics=new Set();keep()">${y}<span class="n">${c}</span></span>`:''}).join('')}</div></div>
+    <div class="opt-row brow"><div class="lbl"><b>Exam year</b><span>${YEAR===1?"Past-paper questions from that year's JSMU papers: module, semester or prof":"Past-paper questions from that year's professional exam papers"}</span></div><div class="chips bchips"><span class="chip ${!S.year||S.year==='all'?'on':''}" onclick="S.year='all';keep()">All years</span>${YORDER.map(y=>{const c=MCQS.filter(q=>S.mods.has(q.mod)&&(!S.subjs.size||S.subjs.has(q.subj))&&!isHid(q.id)&&q.yrs.includes(y)).length;return c?`<span class="chip ${S.year===y?'on':''}" onclick="S.year='${y}';S.paper='';S.src.add('past');S.topics=new Set();keep()">${y}<span class="n">${c}</span></span>`:''}).join('')}</div></div>
+    ${paperRow()}
     ${(()=>{const dc=k=>MCQS.filter(q=>q.diff===k&&S.mods.has(q.mod)&&!isHid(q.id)).length,any=DIFF.some(([k])=>dc(k));return any?`<div class="opt-row brow"><div class="lbl"><b>Difficulty</b><span>Only questions that have a difficulty label</span></div><div class="chips"><span class="chip ${!S.diff?'on':''}" onclick="S.diff='';S.topics=new Set();keep()">Any</span>${DIFF.map(([k,l])=>{const c=dc(k);return c?`<span class="chip ${S.diff===k?'on':''}" onclick="S.diff='${k}';S.topics=new Set();keep()">${l}<span class="n">${c}</span></span>`:''}).join('')}</div></div>`:''})()}
     <div class="opt-row brow"><div class="lbl"><b>Extra filters</b><span>Optional</span></div><div class="chips">${MCQS.some(q=>q.clin)?ckChip(S.clinOnly,'Clinical scenarios only',null,"S.clinOnly=!S.clinOnly;S.topics=new Set();keep()"):''}${MCQS.some(q=>q.img)?ckChip(S.imgOnly,'Image-based only',null,"S.imgOnly=!S.imgOnly;S.topics=new Set();keep()"):''}${ckChip(S.fresh,'Unseen only',null,"S.fresh=!S.fresh;keep()")}${wrongIds().length?ckChip(false,'Previously incorrect',wrongIds().length,"go('mistakes')"):''}${(App.prog.bmq||[]).length?ckChip(false,'Bookmarked',bmList().length,"go('bookmarks')"):''}</div></div>
     <div class="opt-row" style="display:block"><div class="lbl" style="margin-bottom:12px"><b>Mode</b></div>
@@ -2206,6 +2252,10 @@ function filterTopics(){const v=(S.tq||'').toLowerCase().trim(),b=$('tbox');if(!
 function togTopic(t){S.topics.has(t)?S.topics.delete(t):S.topics.add(t);keep()}
 
 /* ===================== QUIZ ===================== */
+/* option numbers of a question; doesn't fetch its text */
+const qIdx=q=>(txHas(q)?q.opts:TX_WAIT[1]).map((_,i)=>i);
+/* keep the next questions loaded; a session of up to 200 loads fully, so a lost connection can't stop it */
+function qAhead(){const Z=S.quiz;if(!TX||!Z||!Z.qs)return;txAhead((Z.qs.length<=200?Z.qs:Z.qs.slice(Math.max(0,Z.i-1),Z.i+40)).map(q=>q.id))}
 function startQuiz(ids,mode,opt){
   if(!(App.isOwner&&ids.length===1))ids=ids.filter(id=>!isHid(id));
   ids=[...new Set(ids)].filter(id=>QBY[id]);
@@ -2213,12 +2263,12 @@ function startQuiz(ids,mode,opt){
   const pz=pzGet();
   if(pz&&ids.length>=PZ_MIN&&!(opt&&opt.force)&&Object.keys(pz.a).length){S.pendStart={ids,mode,opt:{...(opt||{}),force:1}};
     modal(`<h3>You have a paused session</h3><p>${pzDesc(pz)}. Starting a new session will discard it.</p><div class="row wrap" style="justify-content:flex-end;gap:8px"><button class="btn ghost" onclick="closeModal()">Cancel</button><button class="btn" onclick="pzStartNew()">Discard and start new</button><button class="btn pri" onclick="pzResume()">${ic('play','s')}Resume paused</button></div>`);return}
-  S.quiz={mode,mock:(opt&&opt.mock)||'',qs:ids.map(id=>({...QBY[id],order:shuffle(QBY[id].opts.map((_,i)=>i))})),i:0,answers:{},left:(opt&&opt.secs)||ids.length*60,eph:ids.length<PZ_MIN,sc:{},lv0:level(calcXp()).n};
+  S.quiz={mode,mock:(opt&&opt.mock)||'',qs:ids.map(id=>qCopy(QBY[id],{order:shuffle(qIdx(QBY[id]))})),i:0,answers:{},left:(opt&&opt.secs)||ids.length*60,eph:ids.length<PZ_MIN,sc:{},lv0:level(calcXp()).n};
   if(!S.quiz.eph)pzClear(true);
   go('quiz');qRunTimer();pzLocal();
 }
 function qRunTimer(){stopTimer();const Z=S.quiz;if(!Z||Z.mode!=='exam'||Z.done)return;
-  S.timer=setInterval(()=>{const Z=S.quiz;if(!Z||S.view!=='quiz'){stopTimer();return}Z.left--;const t=$('tmr');if(t){t.lastChild.textContent=fmt(Math.max(0,Z.left));t.classList.toggle('low',Z.left<60)}if(Z.left%10===0)pzLocal();if(Z.left<=0)finishQuiz()},1000)}
+  S.timer=setInterval(()=>{const Z=S.quiz;if(!Z||S.view!=='quiz'){stopTimer();return}if(!txHas(Z.qs[Z.i]))return;Z.left--;const t=$('tmr');if(t){t.lastChild.textContent=fmt(Math.max(0,Z.left));t.classList.toggle('low',Z.left<60)}if(Z.left%10===0)pzLocal();if(Z.left<=0)finishQuiz()},1000)}
 
 /* ===================== PAUSE / RESUME =====================
    A running session (5+ questions) is copied to localStorage after every answer and move, so a refresh, a closed tab or
@@ -2239,9 +2289,9 @@ function pzDrop(){const z=pzGet(true);if(z&&App.prog)pzScore(z);pzClear(true);if
 function pzClear(nosave){lsSet('pz',null);if(!App.prog)return;const had=!!App.prog.pz;delete App.prog.pz;App.prog.pzClr=Date.now();if(had&&!nosave)saveAll()}
 function pzResume(){closeModal();const z=pzGet();if(!z){toast('No paused session');return}
   const ks=z.ids.map((id,k)=>k).filter(k=>QBY[z.ids[k]]&&(App.isOwner||!isHid(z.ids[k])));if(!ks.length){pzClear();toast('Those questions are no longer available');keep();return}
-  const ans={},rv={},tm={},sc={};ks.forEach((k,j)=>{if(z.sc&&z.sc[k])sc[j]=1;const q=QBY[z.ids[k]],o=Array.isArray(z.ord[k])&&z.ord[k].length===q.opts.length&&z.ord[k].every(x=>q.opts[x]!==undefined)?z.ord[k]:null;
-    if(o&&z.a[k]!=null&&q.opts[z.a[k]]!==undefined)ans[j]=+z.a[k];if(z.rv&&z.rv[k])rv[j]=1;if(z.tm&&z.tm[k])tm[j]=num(z.tm[k])});
-  S.quiz={mode:z.mode,mock:z.mock||'',qs:ks.map(k=>{const q=QBY[z.ids[k]],o=z.ord[k];return{...q,order:Array.isArray(o)&&o.length===q.opts.length&&o.every(x=>q.opts[x]!==undefined)&&new Set(o).size===o.length?o.map(Number):shuffle(q.opts.map((_,i)=>i))}}),
+  const ans={},rv={},tm={},sc={};ks.forEach((k,j)=>{if(z.sc&&z.sc[k])sc[j]=1;const qi=qIdx(QBY[z.ids[k]]),o=Array.isArray(z.ord[k])&&z.ord[k].length===qi.length&&z.ord[k].every(x=>qi[x]!==undefined)?z.ord[k]:null;
+    if(o&&z.a[k]!=null&&qi[z.a[k]]!==undefined)ans[j]=+z.a[k];if(z.rv&&z.rv[k])rv[j]=1;if(z.tm&&z.tm[k])tm[j]=num(z.tm[k])});
+  S.quiz={mode:z.mode,mock:z.mock||'',qs:ks.map(k=>{const q=QBY[z.ids[k]],o=z.ord[k],qi=qIdx(q);return qCopy(q,{order:Array.isArray(o)&&o.length===qi.length&&o.every(x=>qi[x]!==undefined)&&new Set(o).size===o.length?o.map(Number):shuffle(qi)})}),
     i:Math.min(Math.max(0,num(z.i)),ks.length-1),answers:ans,rv,tm,sc,lv0:level(calcXp()).n,left:z.mode==='exam'?Math.max(1,num(z.left)):ks.length*60};
   /* practice: open on the first unanswered question at or after where they stopped */
   const Z=S.quiz;if(Z.mode==='practice'&&Z.answers[Z.i]!==undefined){const nx=Z.qs.findIndex((_,j)=>j>=Z.i&&Z.answers[j]===undefined);if(nx>=0)Z.i=nx}
@@ -2254,16 +2304,16 @@ document.addEventListener('visibilitychange',()=>{if(!document.hidden||S.view!==
   if(App.prog&&Date.now()-pzSyncT>60000){pzSyncT=Date.now();App.prog.pz=z;saveAll()}});
 window.addEventListener('pagehide',()=>{if(S.view==='quiz')pzLocal()});
 function pzExit(){closeModal();pzPause(true);S.quiz.paused=1;go('practice');toast('Session paused. Resume it any time from Practice or Home')}
-function vQuiz(){qTick();pzLocal();
-  const Z=S.quiz,q=Z.qs[Z.i],a=Z.answers[Z.i],pr=Z.mode==='practice',rev=pr&&a!==undefined,L='ABCDEFGH',last=Z.i===Z.qs.length-1;
+function vQuiz(){qTick();pzLocal();qAhead();
+  const Z=S.quiz,rdy=txHas(Z.qs[Z.i]),q=Z.qs[Z.i],a=Z.answers[Z.i],pr=Z.mode==='practice',rev=pr&&a!==undefined,L='ABCDEFGH',last=Z.i===Z.qs.length-1;
   const segs=Z.qs.map((x,i)=>{const aa=Z.answers[i];let c='';if(pr&&aa!==undefined)c=aa===x.ans?'ok':'no';else if(aa!==undefined)c='ans';if(i===Z.i&&!c)c='cur';return `<i class="${c}"></i>`}).join('');
   const opts=q.order.map((oi,pos)=>{let c='',end='';if(rev){if(oi===q.ans){c='right';end=ic('check')}else if(oi===a){c='wrong';end=ic('x')}else c='dim'}else if(oi===a)c='sel';
-    return `<button class="opt ${c}" ${rev?'disabled':''} onclick="pick(${oi})"><span class="l">${L[pos]}</span><span>${q.opts[oi]}</span><span class="end">${end}</span></button>`}).join('');
+    return `<button class="opt ${c}" ${rev||!rdy?'disabled':''} onclick="pick(${oi})"><span class="l">${L[pos]}</span><span>${q.opts[oi]}</span><span class="end">${end}</span></button>`}).join('');
   return `<div class="qwrap">
   <div class="qbar"><button class="btn ghost icon" onclick="confirmQuit()" title="Exit">${ic('x')}</button><div class="segbar ${Z.qs.length>120?'max':Z.qs.length>40?'many':''}">${segs}</div>${pr?`<span class="sm b t2" style="white-space:nowrap">${Z.i+1}/${Z.qs.length}</span>`:`<span class="timer ${Z.left<60?'low':''}" id="tmr">${ic('clock','s')}<span>${fmt(Z.left)}</span></span>`}</div>
   <div class="card qcard">
    <div class="row wrap" style="gap:8px"><span class="pill g">${QMOD[q.mod].icon} ${QMOD[q.mod].name}</span><span class="pill">${esc(q.subj)} · ${esc(q.topic)}</span>${q.bp?`<span class="pill pp">${esc(bLabel(q))}</span>`:q.past?'<span class="pill pp">Past paper</span>':q.org?`<span class="pill">${esc(q.org)}</span>`:''}${q.slide?'<span class="pill pp">JSMU slide question</span>':''}${!pr?`<span class="pill">Q${Z.i+1} of ${Z.qs.length}</span>`:''}<span style="margin-left:auto" class="row" ><button class="btn ghost icon qbm ${(App.prog.bmq||[]).includes(q.id)?'on':''}" title="Bookmark" onclick="togBm(${q.id})">${ic((App.prog.bmq||[]).includes(q.id)?'starf':'star','s')}</button>${!pr?`<button class="btn ghost icon qrv ${Z.rv&&Z.rv[Z.i]?'on':''}" title="Mark for review" onclick="togRev()">${ic('flag','s')}</button>`:''}${repBtn('mcq',q.id)}</span></div>
-   <div class="qtext">${q.q}</div>${q.img?`<figure class="qimg"><img src="${esc(q.img)}" alt="Question image" loading="lazy"></figure>`:''}${opts}
+   <div class="qtext">${q.q}</div>${q.img?`<figure class="qimg"><img src="${esc(q.img)}" alt="Question image" loading="lazy"></figure>`:''}${txFailed(q)?`<button class="btn pri" onclick="txRetry()">${ic('redo','s')}Try again</button>`:opts}
    ${rev?`<div class="explain ${a===q.ans?'ok':'no'}"><div class="eh">${a===q.ans?ic('check')+'Correct':ic('x')+'Incorrect · saved to Mistakes'}</div><div class="eb">${q.exp}</div></div>`:''}
    <div class="qfoot">
     <button class="btn" ${Z.i===0?'disabled':''} onclick="S.quiz.i--;render()">${ic('back')}Back</button>
@@ -2274,7 +2324,7 @@ function vQuiz(){qTick();pzLocal();
   ${!pr?`<div class="dots">${Z.qs.map((_,i)=>`<button class="dot ${Z.answers[i]!==undefined?'a':''} ${i===Z.i?'c':''} ${Z.rv&&Z.rv[i]?'rv':''}" onclick="S.quiz.i=${i};render()">${i+1}</button>`).join('')}</div>`:''}
   </div>`;
 }
-function pick(oi){const Z=S.quiz;if(Z.mode==='practice'&&Z.answers[Z.i]!==undefined)return;qTick();Z.answers[Z.i]=oi;
+function pick(oi){const Z=S.quiz;if(!txHas(Z.qs[Z.i]))return;if(Z.mode==='practice'&&Z.answers[Z.i]!==undefined)return;qTick();Z.answers[Z.i]=oi;
   if(Z.mode==='practice'&&scoreAns(Z.qs[Z.i].id,oi)){Z.sc=Z.sc||{};Z.sc[Z.i]=1;saveSoon(10000)}render()}
 /* Practice: each answer goes into stats, Mistakes and XP as soon as it is checked ("saved to Mistakes" is shown right away),
    so leaving, closing the tab or discarding a paused session never loses it. Z.sc marks the answers already scored.
@@ -2285,7 +2335,7 @@ function scoreAns(id,a){const p=App.prog,q=QBY[id];if(!p||!q||a==null)return fal
 /* score what a practice snapshot still has unscored (old paused sessions, or discarding one) */
 function pzScore(z){if(!pzOk(z)||z.mode!=='practice')return 0;let n=0,c=0;
   Object.keys(z.a).forEach(k=>{if(z.sc&&z.sc[k])return;const id=z.ids[k];if(!QBY[id])return;const q=QBY[id],a=+z.a[k],o=z.ord[k];
-    if(!Array.isArray(o)||q.opts[a]===undefined)return;if(scoreAns(id,a)){n++;if(a===q.ans)c++}z.sc=z.sc||{};z.sc[k]=1});
+    if(!Array.isArray(o)||qIdx(q)[a]===undefined)return;if(scoreAns(id,a)){n++;if(a===q.ans)c++}z.sc=z.sc||{};z.sc[k]=1});
   return n}
 const pzFull=z=>z.mode==='practice'&&z.ids.every((_,k)=>z.a[k]!=null);
 /* a practice session with every question answered is finished, not paused: score it and drop it (no "paused session" popup) */
@@ -2305,7 +2355,7 @@ function finishQuiz(silent){
   const counted=Z.qs.map((q,i)=>i).filter(i=>Z.mode==='exam'||Z.answers[i]!==undefined);
   const answered=counted.filter(i=>Z.answers[i]!==undefined);
   if(!counted.length){if(!Z.eph){Z.done=true;pzClear()}if(!silent)go('practice');return}
-  Z.done=true;if(!Z.eph)pzClear(true);anLogQuiz(Z,counted);let c=0;
+  Z.done=true;if(S.lim)delete S.lim.res;if(!Z.eph)pzClear(true);anLogQuiz(Z,counted);let c=0;
   // only answered questions count as attempted; blanks in an exam lower the exam score but are not "answered" or mistakes.
   // Practice answers were scored when they were checked (Z.sc); only the rest is scored here.
   const before=num(Z.lv0)||level(calcXp()).n;
@@ -2329,10 +2379,10 @@ function vResults(){
   </div>
   <div class="sec"><h2>Review answers</h2></div>
   <div class="card" style="padding:4px 22px">
-  ${Z.counted.map((i,k)=>{const q=Z.qs[i],a=Z.answers[i],ok=a===q.ans;return `<div class="rv" style="${k===0?'border-top:0':''}"><div class="row between wrap"><span class="pill ${ok?'ok':'r'}">${ok?ic('check','s')+'Correct':a===undefined?'Unanswered':ic('x','s')+'Incorrect'}</span><span class="row" style="gap:6px"><span class="xs t3 b">${esc(q.topic)}</span>${repBtn('mcq',q.id)}</span></div>
+  ${Z.counted.slice(0,listN('res')).map((i,k)=>{const q=Z.qs[i],a=Z.answers[i],ok=a===q.ans;return `<div class="rv" style="${k===0?'border-top:0':''}"><div class="row between wrap"><span class="pill ${ok?'ok':'r'}">${ok?ic('check','s')+'Correct':a===undefined?'Unanswered':ic('x','s')+'Incorrect'}</span><span class="row" style="gap:6px"><span class="xs t3 b">${esc(q.topic)}</span>${repBtn('mcq',q.id)}</span></div>
    <p style="margin:12px 0 8px;font-weight:700">${q.q}</p>
    ${!ok&&a!==undefined?`<div class="ans" style="color:var(--red)">${ic('x','s')}<span>${q.opts[a]}</span></div>`:''}<div class="ans okc">${ic('check','s')}<span style="color:var(--tx)">${q.opts[q.ans]}</span></div>
-   <div class="explain" style="margin-top:10px"><div class="eb">${q.exp}</div></div></div>`}).join('')}</div></div>`;
+   <div class="explain" style="margin-top:10px"><div class="eb">${q.exp}</div></div></div>`}).join('')}</div>${listMore('res',Z.counted.length)}</div>`;
 }
 document.addEventListener('keydown',e=>{
   if(e.ctrlKey||e.metaKey||e.altKey)return;/* Ctrl/Cmd+C copies text, it is not an answer */
@@ -2351,9 +2401,9 @@ function vMistakes(){
   return `<div class="head row between wrap" style="align-items:flex-end;gap:16px"><div><h1>Mistakes</h1><p>Every question you got wrong. Answer it correctly to clear it.</p></div>
    ${list.length?`<button class="btn pri" onclick="startQuiz(shuffle([${list.map(q=>q.id)}]),'practice')">${ic('redo')}Practice ${list.length}</button>`:''}</div>
   <div class="chips" style="margin-bottom:18px"><span class="chip ${S.mistMod==='all'?'on':''}" onclick="S.mistMod='all';keep()">All<span class="n">${all.length}</span></span>${Object.entries(QMOD).filter(([k])=>!XMODS.includes(k)||cnt(k)).map(([k,m])=>`<span class="chip ${S.mistMod===k?'on':''}" onclick="S.mistMod='${k}';keep()">${m.icon} ${m.name}<span class="n">${cnt(k)}</span></span>`).join('')}</div>
-  ${list.length?list.map(q=>{const w=App.prog.wp[q.id];return `<details class="mk"><summary><span class="x">${ic('x','s')}</span><div style="flex:1;min-width:0"><div style="font-weight:700;line-height:1.45">${q.q}</div><div class="row wrap" style="gap:6px;margin-top:8px"><span class="pill g">${QMOD[q.mod].name}</span><span class="pill">${esc(q.topic)}</span></div></div><span class="chev">${ic('chev')}</span></summary>
+  ${list.length?list.slice(0,listN('mist')).map(q=>{const w=App.prog.wp[q.id];return `<details class="mk"><summary><span class="x">${ic('x','s')}</span><div style="flex:1;min-width:0"><div style="font-weight:700;line-height:1.45">${q.q}</div><div class="row wrap" style="gap:6px;margin-top:8px"><span class="pill g">${QMOD[q.mod].name}</span><span class="pill">${esc(q.topic)}</span></div></div><span class="chev">${ic('chev')}</span></summary>
    <div class="body">${w!==undefined&&q.opts[w]?`<div class="ans" style="color:var(--red)">${ic('x','s')}<span>You chose: ${q.opts[w]}</span></div>`:''}<div class="ans okc">${ic('check','s')}<span style="color:var(--tx)">${q.opts[q.ans]}</span></div><div class="explain" style="margin-top:10px"><div class="eb">${q.exp}</div></div>
-   <div class="row" style="margin-top:14px;gap:6px"><button class="btn sm" onclick="startQuiz([${q.id}],'practice')">${ic('redo','s')}Try again</button>${repBtn('mcq',q.id)}</div></div></details>`}).join('')
+   <div class="row" style="margin-top:14px;gap:6px"><button class="btn sm" onclick="startQuiz([${q.id}],'practice')">${ic('redo','s')}Try again</button>${repBtn('mcq',q.id)}</div></div></details>`}).join('')+listMore('mist',list.length)
   :`<div class="card empty"><div class="eic">${ic('check','l')}</div><h3>${all.length?'Nothing in this subject':'No mistakes yet'}</h3><p>${all.length?'Pick another subject above.':'Questions you get wrong will land here so you can come back to them.'}</p>${all.length?'':`<button class="btn pri" style="margin-top:18px" onclick="quick()">Start practising</button>`}</div>`}`;
 }
 
@@ -2364,9 +2414,9 @@ function vBookmarks(){
   return `<div class="head row between wrap" style="align-items:flex-end;gap:16px"><div><h1>Bookmarks</h1><p>Questions you starred with ☆. Newest first.</p></div>
    ${list.length?`<div class="row wrap" style="gap:8px"><button class="btn pri" onclick="startQuiz(shuffle([${list.map(q=>q.id)}]),'practice')">${ic('play','s')}Practise ${list.length}</button></div>`:''}</div>
   ${all.length?`<div class="chips" style="margin-bottom:18px"><span class="chip ${f==='all'?'on':''}" onclick="S.bmMod='all';keep()">All<span class="n">${all.length}</span></span>${Object.entries(QMOD).filter(([k])=>cnt(k)).map(([k,m])=>`<span class="chip ${f===k?'on':''}" onclick="S.bmMod=${jsArg(k)};keep()">${m.icon} ${esc(m.name)}<span class="n">${cnt(k)}</span></span>`).join('')}</div>`:''}
-  ${list.length?list.map(q=>`<details class="mk"><summary><span class="x bm">${ic('starf','s')}</span><div style="flex:1;min-width:0"><div style="font-weight:700;line-height:1.45">${q.q}</div><div class="row wrap" style="gap:6px;margin-top:8px"><span class="pill g">${esc(QMOD[q.mod]?QMOD[q.mod].name:q.mod)}</span><span class="pill">${esc(q.topic)}</span>${App.prog.wrong.includes(q.id)?'<span class="pill r">In mistakes</span>':''}</div></div><span class="chev">${ic('chev')}</span></summary>
+  ${list.length?list.slice(0,listN('bm')).map(q=>`<details class="mk"><summary><span class="x bm">${ic('starf','s')}</span><div style="flex:1;min-width:0"><div style="font-weight:700;line-height:1.45">${q.q}</div><div class="row wrap" style="gap:6px;margin-top:8px"><span class="pill g">${esc(QMOD[q.mod]?QMOD[q.mod].name:q.mod)}</span><span class="pill">${esc(q.topic)}</span>${App.prog.wrong.includes(q.id)?'<span class="pill r">In mistakes</span>':''}</div></div><span class="chev">${ic('chev')}</span></summary>
    <div class="body">${q.img?`<figure class="qimg"><img src="${esc(q.img)}" alt="Question image" loading="lazy"></figure>`:''}<div class="ans okc">${ic('check','s')}<span style="color:var(--tx)">${q.opts[q.ans]}</span></div><div class="explain" style="margin-top:10px"><div class="eb">${q.exp}</div></div>
-   <div class="row wrap" style="margin-top:14px;gap:6px"><button class="btn sm" onclick="startQuiz([${q.id}],'practice')">${ic('redo','s')}Try it</button><button class="btn sm ghost" onclick="togBm(${q.id})">${ic('x','s')}Remove bookmark</button>${repBtn('mcq',q.id)}</div></div></details>`).join('')
+   <div class="row wrap" style="margin-top:14px;gap:6px"><button class="btn sm" onclick="startQuiz([${q.id}],'practice')">${ic('redo','s')}Try it</button><button class="btn sm ghost" onclick="togBm(${q.id})">${ic('x','s')}Remove bookmark</button>${repBtn('mcq',q.id)}</div></div></details>`).join('')+listMore('bm',list.length)
   :`<div class="card empty"><div class="eic">${ic('star','l')}</div><h3>${all.length?'Nothing in this module':'No bookmarks yet'}</h3><p>${all.length?'Pick another module above.':'Tap the ☆ at the top of any question while practising to save it here.'}</p>${all.length?'':`<button class="btn pri" style="margin-top:18px" onclick="quick()">Start practising</button>`}</div>`}`;
 }
 
@@ -3009,6 +3059,7 @@ function stRestore(){if(!stOk()||ST.code)return;let o=null;try{o=JSON.parse(loca
 /* ===================== TRENDS ===================== */
 const TR_SCOPES=[...YC.papers,...(XMOD?[[XMOD,XNAME,[XMOD]]]:[])];
 const TR_SUBJ_C={Anatomy:'var(--g)',Physiology:'var(--rose)',Biochemistry:'var(--ch)',Embryology:'var(--g-2)',Islamiat:'var(--mI)',Ethics:'var(--mL)',Pharmacology:'var(--g-2)','Pakistan Studies':'var(--mI)',Dermatology:'var(--mF)',Orthopaedics:'var(--mL)',Rheumatology:'var(--mH)',Rehabilitation:'var(--mR)',ENT:'var(--mL)',Ophthalmology:'var(--mR)',Neurology:'var(--mH)',Psychiatry:'var(--mR)',Endocrinology:'var(--mC)',Nephrology:'var(--mU)',Urology:'var(--mL)',Obstetrics:'var(--mU)',Gynaecology:'var(--mF)','Breast and Male Reproductive':'var(--mR)'};
+if(TX){const c=['--mF','--mL','--mR','--mH','--mC','--mU','--ch','--g-2'];YC.subjs.forEach((x,i)=>TR_SUBJ_C[x]=`var(${c[i%c.length]})`)}
 let TRC={};
 function trData(scope,mod){const k=scope+'|'+mod+'|'+App.hidden.size;if(TRC[k])return TRC[k];
   const mods=(TR_SCOPES.find(s=>s[0]===scope)||TR_SCOPES[0])[2];
@@ -3727,7 +3778,7 @@ function fcCore(){
   if(FC_CORE)return FC_CORE;const out=[];
   for(const m of Object.keys(FC_RAW).filter(m=>MODULES[m]))FC_RAW[m].forEach((r,i)=>out.push({id:m+String(i+1).padStart(2,'0'),src:'core',year:FC_YEAR,mod:m,subj:r[0],topic:r[1],sub:r[2],type:r[3],f:r[4],a:r[5],x:r[6],c:r[7],h:r[8],r:r[9],fig:r[10]||''}));
   (typeof FC_CLIN!=='undefined'?FC_CLIN:[]).forEach((r,i)=>out.push({id:'k'+i,src:'clin',year:FC_YEAR,mod:r[0],subj:r[1],topic:r[2],sub:r[3],type:r[4],f:r[5],a:r[6],x:r[7],c:'',h:r[8],r:'',fig:'',pic:r[9]||'',pica:r[10]||''}));
-  MCQS.slice(0,70).forEach(q=>out.push({id:'q'+q.id,src:'mcq',year:FC_YEAR,mod:q.mod,subj:q.subj,topic:q.topic,sub:'',type:'mcq',f:strip(q.q).replace(/:\s*$/,'?').replace(/\?\?$/,'?'),a:strip(q.opts[q.ans]),x:strip(q.exp),c:'',h:'',r:'',fig:''}));
+  if(FEAT.flash)MCQS.slice(0,70).forEach(q=>out.push({id:'q'+q.id,src:'mcq',year:FC_YEAR,mod:q.mod,subj:q.subj,topic:q.topic,sub:'',type:'mcq',f:strip(q.q).replace(/:\s*$/,'?').replace(/\?\?$/,'?'),a:strip(q.opts[q.ans]),x:strip(q.exp),c:'',h:'',r:'',fig:''}));
   return FC_CORE=out;
 }
 const FC_TYPES={def:'Definition',value:'Normal values',mech:'Mechanism',path:'Pathway',case:'Clinical case',compare:'Comparison',ospe:'OSPE',viva:'Viva',image:'Image / diagram',mcq:'From MCQ bank',custom:'Custom'};
@@ -4142,7 +4193,7 @@ function vFcStats(){
 
 
 /* ===================== ACADEMIC YEARS: selection, switching, year content ===================== */
-const YMETA={1:{ic:'🫀',mods:'Foundation · Locomotor · Blood · CVS · Respiratory · Islamiat · Ethics'},2:{ic:'🧠',mods:'GIT · Neuro · Reproduction · Head & Neck · Endocrine · Urinary · Pakistan Studies'},3:{ic:'🔬',mods:'Foundation-II · Blood-II · Locomotor-II · Respiratory-II · CVS-II · GIT-II'},4:{ic:'🩺',mods:'Derma, Rehab & Ortho · ENT · Eye · Neuro & Psychiatry · Endocrine & Renal · Reproductive'}};
+const YMETA={1:{ic:'🫀',mods:'Foundation · Locomotor · Blood · CVS · Respiratory · Islamiat · Ethics'},2:{ic:'🧠',mods:'GIT · Neuro · Reproduction · Head & Neck · Endocrine · Urinary · Pakistan Studies'},3:{ic:'🔬',mods:'Foundation-II · Blood-II · Locomotor-II · Respiratory-II · CVS-II · GIT-II'},4:{ic:'🩺',mods:'Derma, Rehab & Ortho · ENT · Eye · Neuro & Psychiatry · Endocrine & Renal · Reproductive'},5:{ic:'🎓',mods:'Medicine · Surgery · Gynae & Obs · Paediatrics · Longitudinal Studies'}};
 const ordS=n=>n+(n===1?'st':n===2?'nd':n===3?'rd':'th');
 function vYear(){
   const first=!App.memberYear,nm=App.profile&&App.profile.name?App.profile.name.split(' ')[0]:'';
@@ -4225,7 +4276,7 @@ function vTracker(){
   if(!SYLY.ok)return head('Your '+YC.name+' syllabus.')+(SYLY.err?`<div class="card empty"><h3>Couldn't load the syllabus</h3><p>Check your connection.</p><button class="btn pri sm" onclick="SYLY.err=false;keep();loadSyl()">Retry</button></div>`:`<div class="card empty"><div class="spin" style="margin:0 auto"></div></div>`);
   const T=S.tr2=S.tr2||{mod:'all',subj:'all',st:'all',q:'',sort:'order',diff:false,open:{}};
   const all=trAll();
-  if(!all.length)return head(`Track every topic of the ${YC.name} curriculum: modules, subjects, topics and learning objectives.`)+`<div class="card empty"><div class="eic">${ic('list','l')}</div><h3>The ${YC.short} syllabus is being added</h3><p>Topics appear here as soon as they are published from the official study guides. Nothing here is guessed.</p>${App.isOwner?`<button class="btn pri" style="margin-top:16px" onclick="go('syladmin')">${ic('edit','s')}Add the syllabus</button>`:`<button class="btn pri" style="margin-top:16px" onclick="go('practice')">Practise MCQs meanwhile</button>`}</div>`;
+  if(!all.length)return head(`Track every topic of the ${YC.name} curriculum: modules, subjects, topics and learning objectives.`)+`<div class="card empty"><div class="eic">${ic('list','l')}</div><h3>Coming soon</h3><p>The ${YC.short} syllabus is being added. Topics appear here as soon as they are published from the official study guides. Nothing here is guessed.</p>${App.isOwner?`<button class="btn pri" style="margin-top:16px" onclick="go('syladmin')">${ic('edit','s')}Add the syllabus</button>`:`<button class="btn pri" style="margin-top:16px" onclick="go('practice')">Practise MCQs meanwhile</button>`}</div>`;
   const cnt={};TRS.forEach(([k])=>cnt[k]=0);all.forEach(x=>cnt[trS(x.id)]++);const diff=all.filter(x=>trSt(x.id).d).length,done=cnt.done+cnt.rev,pAll=Math.round(done/all.length*100),due=trDue();
   const inMod=all.filter(x=>T.mod==='all'||x.m===T.mod),subs=[...new Set(inMod.map(x=>x.subj))];if(T.subj!=='all'&&!subs.includes(T.subj))T.subj='all';
   const q=T.q.trim().toLowerCase();
@@ -4307,7 +4358,7 @@ function vSylAdmin(){
 /* ===================== QUESTION BANK EDITOR (admin) ===================== */
 const QA={q:'',mod:'all',page:0,form:null,busy:false};
 function qaBlank(){return{id:null,mod:CORE[0],subj:MCQ_SUBJS[0],topic:'',q:'',opts:['','','','',''],ans:-1,exp:'',diff:'',clin:false,img:'',by:'',bp:''}}
-function qaEdit(id){const q=id!=null?QBY[id]:null;QA.form=q?{id:q.id,mod:q.mod,subj:q.subj,topic:q.topic,q:q.q,opts:[...q.opts,'','','','',''].slice(0,5),ans:q.ans,exp:q.exp,diff:q.diff||'',clin:!!q.clin,img:q.img||'',by:(q.bt&&q.bt[0])||'',bp:q.bp||''}:qaBlank();keep();window.scrollTo(0,0)}
+function qaEdit(id){const q=id!=null?QBY[id]:null;if(q&&!txHas(q)){if(txFailed(q))TXD.fail={};void q.q;toast('Loading the question. Tap Edit again in a moment');return}QA.form=q?{id:q.id,mod:q.mod,subj:q.subj,topic:q.topic,q:q.q,opts:[...q.opts,'','','','',''].slice(0,5),ans:q.ans,exp:q.exp,diff:q.diff||'',clin:!!q.clin,img:q.img||'',by:(q.bt&&q.bt[0])||'',bp:q.bp||''}:qaBlank();keep();window.scrollTo(0,0)}
 function qaF(k,v){QA.form[k]=v}
 async function qaSave(){const F=QA.form;if(QA.busy)return;
   const opts=F.opts.map(x=>String(x||'').trim()).filter(Boolean),stem=String(F.q||'').trim(),exp=String(F.exp||'').trim(),topic=String(F.topic||'').trim();
@@ -4317,7 +4368,7 @@ async function qaSave(){const F=QA.form;if(QA.busy)return;
   QA.busy=true;keep();
   try{const db=rawDb(),meta=App.qbMeta||{n:0,next:YC.qbase};let id=F.id;const isNew=id==null;if(isNew){id=Math.max(meta.next,YC.qbase);meta.next=id+1}
     const ex={};if(F.diff)ex.d=F.diff;if(F.img.trim())ex.img=F.img.trim().slice(0,500);
-    const bp=F.by?F.by+'|'+(F.bp&&F.bp.split('|')[1]||'1'):(F.bp||'');
+    const bp=F.by?(F.bp&&F.bp.split('|')[0]===F.by?F.bp:F.by+'|'+(PAPERS?'':F.bp&&F.bp.split('|')[1]||'1')):'';
     const row=[F.mod,F.subj,topic,stem,opts,ans,exp,(bp?1:0)|(F.clin?2:0),bp,id,ex];
     const sh=App.qbShards=App.qbShards||[];let si=sh.findIndex(a=>a.some(r=>r[9]===id));
     if(si<0){si=sh.findIndex(a=>a.length<250);if(si<0){sh.push([]);si=sh.length-1}sh[si].push(row)}else sh[si]=sh[si].map(r=>r[9]===id?row:r);
@@ -4340,11 +4391,11 @@ function vQAdmin(){
      <div style="margin-top:12px"><div class="xs t3 b">OPTIONS · tick the correct one · 5th option optional</div>${F.opts.map((o,i)=>`<label class="row" style="gap:8px;margin-top:8px"><input type="radio" name="qa_ans" ${F.ans===i?'checked':''} onchange="qaF('ans',${i})"><b style="width:16px">${L[i]}</b><input class="fsel" style="flex:1" value="${esc(o)}" onchange="QA.form.opts[${i}]=this.value"></label>`).join('')}</div>
      <label class="anlab" style="margin-top:12px">Explanation<textarea rows="4" style="width:100%" onchange="qaF('exp',this.value)">${esc(F.exp)}</textarea></label>
      <div class="grid c3" style="gap:12px;margin-top:12px"><label class="anlab">Difficulty<select class="fsel" onchange="qaF('diff',this.value)"><option value="">Not set</option>${DIFF.map(([k,l])=>`<option value="${k}" ${F.diff===k?'selected':''}>${l}</option>`).join('')}</select></label>
-      <label class="anlab">Past paper (exam)<select class="fsel" onchange="qaF('by',this.value)"><option value="">Not a past-paper question</option>${Object.entries(BYEAR).sort((a,b)=>b[1]-a[1]).map(([k,y])=>`<option value="${k}" ${F.by===k?'selected':''}>${y} · ${k}</option>`).join('')}</select></label>
+      <label class="anlab">Past paper (exam)<select class="fsel" onchange="qaF('by',this.value)"><option value="">Not a past-paper question</option>${Object.entries(BYEAR).sort((a,b)=>b[1]-a[1]).map(([k,y])=>`<option value="${k}" ${F.by===k?'selected':''}>${y} · ${PAPERS?esc(PAPERS[k]||k):k}</option>`).join('')}</select></label>
       <label class="anlab">Image URL (optional)<input class="fsel" value="${esc(F.img)}" placeholder="https://… or img/…" onchange="qaF('img',this.value)"></label></div>
      <label class="row" style="gap:8px;margin-top:12px"><input type="checkbox" ${F.clin?'checked':''} onchange="qaF('clin',this.checked)"> <span class="sm">Clinical scenario</span></label>
      <div class="row" style="justify-content:flex-end;gap:8px;margin-top:16px"><button class="btn ghost" onclick="QA.form=null;keep()">Cancel</button><button class="btn pri" ${QA.busy?'disabled':''} onclick="qaSave()">${QA.busy?'Saving…':'Save question'}</button></div></div>`}
-  const q=QA.q.trim().toLowerCase(),list=MCQS.filter(x=>(QA.mod==='all'||x.mod===QA.mod)&&(!q||String(x.id)===q||strip(x.q).toLowerCase().includes(q)||x.topic.toLowerCase().includes(q))),per=30,pg=Math.min(QA.page,Math.max(0,Math.ceil(list.length/per)-1));
+  const q=QA.q.trim().toLowerCase(),list=MCQS.filter(x=>(QA.mod==='all'||x.mod===QA.mod)&&(!q||String(x.id)===q||(!/^\d+$/.test(q)||!TX)&&strip(x.q).toLowerCase().includes(q)||x.topic.toLowerCase().includes(q))),per=30,pg=Math.min(QA.page,Math.max(0,Math.ceil(list.length/per)-1));
   const added=(App.qbShards||[]).flat().length;
   return `<div class="head row between wrap" style="align-items:flex-end;gap:16px"><div><h1>Question bank</h1><p>${YC.name}: ${MCQS.length.toLocaleString()} questions (${added} added or corrected from the site). Edits go live for everyone. Use "Remove from site" in Reports to hide a question.</p></div><button class="btn pri" onclick="qaEdit(null)">${ic('plus','s')}Add question</button></div>
   <div class="card" style="padding:14px 16px;margin-bottom:12px"><div class="row wrap" style="gap:8px"><select class="fsel" onchange="QA.mod=this.value;QA.page=0;keep()"><option value="all">All modules</option>${Object.entries(QMOD).map(([k,m])=>`<option value="${k}" ${QA.mod===k?'selected':''}>${esc(m.name)} (${MCQS.filter(x=>x.mod===k).length})</option>`).join('')}</select><input class="sylq" style="flex:1;min-width:200px;height:40px;padding:0 14px;border-radius:999px" placeholder="Search by text, topic or id" value="${esc(QA.q)}" onchange="QA.q=this.value;QA.page=0;keep()"></div></div>
@@ -4358,9 +4409,9 @@ function vViva(){if(!FEAT.viva)return vSoon('Viva');const cards=fcAll().filter(c
   ${cards.length?`<div class="card"><div class="row between wrap" style="gap:10px"><div><h3>${cards.length} Viva card${cards.length>1?'s':''}</h3><p class="sm t3">Your own Viva cards and published community cards for ${YC.name}.</p></div><button class="btn pri" onclick="fsStart('list',${JSON.stringify(cards.map(c=>c.id))})">${ic('play','s')}Start Viva drill</button></div>
    <div class="row wrap" style="gap:8px;margin-top:12px">${Object.entries(by).map(([m,ids])=>`<button class="chip" onclick="fsStart('list',${JSON.stringify(ids)})">${esc((QMOD[m]||{}).name||m)}<span class="n">${ids.length}</span></button>`).join('')}</div></div>`
    :`<div class="card empty"><div class="eic">${ic('users','l')}</div><h3>No Viva cards yet</h3><p>Write your own Viva questions as flashcards (card type "Viva"), or share them for review so classmates get them too. Checked ${YC.short} Viva sets will be published here.</p><button class="btn pri" style="margin-top:16px" onclick="S.fcTab='mine';go('flash')">${ic('plus','s')}Write a Viva card</button></div>`}`}
-function startMock2(p,n){const ms=MOCK_MODS[p]||[],pool={};let tot=0;ms.forEach(m=>{pool[m]=MCQS.filter(q=>q.mod===m&&!isHid(q.id)).map(q=>q.id);tot+=pool[m].length});if(!tot){toast('No questions for this paper yet');return}
+function startMock2(p,n){const ms=MOCK_MODS[p]||[],pool={};let tot=0,prac=0;ms.forEach(m=>{pool[m]=MCQS.filter(q=>q.mod===m&&!isHid(q.id)).map(q=>q.id);if(PAPERS){const pp=pool[m].filter(id=>QBY[id].past);if(pp.length>=150)pool[m]=pp;else prac=1}tot+=pool[m].length});if(!tot){toast('No questions for this paper yet');return}
   n=Math.min(n,tot);const ids=[];ms.forEach((m,i)=>{const k=i===ms.length-1?n-ids.length:Math.round(n*pool[m].length/tot);ids.push(...pickFresh(pool[m],Math.min(k,pool[m].length)))});
-  modal(`<h3>${MOCK_INFO[p].name} mock exam</h3><p>${ids.length} past-paper MCQs from ${MOCK_INFO[p].mods}, in proportion to each module's share of the question bank. Questions you haven't seen come first.</p><p>Time: ${ids.length} minutes (1 minute per question). Answers and your score show at the end.</p><div class="row" style="justify-content:flex-end;gap:8px;flex-wrap:wrap"><button class="btn ghost" onclick="closeModal()">Cancel</button><button class="btn pri" onclick="closeModal();startQuiz(${JSON.stringify(shuffle(ids))},'exam',{mock:'${p}',secs:${ids.length*60}})">${ic('clock','s')}Start mock</button></div>`)}
+  modal(`<h3>${MOCK_INFO[p].name} mock exam</h3><p>${ids.length} ${prac?'':'past-paper '}MCQs from ${MOCK_INFO[p].mods}, in proportion to each module's share of the question bank. Questions you haven't seen come first.</p><p>Time: ${ids.length} minutes (1 minute per question). Answers and your score show at the end.</p><div class="row" style="justify-content:flex-end;gap:8px;flex-wrap:wrap"><button class="btn ghost" onclick="closeModal()">Cancel</button><button class="btn pri" onclick="closeModal();startQuiz(${JSON.stringify(shuffle(ids))},'exam',{mock:'${p}',secs:${ids.length*60}})">${ic('clock','s')}Start mock</button></div>`)}
 const mockCard2=()=>`<div class="card" style="margin-bottom:18px"><div class="row between wrap" style="gap:10px;margin-bottom:12px"><div><h3>Mock exams</h3><p class="sm t3" style="margin-top:4px">Timed, full-paper practice from past-paper MCQs. Each attempt is a fresh paper.</p></div></div>
   <div class="grid c2" style="gap:10px">${YC.papers.map(([p,nm])=>{const m=mockStats(p);return `<div class="modecard" style="cursor:default"><div class="mi">${ic('clock')}</div><div style="flex:1"><b>${nm} mock</b><p>${MOCK_INFO[p].mods}${m?` · ${m.n} taken, last ${m.last}%, best ${m.best}%`:''}</p><div class="row wrap" style="gap:6px;margin-top:8px">${[50,100,150].map(n=>`<button class="btn sm" onclick="startMock2('${p}',${n})">${n} MCQs</button>`).join('')}</div></div></div>`}).join('')}</div></div>`;
 function startBookmarks(){const ids=(App.prog.bmq||[]).filter(id=>QBY[id]);if(!ids.length){toast('No bookmarked questions yet. Tap ☆ on any question');return}startQuiz(shuffle(ids),'practice')}
