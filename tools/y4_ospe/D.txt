@@ -1,0 +1,696 @@
+@skin_layers|Dermatology|Normal skin: layers of the epidermis|U|stratum|layers? of (the )?epidermis
+>The diagram shows normal thick skin. Answer the questions on the epidermis.
+R3|Name any three layers of the epidermis.|From the surface: stratum corneum, stratum lucidum (thick skin only), stratum granulosum, stratum spinosum, stratum basale
+R1|Which layer has no nuclei?|Stratum corneum (the lucidum is also anucleate)
+R1|Which layer contains the melanocytes?|Stratum basale
+R1|Which is the generative (dividing) layer?|Stratum basale
+P1|Which cell joined by desmosomes gives the "prickle" look, and in which layer?|Keratinocyte, in the stratum spinosum
+P2|Name two other cell types of the epidermis and their role.|Langerhans cells (antigen presentation) and Merkel cells (light touch)
+@skin_tumour_match|Dermatology|Skin tumours: matching|U|burn scar|storiform|SHH|sonic hedgehog
+>Match each skin tumour with its characteristic feature.
+RM4|Match the tumour with its feature.|Squamous cell carcinoma=Arises in an old burn scar;Melanoma=Most deadly skin cancer;Dermatofibrosarcoma protuberans=Storiform pattern of spindle cells;Basal cell carcinoma=SHH pathway (PTCH) mutation
+R1|What is the most common skin malignancy?|Basal cell carcinoma
+P1|What is a carcinoma arising in a chronic scar or ulcer called?|Marjolin ulcer
+P2|Name two risk factors shared by most skin cancers.|Cumulative ultraviolet exposure and fair skin (also immunosuppression, xeroderma pigmentosum)
+P1|Which single histological measurement best predicts prognosis in melanoma?|Breslow thickness
+@skin_tumour_pics|Dermatology|Skin tumours: four pictures|U|actinic keratosis|identify 4 pic
+>Four pictures, A to D, of sun-related skin lesions are shown.
+RM4|Match each picture with its diagnosis.|Picture A=Basal cell carcinoma;Picture B=Squamous cell carcinoma;Picture C=Melanoma;Picture D=Actinic keratosis
+R1|Is cutaneous squamous cell carcinoma more or less aggressive than mucosal squamous cell carcinoma?|Less aggressive: it metastasises less often than mucosal disease
+P2|Give the hallmark histology of basal cell carcinoma and of squamous cell carcinoma.|BCC: nests of basaloid cells with peripheral palisading and clefting. SCC: keratin pearls and intercellular bridges
+P2|State the ABCDE features that suggest melanoma.|Asymmetry, Border irregularity, Colour variation, Diameter over 6 mm, Evolution
+P1|Which of these is a premalignant lesion?|Actinic keratosis (may progress to squamous cell carcinoma)
+@genital_ulcer|Dermatology|Genital ulcer in a young man|UO|syphilis|chancre
+>A young man has a single, painless ulcer with a clean base and firm edge on the penis, three weeks after unprotected contact.
+R1|What is this lesion called?|Chancre (primary syphilitic ulcer)
+R1|Which disease causes it?|Primary syphilis
+R1|Name the causative organism.|Treponema pallidum
+R2|How will you investigate it?|Dark-field microscopy or PCR of the exudate; non-treponemal tests (VDRL, RPR) with a treponemal test (TPHA, FTA-ABS) to confirm. Offer HIV testing
+R2|What is the treatment?|Benzathine penicillin G 2.4 million units IM, single dose. Doxycycline if allergic to penicillin (not in pregnancy). Treat partners
+P1|How does chancroid differ clinically?|Painful, ragged, soft ulcer with tender nodes that may suppurate (Haemophilus ducreyi)
+P1|Name the reaction with fever and headache within 24 hours of treatment.|Jarisch-Herxheimer reaction
+@bact_skin|Dermatology|Bacterial skin infections: matching|U|folliculitis|erysipelas
+>The pictures show common bacterial skin infections. Match them, then answer the questions.
+RM4|Match the infection with its description.|Folliculitis=Small pus-filled red papules around hairs;Erysipelas=Raised, painful, sharply demarcated red plaque;Cellulitis=Diffuse redness with ill-defined borders;Impetigo=Superficial vesicles with honey-coloured crusts
+R2|Name the two organisms that cause most of these infections.|Streptococcus pyogenes and Staphylococcus aureus
+P2|Which skin layer is mainly involved in erysipelas and in cellulitis?|Erysipelas: upper dermis with superficial lymphatics. Cellulitis: deep dermis and subcutaneous fat
+P1|Name the toxin-mediated complication of bullous impetigo in infants.|Staphylococcal scalded skin syndrome
+P2|Outline the treatment of moderate cellulitis.|Mark the edge, elevate the limb, oral flucloxacillin (or IV if systemically unwell), analgesia, and treat the entry point such as tinea pedis
+@carbuncle|Dermatology|Swelling on the back of the neck|UO|carbuncle|furunc
+>A 55-year-old diabetic man has a painful, indurated swelling on the nape of the neck discharging pus from several openings.
+R1|What is the diagnosis?|Carbuncle
+R1|What is the commonest causative organism?|Staphylococcus aureus
+R2|Name two predisposing conditions.|Diabetes mellitus, immunosuppression, malnutrition, poor hygiene
+R2|How will you manage it?|Drain or deroof the pus, antistaphylococcal antibiotics guided by culture, analgesia, and good glycaemic control
+P1|How does it differ from a furuncle?|A furuncle is infection of one hair follicle; a carbuncle is several adjoining infected follicles with multiple sinuses
+P1|Which bedside blood test must you do?|Blood glucose (with HbA1c)
+P1|Give one serious complication.|Bacteraemia or sepsis, osteomyelitis, or cavernous sinus thrombosis if on the face
+@bites_match|Dermatology|Skin infection: exposure and organism|U|eikenella|pasteurella
+>Match each exposure with the likely organism, then name the described infections.
+RM4|Match the exposure with the organism.|Human bite=Eikenella corrodens;Dog or cat bite=Pasteurella multocida;Hot tub with poorly chlorinated water=Pseudomonas aeruginosa;Diabetic ulcer=Staphylococcus aureus
+RM3|Match the description with the diagnosis.|Red area with no clear margin=Cellulitis;Several discharging sinuses in one swelling=Carbuncle;Necrotising infection of the male perineum=Fournier gangrene
+R1|What usually causes cellulitis?|Streptococcus pyogenes (also Staphylococcus aureus)
+P1|Which antibiotic covers most human and animal bites?|Co-amoxiclav
+P2|Outline the emergency management of Fournier gangrene.|Resuscitate, broad-spectrum IV antibiotics, urgent and repeated surgical debridement, control diabetes
+@heliotrope|Dermatology|Rash around the eyes with weakness|UO|dermatomyositis|heliotrop
+>A woman has difficulty climbing stairs and combing her hair, with the facial rash shown.
+R1|What is the finding?|Heliotrope rash: violaceous discolouration of the eyelids, often with periorbital oedema
+R1|What is the diagnosis?|Dermatomyositis
+R2|Name three associated autoantibodies.|ANA, anti-Mi-2, anti-Jo-1 (also anti-TIF1-gamma, anti-MDA5)
+R2|How will you treat it?|Oral corticosteroids with a steroid-sparing agent (methotrexate or azathioprine), sun protection, physiotherapy; IVIG if resistant
+P1|Name the characteristic papules over the knuckles.|Gottron papules
+P2|Name two investigations that support muscle involvement.|Raised creatine kinase, EMG, MRI of muscle, muscle biopsy
+P1|What must an older patient be screened for?|Underlying malignancy (ovary, lung, stomach, breast)
+@shin_diabetes|Dermatology|Plaques on the shins|U|necrobiosis
+>A diabetic patient has yellow-brown atrophic plaques with visible vessels over both shins.
+R1|What is the diagnosis?|Necrobiosis lipoidica
+R2|How will you confirm it?|Skin biopsy, with fasting glucose and HbA1c to assess diabetes
+R2|How will you treat it?|Topical or intralesional corticosteroid to the active edge, protection from trauma, stop smoking; treat ulcers. Control glucose
+R2|Name three other skin problems seen in diabetes.|Diabetic dermopathy (shin spots), diabetic bullae, granuloma annulare, candidiasis, acanthosis nigricans, foot ulcers
+P1|What is the main local complication?|Ulceration
+@target_lesions|Dermatology|Target lesions|O|erythema multiforme|target lesion
+>A young adult develops ring-shaped lesions on the limbs ten days after a cold sore.
+R1|What is the diagnosis?|Erythema multiforme
+R1|Describe the typical lesion.|Target (iris) lesion: dusky centre, pale oedematous ring, red outer ring
+R1|What is the commonest trigger?|Herpes simplex virus infection
+R2|Name two other causes.|Mycoplasma pneumoniae, drugs (sulphonamides, anticonvulsants, penicillins, NSAIDs)
+P1|What makes it erythema multiforme major?|Significant mucosal involvement
+P2|How is it managed?|Remove the trigger, topical steroid and antihistamine for symptoms, oral care; aciclovir prophylaxis if recurrent HSV-related
+@gardener|Dermatology|Nodules along the forearm of a gardener|O|sporotrichosis|rose
+>A gardener pricked by a rose thorn develops nodules running up the forearm in a line.
+R1|What is the diagnosis?|Sporotrichosis (lymphocutaneous)
+R1|Name the causative organism.|Sporothrix schenckii, a dimorphic fungus
+R1|How is it acquired?|Traumatic inoculation from thorns, soil or plant matter
+R1|How will you confirm it?|Fungal culture of pus or biopsy on Sabouraud agar
+R1|What is the drug of choice?|Itraconazole for 3 to 6 months (saturated potassium iodide is an alternative)
+P2|Why do the nodules lie in a line, and name another cause of this pattern.|Spread along lymphatics. Also seen in Mycobacterium marinum infection and cutaneous leishmaniasis
+@lichen_planus|Dermatology|Itchy violaceous papules|UO|lichen planus
+>A patient has very itchy, flat-topped violaceous papules on the wrists and shins.
+R1|What is the diagnosis?|Lichen planus
+R2|What are the "6 Ps"?|Planar, purple, polygonal, pruritic papules and plaques
+R1|What are the fine white lines on the surface called?|Wickham striae
+R1|What is the Koebner phenomenon?|New lesions appearing along sites of skin trauma
+P2|Give two histological features.|Band-like lymphocytic infiltrate at the dermo-epidermal junction with saw-toothed rete ridges, basal cell damage and Civatte bodies
+P1|Which viral infection is associated?|Hepatitis C
+P2|What is the treatment?|Potent topical corticosteroid and antihistamine; oral steroid or phototherapy if widespread
+@psoriasis|Dermatology|Scaly plaques on extensor surfaces|UO|psoria(?!tic)
+>A 35-year-old has well-defined red plaques with silvery scale on the elbows and knees.
+R1|What is the diagnosis?|Plaque psoriasis (psoriasis vulgaris)
+R2|Name two nail changes.|Pitting, onycholysis, oil-drop sign, subungual hyperkeratosis
+R2|Name three drugs that trigger or worsen it.|Beta blockers, lithium, antimalarials; also withdrawal of systemic steroids
+R1|What is the Auspitz sign?|Pinpoint bleeding when the scale is removed
+P2|Give two histological features.|Parakeratosis, elongated rete ridges (acanthosis), Munro microabscesses, thin suprapapillary plates
+R2|Outline the treatment.|Emollients, topical steroid with vitamin D analogue; then phototherapy; then methotrexate, ciclosporin or biologics
+P1|Which type follows a streptococcal sore throat?|Guttate psoriasis
+@genital_warts|Dermatology|Genital growths|O|genital wart|condyloma|acuminat
+>A patient has painless, soft, cauliflower-like growths in the genital area.
+R1|What is the diagnosis?|Condylomata acuminata (genital warts)
+R1|Which virus types cause most of them?|Human papillomavirus 6 and 11
+R2|How do they differ from condylomata lata?|Condylomata lata are flat, moist, broad-based lesions of secondary syphilis; syphilis serology is positive
+R2|Name two treatments.|Podophyllotoxin, imiquimod, cryotherapy, trichloroacetic acid, surgical or laser removal
+P1|Which HPV types carry a high cancer risk?|Types 16 and 18
+P1|How can they be prevented?|HPV vaccination and barrier contraception
+@ring_rash|Dermatology|Ring-shaped scaly rash|UO|tinea corporis|incognito|\btineas?\b
+>A patient has an itchy, ring-shaped lesion with a scaly active edge and central clearing.
+R1|What is the diagnosis?|Tinea corporis (ringworm)
+R1|Which organisms cause it?|Dermatophytes: Trichophyton, Microsporum, Epidermophyton
+R1|What is the first-line bedside test?|Skin scraping in 10 to 20% potassium hydroxide showing branching septate hyphae
+R2|What is tinea incognito?|A dermatophyte infection whose look has been altered by topical steroids, with less scale and ill-defined spread
+R2|What is the treatment?|Topical terbinafine or clotrimazole for 2 to 4 weeks; oral terbinafine or itraconazole if extensive. Avoid steroid creams
+P1|Name the culture medium.|Sabouraud dextrose agar
+@tinea_capitis|Dermatology|Patchy hair loss in a child|O|tinea capitis
+>A 7-year-old has scaly patches of hair loss with broken hairs.
+R1|What is the diagnosis?|Tinea capitis
+R2|Name two causative organisms.|Trichophyton tonsurans (or T. violaceum) and Microsporum canis
+R2|How will you investigate?|KOH microscopy and fungal culture of plucked hair and scale; Wood lamp (Microsporum fluoresces green)
+R1|What is the treatment?|Oral griseofulvin or terbinafine for 4 to 8 weeks, with antifungal shampoo; creams alone fail
+P1|What is a kerion?|A boggy, pus-discharging inflammatory mass of tinea capitis that can scar
+P1|Give two differentials.|Alopecia areata (no scale), trichotillomania, seborrhoeic dermatitis, psoriasis
+@fungal_lab|Dermatology|Fungal infection: laboratory diagnosis|UO|sabouraud|KOH|mycos[ei]s|fungal toxin
+>This is a KOH mount of a skin scraping.
+R1|What does KOH do in this test?|It dissolves keratin so that the hyphae can be seen
+R1|Name the standard culture medium.|Sabouraud dextrose agar
+R2|Name two dimorphic fungi that cause systemic mycosis.|Histoplasma capsulatum, Blastomyces dermatitidis, Coccidioides immitis, Paracoccidioides
+R1|Name a fungal toxin and the organism that makes it.|Aflatoxin, from Aspergillus flavus (causes hepatocellular carcinoma)
+PM4|Match the fungus with its microscopic feature.|Dermatophyte=Branching septate hyphae;Candida albicans=Budding yeast with pseudohyphae;Cryptococcus neoformans=Encapsulated yeast on India ink;Malassezia furfur=Spaghetti and meatballs
+P1|What does a dimorphic fungus mean?|It grows as a mould at 25 °C and as a yeast at 37 °C
+@naevus_types|Dermatology|Naevus types and melanoma|U|naev|nevus|nevi
+>Melanocytic naevi are named by where the naevus cells lie.
+RM3|Match the naevus with the site of its cells.|Junctional naevus=Dermo-epidermal junction;Compound naevus=Junction and dermis;Intradermal naevus=Dermis only
+P1|Which of the three is usually raised and flesh-coloured in an older adult?|Intradermal naevus
+R2|List four features that suggest change into melanoma.|Asymmetry, irregular border, varied colour, diameter over 6 mm, evolution, bleeding or itching
+P1|Name the commonest subtype of melanoma.|Superficial spreading melanoma
+P1|What is the correct biopsy for a suspicious mole?|Complete excision biopsy with a narrow margin (not a shave)
+P1|Which mutation is commonest in cutaneous melanoma?|BRAF V600E
+@leishmania|Dermatology|Non-healing ulcer after travel|U|leishman
+>A man from Balochistan has a painless ulcer with a raised edge for three months.
+R1|What is the diagnosis?|Cutaneous leishmaniasis
+R1|Name the vector.|Female phlebotomine sandfly
+R2|How will you confirm it?|Slit-skin smear or biopsy from the edge with Giemsa stain showing amastigotes (Leishman-Donovan bodies) in macrophages; PCR or NNN culture
+R2|What is the treatment?|Pentavalent antimonials (sodium stibogluconate or meglumine antimoniate), intralesional or systemic; amphotericin B or miltefosine as alternatives
+P1|Name two species that cause it in this region.|Leishmania tropica and Leishmania major
+P1|Give two preventive measures.|Insecticide-treated nets, repellents, residual spraying, control of rodents and dogs
+@tense_blisters|Dermatology|Blisters in an elderly patient|UO|pemphigoid|bullous
+>A 75-year-old has itchy, large, tense blisters on the trunk and limbs. The mouth is spared.
+R1|What is the diagnosis?|Bullous pemphigoid
+R1|At which level does the blister form?|Subepidermal
+R1|Which antigens are targeted?|Hemidesmosome proteins BP180 and BP230
+R1|What does direct immunofluorescence show?|Linear IgG and C3 along the basement membrane
+R1|What is the Nikolsky sign here?|Negative
+R2|What is the treatment?|Potent topical clobetasol or oral prednisolone; doxycycline or a steroid-sparing agent
+PM3|Match the bullous disease with its immunofluorescence.|Pemphigus vulgaris=Net-like intercellular IgG;Bullous pemphigoid=Linear IgG at basement membrane;Dermatitis herpetiformis=Granular IgA in dermal papillae
+@flaccid_blisters|Dermatology|Flaccid blisters and erosions|O|pemphigus
+>A 45-year-old has painful mouth ulcers followed by flaccid blisters that rupture easily.
+R1|What is the diagnosis?|Pemphigus vulgaris
+R1|What is the target antigen?|Desmoglein 3 (and desmoglein 1)
+R1|What is the Nikolsky sign?|Positive: rubbing normal-looking skin makes the epidermis separate
+R1|Give the key histological change.|Suprabasal acantholysis with a "row of tombstones" basal layer
+R2|What is the treatment?|Systemic corticosteroids with rituximab or another steroid-sparing agent, wound and mouth care, fluids
+P1|Give two complications.|Secondary infection and sepsis, fluid and protein loss, steroid side effects
+@gluten_rash|Dermatology|Itchy vesicles on elbows and buttocks|U|herpetiformis
+>A young man has intensely itchy grouped vesicles on extensor surfaces and loose stools.
+R1|What is the diagnosis?|Dermatitis herpetiformis
+R1|Which bowel disease is associated?|Coeliac disease (gluten-sensitive enteropathy)
+P1|What does immunofluorescence show?|Granular IgA in the dermal papillae
+P1|Which antibodies help in diagnosis?|IgA anti-tissue transglutaminase and anti-endomysial antibodies
+R2|What is the treatment?|Dapsone for rapid relief and a lifelong gluten-free diet
+P1|What must be checked before dapsone?|G6PD level
+@butterfly_rash|Dermatology|Facial rash in a young woman|O|\bSLE\b|malar|lupus
+>A young woman has joint pain, fatigue and the facial rash shown, which worsens in the sun.
+R1|Describe the rash.|Malar (butterfly) erythema over the cheeks and nose, sparing the nasolabial folds
+R1|What is the diagnosis?|Systemic lupus erythematosus
+R2|Which antibody is most sensitive and which are most specific?|ANA is most sensitive; anti-dsDNA and anti-Smith are most specific
+R2|Name four organ systems it affects.|Kidneys, joints, blood, heart and lungs (serositis), nervous system
+P1|Which antibody level follows disease activity, with low C3 and C4?|Anti-dsDNA
+R2|What is the treatment?|Sun protection, hydroxychloroquine for all; steroids and immunosuppressants for organ disease
+P1|Which test must be done at each visit for the kidneys?|Urinalysis for protein, blood and casts (with creatinine)
+@keloid|Dermatology|Overgrown scar on the ear|O|keloid
+>A young woman has a firm growth on the ear lobe months after piercing.
+R1|What is the diagnosis?|Keloid
+R2|How does it differ from a hypertrophic scar?|A keloid grows beyond the original wound and does not regress; a hypertrophic scar stays within the wound and may regress
+P1|Which collagen change is seen?|Thick, disorganised collagen bundles, type I and III
+R2|What is the treatment?|Intralesional triamcinolone, silicone gel, pressure earring, cryotherapy; excision only with steroid or radiotherapy because it recurs
+P1|Name two high-risk sites.|Ear lobes, presternal area, shoulders, upper back
+@scabies|Dermatology|Night-time itching in a family|O|scabies
+>Several family members have itching that is worse at night, with the lesions shown on the hands.
+R1|What is the diagnosis?|Scabies
+R1|Name the causative mite.|Sarcoptes scabiei var. hominis
+R1|What is the pathognomonic lesion?|Burrow
+R2|Name four common sites.|Finger webs, wrists, axillae, umbilicus, genitalia, buttocks, areolae
+R2|What is the treatment?|Permethrin 5% cream from the neck down for 8 to 12 hours, repeated after 1 week; oral ivermectin is an alternative
+R2|What advice will you give?|Treat all close contacts at the same time and hot-wash clothes and bedding. Itch may last 2 to 4 weeks
+P1|What is the severe form in immunosuppressed patients?|Crusted (Norwegian) scabies
+@eczema|Dermatology|Itchy flexural rash in a child|O|atopic|eczema
+>A child with a family history of asthma has an itchy rash in the elbow creases.
+R1|What is the diagnosis?|Atopic dermatitis (atopic eczema)
+R1|Name the other two parts of the atopic triad.|Asthma and allergic rhinitis
+P1|How does the distribution differ in infants?|Face and extensor surfaces, sparing the nappy area
+R2|What is the treatment?|Regular emollients, avoid triggers, topical corticosteroid for flares, calcineurin inhibitor for the face; antihistamine at night
+P1|Which gene is linked to the barrier defect?|Filaggrin
+P1|What is the dangerous viral complication?|Eczema herpeticum (needs aciclovir)
+@acne|Dermatology|Facial papules and pustules|O|\bacne\b
+>A teenager has comedones, papules and pustules on the face.
+R1|What is the diagnosis?|Acne vulgaris
+R2|What four factors cause it?|Increased sebum, follicular hyperkeratinisation, Cutibacterium acnes, inflammation
+P1|Which lesion must be present for the diagnosis?|Comedones, open or closed
+R2|Give the stepwise treatment.|Topical retinoid with benzoyl peroxide; add oral doxycycline if moderate; oral isotretinoin if severe or scarring
+P2|What must you do before and during isotretinoin in a woman?|Exclude pregnancy and ensure reliable contraception; check lipids and liver tests
+@molluscum|Dermatology|Small umbilicated papules|O|molluscum
+>A patient has several small, pearly papules with a central dimple.
+R1|What is the diagnosis?|Molluscum contagiosum
+R1|Name the virus family.|Poxvirus
+P1|What is seen on histology?|Large eosinophilic intracytoplasmic inclusions (molluscum or Henderson-Paterson bodies)
+R2|What is the management?|Reassure, it clears in months; otherwise curettage, cryotherapy or cantharidin
+P1|What do widespread facial lesions in an adult suggest?|HIV infection
+@shingles|Dermatology|Painful grouped vesicles in a band|O|zoster|chickenpox|varicella
+>A 60-year-old has burning pain, then grouped vesicles on one side of the trunk.
+R1|What is the diagnosis?|Herpes zoster (shingles)
+R1|What is the cause?|Reactivation of varicella-zoster virus from the dorsal root ganglion
+R1|Why does it stop at the midline?|It follows a single dermatome
+R2|What is the treatment?|Oral aciclovir 800 mg five times daily for 7 days, started within 72 hours, with analgesia
+R1|What is the commonest late complication?|Post-herpetic neuralgia
+P1|What does a vesicle on the tip of the nose warn of?|Eye involvement (Hutchinson sign, nasociliary nerve)
+@sjs|Dermatology|Mucosal erosions after a new drug|O|stevens|\bSJS\b|\bTEN\b
+>Ten days after starting an anticonvulsant, a patient has fever, painful lip and mouth erosions and dusky skin lesions.
+R1|What is the diagnosis?|Stevens-Johnson syndrome
+R1|How does it differ from toxic epidermal necrolysis?|Skin detachment under 10% of body surface in SJS, over 30% in TEN (10 to 30% is overlap)
+R2|Name four drugs that cause it.|Carbamazepine, phenytoin, lamotrigine, sulphonamides, allopurinol, NSAIDs, nevirapine
+R2|What is the management?|Stop the drug at once, admit to a burns unit or ICU, fluids, wound and eye care, nutrition, infection control
+P1|Which score predicts mortality?|SCORTEN
+P1|Which HLA type is linked to carbamazepine SJS in Asians?|HLA-B*15:02
+@scleroderma|Dermatology|Tight skin of the fingers|O|systemic sclerosis|scleroderma|sclerodactyl
+>A woman has cold, colour-changing fingers and tight, shiny skin.
+R1|What is the diagnosis?|Systemic sclerosis (scleroderma)
+R1|What is the finding in the fingers called?|Sclerodactyly
+R2|What does CREST stand for?|Calcinosis, Raynaud phenomenon, oEsophageal dysmotility, Sclerodactyly, Telangiectasia
+R2|Match the antibody to limited and diffuse disease.|Limited: anti-centromere. Diffuse: anti-Scl-70 (anti-topoisomerase I)
+P1|What is the leading cause of death?|Lung disease (interstitial lung disease or pulmonary hypertension)
+P1|Which drug treats scleroderma renal crisis?|ACE inhibitor (captopril)
+@skin_lesion_terms|Dermatology|Primary skin lesions: definitions|O|macule|papule.*(cm|defin)|primary lesion
+>Match each term with its definition.
+RM6|Match the lesion with its definition.|Macule=Flat colour change under 1 cm;Papule=Solid raised lesion under 1 cm;Plaque=Flat-topped raised lesion over 1 cm;Vesicle=Fluid-filled lesion under 1 cm;Bulla=Fluid-filled lesion over 1 cm;Pustule=Raised lesion filled with pus
+P1|What is a wheal?|A transient, itchy, oedematous papule or plaque of the dermis, as in urticaria
+P2|Name two secondary skin lesions.|Scale, crust, erosion, ulcer, fissure, excoriation, scar, lichenification
+@bamboo_spine|Rheumatology|Young man with morning back stiffness|U|ankylosing|bamboo|syndesmophyt
+>A 26-year-old man has back pain and morning stiffness that improve with exercise. MRI shows sacroiliitis.
+R1|What is the diagnosis?|Ankylosing spondylitis
+R2|How will you investigate it?|X-ray or MRI of sacroiliac joints and spine, ESR and CRP, HLA-B27
+R2|What are the treatment options?|NSAIDs and physiotherapy first; anti-TNF or anti-IL-17 biologics if not controlled. Local steroid injection for joints
+R3|Give three extra-articular features.|Anterior uveitis, aortic regurgitation, apical lung fibrosis, heart block, IgA nephropathy, osteoporosis
+P1|What is the late X-ray appearance called?|Bamboo spine
+P1|Name the clinical test of lumbar flexion.|Schober test
+@knee_xray|Orthopaedics|Knee X-ray: joint space loss|U|knee x.?ray|valgus|osteoarthritis|\bOA\b
+>An older patient has knee pain that is worse on activity. The knee X-ray is shown.
+R1|What is this view?|Weight-bearing frontal (AP or PA) view of the knee
+R2|What findings can you see?|Joint space narrowing, marginal osteophytes, subchondral sclerosis and cysts
+R1|Which disease are these typical of?|Osteoarthritis
+RM2|Match the disease with the usual knee deformity.|Rheumatoid arthritis=Valgus;Osteoarthritis=Varus
+R1|What is the clinical importance?|Progressive pain, stiffness and loss of function, with possible need for joint replacement
+P2|How do the X-ray changes of rheumatoid arthritis differ?|Periarticular osteopenia, uniform joint space loss, marginal erosions, soft tissue swelling and no osteophytes
+R2|Name two non-modifiable and two modifiable risk factors for osteoarthritis.|Non-modifiable: age, female sex, genetics. Modifiable: obesity, joint injury, occupation
+@ra_hand|Rheumatology|Hand deformities|UO|rheumatoid|swan|RA hand
+>A 48-year-old woman has symmetrical small-joint pain with morning stiffness for over an hour.
+R1|What is the diagnosis?|Rheumatoid arthritis
+R2|Name three hand deformities.|Ulnar deviation at the MCP joints, swan neck, boutonnière, Z-thumb
+R2|Which antibodies are tested, and which is more specific?|Rheumatoid factor and anti-CCP; anti-CCP is more specific
+R2|Name three extra-articular features.|Rheumatoid nodules, scleritis, interstitial lung disease, vasculitis, anaemia, Felty syndrome
+R1|What is the first-line disease-modifying drug?|Methotrexate with folic acid
+P1|Name the inflamed synovial tissue that erodes the joint.|Pannus
+P1|Which HLA type is associated?|HLA-DR4
+@septic_joint|Orthopaedics|Acutely hot, swollen knee|UO|septic arthritis
+>A 20-year-old intravenous drug user has fever and a hot, swollen, very painful knee for two days.
+R1|What is the diagnosis?|Septic arthritis
+R3|Name three differentials.|Gout, pseudogout, reactive arthritis, osteomyelitis, haemarthrosis
+R1|What is the commonest organism?|Staphylococcus aureus (Neisseria gonorrhoeae in sexually active young adults)
+R1|What is the key investigation?|Joint aspiration for cell count, Gram stain, culture and crystals, before antibiotics
+R2|How will you treat it?|IV antibiotics and urgent joint drainage (arthroscopic or open washout)
+R1|In whom may fever be absent?|Neonates, the elderly and immunosuppressed patients
+R2|Name three risk factors.|Diabetes, IV drug use, prosthetic joint, rheumatoid arthritis, recent surgery or injection
+P1|What synovial white cell count strongly suggests it?|Above 50,000 per mm³, mostly neutrophils
+P1|Give two complications.|Cartilage destruction with ankylosis, osteomyelitis, sepsis
+@monteggia|Orthopaedics|Forearm fracture-dislocation|U|monte?gg?[ei]a|monetegia
+>A child fell on an outstretched hand. The forearm and elbow X-ray is shown.
+R1|Identify the injury.|Monteggia fracture
+R1|Which bone is broken and which joint is dislocated?|Fracture of the proximal ulna with dislocation of the radial head (proximal radioulnar joint)
+R1|What is the usual mechanism?|Fall on an outstretched hand with forced pronation
+R1|What deformity results if it is missed?|Prominent, dislocated radial head
+R1|What is the treatment?|In children, closed reduction and above-elbow cast; in adults, open reduction and plate fixation of the ulna
+P1|Which nerve is most at risk?|Posterior interosseous nerve (branch of the radial nerve)
+RM2|Match the injury.|Monteggia=Ulna fracture with radial head dislocation;Galeazzi=Radius fracture with distal radioulnar dislocation
+@hip_dislocation|Orthopaedics|Hip injury after a dashboard impact|U|hip dislocation|dislocation of (the )?hip
+>A front-seat passenger has severe hip pain after a crash. The limb is short, adducted and internally rotated.
+R1|Identify the injury.|Posterior dislocation of the hip
+R1|Which nerve is at risk?|Sciatic nerve
+R1|What is the most feared complication?|Avascular necrosis of the femoral head
+R1|What is the treatment?|Urgent closed reduction under anaesthesia, within 6 hours; open if irreducible
+P1|How does the limb lie in an anterior dislocation?|Abducted and externally rotated
+P1|What imaging follows reduction?|CT to look for acetabular fracture or loose fragments
+P1|Name one late complication other than avascular necrosis.|Secondary osteoarthritis (also heterotopic ossification)
+@fracture_match|Orthopaedics|Named fractures: matching|U|jones|galeaz|galezz|galaez|extracapsular|salter
+>Match each fracture with its description.
+RM5|Match the fracture.|Jones fracture=Base of the fifth metatarsal;Monteggia fracture=Proximal ulna with radial head dislocation;Galeazzi fracture=Radius with distal radioulnar dislocation;Salter-Harris fracture=Growth plate of a child;Extracapsular hip fracture=Intertrochanteric line
+R1|How does the clavicle mainly ossify?|By intramembranous ossification
+R1|What do intra-articular fractures need?|Anatomical reduction and absolute stability
+P2|State the five Salter-Harris types.|I: through the physis. II: physis and metaphysis. III: physis and epiphysis. IV: through all three. V: crush of the physis
+P1|Which Salter-Harris type is commonest?|Type II
+@ankle_fracture|Orthopaedics|Ankle injury|U|weber|pott'?s fracture
+>A patient twisted the ankle and cannot bear weight. The X-ray is shown.
+R1|What is the injury?|Ankle fracture of the lateral malleolus (Pott fracture)
+R1|What is the Weber type when the fibula breaks at the level of the syndesmosis?|Weber B
+R2|How will you manage an unstable fracture?|Reduce and splint, then open reduction and internal fixation, elevation and early movement
+R2|Name two complications.|Malunion, post-traumatic arthritis, stiffness, wound infection, syndesmotic instability
+R1|How long does it usually take to unite?|About 6 to 8 weeks
+PM3|Match the Weber type with the fibula level.|Weber A=Below the syndesmosis;Weber B=At the syndesmosis;Weber C=Above the syndesmosis
+P1|Name the rules used to decide on an ankle X-ray.|Ottawa ankle rules
+@wrist_match|Orthopaedics|Wrist fractures and bone disease: matching|U|barton|smith
+>Match the terms in each list.
+RM4|Match the wrist injury.|Colles fracture=Dorsal displacement of the distal radius;Smith fracture=Volar displacement of the distal radius;Barton fracture=Intra-articular rim fracture of the distal radius;Fall on an outstretched hand=Usual cause of a distal radius fracture
+RM5|Match the bone or joint disease.|Osteomalacia=Vitamin D deficiency in adults;Rickets=Vitamin D deficiency in children;Osteoarthritis=Degeneration of articular cartilage;Septic arthritis=Staphylococcus aureus is commonest;Osteoporosis=Reduced bone mineral density
+P1|What DEXA T-score defines osteoporosis?|−2.5 or lower
+P1|What T-score range is osteopenia?|Between −1.0 and −2.5
+@colles|Orthopaedics|Wrist injury in an older woman|UO|colles
+>A 65-year-old woman fell on her outstretched hand. The wrist X-ray is shown.
+R2|Give two radiological findings.|Extra-articular fracture of the distal radius with dorsal displacement and tilt (also radial shortening; ulnar styloid fracture)
+R1|What is the diagnosis?|Colles fracture
+R1|Name the deformity.|Dinner fork deformity
+R1|Which nerve may be injured?|Median nerve
+R2|Name three complications.|Malunion, carpal tunnel syndrome, stiffness, complex regional pain syndrome, rupture of extensor pollicis longus
+R1|How is a simple one treated?|Closed reduction and below-elbow cast for about 6 weeks
+R1|Which fracture has the opposite displacement?|Smith fracture
+P1|What underlying disease should be looked for?|Osteoporosis (DEXA scan)
+@supracondylar|Orthopaedics|Elbow injury in a child|O|supracond
+>A 6-year-old fell on an outstretched hand and has a swollen, painful elbow.
+R1|What is the diagnosis?|Supracondylar fracture of the humerus
+R1|Which artery is at risk?|Brachial artery
+R1|Which nerve is most often injured in the extension type?|Anterior interosseous nerve (branch of the median nerve)
+R2|How will you check the hand?|Radial pulse, capillary refill, colour and warmth; ask for the "OK" sign, and test median, radial and ulnar nerves
+R2|What is the treatment?|Gartland I: cast. Displaced: closed reduction with percutaneous K-wires; explore urgently if the hand stays pulseless and pale
+R1|What late contracture follows missed ischaemia?|Volkmann ischaemic contracture
+P1|Which deformity follows malunion?|Cubitus varus (gunstock deformity)
+@elbow_dislocation|Orthopaedics|Deformed elbow after a fall|O|elbow dis
+>A young man fell on his outstretched hand. The elbow is deformed and held in flexion.
+R1|What is the diagnosis?|Posterior dislocation of the elbow
+P1|What happens to the normal triangle of bony points?|The olecranon and epicondyles lose their normal relation (kept in a supracondylar fracture)
+R2|Name two structures at risk.|Ulnar or median nerve, brachial artery
+R2|What is the treatment?|Prompt closed reduction under sedation, check pulses and nerves, X-ray, splint at 90° briefly, then early movement
+P1|What is the "terrible triad"?|Elbow dislocation with fractures of the radial head and coronoid
+P1|Name the commonest long-term problem.|Stiffness, with loss of extension
+@shoulder_dislocation|Orthopaedics|Shoulder injury in an athlete|UO|shoulder dis|anterior dislocation
+>A footballer fell with the arm abducted and externally rotated. The shoulder has lost its contour.
+R1|What is the diagnosis?|Anterior dislocation of the shoulder
+R1|Which nerve is commonly injured, and how is it tested?|Axillary nerve: sensation over the regimental badge area and deltoid contraction
+R2|Name two methods of reduction.|Kocher, Hippocratic, Stimson, external rotation, Milch
+R1|What follows reduction?|Repeat X-ray and nerve check, sling for 2 to 3 weeks, then physiotherapy
+P2|Name the bony lesion of the humeral head and the labral lesion.|Hill-Sachs lesion; Bankart lesion
+P1|What is the commonest complication in the young?|Recurrent dislocation
+P1|What typically causes a posterior dislocation?|Seizure or electric shock (light bulb sign)
+@foot_drop|Orthopaedics|Unable to lift the foot|UO|foot drop|fibular neck|peroneal
+>After a blow to the outer side of the knee, a patient cannot dorsiflex the foot.
+R1|What is this sign?|Foot drop
+R1|Which nerve is injured and where?|Common peroneal (fibular) nerve at the neck of the fibula
+R1|Which movements are lost?|Dorsiflexion and eversion of the foot, and toe extension
+R1|Where is sensation lost?|Lateral leg and dorsum of the foot
+P1|What gait results?|High-stepping gait
+P1|How is an L5 root lesion told apart?|Inversion and hip abduction are also weak
+R2|What is the management?|Ankle-foot orthosis, physiotherapy, relieve pressure, nerve studies at 3 to 4 weeks, repair if divided
+@clavicle|Orthopaedics|Shoulder pain after a fall from a bicycle|O|clavic
+>A cyclist fell on the shoulder and supports the arm with the other hand.
+R1|What is the diagnosis?|Fracture of the clavicle
+R1|Which part breaks most often?|Middle third
+P1|Why does the medial fragment ride up?|Pull of the sternocleidomastoid, while arm weight drops the lateral fragment
+R2|How is it treated?|Broad arm sling (figure-of-eight bandage is an alternative), analgesia, early movement; fix if open, badly displaced or skin is threatened
+R2|Name two complications.|Malunion with a bump, non-union, injury to subclavian vessels or brachial plexus, pneumothorax
+@femoral_shaft|Orthopaedics|Thigh injury after a road accident|O|femoral shaft|shaft of (the )?femur|femur shaft
+>A young motorcyclist has a swollen, deformed thigh and a pulse of 120.
+R1|What is the diagnosis?|Fracture of the shaft of the femur
+R2|What are the first steps?|ATLS: airway, breathing, circulation, two large cannulae, fluids and blood; check pulses; traction splint; analgesia
+R1|How much blood can be lost into the thigh?|About 1 to 1.5 litres
+R1|What is the definitive treatment in an adult?|Intramedullary nailing
+P1|Which complication gives breathlessness, confusion and petechiae after 1 to 3 days?|Fat embolism syndrome
+P1|How is it treated in a child of 3 years?|Traction or hip spica cast
+@neck_femur|Orthopaedics|Hip pain in an elderly woman after a fall|O|neck of (the )?femur|femoral neck|intertrochant
+>A 75-year-old woman slipped at home. The leg is shortened and externally rotated.
+R1|What is the diagnosis?|Fracture of the neck of the femur
+R1|Which classification is used?|Garden classification, I to IV
+R1|Why does avascular necrosis occur?|The retinacular vessels from the medial circumflex femoral artery are torn
+R2|What is the treatment if displaced in an elderly patient?|Hemiarthroplasty or total hip replacement, with early mobilisation
+P1|And if undisplaced?|Internal fixation with cannulated screws
+P2|Name four general complications.|Pneumonia, DVT and pulmonary embolism, pressure sores, urinary infection, delirium
+@open_fracture|Orthopaedics|Open leg fracture|O|open fracture|gustilo|debridement
+>A man has a contaminated wound over a broken tibia after a road accident.
+R1|What is the injury?|Open fracture of the tibia
+RM3|Match the Gustilo grade.|Grade I=Wound under 1 cm, clean;Grade II=Wound 1 to 10 cm, moderate soft tissue damage;Grade III=Wound over 10 cm or high energy, extensive damage
+P1|What defines grades IIIB and IIIC?|IIIB: needs soft tissue cover. IIIC: arterial injury needing repair
+R3|Give the steps of management.|ATLS, photograph and cover the wound, IV antibiotics within an hour, tetanus cover, splint, urgent debridement and washout, stabilise the fracture, early soft tissue cover
+R2|Name two complications.|Infection and osteomyelitis, non-union, compartment syndrome, amputation
+@compartment|Orthopaedics|Severe leg pain in a tight cast|O|compartment syndrome|volkmann|fasciotomy
+>Hours after a tibial fracture was put in plaster, pain is out of proportion and worse on moving the toes.
+R1|What is the diagnosis?|Acute compartment syndrome
+R1|What is the earliest reliable sign?|Pain on passive stretch of the muscles
+R2|List the classic Ps.|Pain, paraesthesia, pallor, paralysis, pulselessness (late), poikilothermia
+R2|What is the immediate management?|Split the cast and all dressings to skin, limb at heart level, urgent fasciotomy of all four leg compartments
+P1|What pressure supports the diagnosis?|Within 30 mmHg of the diastolic pressure (or absolute above 30 mmHg)
+P2|Name two complications if it is missed.|Volkmann contracture, muscle necrosis with rhabdomyolysis and renal failure, amputation
+@pelvic_fracture|Orthopaedics|Pelvic injury with shock|O|pelvic|open.?book
+>A man crushed in a road accident is hypotensive. The pelvic X-ray is shown.
+R1|What is the injury?|Open-book pelvic fracture (diastasis of the pubic symphysis)
+R1|What is the immediate danger?|Massive haemorrhage from the presacral venous plexus and iliac vessels
+R2|What are the first steps?|ATLS, pelvic binder at the greater trochanters, IV access, activate massive transfusion with blood
+R2|Which other organs may be injured?|Bladder, urethra, rectum, vagina, sacral nerves
+P1|What must be done before a catheter if there is blood at the meatus?|Retrograde urethrogram
+P1|What is the definitive fixation?|External fixator, then plating of the symphysis
+@gout|Rheumatology|Painful big toe|UO|\bgout\b(?!,)
+>A 50-year-old man wakes with a red, swollen, very painful big toe.
+R1|What is the diagnosis?|Acute gout (podagra)
+R1|What is seen in joint fluid?|Needle-shaped, negatively birefringent monosodium urate crystals
+R2|Name three triggers.|Alcohol, red meat and seafood, thiazides, dehydration, surgery, starting allopurinol
+R2|How will you treat the acute attack?|NSAID, colchicine or a short steroid course; rest and ice
+R1|Which drug prevents attacks?|Allopurinol, started after the attack settles and with colchicine cover
+R1|What are chronic urate deposits called?|Tophi
+RM2|Match the crystal.|Gout=Needle-shaped, negative birefringence;Pseudogout=Rhomboid, weakly positive birefringence
+@osteomalacia|Orthopaedics|Bone pain in a veiled woman|O|osteomalacia|looser
+>A woman with little sun exposure has bone pain, a waddling gait and difficulty rising from a chair.
+R1|What is the diagnosis?|Osteomalacia
+R1|What is the X-ray sign?|Looser zones (pseudofractures)
+R2|Give the expected blood results.|Low calcium and phosphate, raised alkaline phosphatase, raised PTH, low 25-hydroxyvitamin D
+R1|What is the basic defect?|Defective mineralisation of osteoid
+R2|What is the treatment?|High-dose vitamin D3, then maintenance, with calcium; sunlight and diet advice
+P1|How do blood results differ in osteoporosis?|Calcium, phosphate and alkaline phosphatase are normal
+@rickets|Orthopaedics|Bowed legs in a toddler|O|ricket
+>A 2-year-old has bowed legs, widened wrists and delayed walking.
+R1|What is the diagnosis?|Rickets
+R2|Give three X-ray changes at the wrist.|Cupping, fraying and splaying of the metaphysis, with a widened growth plate
+R3|Name three clinical signs.|Craniotabes, rachitic rosary, Harrison sulcus, frontal bossing, widened wrists, bow legs, delayed teeth
+R2|What is the treatment?|Vitamin D3 daily for 3 months or a single high dose, with calcium
+P1|Which type does not respond to simple vitamin D?|X-linked hypophosphataemic rickets
+P1|Name the earliest skull sign in infants.|Craniotabes
+@osteoporosis|Rehabilitation|Low back pain in an older woman|U|osteoporosis|low bone
+>A 62-year-old woman who takes steroids for asthma has low back pain. She has had a hip fracture and her bone density is low.
+R1|What is the diagnosis?|Osteoporosis, with likely vertebral compression fracture
+R2|Give four risk factors in this history.|Age, post-menopausal state, steroid use, previous fragility fracture, low bone mass
+R1|Which test confirms it?|DEXA scan of hip and spine, T-score −2.5 or lower
+R2|How will you treat it?|Bisphosphonate, calcium and vitamin D, analgesia, weight-bearing and posture exercises
+P2|How should alendronate be taken, and why?|On an empty stomach with a full glass of water, staying upright for 30 minutes, to avoid oesophagitis
+P2|Name two measures to prevent falls.|Balance training, home safety, vision check, review sedatives, walking aid
+@osteosarcoma|Orthopaedics|Painful swelling above the knee in a teenager|U|osteosarc
+>A 15-year-old has a painful swelling at the lower end of the femur, worse at night.
+R1|What is the diagnosis?|Osteosarcoma
+R2|Describe the X-ray signs.|Metaphyseal destructive lesion with new bone, sunburst reaction and Codman triangle
+R1|What is the commonest site?|Distal femoral metaphysis, then proximal tibia
+P1|Which genes predispose?|RB1 and TP53
+P1|Which blood test is often raised?|Alkaline phosphatase
+R2|What is the treatment?|Neoadjuvant chemotherapy, limb-salvage surgery, adjuvant chemotherapy
+P1|Where does it usually spread first?|Lungs
+@bone_tumour_match|Orthopaedics|Bone tumours: matching|U|osteoid osteoma|giant cell|\bGCT\b|bone tumou?r
+>Match the bone tumour with its typical X-ray appearance.
+RM5|Match the tumour.|Osteosarcoma=Sunburst reaction and Codman triangle;Giant cell tumour=Soap-bubble epiphyseal lesion;Osteoid osteoma=Small radiolucent nidus with dense rim;Ewing sarcoma=Onion-skin periosteal reaction;Osteochondroma=Cartilage-capped bony outgrowth
+R1|Which tumour causes night pain relieved by aspirin?|Osteoid osteoma
+R1|In which patients does giant cell tumour occur?|Adults aged 20 to 40, after the growth plate closes
+P1|Which translocation is seen in Ewing sarcoma?|t(11;22), EWS-FLI1
+P1|What is the commonest malignant tumour in bone in adults?|Metastasis
+@pott_spine|Orthopaedics|Chronic back pain with fever and weight loss|O|pott'?s? ?(disease|spine)|spinal t(b|uber)
+>A man has months of back pain, evening fever and weight loss. The spine MRI is shown.
+R1|What is the diagnosis?|Pott disease (tuberculosis of the spine)
+R2|What are the MRI findings?|Destruction of adjacent vertebral bodies and the disc between them, with a paravertebral abscess
+R1|Which region is affected most?|Lower thoracic and upper lumbar spine
+R2|How will you confirm it?|CT-guided biopsy for AFB smear, GeneXpert, culture and histology
+R2|What is the treatment?|Antituberculous drugs for 9 to 12 months, bracing; surgery for neurological deficit, instability or large abscess
+P1|Name the spinal deformity.|Gibbus (sharp kyphosis)
+P1|How does it differ from pyogenic discitis?|Slower course, the disc is lost late, with large abscesses that calcify
+@clubfoot|Orthopaedics|Foot deformity in a newborn|UO|talipes|club ?foot
+>A newborn has the foot deformity shown.
+R1|What is the diagnosis?|Congenital talipes equinovarus (club foot)
+R2|Name the four components (CAVE).|Cavus, forefoot Adductus, hindfoot Varus, Equinus
+R1|What is the treatment method of choice?|Ponseti serial casting, started in the first weeks of life
+P1|What minor operation is often needed at the end?|Percutaneous Achilles tenotomy
+R1|Which splint prevents relapse?|Foot abduction brace (Denis Browne type)
+RM4|Match the talipes type with the foot position.|Equinus=Plantar flexed;Calcaneus=Dorsiflexed;Varus=Heel turned in;Valgus=Heel turned out
+P1|Which conditions should be excluded?|Spina bifida, arthrogryposis, hip dysplasia
+@spina_bifida|Rehabilitation|Swelling over a baby's lower back|U|spina bifida|neural tube
+>A newborn has the swelling shown over the lumbosacral area.
+RM3|Match the type of spina bifida.|Spina bifida occulta=Bony defect only, skin intact with hair tuft;Meningocele=Sac with meninges and CSF;Myelomeningocele=Sac with meninges and spinal cord
+R1|Which vitamin prevents it, and at what dose?|Folic acid 400 micrograms daily from before conception (5 mg if high risk)
+R1|Which maternal serum marker is raised?|Alpha-fetoprotein
+P1|Which brain malformation often goes with myelomeningocele?|Arnold-Chiari type II with hydrocephalus
+P2|Name three rehabilitation needs.|Bladder and bowel programme, orthoses and gait training, pressure care, prevention of contractures
+P1|Name one drug that raises the risk.|Sodium valproate (also carbamazepine)
+@facial_trauma|Orthopaedics|Facial injury with double vision|U|maxillofacial|zygoma|battle|orbital
+>After a punch to the face, a man has double vision on looking up.
+R1|What is the injury?|Blow-out fracture of the orbital floor
+R1|Why is there diplopia?|Entrapment of the inferior rectus muscle or its tissue
+P1|Where is sensation lost?|Cheek and upper lip (infraorbital nerve)
+RM3|Match the sign with the injury.|Battle sign=Middle cranial fossa base fracture;Raccoon eyes=Anterior cranial fossa base fracture;Flattened cheek with trismus=Zygomatic fracture
+R1|What is the best imaging?|CT of the face with coronal cuts
+P2|What defines Le Fort I, II and III?|I: horizontal, above the teeth. II: pyramidal, through the nasal bridge and maxilla. III: craniofacial separation
+R1|What comes first in any facial trauma?|Airway with cervical spine protection
+@knee_ligaments|Rehabilitation|Twisted knee in a footballer|U|meniscus|menisc|\bACL\b|cruciate
+>A footballer twisted the knee, heard a pop and the knee swelled within an hour.
+R1|Which ligament is torn?|Anterior cruciate ligament
+R1|Name the most sensitive clinical test.|Lachman test
+R1|What suggests a meniscal tear?|Locking, joint line tenderness, positive McMurray test
+R1|What is the best imaging?|MRI
+P1|What is the "unhappy triad"?|Injury of the ACL, medial collateral ligament and medial meniscus
+R2|What does rehabilitation after ACL surgery include?|Control swelling, regain full extension, quadriceps and hamstring strengthening, balance training, return to sport at 9 to 12 months
+@sports_injury|Rehabilitation|Sports injuries and first aid|U|sports? injur|\bP?RICE\b|shin splint
+>A runner has an acute ankle sprain. Answer the questions on sports injuries.
+R2|What does PRICE stand for?|Protection, Rest, Ice, Compression, Elevation
+R1|What are shin splints?|Medial tibial stress syndrome: pain along the inner tibia from overuse
+R1|Which ligament is hurt most in an inversion sprain?|Anterior talofibular ligament
+P1|What should be avoided in the first 72 hours (HARM)?|Heat, Alcohol, Running, Massage
+R2|Name three aims of physiotherapy after a sports injury.|Reduce pain and swelling, restore range and strength, retrain balance, safe return to sport
+P1|What does pain at one point on the bone suggest instead?|Stress fracture
+@carpal_tunnel|Orthopaedics|Night-time tingling in the hand|U|carpal tunnel
+>A woman wakes at night with tingling in the thumb, index and middle fingers. The hand is shown.
+R1|What is the diagnosis?|Carpal tunnel syndrome
+R1|Which nerve is compressed?|Median nerve under the flexor retinaculum
+R1|Which muscles waste?|Thenar muscles (abductor pollicis brevis)
+R1|Name two clinical tests.|Phalen test and Tinel sign
+R2|Name four associated conditions.|Pregnancy, hypothyroidism, diabetes, rheumatoid arthritis, acromegaly, wrist fracture
+R2|What is the treatment?|Night wrist splint, steroid injection; surgical release if severe or persistent
+P1|Which test confirms it?|Nerve conduction studies
+P1|Why is palm sensation spared?|The palmar cutaneous branch passes over the retinaculum
+@osteomyelitis|Orthopaedics|Discharging sinus over the tibia|O|osteomyel
+>A boy has a sinus over the shin that has discharged on and off for a year. The X-ray is shown.
+R1|What is the diagnosis?|Chronic osteomyelitis
+R1|What is the dead bone called?|Sequestrum
+R1|What is the new bone around it called?|Involucrum
+R1|What is the commonest organism?|Staphylococcus aureus (Salmonella is typical in sickle cell disease)
+R2|What is the treatment?|Sequestrectomy and debridement, culture-guided antibiotics for at least 6 weeks, fill dead space, soft tissue cover
+P1|Which imaging is most sensitive in early acute disease?|MRI
+P1|Name two late complications.|Pathological fracture, growth disturbance, amyloidosis, Marjolin ulcer
+@erb_palsy|Orthopaedics|Newborn with a limp arm|O|erb|wrist drop
+>After a difficult delivery with shoulder dystocia, a baby holds the arm still at the side.
+R1|What is the diagnosis?|Erb palsy
+R1|Which roots are injured?|C5 and C6 (upper trunk)
+R1|Describe the posture.|"Waiter's tip": arm adducted and internally rotated, elbow extended, forearm pronated
+R1|Which reflex is lost on that side?|Biceps reflex, with an asymmetrical Moro reflex
+R1|What is the management?|Gentle passive movement by physiotherapy; most recover. Refer for nerve surgery if biceps has not recovered by 3 to 6 months
+P1|Which roots are injured in Klumpke palsy, and what results?|C8 and T1: claw hand, sometimes Horner syndrome
+P1|Which nerve injury causes wrist drop?|Radial nerve
+@spondylolisthesis|Orthopaedics|Slipped vertebra|U|spondylolis
+>An adult has low back pain with leg pain on walking. The lateral lumbar X-ray is shown.
+R1|What is the diagnosis?|Spondylolisthesis (forward slip of one vertebra on the next)
+R1|Which level is affected most in the isthmic type?|L5 on S1
+P1|What is a defect of the pars interarticularis called, and its oblique X-ray sign?|Spondylolysis; "Scottie dog with a collar"
+P1|Which system grades the slip?|Meyerding, I to IV by quarters of the vertebral body
+R2|What is the management?|Analgesia, core-strengthening physiotherapy, avoid hyperextension; fusion for severe slip or nerve deficit
+@psoriatic_joint|Rheumatology|Sausage-shaped finger|O|psoriatic arth
+>A patient with scaly plaques has a swollen whole finger.
+R1|What is this finding called?|Dactylitis (sausage digit)
+R1|What is the diagnosis?|Psoriatic arthritis
+R1|Which joints are typical?|Distal interphalangeal joints
+R1|What is the classic X-ray sign?|Pencil-in-cup deformity
+P1|What is the rheumatoid factor?|Usually negative (seronegative arthritis)
+R1|What is the treatment?|NSAIDs, methotrexate, then anti-TNF or anti-IL-17 drugs
+P1|Which skin finding best predicts arthritis?|Nail involvement
+@hip_dysplasia|Orthopaedics|Limping toddler|O|\bDDH\b|developmental dysplasia|congenital dislocation
+>A toddler walks with a waddle and has unequal thigh creases. The pelvic X-ray is shown.
+R1|What is the diagnosis?|Developmental dysplasia of the hip
+R2|Which two tests screen newborns?|Barlow (dislocates) and Ortolani (reduces)
+R2|Name three risk factors.|Female sex, breech presentation, family history, first child, oligohydramnios, tight swaddling
+P1|What imaging is used under 4 to 6 months?|Ultrasound of the hips
+R2|What is the treatment by age?|Under 6 months: Pavlik harness. 6 to 18 months: closed reduction and spica. Older: open reduction, with osteotomy if needed
+@diathermy|Orthopaedics|Electrosurgical equipment in theatre|O|electrocaut|diatherm|cautery
+>You are asked about electrocautery (diathermy) used in orthopaedic surgery.
+R2|What are its two uses?|Cutting tissue and coagulating bleeding vessels
+R2|How do monopolar and bipolar differ?|Monopolar: current passes through the patient to a return plate. Bipolar: current passes only between the forceps tips
+P1|Where is bipolar preferred?|Fingers, penis, and in patients with a pacemaker
+P1|Where should the return plate be placed?|Over well-perfused muscle, near the operation, away from metal implants and bony points
+R2|Name three hazards.|Burns, fire with alcohol skin preparation, pacemaker interference, smoke, stray current injury
+@tbi_rehab|Rehabilitation|Rehabilitation after brain injury|U|traumatic brain|\bTBI\b
+>A young man is being discharged after a head injury. Answer on rehabilitation of traumatic brain injury.
+R1|What are the commonest causes?|Road traffic accidents and falls
+R1|How is it classified?|Primary and secondary injury; open and closed; mild, moderate and severe by GCS
+R2|Which cognitive problems may follow?|Poor memory, attention and problem-solving, disinhibition, aphasia
+R2|What problems may it cause in children?|Developmental delay, learning and behaviour problems, motor impairment, epilepsy
+R2|Name four members of the rehabilitation team.|Physiatrist, physiotherapist, occupational therapist, speech therapist, psychologist, nurse, social worker
+P1|Give the GCS range for severe injury.|8 or less
+@frozen_shoulder|Rehabilitation|Stiff, painful shoulder|U|frozen shoulder|adhesive caps
+>A 45-year-old diabetic factory worker has six months of shoulder pain. Active and passive movements are both restricted.
+R1|What is the diagnosis?|Adhesive capsulitis (frozen shoulder)
+R1|Which movement is lost first and most?|External rotation
+R2|Give two differentials.|Rotator cuff tear or impingement, glenohumeral arthritis, missed posterior dislocation
+P1|How is a rotator cuff tear told apart?|Passive movement is preserved
+R2|What are the goals of physiotherapy?|Relieve pain, restore range of movement, strengthen, return to work
+P1|Name its three phases.|Freezing (painful), frozen (stiff), thawing
+R2|Name two medical treatments.|NSAIDs, intra-articular steroid injection, hydrodilatation
+@paeds_rehab|Rehabilitation|Paediatric rehabilitation|U|apgar|cerebral palsy
+>Answer the questions on newborn assessment and paediatric rehabilitation.
+R2|Name four components of the APGAR score.|Appearance, Pulse, Grimace, Activity, Respiration
+R2|Name three types of cerebral palsy.|Spastic, dyskinetic (athetoid or dystonic), ataxic, mixed
+R2|Name four conditions that need paediatric rehabilitation.|Cerebral palsy, spina bifida, club foot, muscular dystrophy, polio, burns contractures
+R1|What two services does paediatric rehabilitation offer?|Physical and occupational therapy, speech therapy, orthoses
+P1|Which type of cerebral palsy is commonest?|Spastic
+P1|Name one drug used for spasticity.|Baclofen (also botulinum toxin, diazepam, tizanidine)
+@milestones|Rehabilitation|Developmental milestones|U|milestone
+>Match each milestone with the usual age.
+RM5|Match the motor milestone.|Neck holding=3 to 4 months;Sits without support=6 to 8 months;Crawls=9 months;Walks alone=12 to 15 months;Climbs stairs alternating feet=3 years
+RM4|Match the speech milestone.|Cooing=2 months;Babbling=6 months;First meaningful words=12 months;Two-word sentences=2 years
+P1|By what age must a child who is not walking be assessed?|18 months
+P1|Name a red flag at any age.|Loss of a skill already gained (regression)
+@stroke_rehab|Rehabilitation|Rehabilitation after stroke|U|stroke
+>A 60-year-old has weakness of one side after a stroke.
+R1|Name the two types and the commoner one.|Ischaemic and haemorrhagic; ischaemic is commoner (about 85%)
+R1|Name two tests to evaluate stroke.|Non-contrast CT brain, MRI with diffusion, carotid Doppler, ECG and echo
+R2|Name four parts of therapy that improve mobility.|Positioning and passive movement, strengthening, balance and gait training, task-oriented practice, orthoses
+P1|Name one common shoulder problem after stroke.|Subluxation or painful hemiplegic shoulder
+P2|Name three complications of immobility to prevent.|Pressure sores, DVT, aspiration pneumonia, contractures, urinary infection
+P1|What must be tested before giving food?|Swallowing
+@knee_replacement|Rehabilitation|Knee X-ray after surgery|U|arthroplasty|knee replacement|kellgren
+>The X-ray shows a knee after an operation.
+R1|What operation was done?|Total knee arthroplasty (knee replacement)
+R2|Name two indications.|Severe osteoarthritis, rheumatoid arthritis, tumour or post-traumatic arthritis with disabling pain
+R2|Which score grades osteoarthritis on X-ray? Give grades 2 and 4.|Kellgren-Lawrence. Grade 2: definite osteophytes, mild. Grade 4: severe, bone on bone
+R1|Which drugs are used most for osteoarthritis pain?|NSAIDs (topical first)
+P2|Name three complications of the operation.|Infection, DVT or pulmonary embolism, stiffness, loosening, peroneal nerve injury
+P2|Give two goals in the first weeks of rehabilitation.|Full extension and 90° of flexion, quadriceps strength, walking with support
+@neck_pain|Rehabilitation|Neck pain with arm tingling|U|cervical spondyl|neck pain
+>An office worker of 55 has neck pain spreading to the arm.
+R1|What is the diagnosis?|Cervical spondylosis with radiculopathy
+R1|What is the natural wear of the cervical spine called?|Cervical spondylosis (degenerative change)
+R1|What makes the pain worse?|Neck extension and turning towards the painful side (Spurling test)
+R1|Name one drug treatment.|NSAID; also a short muscle relaxant or gabapentinoid
+R2|Name two physical therapies.|Heat or TENS, neck stretching and isometric strengthening, traction, posture correction
+P2|Which signs suggest cord compression?|Clumsy hands, spastic gait, brisk reflexes, up-going plantars, bladder symptoms
+@disability|Rehabilitation|Disability and types of rehabilitation|U|disabilit|\bCBT\b
+>Answer the questions on disability and rehabilitation.
+R3|Name three functional limitations.|Difficulty in walking, self-care, seeing, hearing, communicating, or learning
+R1|To whom is cognitive behavioural therapy offered?|People with depression, anxiety, chronic pain or poor adjustment to disability
+R2|Name three uses of occupational rehabilitation.|Training for daily activities, adapting home and workplace, assistive devices, return to work
+PM3|Match the term with its meaning.|Impairment=Loss of body structure or function;Activity limitation=Difficulty doing a task;Participation restriction=Problem taking part in life situations
+P1|Which WHO framework uses these terms?|International Classification of Functioning, Disability and Health (ICF)
+@modalities|Rehabilitation|Electrotherapy machine|O|\bTENS\b|\bIRR\b|short.?wave|galvanic|ultrasound therapy
+>The equipment shown is used in the physiotherapy department for pain.
+R1|Identify it.|Transcutaneous electrical nerve stimulation (TENS)
+R1|How does it relieve pain?|Stimulates large A-beta fibres (gate control) and releases endorphins
+R2|Name three indications.|Low back pain, osteoarthritis, neuralgia, post-operative pain
+R2|Name three contraindications.|Pacemaker, over the carotid sinus, broken skin, over a pregnant uterus, epilepsy near the head
+RM3|Match the modality.|Infrared radiation=Superficial heat;Short-wave diathermy=Deep heat;Cryotherapy=Cold for acute injury
+P1|Why is short-wave diathermy avoided near metal implants?|Metal concentrates the heat and causes deep burns
+@amputee|Rehabilitation|Artificial limb|O|prosthe|amput
+>A patient with diabetes has had a below-knee amputation and is fitted with this device.
+R1|What is the device?|Below-knee (transtibial) prosthesis
+R1|How does an orthosis differ from a prosthesis?|A prosthesis replaces a missing part; an orthosis supports an existing part
+R2|Name three indications for amputation.|Dead limb (gangrene), dangerous limb (sepsis, tumour, crush), damned nuisance (useless painful limb)
+R2|Name three stump complications.|Infection, haematoma, flexion contracture, neuroma, phantom limb pain
+P1|Which contracture must be prevented after below-knee amputation?|Knee flexion contracture
+P1|Why is a below-knee level preferred to above-knee?|Walking uses much less energy when the knee is kept
+@muscle_power|Rehabilitation|Measuring joints and muscle power|O|goniomet|dynamomet|\bMMT\b|muscle (testing|power)
+>Answer on the tools used in a rehabilitation assessment.
+RM2|Match the instrument with its use.|Goniometer=Measures joint range of movement;Dynamometer=Measures muscle strength
+RM5|Match the MRC grade.|Grade 1=Flicker of contraction;Grade 2=Movement with gravity eliminated;Grade 3=Movement against gravity;Grade 4=Movement against some resistance;Grade 5=Normal power
+P1|What is grade 0?|No contraction
+P1|Which scale measures spasticity?|Modified Ashworth scale
+P1|What is the normal range of knee flexion?|About 0 to 135°
+@cord_rehab|Rehabilitation|Spinal cord injury: rehabilitation|O|spinal cord injury|paraplegi
+>A young man is paraplegic after a fall from a height.
+R1|Which scale grades the injury?|ASIA impairment scale, A (complete) to E (normal)
+R2|Name four complications to prevent.|Pressure sores, DVT, urinary infection, contractures, spasticity, depression
+R1|How is the bladder managed long term?|Clean intermittent self-catheterisation
+R1|How often should the patient be turned in bed?|Every 2 hours
+P2|What is autonomic dysreflexia?|Sudden severe hypertension with headache and sweating in injuries at or above T6, set off by a full bladder or bowel. Sit the patient up and remove the cause
+@vasculitis|Rheumatology|Fever and red lips in a child|U|kawasaki|takayasu|vasculitis
+>A 3-year-old has had fever for six days with red eyes, rash and the mouth changes shown.
+R1|What is the diagnosis?|Kawasaki disease
+R2|Give four diagnostic features besides fever.|Conjunctivitis without pus, red lips or strawberry tongue, rash, swollen or peeling hands and feet, cervical lymph node
+R1|What is the most serious complication?|Coronary artery aneurysm
+R1|What is the treatment?|IV immunoglobulin within 10 days, with aspirin
+P1|Which test must be done and repeated?|Echocardiography
+RM3|Match the vasculitis with the vessel or patient.|Takayasu arteritis=Aorta and branches in young women;Giant cell arteritis=Temporal artery in the elderly;Kawasaki disease=Coronary arteries in children
+@trauma_shock|Orthopaedics|Injured patient in shock|O|abdominal trauma|\bshock\b|trauma management|\bATLS\b
+>A man hit by a car has a pulse of 130, blood pressure 80/50 and a tense abdomen.
+R1|What is the diagnosis?|Hypovolaemic (haemorrhagic) shock, probably from intra-abdominal bleeding
+R2|Give the order of the primary survey.|Airway with cervical spine control, Breathing, Circulation with haemorrhage control, Disability, Exposure
+R1|Which bedside scan is done?|FAST ultrasound
+R2|How will you resuscitate him?|Two wide-bore cannulae, warm crystalloid 1 L, early blood in 1:1:1 ratio, tranexamic acid within 3 hours, cross-match
+R1|What next if FAST is positive and he stays unstable?|Immediate laparotomy
+P1|Which solid organ is injured most in blunt trauma?|Spleen
+P1|What is the lethal triad?|Hypothermia, acidosis, coagulopathy
+@club_mimics|Orthopaedics|Child who breaks bones easily|O|osteogenesis|paget
+>A child has had five fractures from minor falls. The eye is shown.
+R1|What is the diagnosis?|Osteogenesis imperfecta
+R1|What is seen in the eye?|Blue sclera
+R1|Which collagen is defective?|Type I collagen (COL1A1 or COL1A2)
+P2|Name two other features.|Hearing loss, brittle discoloured teeth (dentinogenesis imperfecta), lax joints, short stature
+R2|What is the management?|Bisphosphonates, physiotherapy, careful handling, intramedullary rods for deformity
+P1|What must be considered as a differential in a child with many fractures?|Non-accidental injury

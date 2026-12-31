@@ -1,0 +1,478 @@
+@adenoid_curette|ENT|Surgical instrument: curved blade|UO|adenoid curette
+>Identify the instrument in the picture.
+R1|Identify the instrument.|St Clair Thomson adenoid curette (with cage)
+R1|What is it used for?|Adenoidectomy
+R2|Name three complications of its use.|Primary haemorrhage, injury to the Eustachian tube opening, injury to the pharynx or soft palate, dental injury, velopharyngeal insufficiency
+P1|What does the cage do?|It holds the removed adenoid tissue so that it does not fall into the airway
+R1|How is the patient positioned?|Supine with the neck extended (Rose position), under general anaesthesia with a cuffed tube
+P1|Name one contraindication to adenoidectomy.|Cleft palate or submucous cleft, bleeding disorder, acute infection
+P1|Why should the neck not be over-extended?|Risk of atlanto-axial subluxation, especially in Down syndrome
+@mouth_gag|ENT|Surgical instrument: used in the mouth|UO|boyle|mouth gag
+>Identify the instrument in the picture.
+R1|Identify the instrument.|Boyle-Davis mouth gag
+R1|What does it do?|Keeps the mouth open and depresses the tongue
+R2|Name two operations in which it is used.|Tonsillectomy, adenoidectomy, palatal surgery, uvulopalatopharyngoplasty
+R2|Name three structures it can injure.|Teeth, lips, tongue, soft palate, temporomandibular joint
+P1|What holds the gag in place during surgery?|Draffin bipods on a Magauran plate
+P1|In which position is tonsillectomy done?|Rose position: supine with neck extended
+@ent_forceps|ENT|ENT forceps: matching|U|luc'?s? ?forcep|\bluc\b|\bluc\s|walsh|asch|tonsil.? ?holding|tonsil(lar)? artery
+>Match each ENT forceps with its use.
+RM5|Match the forceps with its use.|Tonsil-holding forceps=Grasps the tonsil during dissection;Luc forceps=Septal surgery and polypectomy;Walsham forceps=Reduces fractured nasal bones;Asch forceps=Reduces a fractured nasal septum;Tonsil artery forceps=Clamps a bleeding vessel
+R1|Bleeding on the 5th day after tonsillectomy is called what?|Secondary haemorrhage
+R1|What causes secondary haemorrhage?|Infection of the tonsillar fossa
+P2|Define primary and reactionary haemorrhage.|Primary: during the operation. Reactionary: within 24 hours
+P1|Which vessel is the main source of tonsil bleeding?|Tonsillar branch of the facial artery (the paratonsillar vein is the commonest venous source)
+P1|How soon should a broken nose be reduced?|Before swelling, or after it settles at 5 to 7 days and within 2 weeks
+@nasal_specula|ENT|Specula: identify and use|UO|killian|thud[iu]c|speculum|clair thom
+>The instrument shown is used to examine the nose.
+R1|Identify the instrument.|Nasal speculum
+R1|What is it used for?|Anterior rhinoscopy, nasal packing, removal of foreign bodies, minor nasal procedures
+RM4|Match the speculum with its use.|Thudicum speculum=Anterior rhinoscopy in clinic;Killian long-bladed speculum=Septal surgery (SMR, septoplasty);St Clair Thomson speculum=Septal surgery and deep nasal view;Lempert speculum=Endaural ear incision
+R2|How do SMR and septoplasty differ?|SMR removes most of the cartilage and is avoided in children; septoplasty is conservative, removes only the deviated part and can be done in children
+P1|What must be left in SMR to stop the nose collapsing?|An L-shaped dorsal and caudal strut of about 1 cm
+R1|Name one complication of septal surgery.|Septal haematoma, abscess, perforation, saddle nose
+@endotracheal_tube|ENT|Airway device: tube with a cuff|U|endotracheal|\bETT\b
+>Identify the tube in the picture.
+R1|Identify the device.|Cuffed endotracheal tube
+R2|Give three indications.|General anaesthesia, airway protection when GCS is 8 or less, respiratory failure, upper airway obstruction
+R1|What does the cuff do?|Seals the trachea against aspiration and air leak
+R2|Name three complications.|Oesophageal or right bronchial intubation, dental or laryngeal injury, aspiration, subglottic stenosis
+P1|What is the best confirmation of correct placement?|End-tidal carbon dioxide (capnography)
+P1|Give the size formula for an uncuffed tube in a child.|(Age ÷ 4) + 4 mm
+P1|When is tracheostomy preferred?|When ventilation is expected beyond about 7 to 14 days
+@tracheostomy|ENT|Airway device in the neck|O|tracheostom
+>Identify the device and answer the questions.
+R1|Identify the device.|Tracheostomy tube
+R2|Give three indications.|Upper airway obstruction, prolonged ventilation, airway protection, clearing of secretions, major head and neck surgery
+R1|At which tracheal rings is the opening made?|Second to fourth
+R2|Name two early and two late complications.|Early: bleeding, pneumothorax, tube displacement or block. Late: tracheal stenosis, tracheocutaneous fistula, tracheo-innominate fistula
+R1|What does post-operative care include?|Suction, humidified air, regular cleaning of the inner tube, cuff pressure check, spare tube at the bedside
+P1|What is the advantage of an inner cannula?|It can be removed and cleaned without taking out the outer tube
+P1|Which emergency airway is quicker in "cannot intubate, cannot oxygenate"?|Cricothyroidotomy
+@myringotome|ENT|Fine knife for the ear|O|myringotom
+>You are shown a myringotome. Answer on its use.
+R1|What is the operation called?|Myringotomy: an incision in the tympanic membrane to drain the middle ear
+RM2|Match the disease with the incision.|Acute suppurative otitis media=Curved incision, posteroinferior quadrant;Otitis media with effusion=Small radial incision, anteroinferior quadrant
+R2|Give two indications.|Acute otitis media with bulging drum or complication, otitis media with effusion, to insert a grommet
+R2|Name three complications.|Injury to the ossicles, chorda tympani or jugular bulb, persistent perforation, infection
+P1|Why is the posterosuperior quadrant avoided?|The incus, stapes and chorda tympani lie there
+P1|How long does a grommet usually stay?|6 to 12 months, then it falls out
+@laryngoscope|ENT|Instrument for viewing the larynx|O|laryngoscop
+>Identify the instrument in the picture.
+R1|Identify the instrument.|Direct laryngoscope with a curved (Macintosh) blade
+R2|Give three indications for direct laryngoscopy.|Failed or inadequate indirect view, hidden areas of the larynx and hypopharynx, biopsy, removal of foreign body, intubation
+R2|Name three complications.|Injury to teeth, lips and tongue, bleeding, laryngeal oedema or spasm, a dislodged tooth in the airway
+P1|Where does the tip of a curved blade sit?|In the vallecula
+P1|Name two contraindications.|Unstable cervical spine, severe trismus, severe stridor without a secure airway
+P1|What is used in clinic to see the larynx in an awake patient?|Flexible fibre-optic nasolaryngoscope (or a mirror)
+@tilley_forceps|ENT|Bayonet-shaped forceps|O|tilley
+>You are asked about Tilley's nasal dressing forceps.
+R1|What is its characteristic shape?|A bayonet bend, so that the hand does not block the view
+R2|Give two uses.|Anterior nasal packing, removal of packs, crusts and foreign bodies
+R2|What are the steps in managing anterior epistaxis?|Pinch the nose and lean forward for 10 to 15 minutes, look for the bleeding point, cauterise it, pack if it still bleeds
+P1|Which area bleeds most often?|Little's area (Kiesselbach plexus) on the anterior septum
+P1|Name the arteries that supply it.|Sphenopalatine, greater palatine, anterior ethmoidal, superior labial
+@audiogram_snhl|ENT|Pure tone audiogram 1|U|sensori|\bSNHL\b|presby|audiogram|\bPTA\b
+>The audiogram of the right ear of a 68-year-old man is shown.
+R1|Name the test.|Pure tone audiometry
+R1|What type of hearing loss is shown?|Sensorineural: air and bone conduction are both reduced with no air-bone gap, worse at high frequencies
+RM2|Match the line on the graph.|Continuous line=Air conduction;Dotted line=Bone conduction
+R1|What is the likely diagnosis at this age?|Presbycusis
+P2|What would the Rinne and Weber tests show in one-sided sensorineural loss?|Rinne positive on both sides; Weber heard in the better ear
+R1|What is the treatment?|Hearing aid; cochlear implant if severe to profound
+P1|What is the normal hearing threshold?|0 to 25 dB
+P1|Name two ototoxic drugs.|Aminoglycosides, cisplatin, loop diuretics, quinine
+@audiogram_oto|ENT|Pure tone audiogram 2|U|otoscleros|conductive|carhart|air.?bone gap
+>The audiogram of a 30-year-old woman with slowly worsening deafness, worse since pregnancy, is shown. The eardrum is normal.
+R1|What type of hearing loss is shown?|Conductive, with an air-bone gap
+R1|What is the dip in bone conduction at 2000 Hz called?|Carhart notch
+R1|What is the diagnosis?|Otosclerosis
+R1|What does the tympanogram show?|Type As (reduced compliance), with absent stapedial reflex
+R2|What is the treatment?|Stapedotomy (or stapedectomy) with prosthesis, or a hearing aid
+P1|What does she mean by hearing better in noise?|Paracusis Willisii
+P1|Name the reddish glow seen through the drum in active disease.|Schwartze sign
+P1|Where does the lesion usually start?|Fissula ante fenestram, in front of the oval window
+@audiogram_noise|ENT|Pure tone audiogram 3|U|4 ?k ?hz|4000|noise
+>The audiogram of a textile factory worker is shown.
+R1|What is the abnormality?|A dip at 4000 Hz in both air and bone conduction
+R1|What is the diagnosis?|Noise-induced hearing loss
+P1|Where is the damage?|Outer hair cells of the organ of Corti in the basal turn
+R2|How can it be prevented?|Ear plugs or muffs, reducing machine noise, limiting exposure, regular audiometry
+P1|What is the permitted noise level for an 8-hour day?|85 dB
+P1|Name one common associated symptom.|Tinnitus
+@tympanogram|ENT|Tympanograms: matching|U|tympanogra|tympanomet
+>Three tympanogram curves, A to C, are shown.
+R1|Which test produces these graphs?|Tympanometry (impedance audiometry)
+RM3|Match the curve type.|Curve A=Normal middle ear;Curve B=Fluid in the middle ear;Curve C=Eustachian tube dysfunction
+R1|What is the diagnosis when a flat curve is found in a child with deafness and a dull drum?|Otitis media with effusion (glue ear)
+PM2|Match the subtype.|Type As=Otosclerosis;Type Ad=Ossicular discontinuity
+P1|Which other condition gives a flat curve but with a large canal volume?|Perforated eardrum
+R2|How is glue ear treated?|Watch for 3 months; then grommet insertion with or without adenoidectomy, or a hearing aid
+@jna|ENT|Teenage boy with nose bleeds|UO|angiofibroma|\bJNA\b
+>A 14-year-old boy has a blocked nose and repeated heavy nose bleeds. His CT is shown.
+R1|What is the diagnosis?|Juvenile nasopharyngeal angiofibroma
+R1|Which investigation is contraindicated?|Biopsy, because of severe bleeding
+R2|What imaging is used, and what is the classic sign?|Contrast CT or MRI, and angiography. Holman-Miller sign: forward bowing of the posterior wall of the maxilla
+R1|Which vessel usually feeds it?|Internal maxillary artery
+R1|What is the treatment?|Embolisation 24 to 48 hours before surgical (endoscopic) removal
+P1|Where does it arise?|Near the sphenopalatine foramen
+@ludwig|ENT|Swelling under the jaw with fever|UO|ludwig
+>A man with a bad lower molar has fever, drooling and a hard swelling under the jaw. The tongue is pushed up.
+R1|What is the diagnosis?|Ludwig angina
+R1|Which spaces are infected?|Submandibular, sublingual and submental spaces, on both sides
+R1|What is the commonest source?|Dental infection of the second or third lower molar
+R1|What is the main danger?|Airway obstruction
+R2|What is the treatment?|Secure the airway (awake intubation or tracheostomy), IV co-amoxiclav or ceftriaxone with metronidazole, incision and drainage, remove the tooth
+P1|Name one way it can spread.|Along the parapharyngeal space to the mediastinum
+@external_ear|ENT|External ear: three pictures|U|cauliflower|perichondritis|h(a)?ematoma (of )?(the )?(pinna|auri)|auricular h
+>Pictures A to C show problems of the pinna.
+RM3|Match the picture with the diagnosis.|Picture A=Auricular haematoma;Picture B=Perichondritis;Picture C=Cauliflower ear
+R1|What causes an auricular haematoma?|Blunt trauma, as in wrestlers and boxers
+R1|Where does the blood collect?|Between the perichondrium and the cartilage
+R2|How is it treated?|Incision or aspiration with sterile technique, pressure dressing, antibiotic cover
+R1|What happens if it is not treated?|Cartilage necrosis and fibrosis: cauliflower ear
+P1|Which organism is typical in perichondritis?|Pseudomonas aeruginosa (treat with ciprofloxacin)
+P1|Which part of the pinna is spared in perichondritis?|The lobule, as it has no cartilage
+@tm_perforation|ENT|Eardrum seen with the otoscope|UO|perforat|\bCSOM\b|suppurative otitis
+>A patient has had a painless, on-and-off ear discharge for years. The eardrum is shown.
+R1|What does the picture show?|Central perforation of the tympanic membrane
+R1|What is the diagnosis?|Chronic suppurative otitis media, mucosal (safe) type
+R2|How do the two types of CSOM differ?|Mucosal (tubotympanic): central perforation, profuse odourless discharge. Squamous (atticoantral): marginal or attic perforation, scanty foul discharge, cholesteatoma
+R1|What type of deafness results?|Conductive
+R2|Which investigations will you do?|Examination under microscope, pus culture, pure tone audiogram, CT temporal bone if unsafe
+R2|What is the treatment?|Dry the ear, topical antibiotic drops, keep water out, then myringoplasty or tympanoplasty
+P1|How do myringoplasty and tympanoplasty differ?|Myringoplasty repairs the drum only; tympanoplasty also clears middle ear disease and repairs the ossicles
+@ear_wax|ENT|Blocked ear|U|\bwax\b|cerumen
+>A patient has a blocked feeling and reduced hearing after swimming. The ear canal is shown.
+R1|What is the diagnosis?|Impacted wax (cerumen)
+R1|What type of hearing loss is caused?|Conductive
+R2|How will you manage it?|Softening drops, then syringing, suction under microscope or a hook
+R2|Name three contraindications to syringing.|Perforated drum, previous ear surgery, acute infection, only hearing ear
+P1|In which direction is water directed?|Upwards and backwards along the canal wall
+P1|Why should the water be at 37 °C?|To avoid vertigo from the caloric effect
+@quinsy|ENT|Sore throat with trismus|UO|quinsy|peritonsillar
+>A young man has severe one-sided throat pain, drooling and a muffled voice. The throat is shown.
+R1|What is the diagnosis?|Peritonsillar abscess (quinsy)
+R2|What does examination show?|Bulging of the soft palate above the tonsil, uvula pushed to the opposite side, trismus
+R1|Which organism is commonest?|Streptococcus pyogenes, often with anaerobes
+R2|What is the treatment?|Needle aspiration or incision and drainage, IV penicillin with metronidazole, fluids, analgesia
+R1|When is tonsillectomy done?|After 4 to 6 weeks (interval tonsillectomy)
+R1|What is the most important complication of tonsillectomy?|Haemorrhage
+P1|Between which two layers does the pus collect?|Tonsillar capsule and superior constrictor muscle
+@nasal_polyp|ENT|Nasal mass on endoscopy|UO|polyp(?!.*vocal)|samter|\bFESS\b
+>A patient with asthma has a blocked nose and loss of smell. The endoscopic view is shown.
+R1|What is the diagnosis?|Nasal polyps (ethmoidal polyposis)
+R2|How do they look and feel?|Smooth, pale, grape-like, insensitive to probing, do not bleed on touch
+R1|What is Samter's triad?|Nasal polyps, asthma and aspirin sensitivity
+R2|Which investigations will you do?|CT of nose and sinuses, allergy tests, eosinophil count and IgE
+R2|What is the treatment?|Steroid nasal spray and a short oral steroid course; functional endoscopic sinus surgery if they persist
+PM2|Match the polyp type.|Ethmoidal polyps=Multiple, both sides, adults;Antrochoanal polyp=Single, one side, young patients
+P1|What must be excluded in a one-sided bleeding polyp in an adult?|Malignancy (or inverted papilloma)
+@vocal_nodules|ENT|Hoarse teacher: laryngoscopy|U|vocal (cord |fold )?nodule|singer
+>A school teacher has been hoarse for months. The larynx is shown.
+R1|What is the diagnosis?|Vocal nodules (singer's nodules)
+R1|Where do they form?|At the junction of the anterior third and posterior two thirds of both vocal cords
+R1|Are they malignant?|No, they are benign and not premalignant
+R1|What causes them?|Voice abuse
+R2|What is the treatment?|Voice rest and speech therapy; microlaryngeal excision if they persist
+R1|How is recurrence prevented?|Voice training, avoid shouting and smoking, treat reflux
+P1|When must hoarseness be referred for laryngoscopy?|When it lasts more than 3 weeks
+@vocal_polyp|ENT|Single swelling on a vocal cord|O|vocal.*polyp|laryngeal polyp
+>A man lost his voice after shouting at a match and has stayed hoarse. The larynx is shown.
+R1|What is the diagnosis?|Vocal cord polyp
+R1|What is the usual site?|Free edge of one cord at the junction of the anterior and middle thirds
+R1|How does it differ from vocal nodules?|A polyp is single and one-sided; nodules are small and on both cords
+R2|What is the treatment?|Microlaryngoscopic excision with histology, then voice therapy
+R1|Which laser is used on the larynx?|Carbon dioxide laser
+P1|Name one symptom besides hoarseness.|Double voice (diplophonia), or choking if large
+@parotid_mass|ENT|Painless swelling at the angle of the jaw|U|pleomorphic|parotid
+>A 40-year-old woman has a slow-growing, painless, firm swelling in front of and below the ear.
+R1|What is the most likely diagnosis?|Pleomorphic adenoma of the parotid
+R2|Which investigations will you do?|Ultrasound, fine needle aspiration cytology, MRI or CT
+R1|Which nerve is at risk in surgery?|Facial nerve
+R1|What is the treatment?|Superficial parotidectomy with preservation of the facial nerve
+P1|Why is simple enucleation avoided?|High recurrence, because of pseudopods through the capsule
+R2|Which features suggest malignancy?|Facial palsy, pain, rapid growth, fixity, enlarged nodes
+P1|What is sweating of the cheek on eating after surgery called?|Frey syndrome
+@septal_haematoma|ENT|Blocked nose after trauma|U|septal h
+>After a blow to the nose, a child has a blocked nose on both sides. A soft red swelling fills both nostrils.
+R1|What is the diagnosis?|Septal haematoma
+R1|Where does the blood collect?|Between the cartilage and mucoperichondrium of the septum
+R2|What is the treatment?|Urgent incision and drainage, nasal packing on both sides, antibiotics
+R2|Name two complications if untreated.|Septal abscess, cartilage necrosis with saddle nose, meningitis or cavernous sinus thrombosis
+P1|How soon can the cartilage die?|Within about 3 days
+P1|How is it told apart from a deviated septum?|It is soft and compressible to a probe
+@leukoplakia|ENT|White patch in the mouth|U|leukoplak
+>A man who chews paan and gutka has a white patch that cannot be rubbed off.
+R1|What is the diagnosis?|Leukoplakia
+R1|What is the main concern?|It is premalignant (squamous cell carcinoma)
+R1|What must be done?|Biopsy
+R2|Name three causes.|Tobacco, areca nut (paan, chaliya, gutka), alcohol, sharp tooth, candida
+P1|How is it told apart from oral candidiasis?|Candida can be wiped off, leaving a raw surface
+P1|Which oral lesion has a higher malignant risk?|Erythroplakia
+R1|What is the treatment?|Stop tobacco and areca nut, excise or laser if dysplastic, follow up
+@aphthous|ENT|Painful mouth ulcer|UO|aphthous|oral ulcer
+>A student has small, painful ulcers inside the lip that keep coming back.
+R1|What is the diagnosis?|Aphthous ulcer (recurrent aphthous stomatitis)
+R2|Describe the ulcer.|Small, round, shallow, yellow-grey base with a red halo, on non-keratinised mucosa
+R2|Name four causes or associations.|Stress, iron, folate or B12 deficiency, Behçet disease, coeliac disease, inflammatory bowel disease, HIV
+R2|What is the treatment?|Topical steroid (triamcinolone paste), chlorhexidine mouthwash, local anaesthetic gel, correct deficiencies
+P1|How long do minor ulcers take to heal?|7 to 10 days, without a scar
+P1|When should an ulcer be biopsied?|When it has not healed after 3 weeks
+@coin_oesophagus|ENT|X-ray of a child who swallowed something|O|foreign body.*(o?esoph)|(o?esoph).*foreign|\bcoin\b
+>A 4-year-old is drooling and refuses food. The X-ray is shown.
+R1|What do you see?|A round radio-opaque foreign body (coin) in the upper oesophagus
+R1|How do you know it is in the oesophagus and not the trachea?|It is face-on in the frontal view; in the trachea it lies edge-on
+R1|Where do foreign bodies lodge most often?|At the cricopharyngeal sphincter
+R1|How is it removed?|Rigid or flexible oesophagoscopy under general anaesthesia
+R1|How is a foreign body in the bronchus removed?|Rigid bronchoscopy
+P2|Which object needs removal within hours, and what is its X-ray sign?|Button battery; double rim (halo) sign on the frontal view
+P1|Name one complication.|Perforation with mediastinitis
+@achalasia|ENT|Barium swallow 1|O|achalasia|barium swallow
+>A 35-year-old has difficulty swallowing both solids and liquids. The barium swallow is shown.
+R1|What is the sign?|Bird's beak: smooth narrowing of the lower oesophagus with dilatation above
+R1|What is the diagnosis?|Achalasia of the cardia
+P1|What is the basic defect?|Loss of ganglion cells of the myenteric plexus, so the lower sphincter does not relax
+R1|What is the gold standard test?|Oesophageal manometry
+R2|Name three treatments.|Heller myotomy with fundoplication, pneumatic dilatation, botulinum toxin, per-oral endoscopic myotomy
+R1|Give two indications for a barium swallow.|Dysphagia, suspected pouch, stricture or motility disorder
+P1|Which cancer risk is increased?|Squamous cell carcinoma of the oesophagus
+@bppv|ENT|Spinning on turning in bed|UO|\bBPPV\b|vertigo|positional
+>A 50-year-old woman has brief spinning each time she turns over in bed. Hearing is normal.
+R1|What is the diagnosis?|Benign paroxysmal positional vertigo
+R1|What causes it?|Loose otoconia in the posterior semicircular canal
+R1|Which test confirms it?|Dix-Hallpike manoeuvre
+R1|What is the treatment?|Epley manoeuvre
+R2|Name three differentials.|Ménière disease, vestibular neuritis, labyrinthitis, posterior circulation stroke, vestibular migraine
+R2|What will you ask in a vertigo history?|Duration and triggers of attacks, hearing loss, tinnitus, ear fullness, discharge, headache, neurological symptoms, drugs, trauma
+P1|Describe the nystagmus.|Torsional and upbeating, starts after a delay, lasts under a minute, and tires on repetition
+@adenoid_xray|ENT|Lateral X-ray of a child's neck|UO|adenoid(?! curet)
+>An 8-year-old breathes through the mouth, snores and has repeated ear pain. The X-ray is shown.
+R1|What is this view?|Lateral soft tissue X-ray of the nasopharynx
+R1|What does it show?|Enlarged adenoid narrowing the nasopharyngeal airway
+R2|Describe adenoid facies.|Open mouth, long face, pinched nose, high-arched palate, crowded upper teeth, dull look
+R2|Name three complications.|Otitis media with effusion, sinusitis, sleep apnoea, failure to thrive
+R1|What is the medical treatment?|Nasal steroid spray, treat allergy and infection
+R1|What is the surgical treatment?|Adenoidectomy, with grommets if there is glue ear
+@sinusitis|ENT|X-ray of the sinuses|O|waters?'? ?view|sinusitis|\bPNS\b
+>A patient has facial pain and thick nasal discharge for ten days. The sinus image is shown.
+R1|Which plain X-ray view shows the maxillary sinuses best?|Waters view (occipitomental)
+R1|What is the finding?|Opacity or fluid level in the maxillary sinus
+R1|What is the diagnosis?|Maxillary sinusitis
+R2|What is the medical treatment?|Co-amoxiclav, nasal steroid, saline rinses, short-term decongestant, analgesia
+R1|What is the surgical treatment?|Functional endoscopic sinus surgery (antral lavage in the past)
+P1|Name the commonest bacterium.|Streptococcus pneumoniae
+R2|Name three complications.|Orbital cellulitis or abscess, meningitis, brain abscess, cavernous sinus thrombosis, osteomyelitis
+P1|What is the best imaging before surgery?|CT of the paranasal sinuses
+@rhinolith|ENT|One-sided foul nasal discharge|UO|rhinolith|rinoloth|rinolith
+>A patient has had one-sided nasal block with foul discharge for a year. Probing gives a gritty feel.
+R1|What is the diagnosis?|Rhinolith
+R1|How does it form?|Calcium and magnesium salts deposit around a retained foreign body or clot
+R1|In which age group are nasal foreign bodies common?|Children of 3 to 5 years
+R1|In which adults is it seen?|Those with intellectual disability
+R1|Which investigation is done?|X-ray or CT of the nose, which shows a dense mass
+R1|What is the treatment?|Removal under general anaesthesia
+P1|What should one-sided foul discharge in a child suggest?|A nasal foreign body until proven otherwise
+@laryngomalacia|ENT|Noisy breathing in an infant|U|laryngomal
+>A 6-week-old has noisy breathing that is worse on feeding and lying on the back. The larynx is shown.
+R1|What is the diagnosis?|Laryngomalacia
+R1|What is the typical shape of the epiglottis?|Omega-shaped
+R1|What type of stridor is heard?|Inspiratory
+R1|What position improves it?|Prone
+R1|What is the treatment?|Reassurance, as it settles by 18 to 24 months; supraglottoplasty if there is severe obstruction or poor growth
+P1|How is it confirmed?|Flexible laryngoscopy in the awake infant
+@npc|ENT|Neck lump with one-sided deafness|U|nasopharyngeal carc
+>A 50-year-old man has a blocked nose with blood-stained discharge, one-sided deafness and a neck lump.
+R1|What is the most likely diagnosis?|Nasopharyngeal carcinoma
+R1|Which virus is linked to it?|Epstein-Barr virus
+R1|What is the commonest site of origin?|Fossa of Rosenmüller
+R2|Which investigations will you do?|Nasal endoscopy with biopsy, MRI or CT with contrast, PET-CT for staging
+R1|What is the treatment?|Radiotherapy, with chemotherapy in advanced disease
+P1|Why is there deafness?|Eustachian tube blockage causes otitis media with effusion
+P2|What is Trotter's triad?|Conductive deafness, facial pain in the trigeminal area and palatal palsy, all on one side
+@otitis_externa|ENT|Painful ear canal|U|otitis ext
+>A swimmer has severe ear pain, worse on moving the pinna. The ear canal is shown.
+R1|What is the diagnosis?|Acute diffuse otitis externa
+R1|Name two causative organisms.|Pseudomonas aeruginosa, Staphylococcus aureus
+R2|What is the treatment?|Aural toilet, topical antibiotic with steroid drops, a wick if the canal is closed, analgesia, keep dry
+P1|What does black, spore-like debris suggest?|Otomycosis (Aspergillus niger)
+P2|Who gets malignant otitis externa and how is it treated?|Elderly diabetics; prolonged IV antipseudomonal antibiotics with glucose control
+P1|Which nerve is affected first in the malignant form?|Facial nerve
+@retropharyngeal|ENT|Lateral neck X-ray|O|retropharyn
+>A 3-year-old has fever, drooling and a stiff neck. The lateral neck X-ray is shown.
+R1|What does the X-ray show?|Widened prevertebral soft tissue shadow
+R1|What is the diagnosis?|Retropharyngeal abscess
+R1|What is the usual cause in children?|Suppuration of retropharyngeal lymph nodes after a throat infection
+P1|And in adults with a slow course?|Tuberculosis of the cervical spine
+R2|What is the treatment?|Secure the airway, IV antibiotics, incision and drainage through the mouth
+R2|Name two complications.|Airway obstruction, rupture with aspiration, mediastinitis
+P1|What is the normal prevertebral width at C2 and C6?|Up to 7 mm at C2 and 14 mm at C6 in a child
+@mastoiditis|ENT|Swelling behind the ear|O|mastoid
+>A child with ear discharge has fever and a tender swelling behind the ear.
+R1|What is the diagnosis?|Acute mastoiditis (with subperiosteal abscess if fluctuant)
+R1|How is the pinna displaced?|Forwards, downwards and outwards
+R1|Which X-ray view shows the mastoid?|Law view (lateral oblique); it shows clouding of air cells
+R1|Which imaging is best?|Contrast CT of the temporal bone and brain
+R2|What is the treatment?|IV antibiotics, myringotomy, cortical mastoidectomy with drainage if no response
+R2|Name four intracranial complications.|Meningitis, extradural or subdural abscess, brain abscess, lateral sinus thrombosis, otitic hydrocephalus
+P1|What is an abscess along the sternomastoid called?|Bezold abscess
+@epiglottitis|ENT|Child sitting forward and drooling|O|epiglottit|thumb
+>A 4-year-old has high fever, drooling and stridor and sits leaning forward. The X-ray is shown.
+R1|What is the sign on the lateral neck X-ray?|Thumb sign
+R1|What is the diagnosis?|Acute epiglottitis
+R1|Name the classic organism.|Haemophilus influenzae type b
+R1|What must you not do?|Do not examine the throat with a tongue depressor or lay the child down
+R2|What is the management?|Keep calm with oxygen, call anaesthetist and ENT, intubate in theatre, IV ceftriaxone
+P1|How does croup differ on X-ray and by cause?|Steeple sign; parainfluenza virus
+@diphtheria|ENT|Grey membrane in the throat|O|diphther
+>An unvaccinated child has fever, a "bull neck" and the throat shown.
+R1|What is the diagnosis?|Diphtheria
+R1|Describe the membrane.|Grey-white, firmly attached, bleeds when removed
+R1|Name the organism and the culture medium.|Corynebacterium diphtheriae; Löffler serum or tellurite agar
+R2|What is the treatment?|Diphtheria antitoxin at once, with penicillin or erythromycin, isolation, airway care
+R2|Name two complications.|Myocarditis, palatal and peripheral nerve palsies, airway obstruction
+P1|How does the toxin act?|It inactivates elongation factor 2 and stops protein synthesis
+P1|What is given to contacts?|Throat swab, erythromycin and a vaccine booster
+@pharyngeal_pouch|ENT|Barium swallow 2|O|zenker|pharyngeal pouch
+>A 70-year-old brings back undigested food and has bad breath and gurgling in the neck.
+R1|What is the diagnosis?|Zenker diverticulum (pharyngeal pouch)
+R1|Through which weak area does it bulge?|Killian dehiscence, between thyropharyngeus and cricopharyngeus
+R1|Which test confirms it?|Barium swallow
+P1|Why is blind endoscopy risky?|It may perforate the pouch
+R1|What is the treatment?|Endoscopic stapling or open excision with cricopharyngeal myotomy
+P1|Name one complication.|Aspiration pneumonia, weight loss, rarely carcinoma
+@oesophageal_web|ENT|Dysphagia with iron deficiency|O|plum+[eo]r
+>A pale 45-year-old woman has difficulty swallowing solids. The barium swallow is shown.
+R1|What is the diagnosis?|Plummer-Vinson (Paterson-Brown-Kelly) syndrome
+R1|Give its triad.|Dysphagia from an upper oesophageal web, iron deficiency anaemia, glossitis or angular stomatitis
+R2|What is the treatment?|Iron replacement and endoscopic dilatation of the web
+R1|What cancer risk does it carry?|Post-cricoid or upper oesophageal squamous cell carcinoma
+P1|What nail change may be seen?|Koilonychia
+@nasal_fracture|ENT|Deformed nose after a blow|U|nasal (bone )?fracture|fractur.*nas|nas.*fractur
+>A man was hit on the nose. The image is shown.
+R1|What is the diagnosis?|Fracture of the nasal bones
+R1|What must be excluded at first examination?|Septal haematoma
+R1|When is it reduced?|Before swelling, or at 5 to 7 days and within 2 weeks
+R1|Which instruments are used?|Walsham forceps for the bones and Asch forceps for the septum
+P1|What does clear watery discharge suggest?|CSF leak from a fracture of the cribriform plate (test for beta-2 transferrin)
+@submucous_fibrosis|ENT|Cannot open the mouth fully|O|submucous
+>A young man who chews gutka cannot open his mouth fully and has burning with spicy food.
+R1|What is the diagnosis?|Oral submucous fibrosis
+R1|What is the main cause?|Areca nut (chaliya, gutka, paan)
+R1|What do you find on examination?|Pale, stiff mucosa with fibrous bands and reduced mouth opening
+R1|Why is it important?|It is premalignant, with a risk of squamous cell carcinoma
+R2|What is the treatment?|Stop areca nut, iron and vitamins, local steroid with hyaluronidase, mouth-opening exercises, surgical release of bands
+@neck_midline|ENT|Midline neck swelling in a child|O|thyroglossal|thyroid cyst|branchial
+>A 6-year-old has a midline neck swelling that moves up when the tongue is put out.
+R1|What is the diagnosis?|Thyroglossal duct cyst
+R1|Why does it move with tongue protrusion?|It is attached to the foramen caecum of the tongue by the duct
+R1|What is the operation?|Sistrunk operation: remove the cyst, the tract and the middle of the hyoid bone
+P1|What must be checked before surgery?|Ultrasound to confirm a normal thyroid gland
+P1|Name one complication.|Infection with fistula; rarely papillary carcinoma
+PM2|Match the neck cyst.|Thyroglossal cyst=Midline;Branchial cyst=Anterior border of the upper sternomastoid
+@cholesteatoma|ENT|Foul ear discharge|O|cholesteat|atticoantral
+>A patient has scanty, foul-smelling ear discharge. The otoscopic view is shown.
+R1|What is the diagnosis?|Cholesteatoma (unsafe CSOM)
+R1|What is a cholesteatoma?|A sac of keratinising squamous epithelium in the middle ear that erodes bone
+R1|Where is the defect in the drum?|Attic or posterosuperior margin
+R2|Name four complications.|Facial palsy, labyrinthine fistula, mastoiditis, meningitis, brain abscess, sinus thrombosis
+R1|What is the treatment?|Mastoidectomy to make the ear safe and dry
+P1|What does the fistula test show?|Vertigo and nystagmus on pressing the tragus
+@deviated_septum|ENT|One-sided nasal block|O|deviated|\bDNS\b
+>A young adult has had one-sided nasal block since a childhood injury. The CT is shown.
+R1|What is the diagnosis?|Deviated nasal septum
+R1|What happens to the opposite inferior turbinate?|Compensatory hypertrophy
+R1|What is the treatment of choice?|Septoplasty, if it causes symptoms
+R2|Name three effects of a deviated septum.|Nasal block, sinusitis, epistaxis, headache, snoring
+P1|Which test shows block at the nasal valve?|Cottle test
+@laryngeal_papilloma|ENT|Hoarse child with warty growths|O|papillo?ma
+>A 4-year-old is hoarse and getting breathless. The larynx is shown.
+R1|What is the diagnosis?|Recurrent respiratory (juvenile laryngeal) papillomatosis
+R1|Name the cause.|Human papillomavirus types 6 and 11
+P1|How is it usually acquired?|From the mother during vaginal birth
+R1|What is the treatment?|Repeated microlaryngoscopic removal with microdebrider or CO2 laser
+P1|Why should tracheostomy be avoided if possible?|It can seed papillomas down the airway
+P1|Which vaccine may reduce it?|HPV vaccine
+@tuning_fork|ENT|Tuning fork tests|O|tuning|rinne|weber test
+>You are asked to perform and interpret tuning fork tests.
+R1|Which fork is preferred?|512 Hz
+R1|How do you do the Rinne test?|Compare the fork beside the ear canal (air) with the fork on the mastoid (bone)
+R1|How do you do the Weber test?|Place the fork on the midline of the forehead and ask where it is heard
+RM3|Match the findings to the right ear.|Rinne negative right, Weber to right=Conductive loss right;Rinne positive right, Weber to left=Sensorineural loss right;Rinne positive both, Weber central=Normal hearing
+P1|What is a false negative Rinne?|In a dead ear, bone conduction is heard by the other ear
+P1|What does the absolute bone conduction test compare?|The patient's bone conduction with the examiner's
+@ear_exam|ENT|Observed station: examine the ear|O|ear exam|exam.* ears?\b
+>Examine this patient's ear and present your findings.
+R1|How do you begin?|Introduce yourself, confirm identity, explain, take consent, wash hands, sit at the patient's level, start with the better ear
+R2|What do you inspect and palpate?|Pinna, mastoid, scars, discharge, swelling; tragal and mastoid tenderness
+R1|How is the canal straightened?|Pull the pinna up and back in adults, down and back in infants
+R2|What do you note on the eardrum?|Colour, cone of light, handle of malleus, perforation, retraction, bulging, attic, mobility
+R2|How do you complete the examination?|Rinne and Weber tests, facial nerve, fistula test, balance tests, then nose and throat
+@nose_exam|ENT|Observed station: examine the nose|O|nose.*exam|exam.*nose
+>Examine this patient's nose and paranasal sinuses.
+R2|What do you look for outside the nose?|Deformity, swelling, scars, skin changes; lift the tip to see the vestibule
+R1|How do you test patency?|Cold spatula test or cotton-wool test on each side
+R2|What do you see on anterior rhinoscopy?|Septum, inferior and middle turbinates and meatuses, Little's area, polyps, discharge
+R1|How are the sinuses examined?|Press over the cheeks (maxillary), above the inner eye (frontal) and between the eyes (ethmoid)
+R1|How do you finish?|Posterior rhinoscopy or endoscopy, smell test, ears, throat and neck nodes
+@oral_exam|ENT|Observed station: examine the mouth and throat|O|oral cavity ?exam|oral exam|examination of oral|throat exam
+>Examine this patient's oral cavity and oropharynx.
+R1|What do you need?|Good light, two tongue depressors, gloves
+R2|List the areas in order.|Lips, teeth and gums, buccal mucosa, tongue (top, sides, under surface), floor of mouth, palate, tonsils, posterior pharyngeal wall
+R1|Opposite which tooth does the parotid duct open?|Upper second molar
+R1|Which nerves are tested by "aah" and by tongue protrusion?|Vagus (with glossopharyngeal); hypoglossal
+R1|How do you finish?|Bimanual palpation of the floor of mouth, then neck nodes
+P1|What will you ask about habits?|Smoking, paan, chaliya, gutka, naswar and alcohol
+@neck_exam|ENT|Observed station: examine the neck|O|neck.*exam|exam.*neck|lymph node|neck swelling
+>Examine this patient's neck lump.
+R2|What do you look for on inspection?|Site, size, skin, scars; movement with swallowing and tongue protrusion
+R1|How do you palpate the nodes?|From behind with the neck slightly flexed, level by level
+RM5|Match the nodal level.|Level I=Submental and submandibular;Level II=Upper jugular;Level III=Middle jugular;Level IV=Lower jugular;Level V=Posterior triangle
+R2|What features of a lump do you describe?|Site, size, shape, surface, edge, consistency, tenderness, mobility, fluctuation, transillumination, pulsation
+R1|What do a hard node and matted nodes suggest?|Hard: metastasis. Matted: tuberculosis
+R1|How do you complete the examination?|Examine the ENT areas, scalp, thyroid, and other node groups; request ultrasound with FNAC
+@ear_discharge_hx|ENT|Observed station: history of ear discharge|O|ear discharge|discharge history|EAR HISTORY
+>Take a history from a patient with ear discharge.
+R2|What will you ask about the discharge?|Side, onset, duration, amount, colour, smell, blood, constant or on-and-off
+R2|Which associated symptoms matter?|Hearing loss, pain, tinnitus, vertigo, fever, headache, facial weakness
+R1|Which past history matters?|Previous ear infections, surgery, trauma, water entry, diabetes, allergy
+RM3|Match the discharge with the cause.|Scanty and foul=Cholesteatoma;Profuse, mucoid, odourless=Mucosal CSOM;Clear and watery after head injury=CSF leak
+R1|How is CSOM defined?|Ear discharge through a perforated drum for more than 2 to 6 weeks
+@hoarseness_hx|ENT|Observed station: history of hoarseness|O|hoarse
+>Take a history from a man with hoarseness of voice for two months.
+R2|What will you ask about the hoarseness?|Onset, duration, constant or variable, voice use, preceding cold or surgery
+R2|Which red flags will you ask for?|Dysphagia, pain, referred ear pain, stridor, neck lump, weight loss, coughing blood
+R1|Which habits matter?|Smoking, alcohol, paan, chaliya, gutka
+R2|Name four causes.|Laryngitis, vocal nodules or polyp, laryngeal carcinoma, recurrent laryngeal nerve palsy, reflux, hypothyroidism
+R1|What is the key next step?|Laryngoscopy, with biopsy of any suspicious lesion
+P1|Which recurrent laryngeal nerve is affected more often, and why?|The left, because of its longer course in the chest
+@epistaxis_hx|ENT|Observed station: nose bleeding|O|epistaxis
+>Take a history from a patient with nose bleeds.
+R2|What will you ask about the bleeding?|Side, front or back, amount, duration, frequency, trigger
+R2|What other history matters?|Trauma, nose picking, hypertension, bleeding disorder, liver disease, aspirin or anticoagulants, family history
+R2|What is the first aid?|Sit up and lean forward, pinch the soft part of the nose for 10 to 15 minutes, spit out blood, ice
+R1|What if it continues?|Cautery of the bleeding point with silver nitrate, then anterior packing
+P1|Which artery is ligated for posterior bleeding?|Sphenopalatine artery
+P1|Name one serious risk of a posterior pack.|Hypoxia, aspiration, toxic shock syndrome
+@throat_pain_hx|ENT|Observed station: sore throat in a child|O|throat pain|sore throat|tonsillitis
+>Take a history from the mother of a child with repeated sore throats.
+R2|What will you ask about each attack?|Fever, difficulty swallowing, neck swelling, cough, number of attacks each year, days of school missed
+R1|Why may the ear hurt?|Referred pain through the glossopharyngeal nerve
+R1|Which snoring symptoms matter?|Mouth breathing, pauses in breathing, daytime sleepiness
+R2|What is the usual frequency for tonsillectomy?|7 or more attacks in 1 year, 5 a year for 2 years, or 3 a year for 3 years
+R2|Name two non-infective complications of streptococcal tonsillitis.|Rheumatic fever and post-streptococcal glomerulonephritis
+P1|Which antibiotic is avoided if glandular fever is possible?|Amoxicillin or ampicillin (rash)
+@nasal_block_hx|ENT|Observed station: history of nasal obstruction|O|nasal obstruct
+>Take a history from a patient with nasal obstruction.
+R2|What will you ask about the block?|One or both sides, constant or changing, seasonal, onset, trauma
+R2|Which associated symptoms matter?|Discharge, bleeding, sneezing, itching, loss of smell, facial pain, snoring
+R1|Which history suggests allergy?|Sneezing, itching and watery discharge with asthma or eczema
+R2|Which findings suggest a tumour?|One-sided block, blood-stained discharge, facial swelling, neck lump, double vision
+P1|What is rhinitis medicamentosa?|Rebound congestion from overuse of decongestant nasal drops
+@ear_microscope|ENT|Operating microscope|O|microscope
+>You are asked about the microscope used in ENT.
+R2|Name three uses.|Examination and suction clearance of the ear, myringotomy and grommets, myringoplasty, mastoid and stapes surgery, microlaryngeal surgery
+R1|What are its two advantages?|Magnified three-dimensional view and both hands free
+P1|What focal length lens is used for the ear and for the larynx?|200 to 250 mm for the ear, 400 mm for the larynx
+R1|How do myringoplasty and tympanoplasty differ?|Myringoplasty repairs the drum only; tympanoplasty also deals with the middle ear and ossicles
+P1|Which graft is used most?|Temporalis fascia

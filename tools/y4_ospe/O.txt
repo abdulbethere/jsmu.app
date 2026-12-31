@@ -1,0 +1,427 @@
+@retinoscope|Ophthalmology|Eye instruments: matching|UO|retinoscop|ophthalmoscope
+>Match each instrument with its use, then answer on the two ophthalmoscopes.
+RM5|Match the instrument with its use.|Retinoscope=Objective refraction;Direct ophthalmoscope=Magnified view of the central fundus;Indirect ophthalmoscope=Wide view of the peripheral retina;Slit lamp=Magnified view of the anterior segment;Goldmann tonometer=Intraocular pressure
+R2|How do the images of the two ophthalmoscopes differ?|Direct: erect, virtual, about 15 times, 2D, small field. Indirect: inverted, real, 3 to 5 times, 3D, wide field
+R1|Which lens is commonly used with the indirect ophthalmoscope?|+20 D condensing lens
+P1|Which is better for retinal detachment?|Indirect ophthalmoscopy
+P1|Which eye do you use to examine the patient's right eye with the direct ophthalmoscope?|Your right eye, holding it in your right hand
+@tonometer|Ophthalmology|Measuring eye pressure|U|tonomet|schiotz|applanation
+>You are asked about instruments that measure intraocular pressure.
+R1|What is the normal intraocular pressure?|10 to 21 mmHg
+RM2|Match the tonometer with its principle.|Schiotz=Indentation;Goldmann=Applanation
+R1|Which is the gold standard?|Goldmann applanation tonometer
+R1|What is needed before Goldmann tonometry?|Topical anaesthetic and fluorescein, with cobalt blue light
+P1|Which corneal factor alters the reading?|Central corneal thickness: thick corneas read falsely high
+R1|Give one indication and one contraindication.|Indication: glaucoma. Contraindication: open globe injury or corneal ulcer
+P1|Which law underlies applanation?|Imbert-Fick law
+@ishihara|Ophthalmology|Plate test|UO|ishihara|colou?r (vision|blind)
+>The plate shown is used at 75 cm in good light.
+R1|Name the test.|Ishihara test
+R1|What does it test?|Colour vision, mainly red-green defects
+R1|How is congenital red-green blindness inherited?|X-linked recessive
+R2|Name two acquired causes of poor colour vision.|Optic neuritis, ethambutol toxicity, macular disease, optic atrophy
+P1|Which cells detect colour?|Cones
+P1|What is a person with absent green cones called?|Deuteranope
+@snellen|Ophthalmology|Vision chart and pinhole|UO|snellen|pin ?hole|visual acuity
+>You are asked to check this patient's visual acuity.
+R1|Name the chart.|Snellen chart
+R1|At what distance is it read, and why?|6 metres, because rays are nearly parallel and accommodation is relaxed
+R1|What does 6/18 mean?|The patient reads at 6 m what a normal eye reads at 18 m
+R2|List the steps if the top line cannot be read.|Move closer to 3 m then 1 m, then counting fingers, hand movements, perception and projection of light
+R1|What does improvement with a pinhole mean?|The poor vision is due to a refractive error
+P1|What if vision gets worse with the pinhole?|Suspect central lens opacity or macular disease
+P1|How is vision tested in an illiterate patient?|Tumbling E or Landolt C chart
+@retina_match|Ophthalmology|Fundus and retina: matching|U|retinitis pigment.*|retina match|vitreous h
+>Match each condition with its feature.
+RM5|Match the condition.|Retinitis pigmentosa=Night blindness with bone-spicule pigment;Retinoblastoma=White pupil in a child;Vitreous haemorrhage=Sudden floaters with loss of red reflex;Central retinal artery occlusion=Cherry red spot;Central retinal vein occlusion=Flame haemorrhages in all quadrants
+R1|What is the commonest cause of vitreous haemorrhage in adults?|Proliferative diabetic retinopathy
+R1|Which scan is done when the fundus cannot be seen?|B-scan ultrasound
+P1|Which operation clears a persistent vitreous haemorrhage?|Pars plana vitrectomy
+P1|How does retinal detachment present?|Flashes, floaters and a curtain over the vision
+@retinitis_pigmentosa|Ophthalmology|Night blindness in a young adult|UO|\bRP\b|retinitis pig
+>A 20-year-old has trouble seeing at night. His parents are cousins. The fundus is shown.
+R1|What is the diagnosis?|Retinitis pigmentosa
+R2|Give the triad of fundus signs.|Bone-spicule pigmentation, thin arterioles, waxy pale disc
+R1|What is the field defect?|Ring scotoma leading to tunnel vision
+P1|Which test confirms it?|Electroretinogram (reduced or absent)
+R2|What will you tell him in counselling?|It is inherited and slowly progressive with no cure at present; low-vision aids, no night driving, genetic counselling, screen relatives, regular follow-up
+P1|Name two associated syndromes.|Usher (deafness), Laurence-Moon or Bardet-Biedl, Refsum
+P1|Which cells die first?|Rods
+@retinoblastoma|Ophthalmology|White pupil in a child|UO|retinoblast|leu[ck]ocor|\bRB\b
+>A 2-year-old has the appearance shown in family photographs.
+R1|What is this sign called?|Leukocoria (white pupillary reflex)
+R1|What must be excluded first?|Retinoblastoma
+R2|Name three other causes.|Congenital cataract, retinopathy of prematurity, Coats disease, persistent fetal vasculature, toxocariasis
+R1|Which gene is involved?|RB1 on chromosome 13q14
+R2|Which investigations will you do?|Examination under anaesthesia, B-scan ultrasound (calcification), MRI of orbits and brain. Do not biopsy
+P1|What is the typical histology?|Flexner-Wintersteiner rosettes
+R2|How is it treated?|Chemotherapy with laser or cryotherapy to save the eye; enucleation for advanced disease
+P1|Which later cancer are survivors at risk of?|Osteosarcoma
+@dendritic|Ophthalmology|Corneal ulcer stained with dye|UO|dendrit|\bHSV\b|herpes simplex
+>A patient has a painful, watery, red eye. The cornea stained with fluorescein is shown.
+R1|What is the lesion?|Dendritic ulcer
+R1|Which organism causes it?|Herpes simplex virus type 1
+R1|What happens to corneal sensation?|It is reduced
+R1|What is the treatment?|Aciclovir 3% ointment five times daily (or ganciclovir gel)
+R1|Which drug must be avoided?|Topical corticosteroid (it leads to a geographic ulcer)
+PM3|Match the feature with HSV or VZV.|Branching ulcer with terminal bulbs=Herpes simplex;Pseudodendrites without true bulbs=Varicella zoster;Skin rash along a dermatome=Varicella zoster
+P1|What colour does fluorescein give under cobalt blue light?|Bright green
+@hzo|Ophthalmology|Rash on one side of the forehead|UO|\bHZO\b|zoster
+>A 65-year-old has the painful rash shown with a red eye.
+R1|What is the diagnosis?|Herpes zoster ophthalmicus
+R1|Which nerve is involved?|Ophthalmic division of the trigeminal nerve
+R1|What is Hutchinson's sign?|Vesicles on the side or tip of the nose, which predict eye involvement (nasociliary nerve)
+R2|Name three eye complications.|Keratitis, uveitis, scleritis, raised pressure, cranial nerve palsy, optic neuritis
+R1|What is the treatment?|Oral aciclovir 800 mg five times a day for 7 to 10 days, within 72 hours
+P1|What is the commonest long-term problem?|Post-herpetic neuralgia
+@corneal_ulcer|Ophthalmology|Red eye with a white level in front of the iris|UO|hypopyon|corneal ulcer|bacterial kerat
+>A farmer has a painful red eye with a corneal opacity after injury. The eye is shown.
+R1|What is the white level in the anterior chamber?|Hypopyon (a layer of pus cells)
+R1|What is the diagnosis?|Infective corneal ulcer (microbial keratitis)
+R2|Which investigations will you do?|Corneal scraping for Gram stain, KOH mount and culture; fluorescein stain
+R2|What is the treatment?|Intensive topical antibiotics (fortified cefazolin with tobramycin, or a fluoroquinolone), cycloplegic, analgesia; no steroid or patching
+R2|Which features suggest a fungal ulcer?|Injury with plant matter, dry grey surface, feathery edges, satellite lesions; treat with natamycin
+R1|Name two complications.|Perforation with iris prolapse, endophthalmitis, corneal scar, secondary glaucoma
+P1|Which organism is typical in contact lens wearers?|Pseudomonas aeruginosa
+@acanthamoeba|Ophthalmology|Contact lens wearer with severe pain|O|acanth|contact lens
+>A contact lens wearer who swims with lenses in has pain far worse than the signs suggest.
+R1|What is the likely organism?|Acanthamoeba
+R1|What is the typical late corneal sign?|Ring infiltrate
+P1|What is the early sign along the nerves?|Radial perineuritis
+R1|How is it confirmed?|Corneal scrape on non-nutrient agar with E. coli, or confocal microscopy
+R1|What is the treatment?|Topical polyhexamethylene biguanide (PHMB) or chlorhexidine, with propamidine, for months
+R2|What advice prevents it?|No tap water on lenses, no swimming or sleeping in lenses, wash hands, change the case and solution regularly
+@conjunctivitis_match|Ophthalmology|Conjunctivitis: matching|U|conjunctivit
+>Match each type of conjunctivitis with its features.
+RM5|Match the type.|Bacterial=Thick yellow-green discharge, lids stuck together;Viral=Watery discharge, follicles, node in front of the ear;Allergic=Itching with ropy discharge and papillae;Gonococcal neonatal=Profuse pus in the first days of life;Chlamydial neonatal=Discharge at 1 to 2 weeks of life
+R1|What is the commonest cause of viral conjunctivitis?|Adenovirus
+R1|What is the treatment of bacterial conjunctivitis?|Topical chloramphenicol or a fluoroquinolone, with lid hygiene
+P1|Why is gonococcal conjunctivitis an emergency?|It can penetrate an intact cornea and perforate it
+P2|How is a red eye of conjunctivitis told apart from anterior uveitis?|Conjunctivitis: redness away from the limbus, normal pupil and vision. Uveitis: ciliary redness, small pupil, photophobia, reduced vision
+@vkc|Ophthalmology|Itchy eyes in a boy each summer|O|\bVKC\b|vernal|spring catarrh
+>A 10-year-old boy has severe itching each summer. The everted upper lid is shown.
+R1|What is the diagnosis?|Vernal keratoconjunctivitis (spring catarrh)
+R1|What is seen on the upper tarsal conjunctiva?|Giant cobblestone papillae
+R1|What type of hypersensitivity is it?|Mainly type I (IgE mediated), with type IV
+P1|Name the white dots at the limbus.|Horner-Trantas dots (eosinophils)
+R1|Name the corneal ulcer that may form.|Shield ulcer
+R2|What is the treatment?|Cold compresses, avoid allergens, mast cell stabiliser or olopatadine; short steroid course under supervision; ciclosporin drops
+P1|Which corneal disease is linked to eye rubbing?|Keratoconus
+@lid_lumps|Ophthalmology|Lump in the eyelid|UO|chalazi
+>A patient has had a painless lump in the eyelid for a month.
+R1|What is the diagnosis?|Chalazion
+R1|What is it?|Chronic lipogranulomatous inflammation of a blocked meibomian gland
+R2|What is the treatment?|Warm compresses and lid massage; incision and curettage, or steroid injection, if it persists
+R1|How is the incision made on the conjunctival side?|Vertically, to spare neighbouring glands
+RM2|Match the lid swelling.|Chalazion=Painless, away from the lid margin;Stye=Painful, at a lash follicle
+P1|What should a chalazion that keeps coming back in an old patient suggest?|Sebaceous gland carcinoma: send for histology
+P1|Which refractive error may a large one cause?|Astigmatism
+@stye|Ophthalmology|Painful swelling at the lid margin|UO|stye|hordeol
+>A student has a red, painful swelling at the edge of the eyelid.
+R1|What is the diagnosis?|Stye (external hordeolum)
+R1|Which glands are infected?|Glands of Zeis or Moll at a lash follicle
+R1|Which organism causes it?|Staphylococcus aureus
+R2|What is the treatment?|Hot compresses, remove the lash, topical antibiotic; oral antibiotic if cellulitis
+P1|How is an internal hordeolum different?|It is an acute infection of a meibomian gland within the tarsal plate
+P1|What should recurrent styes make you check?|Blood glucose, blepharitis and refractive error
+@blepharitis|Ophthalmology|Crusted, sore lid margins|U|blephar(?!oplas)
+>A patient has burning eyes with crusts on the lashes each morning.
+R1|What is the diagnosis?|Blepharitis
+RM2|Match the type.|Anterior blepharitis=Staphylococcal or seborrhoeic disease at the lash bases;Posterior blepharitis=Meibomian gland dysfunction
+R2|What is the treatment?|Lid hygiene with warm compresses and dilute baby shampoo, antibiotic ointment, tear drops; oral doxycycline for posterior disease
+P1|Name two complications.|Stye, chalazion, trichiasis, loss of lashes, dry eye, marginal keratitis
+P1|Which skin disease goes with posterior blepharitis?|Acne rosacea
+@angle_closure|Ophthalmology|Sudden painful red eye with haloes|UO|angle.?clos|closed angle|\bPACG\b
+>A 60-year-old woman has sudden severe eye pain, vomiting and haloes round lights. The eye is shown.
+R1|What is the diagnosis?|Acute angle-closure glaucoma
+R2|Give four signs.|Red eye, hazy cornea, fixed mid-dilated oval pupil, shallow anterior chamber, stony hard eye, reduced vision
+R2|What is the emergency treatment?|IV acetazolamide 500 mg, topical timolol and apraclonidine, topical steroid, pilocarpine once pressure falls, IV mannitol if needed
+R1|What is the definitive treatment?|Laser peripheral iridotomy to both eyes
+P1|Which refractive error predisposes?|Hypermetropia
+P1|Which drops must be avoided?|Mydriatics such as atropine
+R1|Which instrument views the angle?|Gonioscope
+@open_angle|Ophthalmology|Optic disc in a patient with field loss|UO|open.?angle|\bPOAG\b|glaucoma|cupping|timolol
+>A 62-year-old is found to have raised eye pressure. The optic disc is shown.
+R1|What is the disc change?|Increased cupping, with a cup-to-disc ratio above 0.5
+R1|What is the diagnosis?|Primary open-angle glaucoma
+R2|Which three tests are needed?|Tonometry, gonioscopy, perimetry (and OCT of the nerve fibre layer)
+R1|Name an early field defect.|Arcuate (Bjerrum) scotoma or nasal step
+RM4|Match the drug with its action.|Timolol=Reduces aqueous production;Latanoprost=Increases uveoscleral outflow;Pilocarpine=Opens the trabecular meshwork;Acetazolamide=Carbonic anhydrase inhibitor
+P1|Who should not get timolol?|Patients with asthma, heart block or bradycardia
+P1|Name one side effect of latanoprost.|Longer lashes, darker iris
+R1|Which operation is done when drops and laser fail?|Trabeculectomy
+@congenital_glaucoma|Ophthalmology|Large cloudy eyes in a baby|UO|congenital glaucoma|buphthal
+>A baby has large eyes, watering and dislike of light.
+R1|What is the diagnosis?|Primary congenital glaucoma
+R1|What is the large eye called?|Buphthalmos
+R1|Give the classic triad.|Watering, photophobia, blepharospasm
+P1|What are the breaks in Descemet's membrane called?|Haab striae
+P1|What is the basic defect?|Abnormal development of the trabecular meshwork
+R1|What is the treatment?|Surgery: goniotomy or trabeculotomy
+P1|Name one differential for watering in an infant.|Congenital nasolacrimal duct obstruction
+@episcleritis|Ophthalmology|Local redness of the white of the eye|U|episcl
+>A young woman has mild discomfort and a red patch on the eye. Vision is normal.
+R1|What is the diagnosis?|Episcleritis (nodular type if a mobile nodule is present)
+R1|Which bedside test separates it from scleritis?|Phenylephrine 2.5% drops: episcleral redness blanches, scleral does not
+R1|What is the treatment?|Usually clears by itself; cold compresses, lubricants, oral NSAID
+PM3|Match the feature.|Mild discomfort, bright red=Episcleritis;Severe boring pain, wakes at night=Scleritis;Bluish-red hue=Scleritis
+P1|Name one systemic association.|Rheumatoid arthritis, inflammatory bowel disease, gout
+@scleritis|Ophthalmology|Deep eye pain in rheumatoid arthritis|U|scleritis
+>A woman with long-standing rheumatoid arthritis has severe, boring eye pain that wakes her at night.
+R1|What is the diagnosis?|Scleritis (necrotising if there are white avascular areas)
+R1|What is the most common systemic association?|Rheumatoid arthritis
+P1|What is painless scleral thinning in rheumatoid arthritis called?|Scleromalacia perforans
+R2|Which investigations will you order?|ESR, CRP, rheumatoid factor, anti-CCP, ANA, ANCA, uric acid, chest X-ray, B-scan
+R2|What is the treatment?|Oral NSAID for mild disease; systemic steroid with immunosuppressant for necrotising disease
+P1|Which sign is seen on B-scan in posterior scleritis?|T-sign
+@corneal_fb|Ophthalmology|Metal worker with a gritty eye|UO|foreign body|rust ring
+>A welder felt something enter his eye while grinding. The eye is shown.
+R1|What is the diagnosis?|Corneal foreign body
+R1|What may remain after a metal particle is taken out?|Rust ring
+R2|How will you remove it?|Topical anaesthetic, lift off with a sterile needle at the slit lamp, then antibiotic drops and follow-up
+R1|What must be excluded after high-speed injury?|Intraocular foreign body: X-ray or CT of the orbit
+R1|Which imaging is contraindicated?|MRI, if a metallic foreign body is possible
+P1|How can it be prevented?|Protective goggles
+@hyphaema|Ophthalmology|Blood level in the eye after injury|UO|hyph(a)?ema
+>A boy was hit in the eye by a cricket ball. The eye is shown.
+R1|What is the diagnosis?|Traumatic hyphaema (blood in the anterior chamber)
+R2|What is the treatment?|Rest with head raised 30 to 45°, eye shield, cycloplegic and steroid drops, control pressure, avoid aspirin and NSAIDs
+R2|Name three complications.|Raised pressure, rebleed at 3 to 5 days, corneal blood staining, angle recession glaucoma
+P1|When is the blood washed out surgically?|Uncontrolled pressure, corneal staining, or a total hyphaema that does not clear
+P1|Which blood disorder must be asked about?|Sickle cell disease or trait
+@chemical_injury|Ophthalmology|Splash of cleaning fluid in the eye|O|chemical|alkali
+>A woman has had an alkaline cleaner splashed into her eye.
+R1|What is the first step?|Immediate and copious irrigation with water or saline for at least 30 minutes
+R1|When do you stop?|When the pH of the tear film is normal (7.0 to 7.4)
+R1|Which is worse, acid or alkali, and why?|Alkali: it dissolves tissue and penetrates deeper, while acid coagulates protein and forms a barrier
+R2|What is the further treatment?|Evert the lids and remove particles, topical antibiotic, cycloplegic, early steroid, vitamin C, lubricants
+P1|Which finding gives the worst outlook?|White (ischaemic) limbus from loss of stem cells
+R1|Name two late complications.|Symblepharon, corneal scarring, dry eye, glaucoma
+@lid_bcc|Ophthalmology|Ulcer on the lower eyelid|UO|basal cell|\bBCC\b|rodent
+>A 70-year-old farmer has a slow-growing ulcer with a pearly, rolled edge on the lower lid.
+R1|What is the diagnosis?|Basal cell carcinoma
+R1|What is the commonest site on the lids?|Lower lid, then the inner canthus
+R1|What is the main risk factor?|Ultraviolet light
+R1|Does it metastasise?|Very rarely; it invades locally
+R2|What is the treatment?|Excision with margin control (Mohs or frozen section) and lid reconstruction; radiotherapy if unfit
+P1|How does squamous cell carcinoma of the lid differ?|Faster growth, scaly or crusted, may spread to lymph nodes
+@lid_scc|Ophthalmology|Fast-growing growth on the eyelid|O|squamous
+>An elderly man has a rapidly growing, crusted, ulcerated mass on the eyelid.
+R1|What is the diagnosis?|Squamous cell carcinoma of the eyelid
+R1|What confirms it?|Biopsy
+P1|What is the key histological finding?|Keratin pearls with atypical squamous cells
+R1|Which nodes must be examined?|Preauricular and submandibular nodes
+R2|What is the treatment?|Wide excision with margin control and reconstruction; radiotherapy or exenteration for advanced disease
+P1|Which skin lesion may precede it?|Actinic keratosis
+@squint_eso|Ophthalmology|Child with an eye turned in|UO|esotrop|squint|hirschberg|accommodative
+>A 3-year-old has the eye position shown. Vision has not been tested before.
+R1|What is the diagnosis?|Esotropia (convergent squint)
+R1|Which light test estimates the angle?|Hirschberg corneal reflex test: each 1 mm shift is about 7° (15 prism dioptres)
+R1|Which test shows a manifest squint?|Cover-uncover test
+R1|Which refractive error causes accommodative esotropia?|Hypermetropia
+R2|What is the treatment?|Full cycloplegic refraction with glasses, patch the better eye for amblyopia, then surgery if squint remains
+R1|What is the main danger if untreated?|Amblyopia (lazy eye)
+P2|How do comitant and paralytic squints differ?|Comitant: same angle in all gazes, no diplopia. Paralytic: angle varies with gaze, diplopia, limited movement
+@squint_types|Ophthalmology|Squint: names and directions|U|hypertrop|hypotrop|exotrop|comitant
+>Match each term with the position of the eye.
+RM4|Match the deviation.|Esotropia=Eye turned in;Exotropia=Eye turned out;Hypertropia=Eye turned up;Hypotropia=Eye turned down
+P1|What is the difference between a tropia and a phoria?|A tropia is always present; a phoria appears only when fusion is broken (alternate cover test)
+PM3|Match the nerve palsy.|Third nerve=Eye down and out with ptosis;Fourth nerve=Eye up, worse on looking down and in;Sixth nerve=Eye turned in, cannot abduct
+P1|Which dangerous cause must be excluded in a painful third nerve palsy with a dilated pupil?|Posterior communicating artery aneurysm
+@uveitis|Ophthalmology|Red eye with a small pupil|UO|uveitis|iritis|synech
+>A young man with back stiffness has a painful red eye and photophobia.
+R1|What is the diagnosis?|Acute anterior uveitis
+RM4|Match the type with the site.|Anterior=Iris and ciliary body;Intermediate=Vitreous and pars plana;Posterior=Choroid and retina;Panuveitis=All layers
+R2|Name three signs on slit lamp.|Cells and flare, keratic precipitates, posterior synechiae, hypopyon, ciliary redness
+R1|Which HLA type is associated?|HLA-B27
+R2|What is the treatment?|Topical steroid (prednisolone acetate) and a cycloplegic (cyclopentolate or atropine)
+P1|Why is a cycloplegic given?|To relieve ciliary spasm and prevent or break synechiae
+P1|Name two complications.|Cataract, glaucoma, macular oedema
+@disc_swelling|Ophthalmology|Swollen optic disc|U|papill(o)?edema|papilloedema|papillitis
+>A patient has headache and brief blackouts of vision. The fundus is shown.
+R1|What is the finding?|Blurred, raised optic disc margins (papilloedema)
+RM4|Match the feature.|Both eyes, vision normal early=Papilloedema;One eye, early loss of vision=Papillitis;Pain on eye movement=Papillitis;Enlarged blind spot=Papilloedema
+R1|What causes papilloedema by definition?|Raised intracranial pressure
+R1|Which pupil sign is present in papillitis?|Relative afferent pupillary defect
+R1|Which investigation comes first?|Urgent brain imaging (CT or MRI with venography) before lumbar puncture
+P1|What is the typical patient in idiopathic intracranial hypertension, and its drug treatment?|Young obese woman; acetazolamide and weight loss
+@iris_prolapse|Ophthalmology|Dark tissue on the cornea after injury|O|iris prolapse|perforat
+>A man has a dark brown knuckle of tissue on the cornea after a penetrating injury.
+R1|What is the diagnosis?|Iris prolapse through a corneal perforation
+R2|Name two causes.|Penetrating injury, perforated corneal ulcer, surgical wound leak
+R2|What signs go with it?|Shallow anterior chamber, irregular (tear-drop) pupil, soft eye, positive Seidel test
+R2|What are the first steps?|Rigid shield with no pressure or ointment, nil by mouth, IV antibiotics, tetanus cover, urgent surgical repair
+P1|What late inflammation may affect the other eye?|Sympathetic ophthalmitis
+P1|Which imaging looks for a retained foreign body?|CT of the orbit
+@cataract|Ophthalmology|White pupil in an elderly patient|UO|cataract
+>A 68-year-old has had painless loss of vision over a year. The eye is shown.
+R1|What is the diagnosis?|Mature senile cataract
+R1|What is seeing several images with one eye called?|Polyopia
+R1|What is the treatment of choice?|Phacoemulsification with intraocular lens implant
+R2|Which tests are done before surgery?|Visual acuity, light projection, pressure, lacrimal syringing, biometry (A-scan and keratometry), B-scan if no fundus view, blood sugar and pressure
+R2|What will you say in counselling?|Explain the cloudy lens, day-case surgery under local anaesthetic, benefits, risks of infection and bleeding, eye drops and care afterwards, glasses for near, follow-up
+R1|Name two complications of surgery.|Endophthalmitis, posterior capsule rupture, retinal detachment, posterior capsule opacity
+P1|How is posterior capsule opacity treated?|Nd:YAG laser capsulotomy
+@morgagnian|Ophthalmology|Brown nucleus sunk in a milky lens|O|morgagn
+>An elderly man with untreated cataract has the appearance shown.
+R1|What is the diagnosis?|Morgagnian (hypermature) cataract
+R1|What has happened to the lens?|The cortex has liquefied and the nucleus has sunk to the bottom
+R2|Name two complications.|Phacolytic glaucoma, phacoanaphylactic uveitis, lens dislocation
+R1|What is the treatment?|Cataract extraction with lens implant after controlling pressure and inflammation
+P1|Which vision test shows that the retina still works?|Perception and accurate projection of light
+@keratoconus|Ophthalmology|Cone-shaped cornea|O|keratoconus|munson
+>A 19-year-old who rubs his eyes needs new glasses every few months. The eye is shown.
+R1|What is the diagnosis?|Keratoconus
+R1|What is V-shaped bulging of the lower lid on looking down called?|Munson sign
+R1|Which refractive error does it cause?|Irregular myopic astigmatism
+R1|Which test confirms it?|Corneal topography
+R2|What is the treatment by stage?|Glasses, rigid contact lenses, corneal cross-linking to stop progression, corneal graft for advanced disease
+P2|Name two associations.|Atopy and vernal disease, Down syndrome, Marfan syndrome, Ehlers-Danlos syndrome
+P1|What is the iron ring at the base of the cone called?|Fleischer ring
+@diabetic_retina|Ophthalmology|Fundus of a diabetic patient|UO|diabetic|\bDR\b
+>A man with diabetes for 15 years attends for screening. The fundus is shown.
+R1|What is the diagnosis?|Diabetic retinopathy
+RM3|Match the finding with the stage.|Microaneurysms, dot haemorrhages, hard exudates=Non-proliferative;New vessels on disc or retina=Proliferative;Thickening and exudates at the fovea=Diabetic maculopathy
+R1|What is the earliest sign?|Microaneurysms
+R2|What is the treatment?|Control of sugar, blood pressure and lipids; anti-VEGF injections for macular oedema; panretinal laser photocoagulation for proliferative disease
+R2|What will you say in counselling?|Good control slows it, yearly eye checks even with good vision, come at once for floaters or loss of vision, laser or injections protect sight, stop smoking
+P1|When is the first eye check due in type 1 and type 2 diabetes?|Type 1: 5 years after diagnosis. Type 2: at diagnosis
+P1|Name two complications of proliferative disease.|Vitreous haemorrhage, tractional retinal detachment, neovascular glaucoma
+@crvo|Ophthalmology|Sudden painless loss of vision 1|UO|\bCRVO\b|vein occlusion
+>A hypertensive 65-year-old woke with poor vision in one eye. The fundus is shown.
+R1|What is the diagnosis?|Central retinal vein occlusion
+R2|Describe the fundus.|Dilated tortuous veins, flame haemorrhages in all four quadrants, cotton wool spots, disc and macular oedema
+R2|Name three risk factors.|Hypertension, diabetes, glaucoma, hyperlipidaemia, blood hyperviscosity
+R1|What late complication gives "100-day glaucoma"?|Neovascular glaucoma from rubeosis iridis
+R1|What is the treatment?|Anti-VEGF injections for macular oedema, laser for new vessels, and treat risk factors
+P1|What fundus nickname is used?|"Blood and thunder" fundus
+@crao|Ophthalmology|Sudden painless loss of vision 2|O|\bCRAO\b|artery occlusion|cherry
+>A man with atrial fibrillation lost vision in one eye within seconds. The fundus is shown.
+R1|What is the diagnosis?|Central retinal artery occlusion
+R1|What is the sign at the macula?|Cherry red spot on a pale retina
+R1|What is the usual cause?|Embolus from the carotid artery or heart
+R2|What is the emergency management?|Eye massage, lower pressure with IV acetazolamide, anterior chamber paracentesis, urgent stroke referral
+R1|Which condition must be excluded in patients over 50?|Giant cell arteritis: check ESR and CRP
+P1|After how long is damage permanent?|About 90 to 100 minutes
+P1|Name another cause of a cherry red spot.|Tay-Sachs disease or Niemann-Pick disease
+@pterygium|Ophthalmology|Fleshy growth on the eye|UO|pteryg
+>A fisherman has the growth shown on the inner side of the eye.
+R1|What is the diagnosis?|Pterygium
+R1|What is it?|A wing-shaped fold of conjunctiva growing onto the cornea, with elastotic degeneration
+R1|What is the main risk factor?|Ultraviolet light, dust and wind
+R2|When is surgery needed?|Threat to the visual axis, astigmatism, limited movement, chronic irritation, appearance
+R1|Which operation has the lowest recurrence?|Excision with conjunctival autograft
+P1|How does a pinguecula differ?|It does not cross onto the cornea
+P1|What does the probe test show in pseudopterygium?|A probe passes under the neck
+@thyroid_eye|Ophthalmology|Staring eyes in a thyroid patient|O|thyroid eye|proptosis|exophthal|graves
+>A woman with weight loss and tremor has the eye appearance shown.
+R1|What is the diagnosis?|Thyroid eye disease (Graves orbitopathy)
+R2|Name three signs.|Proptosis, upper lid retraction (Dalrymple), lid lag (von Graefe), limited eye movements, chemosis
+R1|Which muscle is affected first?|Inferior rectus, then medial rectus
+R2|What will you say in counselling?|Stop smoking, control the thyroid, use lubricants and dark glasses, raise the head at night, report double vision or loss of vision at once
+R2|What is the treatment of severe disease?|IV methylprednisolone, selenium for mild disease, orbital decompression, later squint and lid surgery
+P1|What threatens sight?|Optic nerve compression and exposure keratopathy
+P1|Which instrument measures proptosis?|Hertel exophthalmometer
+@dacryocystitis|Ophthalmology|Swelling at the inner corner of the eye|O|dacryocyst|regurgitation|syringing|\bDCR\b|nasolacrimal|\bNLD\b
+>A 50-year-old woman has a red, painful swelling below the inner corner of the eye.
+R1|What is the diagnosis?|Acute dacryocystitis
+R1|What is the underlying cause?|Obstruction of the nasolacrimal duct
+R1|What does a positive regurgitation test mean?|Pus comes from the puncta on pressing the sac: the duct is blocked and the sac infected
+R2|What is the treatment?|Oral or IV antibiotics, warm compresses, drain a pointing abscess; dacryocystorhinostomy later
+R1|Why is syringing avoided in the acute stage?|It may spread infection
+R2|How is a blocked duct in an infant managed?|Sac massage and wait; probing at about 12 months if it persists
+P1|Where does the nasolacrimal duct open?|Inferior meatus of the nose
+P1|Which membrane is imperforate in congenital obstruction?|Valve of Hasner
+@trachoma|Ophthalmology|Scarred eyelids in a rural patient|U|trachoma
+>The everted upper lid of a child from a dry, dusty village is shown.
+R1|What is the diagnosis?|Trachoma
+R1|Name the organism.|Chlamydia trachomatis serotypes A, B, Ba and C
+RM5|Match the WHO grade.|TF=Trachomatous follicles;TI=Intense inflammation;TS=Scarring;TT=Trichiasis;CO=Corneal opacity
+R2|What does the SAFE strategy stand for?|Surgery, Antibiotics, Facial cleanliness, Environmental improvement
+R1|What is the antibiotic of choice?|Single oral dose of azithromycin 20 mg/kg
+P1|What are the scarred limbal follicles called?|Herbert pits
+@bitot|Ophthalmology|Foamy patch on the white of the eye|O|bitot|vitamin a|xeroph
+>A malnourished child stumbles in the dark. The eye is shown.
+R1|Name the lesion.|Bitot spot: a foamy, triangular patch on the bulbar conjunctiva
+R1|Which deficiency causes it?|Vitamin A deficiency
+R1|What is the earliest symptom?|Night blindness
+R2|Give the treatment in a child over 1 year.|Vitamin A 200,000 IU by mouth on days 1, 2 and 14 (100,000 IU at 6 to 12 months)
+P1|What is softening of the cornea called?|Keratomalacia
+R1|Name two foods rich in vitamin A.|Liver, eggs, milk, carrots, mango, green leafy vegetables
+@subconj|Ophthalmology|Bright red patch on the eye|O|subconj
+>A man noticed the painless red patch shown after a bout of coughing. Vision is normal.
+R1|What is the diagnosis?|Subconjunctival haemorrhage
+R2|Name three causes.|Coughing or straining, minor trauma, hypertension, anticoagulants, bleeding disorder
+R1|What is the treatment?|Reassurance: it clears in 1 to 2 weeks
+R1|What should be checked?|Blood pressure, and clotting if it recurs
+P1|After head injury, what does it mean if the back edge cannot be seen?|Possible skull base or orbital fracture
+@refractive_errors|Ophthalmology|Refractive errors: ray diagrams|UO|myopi|hyper(metrop|op)|refracti
+>Ray diagrams of two eyes, A and B, are shown.
+RM2|Match the diagram.|Eye A=Myopia;Eye B=Hypermetropia
+RM4|Match the error with its correction.|Myopia=Concave (minus) lens;Hypermetropia=Convex (plus) lens;Astigmatism=Cylindrical lens;Presbyopia=Convex lens for near work
+R1|Where does light focus in myopia?|In front of the retina
+R2|Name two complications of high myopia.|Retinal detachment, macular degeneration, open-angle glaucoma
+R2|What will you say when counselling a myopic child's parents?|Regular glasses, more outdoor time, breaks from near work and screens, yearly check; glasses do not worsen the eyes
+P1|Name two permanent options in adults.|LASIK or PRK, and phakic intraocular lens
+P1|What is unequal refraction between the eyes called?|Anisometropia
+@rop|Ophthalmology|Eye screening in a preterm baby|UO|\bROP\b|prematur
+>A baby born at 28 weeks who needed oxygen is due for eye screening. The fundus is shown.
+R1|What is the disease?|Retinopathy of prematurity
+R2|Name three risk factors.|Gestation under 32 weeks, birth weight under 1500 g, high or fluctuating oxygen, sepsis
+R1|When is the first screening?|At 4 weeks after birth, or 31 weeks postmenstrual age, whichever is later
+RM4|Match the stage.|Stage 1=Demarcation line;Stage 2=Ridge;Stage 3=Ridge with new vessels;Stage 4 to 5=Retinal detachment
+R1|What is the treatment?|Laser to the avascular retina or anti-VEGF injection
+P1|What is "plus disease"?|Dilated and tortuous vessels at the posterior pole
+@kf_ring|Ophthalmology|Brown ring at the edge of the cornea|O|kayser|wilson|\bKF\b
+>A 17-year-old has tremor, odd behaviour and jaundice. The cornea is shown.
+R1|What is the sign?|Kayser-Fleischer ring
+R1|In which layer does the copper lie?|Descemet's membrane
+R1|What is the diagnosis?|Wilson disease
+R2|Which tests support it?|Low serum caeruloplasmin, high 24-hour urinary copper, liver biopsy copper, slit lamp
+R1|What is the treatment?|Penicillamine or trientine, with zinc
+P1|What type of cataract is seen?|Sunflower cataract
+P1|How is it inherited?|Autosomal recessive (ATP7B)
+@ptosis|Ophthalmology|Drooping eyelid|O|ptosis
+>The patient has the lid position shown.
+R1|What is the sign?|Ptosis
+R1|Which muscle raises the upper lid and which nerve supplies it?|Levator palpebrae superioris, third nerve
+RM4|Match the cause.|Third nerve palsy=Severe ptosis, eye down and out, large pupil;Horner syndrome=Mild ptosis with small pupil;Myasthenia gravis=Ptosis that worsens with fatigue;Congenital ptosis=Poor levator function from birth
+P1|What is the danger of severe ptosis in a child?|Amblyopia
+R1|What is the treatment of congenital ptosis?|Levator resection, or frontalis sling if levator function is poor
+@eye_drops|Ophthalmology|Eye drops: matching|O|atropine|pilocarpine|mydri|red cap|green cap|cyclopent|miotic
+>Match each eye drop with its use or side effect.
+RM6|Match the drug.|Tropicamide=Short-acting pupil dilator;Atropine=Long-acting cycloplegic;Pilocarpine=Constricts the pupil;Timolol=May trigger asthma;Prednisolone=May raise eye pressure and cause cataract;Proparacaine=Topical anaesthetic
+RM2|Match the cap colour used internationally.|Red cap=Mydriatic;Green cap=Miotic
+P1|Why are anaesthetic drops never given to take home?|They delay healing and cause corneal melting
+R1|Which condition must be excluded before dilating the pupil?|Narrow angle (risk of acute angle closure)
+P1|How can systemic absorption be reduced?|Close the eye and press over the lacrimal sac for 1 to 2 minutes
+@eom_exam|Ophthalmology|Observed station: eye movements|O|\bEOM\b|extra.?ocular|eye movement
+>Examine this patient's extraocular movements.
+R2|How do you do the test?|Consent, sit at eye level, steady the head, follow a target in an H pattern, ask about double vision, look for nystagmus and lag
+RM5|Match the muscle with its nerve.|Lateral rectus=Sixth nerve;Superior oblique=Fourth nerve;Medial rectus=Third nerve;Superior rectus=Third nerve;Inferior oblique=Third nerve
+R1|Which muscle moves the eye down when it is turned in?|Superior oblique
+R1|How is double vision checked further?|Cover test: find which eye gives the outer image
+P1|What lesion causes failure of adduction with nystagmus of the other eye?|Internuclear ophthalmoplegia (medial longitudinal fasciculus)
+@field_exam|Ophthalmology|Observed station: visual fields|O|confrontation|visual field
+>Examine this patient's visual fields by confrontation.
+R2|How do you do the test?|Sit 1 m away at eye level, cover opposite eyes, fix on each other, bring a finger or pin in from each quadrant midway between you
+R1|What is assumed about the examiner?|That the examiner's own field is normal
+RM5|Match the lesion with the defect.|Optic nerve=Blindness of one eye;Optic chiasm=Bitemporal hemianopia;Optic tract=Opposite homonymous hemianopia;Temporal lobe radiation=Opposite upper quadrantanopia;Occipital cortex=Hemianopia with macular sparing
+P1|What is the commonest cause of a chiasmal lesion?|Pituitary adenoma
+P1|What test maps the field accurately?|Automated perimetry (Humphrey)
+@pupil_exam|Ophthalmology|Observed station: pupillary reflexes|O|pupil(lary)? |\bRAPD\b|afferent
+>Examine this patient's pupils.
+R2|List the steps.|Inspect size, shape and symmetry in light and dark; direct and consensual light reflex; swinging torch test; near reflex
+R1|What are the afferent and efferent limbs of the light reflex?|Optic nerve (II); parasympathetic fibres of the oculomotor nerve (III)
+R1|What does the swinging torch test detect?|Relative afferent pupillary defect (Marcus Gunn pupil)
+R1|Name one cause of it.|Optic neuritis, ischaemic optic neuropathy, central retinal artery occlusion, large retinal detachment
+PM3|Match the pupil.|Argyll Robertson=Reacts to near but not to light;Adie=Large, slow to react;Horner=Small, with mild ptosis
+P1|Is RAPD seen in cataract?|No
+@fundoscopy_exam|Ophthalmology|Observed station: direct ophthalmoscopy|O|fundosc|fundus exam|ophthalmoscopy
+>Examine this patient's fundus with the direct ophthalmoscope.
+R2|How do you prepare?|Explain and take consent, dim the room, dilate the pupil if safe, ask the patient to look at a distant point, set the lens to 0
+R1|What do you check first at arm's length?|The red reflex
+R2|What do you look at in order?|Disc (cup, colour, contour), vessels, four quadrants, then the macula
+R1|What is a normal cup-to-disc ratio?|About 0.3
+R1|What does a lost red reflex suggest?|Media opacity: cataract, vitreous haemorrhage, or retinoblastoma in a child
+P1|Which part is examined last, and why?|Macula, because the light is uncomfortable there

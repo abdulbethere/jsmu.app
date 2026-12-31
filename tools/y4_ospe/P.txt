@@ -1,0 +1,462 @@
+@pcos|Gynaecology|Irregular periods and facial hair|UO|\bPCOS?\b|polycystic ov|hirsut
+>A 24-year-old has periods every three months, weight gain and facial hair. The scan is shown.
+R1|What is the diagnosis?|Polycystic ovary syndrome
+R2|State the Rotterdam criteria.|Any two of: few or no ovulations, clinical or biochemical high androgens, polycystic ovaries on ultrasound
+R1|What does ultrasound show?|Twelve or more small peripheral follicles ("string of pearls") or volume over 10 mL
+R1|What is the LH to FSH ratio?|Often raised, 2:1 or more
+R2|What is the treatment?|Weight loss first; combined pill for cycles and hair; letrozole or clomiphene for ovulation; metformin for insulin resistance
+R2|Name three long-term risks.|Type 2 diabetes, endometrial hyperplasia and cancer, heart disease, sleep apnoea
+P1|Which skin change shows insulin resistance?|Acanthosis nigricans
+@progestins|Pharmacology|Progestins and antiprogestins: matching|U|progest|mifepris|ulipris
+>Match each drug with its use.
+RM5|Match the drug.|Mifepristone=Antiprogestin used for medical abortion;Ulipristal=Selective progesterone receptor modulator, emergency contraception to 120 hours;Levonorgestrel=Emergency contraception to 72 hours;Medroxyprogesterone=Injection every 3 months;Misoprostol=Prostaglandin that contracts the uterus
+R2|How do progestins prevent pregnancy?|Thicken cervical mucus, thin the endometrium, suppress ovulation
+R2|Name three side effects.|Irregular bleeding, weight gain, acne, mood change, breast tenderness
+P1|Why is a progestin added to oestrogen in HRT?|To protect the endometrium from hyperplasia and cancer
+P1|What does long use of DMPA reduce?|Bone mineral density
+@iucd|Gynaecology|T-shaped device|UO|\bIUC?D\b|copper.?t|intra.?uterine (contra|dev)
+>Identify the device in the picture.
+R1|Identify it.|Copper intrauterine contraceptive device (Copper T)
+R1|How does it work?|Copper is toxic to sperm and causes a sterile inflammatory reaction that prevents fertilisation and implantation
+R1|How long does the Copper T 380A last?|10 years
+R2|Name three complications.|Heavy painful periods, expulsion, perforation, pelvic infection in the first 3 weeks, ectopic pregnancy if it fails
+R2|Name three contraindications.|Pregnancy, current pelvic infection, unexplained bleeding, distorted uterus, cervical cancer
+R1|What do you do if the threads are missing?|Pregnancy test, then ultrasound; X-ray if it is not in the uterus
+RM4|Match the WHO eligibility category.|Category 1=Use without restriction;Category 2=Benefits outweigh risks;Category 3=Risks usually outweigh benefits;Category 4=Do not use
+P1|How soon after unprotected sex can it be used as emergency contraception?|Within 5 days
+@fetal_diameters|Obstetrics|Fetal presentation and diameters: matching|U|diameter|presentation|suboccip|mentover
+>Match each fetal presentation with its presenting diameter.
+RM5|Match the diameter.|Vertex, well flexed=Suboccipitobregmatic, 9.5 cm;Vertex, deflexed=Occipitofrontal, 11.5 cm;Brow=Mentovertical, 13 to 13.5 cm;Face=Submentobregmatic, 9.5 cm;Breech=Bitrochanteric, 10 cm
+R1|Which presentation cannot be born vaginally at term?|Persistent brow (and mentoposterior face, shoulder)
+RM4|Match the term.|Lie=Long axis of fetus to that of the mother;Presentation=Part in the lower pole;Attitude=Relation of fetal parts to each other;Position=Denominator to the maternal pelvis
+P1|What is the denominator in vertex, breech and face?|Occiput, sacrum, mentum
+P1|What is engagement?|The widest diameter of the head has passed the pelvic brim (2/5 or less felt in the abdomen)
+@breast_ca|Gynaecology|Hard breast lump|UO|breast (ca|carc)|\bIDC\b|\bDCIS\b|nottingham|molecular sub|HER.?2
+>A 52-year-old woman has a hard, painless breast lump. The picture shows the finding.
+R1|What is the diagnosis?|Invasive carcinoma of the breast
+R1|What is the commonest type?|Invasive ductal carcinoma (no special type)
+R1|What is triple assessment?|Clinical examination, imaging (mammogram or ultrasound), core biopsy
+R1|What does the Nottingham grade score?|Tubule formation, nuclear pleomorphism, mitotic count
+RM4|Match the molecular type.|Luminal A=ER positive, HER2 negative, low Ki-67;Luminal B=ER positive, high Ki-67 or HER2 positive;HER2-enriched=ER negative, HER2 positive;Basal-like=Triple negative, BRCA1
+R1|Which test confirms an unclear HER2 result?|FISH
+R1|What causes peau d'orange?|Blocked dermal lymphatics
+P1|Which drug is used in HER2 positive disease and what must be checked?|Trastuzumab; heart function by echo
+P1|What is Paget disease of the nipple?|Eczema-like nipple change from underlying ductal carcinoma
+@fibroadenoma|Gynaecology|Mobile breast lump in a young woman|U|fibroadenoma|breast lump
+>A 20-year-old has a smooth, firm, very mobile breast lump.
+R1|What is the diagnosis?|Fibroadenoma ("breast mouse")
+R1|Which imaging is used under age 35 to 40?|Ultrasound
+R1|What is seen on histology?|Proliferation of both stroma and glands, with compressed ducts
+R2|What is the management?|Reassure and observe; excise if over 3 to 4 cm, growing, or the patient wishes
+P1|Which tumour looks similar but grows fast with leaf-like fronds?|Phyllodes tumour
+P1|When does a fibroadenoma grow?|Pregnancy, with oestrogen; it shrinks after menopause
+@contraception|Community Medicine|Family planning counselling|UO|contracep|family planning|\bCOCP?\b|\bDMPA\b|\bPOP\b
+>A mother of three asks about family planning methods.
+RM5|Match the method.|Combined pill=Taken daily, stops ovulation;Implant=Lasts 3 to 5 years;DMPA=Injection every 12 weeks;Condom=Also protects against infection;Tubal ligation=Permanent
+R2|Name four absolute contraindications to the combined pill.|Migraine with aura, past clot or stroke, smoker over 35, breast cancer, severe liver disease, hypertension over 160/100, under 6 weeks after birth and breastfeeding
+R1|Which pill suits a breastfeeding mother?|Progestogen-only pill
+R1|What three conditions make lactational amenorrhoea work?|Exclusive breastfeeding, no periods, baby under 6 months
+R1|What does GATHER stand for?|Greet, Ask, Tell, Help, Explain, Return
+R1|What is the Pearl index?|Pregnancies per 100 women using a method for one year
+P1|Which cancers does the combined pill reduce?|Ovarian and endometrial cancer
+@emergency_contra|Gynaecology|Emergency contraception|U|emergency contra|morning after
+>A woman comes 60 hours after a condom broke.
+RM3|Match the method with its time limit.|Levonorgestrel 1.5 mg=72 hours;Ulipristal 30 mg=120 hours;Copper IUD=5 days
+R1|Which method is most effective?|Copper intrauterine device
+R1|How do the pills work?|They delay ovulation; they do not end a pregnancy
+R1|What if she vomits within 3 hours?|Repeat the dose
+R2|What advice will you give?|Next period may be early or late, pregnancy test if it is over a week late, start regular contraception, offer infection screening
+P1|Name two drugs that reduce the effect of levonorgestrel.|Rifampicin, phenytoin, carbamazepine
+@pap|Gynaecology|Cervical screening|UO|\bpap\b|ayre|koilocyt|cervical (smear|screen|cyt)|\bCIN\b|\bHPV\b
+>Cells from a cervical smear are shown.
+R1|What is the abnormal cell called?|Koilocyte: enlarged dark nucleus with a clear halo
+R1|Which virus causes it?|Human papillomavirus
+R1|Which types cause most cervical cancer?|HPV 16 and 18
+R1|Which instrument takes a traditional smear?|Ayre spatula with an endocervical brush
+R1|From which area must cells be taken?|Transformation zone (squamocolumnar junction)
+RM3|Match the grade.|CIN 1=Lower third of epithelium;CIN 2=Lower two thirds;CIN 3=Full thickness, basement membrane intact
+R1|What is the next step for a high-grade smear?|Colposcopy with biopsy, then LLETZ or cone biopsy
+P1|Which viral proteins act on p53 and RB?|E6 on p53, E7 on RB
+@cervical_ca|Gynaecology|Bleeding after intercourse|UO|cervical (ca|cancer|carc|adeno)|carcinoma cervix|ca cervix
+>A 48-year-old has bleeding after intercourse and foul discharge. The finding is shown.
+R1|What is the diagnosis?|Carcinoma of the cervix
+R1|What is the commonest type?|Squamous cell carcinoma (then adenocarcinoma)
+R2|Name four risk factors.|HPV 16 and 18, early first intercourse, many partners, smoking, HIV, high parity, no screening
+R1|How is it confirmed?|Colposcopic or direct biopsy
+R1|Which staging system is used?|FIGO
+R2|What is the treatment by stage?|Early (to IB2, IIA1): cone, or radical hysterectomy with nodes. IB3 and IIB onwards: chemoradiation with cisplatin
+R1|What is the usual cause of death?|Ureteric obstruction with kidney failure
+P1|How is it prevented?|HPV vaccine at 9 to 14 years, and screening
+@miscarriage|Obstetrics|Miscarriage types: matching|UO|miscarr|abortion
+>Match each type of miscarriage with its findings.
+RM5|Match the type.|Threatened=Bleeding, os closed, fetus alive;Inevitable=Bleeding and pain, os open;Incomplete=Os open, some products passed;Complete=Products passed, os closed, empty uterus;Missed=No symptoms, no heartbeat, os closed
+R1|What is the definition of miscarriage?|Loss of pregnancy before viability (24 weeks in the UK, 20 weeks or 500 g by WHO)
+R1|What is the commonest cause in the first trimester?|Chromosomal abnormality
+R2|How is missed miscarriage treated?|Wait, or misoprostol (after mifepristone), or suction evacuation
+R1|What is given to a Rh negative mother?|Anti-D immunoglobulin
+P1|What is recurrent miscarriage, and one treatable cause?|Two or three or more losses; antiphospholipid syndrome (aspirin with heparin)
+P1|What are the signs of septic miscarriage?|Fever, foul discharge, tender uterus: IV antibiotics and evacuation
+@molar|Obstetrics|Very large uterus in early pregnancy|UO|molar|mole|\bGTD\b|trophoblast
+>A woman at 12 weeks has vomiting, bleeding and a uterus of 18 weeks size. The picture is shown.
+R1|What is the diagnosis?|Complete hydatidiform mole
+R1|What is the ultrasound sign?|Snowstorm appearance
+RM4|Match the feature.|46,XX, all from the father=Complete mole;69,XXY triploid=Partial mole;Fetal parts present=Partial mole;Very high beta-hCG=Complete mole
+R1|What is the treatment?|Suction evacuation
+R2|What is the follow-up?|Weekly beta-hCG until normal, then monthly for 6 months; reliable contraception in this time
+R1|What cancer may follow?|Choriocarcinoma, treated with methotrexate
+P1|Where does choriocarcinoma spread first?|Lungs ("cannon ball" metastases)
+P1|Why may there be thyrotoxicosis?|hCG stimulates the TSH receptor
+@serms|Pharmacology|SERMs: matching|U|\bSERM|raloxif|tamoxif|clomiph|ospem
+>Match each selective oestrogen receptor modulator with its use.
+RM4|Match the drug.|Tamoxifen=ER positive breast cancer;Raloxifene=Osteoporosis after menopause;Clomiphene=Induces ovulation;Ospemifene=Painful intercourse after menopause
+R1|What is the effect of tamoxifen on the endometrium?|Stimulates it: hyperplasia, polyps and cancer
+R1|Which SERM does not stimulate the endometrium?|Raloxifene
+R1|What is the main serious risk of raloxifene?|Venous thromboembolism
+R1|How does clomiphene work?|Blocks oestrogen receptors in the hypothalamus, so GnRH, FSH and LH rise
+R2|Name two risks of clomiphene.|Multiple pregnancy, ovarian hyperstimulation, hot flushes, visual symptoms
+P1|What replaces tamoxifen after menopause?|Aromatase inhibitor such as letrozole or anastrozole
+@antenatal|Obstetrics|Antenatal care and tests: matching|U|antenatal|\bANC\b|\bOGTT\b|quadruple|combined test|booking
+>Match each antenatal test with its timing.
+RM5|Match the test.|Dating scan=10 to 14 weeks;Combined Down screening=11 to 14 weeks;Quadruple test=15 to 20 weeks;Anomaly scan=18 to 22 weeks;OGTT=24 to 28 weeks
+R2|Name six booking tests.|Blood group and Rh, haemoglobin, hepatitis B and C, HIV, syphilis, urine culture, glucose, rubella, thalassaemia screen
+R1|How many antenatal contacts does WHO advise?|At least 8
+R1|Who needs low-dose aspirin, and from when?|Women at high risk of pre-eclampsia, from 12 weeks
+R2|Name four danger signs to teach.|Bleeding, severe headache or blurred vision, leaking fluid, fewer movements, fever, fits, severe pain
+P1|How is the due date calculated?|Naegele rule: first day of last period plus 1 year and 7 days, minus 3 months
+P1|When is anti-D given routinely?|28 weeks (and 34 in a two-dose plan), and within 72 hours of birth
+@hsg|Gynaecology|Contrast X-ray of the uterus|UO|\bHSG\b|hysterosalping|infertil|tubal
+>A couple has not conceived for two years. The investigation is shown.
+R1|Name the investigation.|Hysterosalpingogram (HSG)
+R1|When in the cycle is it done?|Days 6 to 11, after bleeding stops and before ovulation
+R1|What does it assess?|Shape of the uterine cavity and whether the tubes are open
+R1|What does spill of dye into the pelvis mean?|The tube is open
+R2|Name three contraindications.|Pregnancy, active pelvic infection, bleeding, iodine allergy
+R2|Which first tests are done for the couple?|Semen analysis, day 21 progesterone, day 2 to 5 FSH and LH, prolactin, TSH, pelvic ultrasound
+R1|What is infertility?|No pregnancy after 12 months of regular unprotected intercourse
+P1|What is the gold standard for tubal patency?|Laparoscopy with dye test
+@uterine_anomaly|Gynaecology|Uterine anomalies: matching|UO|bicornuate|septate|didelph|m(u|ü)llerian|uterine anomal|unicorn
+>The scan or X-ray shows a uterine anomaly.
+RM4|Match the anomaly.|Didelphys=Two uteri and two cervices;Bicornuate=Two horns, one cervix, indented fundus;Septate=Normal outer fundus with a dividing wall;Unicornuate=One horn and one tube
+R1|From which ducts does the uterus form?|Paramesonephric (Müllerian) ducts
+R2|Name three problems they cause.|Miscarriage, preterm birth, malpresentation, painful periods
+R1|Which anomaly has the highest miscarriage rate and is easily corrected?|Septate uterus, by hysteroscopic resection
+R1|Which other system must be checked?|Kidneys and urinary tract
+P1|What is absence of uterus and upper vagina with 46,XX called?|Mayer-Rokitansky-Küster-Hauser syndrome
+@ovarian_match|Gynaecology|Ovarian tumours: matching|U|ovarian (tum|ca)|granulosa|dysgerm|call.?exner|yolk|tumou?r marker
+>Match each ovarian tumour with its feature.
+RM5|Match the tumour.|Serous carcinoma=Psammoma bodies, BRCA;Granulosa cell tumour=Call-Exner bodies, makes oestrogen;Dysgerminoma=Like seminoma, raised LDH;Yolk sac tumour=Schiller-Duval bodies, raised AFP;Krukenberg tumour=Signet ring cells from the stomach
+RM4|Match the marker.|CA-125=Epithelial ovarian cancer;AFP=Yolk sac tumour;hCG=Choriocarcinoma;Inhibin=Granulosa cell tumour
+R1|What does Meigs syndrome include?|Ovarian fibroma, ascites and right pleural effusion
+P1|What does the risk of malignancy index use?|CA-125, ultrasound score and menopausal status
+P1|What bleeding does a granulosa cell tumour cause after menopause?|Postmenopausal bleeding from endometrial hyperplasia
+@teratoma|Gynaecology|Ovarian cyst with hair|UO|teratoma|dermoid
+>A 25-year-old had an ovarian cyst removed. The specimen is shown.
+R1|What is the diagnosis?|Mature cystic teratoma (dermoid cyst)
+R1|From which cells does it arise?|Germ cells (all three germ layers)
+R2|What may it contain?|Hair, sebaceous material, teeth, cartilage, thyroid tissue
+R1|What is the commonest complication?|Torsion
+R1|What is the treatment?|Ovarian cystectomy
+R1|What is it called when made mainly of thyroid tissue?|Struma ovarii
+P1|What makes a teratoma immature (malignant)?|Immature neuroepithelium
+P1|Which malignancy may arise in an old dermoid?|Squamous cell carcinoma
+@serous_ca|Gynaecology|Pelvic mass with ascites|UO|serous
+>A 60-year-old has a swollen abdomen, weight loss and a high CA-125. The slide is shown.
+R1|What is the diagnosis?|Serous cystadenocarcinoma of the ovary
+R1|What are the round calcified bodies called?|Psammoma bodies
+R2|Name three risk factors.|BRCA1 or BRCA2, family history, no children, early menarche, late menopause
+R2|Name two protective factors.|Combined pill, pregnancy, breastfeeding, tubal ligation
+R1|How does it spread first?|Through the peritoneal cavity (transcoelomic)
+R2|What is the treatment?|Surgical staging with removal of as much tumour as possible, then carboplatin and paclitaxel
+P1|Where do many high-grade tumours start?|Fimbrial end of the fallopian tube
+@fibroid|Gynaecology|Heavy periods with a large uterus|UO|fibroid|leiomyoma|myoma|\bHMB\b|heavy (menst|bleed|period)|menorrh
+>A 42-year-old has heavy periods and a uterus of 16 weeks size. The specimen is shown.
+R1|What is the diagnosis?|Uterine fibroids (leiomyoma)
+R1|What does the cut surface look like?|Firm, white, whorled
+RM4|Match the site.|Submucosal=Under the endometrium, heaviest bleeding;Intramural=In the muscle wall, commonest;Subserosal=Under the outer surface, pressure symptoms;Pedunculated=On a stalk, may twist
+R2|What will you ask in a heavy bleeding history?|Cycle and duration, clots and flooding, pads used, pain, bleeding between periods, anaemia symptoms, fertility wishes, bleeding disorders, drugs
+R2|What is the treatment?|Tranexamic acid, levonorgestrel IUS, GnRH analogue before surgery; myomectomy, embolisation or hysterectomy
+R1|Which degeneration occurs in pregnancy?|Red degeneration
+P1|What is the malignant risk?|Leiomyosarcoma, well under 1%
+@bartholin|Gynaecology|Swelling at the vaginal opening|U|barthol
+>A 28-year-old has a painful swelling at the lower part of the labium.
+R1|What is the diagnosis?|Bartholin cyst or abscess
+R1|Where do the ducts open?|At 4 and 8 o'clock of the vaginal opening
+R1|What is the treatment?|Marsupialisation or a Word catheter, with antibiotics if infected
+R1|Name two organisms.|E. coli, Staphylococcus aureus, gonococcus, anaerobes
+P1|What must be done in a woman over 40?|Biopsy to exclude carcinoma
+@teratogens|Pharmacology|Drugs in pregnancy: matching|U|teratogen|unsafe.*pregn|drugs in pregn|thalidom
+>Match each drug with its effect on the fetus.
+RM6|Match the drug.|Thalidomide=Short limbs (phocomelia);Warfarin=Nasal hypoplasia, stippled epiphyses;Valproate=Neural tube defects;Tetracycline=Stained teeth;ACE inhibitor=Kidney failure, low fluid;Lithium=Ebstein anomaly
+R1|When is the fetus most sensitive?|Weeks 3 to 8 (organ formation)
+R2|Name three antibiotics to avoid.|Tetracyclines, aminoglycosides, fluoroquinolones, chloramphenicol near term, trimethoprim in the first trimester
+R1|Which anticoagulant is safe?|Heparin (low molecular weight)
+R1|Which antihypertensives are safe?|Labetalol, methyldopa, nifedipine
+P1|What does isotretinoin cause?|Skull, face, heart and brain defects
+P1|What does alcohol cause?|Smooth philtrum, thin upper lip, small eyes, growth and learning problems
+@preterm|Obstetrics|Contractions at 30 weeks|U|preterm|tocoly|\bP?PROM\b
+>A woman at 30 weeks has regular contractions and a 3 cm cervix.
+R1|What is the diagnosis?|Preterm labour (before 37 completed weeks)
+R2|Name four risk factors.|Past preterm birth, multiple pregnancy, infection, short cervix, polyhydramnios, smoking, uterine anomaly
+R1|Which drug matures the lungs?|Betamethasone 12 mg IM, two doses 24 hours apart (or dexamethasone)
+R1|Which drug protects the baby's brain?|Magnesium sulphate, before about 32 weeks
+R1|Name one drug to delay labour.|Nifedipine or atosiban, for 48 hours
+R1|Which vaginal swab test predicts it?|Fetal fibronectin
+R2|Name three problems of the preterm baby.|Respiratory distress syndrome, brain haemorrhage, necrotising enterocolitis, retinopathy, sepsis, low temperature
+P1|How is it prevented with a short cervix?|Vaginal progesterone or cervical stitch
+@imnci|Community Medicine|IMNCI: sick child|U|\bIMN?CI\b|dehydrat|danger sign|zinc
+>A 14-month-old has diarrhoea for three days, sunken eyes and drinks eagerly. Skin pinch goes back slowly.
+R1|How is dehydration classified?|Some dehydration
+R1|Which plan is used?|Plan B: ORS 75 mL/kg over 4 hours at the clinic
+RM3|Match the colour code.|Red (pink)=Urgent referral;Yellow=Treat at the clinic;Green=Home care
+R2|Name the four general danger signs.|Cannot drink or feed, vomits everything, convulsions, lethargic or unconscious
+R1|What is the zinc dose?|20 mg daily for 10 to 14 days (10 mg under 6 months)
+RM2|Match the fast breathing cut-off.|2 to 12 months=50 or more a minute;12 months to 5 years=40 or more a minute
+P1|How is severe dehydration treated in a child over 1 year?|Plan C: 100 mL/kg Ringer lactate, 30 mL/kg in 30 minutes, then 70 mL/kg in 2.5 hours
+P1|What does chest indrawing with danger signs mean?|Severe pneumonia: first antibiotic dose and refer
+@gyn_instruments|Gynaecology|Gynaecology instruments: matching|UO|sims|cusco|sponge.?hold|hegar|vulsell|uterine sound|curette(?! )|metal cath|speculum
+>Match each instrument with its use. The picture shows one of them.
+R1|Identify the instrument in the picture.|Cusco bivalve speculum
+RM6|Match the instrument.|Cusco speculum=Smear and swab, stays open by itself;Sims speculum=Prolapse and fistula examination;Sponge-holding forceps=Cleaning the skin, holding the cervix in pregnancy;Hegar dilator=Dilates the cervix;Vulsellum=Grips the cervix;Uterine sound=Measures the length of the uterine cavity
+R1|In which position is a Sims speculum used?|Left lateral (Sims) position
+R1|Name one complication of dilatation and curettage.|Perforation, infection, Asherman syndrome, cervical injury
+P1|Why is the bladder emptied first?|To avoid injury and allow proper examination
+@pid|Gynaecology|Lower abdominal pain with discharge|UO|\bPID\b|pelvic inflam
+>A 26-year-old has lower abdominal pain, fever and discharge. The cervix is tender on movement.
+R1|What is the diagnosis?|Acute pelvic inflammatory disease
+R1|Name the two main organisms.|Chlamydia trachomatis and Neisseria gonorrhoeae
+R2|What is the outpatient treatment?|Ceftriaxone 500 mg to 1 g IM once, with doxycycline 100 mg twice daily and metronidazole for 14 days; treat partners
+R2|Name three long-term complications.|Infertility, ectopic pregnancy, chronic pelvic pain, tubo-ovarian abscess
+R1|What is pain in the right upper abdomen from adhesions round the liver called?|Fitz-Hugh-Curtis syndrome
+R1|Give one indication for admission.|Pregnancy, abscess, severe illness, vomiting, no response in 72 hours, surgical emergency not excluded
+P1|What must be excluded first?|Ectopic pregnancy, by a pregnancy test
+@endometrial|Gynaecology|Bleeding after menopause|UO|endometrial (hyper|ca)|postmenop|post.?menopausal bl
+>A 58-year-old obese woman has bleeding 6 years after menopause. The biopsy is shown.
+R1|What must be excluded?|Endometrial carcinoma
+R1|What are the first two tests?|Transvaginal ultrasound (thickness over 4 mm is abnormal) and endometrial biopsy
+R2|Name four risk factors.|Obesity, diabetes, PCOS, no children, late menopause, oestrogen alone, tamoxifen, Lynch syndrome
+RM2|Match the WHO type.|Hyperplasia without atypia=Low cancer risk, treat with progestogen (LNG-IUS);Atypical hyperplasia (EIN)=High cancer risk, hysterectomy
+R1|Which gene is often lost?|PTEN
+R1|What is the treatment of early carcinoma?|Total hysterectomy with removal of both tubes and ovaries
+P1|What is the commonest cause of bleeding after menopause?|Atrophic vaginitis or endometrium
+@anaemia_preg|Obstetrics|Pale and tired in pregnancy|UO|an(a)?emia|megaloblast|\bIDA\b
+>A woman at 28 weeks has haemoglobin of 8 g/dL. Her blood film is shown.
+R1|What level defines anaemia in pregnancy?|Below 11 g/dL (10.5 in the second trimester)
+RM2|Match the blood film.|Small pale red cells=Iron deficiency;Large oval red cells with hypersegmented neutrophils=Folate or B12 deficiency
+R2|What will you ask in the history?|Tiredness, breathlessness, diet, tea with meals, pica, worms, bleeding, short birth spacing, past anaemia, blood disorders
+R2|What is the treatment of iron deficiency?|Oral iron 60 to 120 mg elemental daily with vitamin C and folic acid; IV iron if not tolerated or late; transfuse packed cells if severe near term
+R2|Name three risks.|Heart failure, infection, poor tolerance of blood loss, preterm birth, low birth weight
+R1|What are the ferritin and TIBC in iron deficiency?|Low ferritin, high TIBC
+P1|What daily dose prevents it?|30 to 60 mg iron with 400 micrograms folic acid
+@nutrition|Community Medicine|Nutrition and breastfeeding|U|lactat|nutrition|breast ?feed|wean|calorie|kwashi|marasm
+>Answer on nutrition of mother and child.
+R2|How many extra calories are needed?|About 350 kcal a day in pregnancy (second half) and 500 to 550 in the first 6 months of breastfeeding
+R1|How long is exclusive breastfeeding advised?|6 months, then with other foods to 2 years
+RM2|Match the hormone.|Prolactin=Makes milk;Oxytocin=Ejects milk
+R2|Name four benefits of colostrum or breast milk.|IgA antibodies, right nutrients, easily digested, bonding, clean and free, fewer infections and allergies
+RM2|Match the form of malnutrition.|Marasmus=Severe wasting, no oedema;Kwashiorkor=Oedema, skin and hair changes
+P1|Name three of the ten steps of the Baby Friendly Hospital Initiative.|Start within an hour, rooming-in, no bottles or pacifiers, feeding on demand, staff training, no formula adverts
+P1|Name one contraindication to breastfeeding.|Galactosaemia, maternal chemotherapy or radioactive iodine
+@forceps|Obstetrics|Obstetric instrument 1|O|wrigley|forcep|kielland
+>Identify the instrument in the picture.
+R1|Identify it.|Obstetric forceps (short, light forceps for outlet delivery are Wrigley forceps)
+R2|Which conditions must be met before use?|Full dilatation, ruptured membranes, engaged head with known position, empty bladder, adequate pelvis, analgesia, consent, theatre ready
+R2|Name three indications.|Prolonged second stage, fetal distress, maternal exhaustion or heart disease, after-coming head of breech
+R2|Name two complications for mother and two for baby.|Mother: tears, bleeding, urine retention. Baby: facial palsy, bruising, skull fracture
+RM3|Match the forceps.|Wrigley=Outlet delivery, caesarean section;Kielland=Rotation, minimal pelvic curve;Piper=After-coming head of breech
+P1|What are the two curves of the blade?|Cephalic and pelvic curves
+@ventouse|Obstetrics|Obstetric instrument 2|O|ventouse|vacuum
+>Identify the instrument in the picture.
+R1|Identify it.|Ventouse (vacuum extractor)
+R1|Where is the cup placed?|On the flexion point, 3 cm in front of the posterior fontanelle on the sagittal suture
+R1|What pressure is used?|Up to 0.8 kg/cm² (600 mmHg)
+R2|Name three contraindications.|Before 34 weeks, face or breech presentation, fetal bleeding disorder, head not engaged
+R2|Name two complications for the baby.|Cephalhaematoma, subgaleal haemorrhage, scalp injury, jaundice, retinal bleeds
+R1|When do you stop?|No descent with 3 pulls, 2 to 3 cup detachments, or about 20 minutes
+P1|How does cephalhaematoma differ from caput?|Cephalhaematoma does not cross sutures and lasts weeks; caput crosses sutures and goes in days
+@ctg|Obstetrics|Tracing in labour|O|\bCTG\b|cardiotoc|decelerat
+>The tracing was recorded during labour.
+R1|Name the investigation.|Cardiotocograph (CTG)
+R1|What do the two lines show?|Fetal heart rate and uterine contractions
+R2|Give the four features you read.|Baseline rate, variability, accelerations, decelerations (with contractions)
+R1|What is a normal baseline and variability?|110 to 160 beats a minute; 5 to 25 beats
+RM3|Match the deceleration.|Early=Head compression;Variable=Cord compression;Late=Placental insufficiency
+R2|What do you do for an abnormal tracing?|Turn mother to the left side, IV fluids, stop oxytocin, check blood pressure, vaginal examination, fetal scalp sample or urgent delivery
+P1|What does a sinusoidal pattern suggest?|Severe fetal anaemia
+@labour_care|Obstetrics|Labour chart|UO|partogra|labou?r care|secondary arrest|stages? of labou?r|\bLCG\b
+>Answer on monitoring of labour with the partograph and the WHO Labour Care Guide.
+R1|At what dilatation does active labour start in the Labour Care Guide?|5 cm (4 cm on the older partograph)
+RM4|Match the stage.|First stage=Onset to full dilatation;Second stage=Full dilatation to birth;Third stage=Birth of baby to delivery of placenta;Fourth stage=First hours after birth
+R2|What is recorded on the chart?|Fetal heart rate, contractions, dilatation, descent, liquor, moulding, pulse, blood pressure, temperature, urine, drugs, companion and pain relief
+R1|What is secondary arrest?|Cervical dilatation stops for 2 hours or more in active labour after normal progress
+R2|Name the "3 Ps" behind slow labour.|Power (contractions), Passenger (size, position), Passage (pelvis)
+R2|What is active management of the third stage?|Oxytocin 10 units IM, controlled cord traction, delayed cord clamping; check uterine tone
+P1|How often is the fetal heart checked in the second stage?|Every 5 minutes
+@vag_discharge|Gynaecology|Vaginal discharge: matching|UO|vaginal disch|trichomon|clue|candid|bacterial vagin|discharge
+>Match each discharge with its cause. The wet film of one patient is shown.
+RM3|Match the cause.|Grey, fishy, pH over 4.5=Bacterial vaginosis;White, curd-like, itchy, pH normal=Candidiasis;Yellow-green, frothy, strawberry cervix=Trichomoniasis
+R1|What is the cell studded with bacteria called?|Clue cell
+RM3|Match the treatment.|Bacterial vaginosis=Metronidazole;Candidiasis=Clotrimazole or fluconazole;Trichomoniasis=Metronidazole, treat the partner too
+R2|What will you ask in the history?|Colour, smell, amount, itching, pain, bleeding, cycle, contraception, partners, pregnancy, diabetes, antibiotics
+R1|What are the Amsel criteria used for?|Bacterial vaginosis (3 of 4: discharge, pH over 4.5, whiff test, clue cells)
+P1|Name two non-infective causes.|Physiological, ectropion, foreign body, cervical polyp or cancer
+@sti_match|Gynaecology|Sexually transmitted infections: matching|U|\bSTDs?\b|\bSTIs?\b|gonorr|chlamyd|lymphogran|genital ulcer
+>Match each organism with its disease.
+RM5|Match the organism.|Treponema pallidum=Painless hard ulcer;Haemophilus ducreyi=Painful soft ulcer;Herpes simplex=Grouped painful vesicles;Chlamydia trachomatis L1 to L3=Lymphogranuloma venereum;Klebsiella granulomatis=Beefy red ulcer (donovanosis)
+R1|What does the Gram stain show in gonorrhoea?|Gram-negative diplococci inside neutrophils
+R1|What is the best test for chlamydia and gonorrhoea?|Nucleic acid amplification test (NAAT)
+P1|What is the treatment of chlamydia?|Doxycycline 100 mg twice daily for 7 days (azithromycin in pregnancy)
+P1|What is syndromic management?|Treating for all likely causes of a set of signs when tests are not available
+@gdm|Obstetrics|High sugar in pregnancy|O|\bGDM\b|gestational diab
+>A woman at 26 weeks has an abnormal 75 g glucose tolerance test.
+R1|What is the diagnosis?|Gestational diabetes mellitus
+R1|Give the 75 g OGTT cut-offs.|Fasting 5.1 mmol/L (92 mg/dL), 1 hour 10.0 (180), 2 hours 8.5 (153); any one is enough
+R2|Name four risk factors.|Obesity, past GDM, past baby over 4 kg, family history, South Asian origin, PCOS, past stillbirth
+R2|Name three risks to the baby.|Large baby, shoulder dystocia, low glucose after birth, breathing problems, stillbirth, jaundice
+R2|What is the management?|Diet and exercise, glucose monitoring; metformin or insulin if targets are not met; growth scans; deliver by 40+6 weeks
+R1|What follow-up is needed?|Glucose test at 6 to 12 weeks, then yearly or every 1 to 3 years
+P1|What are the glucose targets?|Fasting under 5.3, 1 hour under 7.8, 2 hours under 6.7 mmol/L
+@pa_exam|Obstetrics|Observed station: abdominal examination in pregnancy|O|\bPA\b|abdominal exam|obs(tetric)?.*exam|leopold|fundal grip|per abdomen
+>Examine the abdomen of a woman at 36 weeks.
+R2|How do you prepare?|Introduce, consent, chaperone, empty bladder, slight left tilt, expose from chest to pubis, check for tenderness
+R1|What do you see on inspection?|Shape, scars, striae, linea nigra, fetal movements
+R1|How is fundal height measured?|From the highest point of the fundus to the pubic symphysis; in cm it equals weeks, plus or minus 2, after 20 weeks
+RM4|Match the Leopold grip.|First (fundal)=Which part is in the fundus;Second (lateral)=Side of the back;Third (Pawlik)=Presenting part;Fourth (pelvic)=Engagement and attitude
+R1|Where do you listen for the fetal heart?|Over the back of the fetus, near the anterior shoulder
+R1|How do you finish?|Thank her, cover, check blood pressure and urine for protein
+@pv_bleeding_hx|Obstetrics|Observed station: history of bleeding in pregnancy|O|\bAPH\b|antepartum|\bPV bl|bleeding.*h(istory|x)|bleeding in preg|previa|praevia
+>Take a history from a woman bleeding at 32 weeks. A scan is shown.
+R2|What will you ask about the bleeding?|Onset, amount, colour, clots, painful or painless, trigger such as intercourse or trauma, past episodes
+R2|What else will you ask?|Fetal movements, leaking, contractions, scans of the placenta, past caesarean, blood group, dizziness, blood pressure
+RM4|Match the feature.|Painless bright red bleeding=Placenta praevia;Soft uterus, high presenting part=Placenta praevia;Pain with a hard, tender uterus=Placental abruption;Shock greater than visible loss=Placental abruption
+R1|What must not be done until praevia is excluded?|Vaginal examination
+R1|What does the scan show?|Placenta covering the internal os (placenta praevia)
+R2|What is the first management?|ABC, two wide cannulae, cross-match, fluids, fetal monitoring, steroids if under 34 weeks, anti-D if Rh negative, deliver if unstable
+@abruption|Obstetrics|Painful bleeding with a hard uterus|O|abrupt
+>A woman with pre-eclampsia at 34 weeks has severe pain, dark bleeding and a woody hard uterus.
+R1|What is the diagnosis?|Placental abruption
+R2|Name four risk factors.|Hypertension or pre-eclampsia, trauma, smoking, cocaine, past abruption, sudden loss of fluid
+R2|Name three complications.|Shock, DIC, kidney failure, postpartum haemorrhage, fetal death
+R1|What is a uterus filled with blood in its muscle called?|Couvelaire uterus
+R2|What is the management?|Resuscitate, blood and clotting tests, urgent caesarean if the baby is alive and distressed; vaginal birth if the baby has died and mother is stable
+P1|Is ultrasound needed for the diagnosis?|No, it is clinical; a scan may miss it
+@ectopic|Obstetrics|Early pregnancy with pain and fainting|O|ectopic
+>A woman 7 weeks after her last period has one-sided pain, spotting and dizziness. Her pregnancy test is positive.
+R1|What is the diagnosis?|Ectopic pregnancy, probably ruptured
+R1|What is the commonest site?|Ampulla of the fallopian tube
+R2|Name four risk factors.|Past ectopic, pelvic infection, tubal surgery, IUD in place, IVF, smoking
+R1|What does a scan show?|Empty uterus with an adnexal mass and free fluid
+R1|Above which beta-hCG should a pregnancy be seen in the uterus?|About 1500 to 2000 IU/L on transvaginal scan (use up to 3500 to be safe)
+R2|What is the treatment?|Unstable: resuscitate and urgent surgery (salpingectomy). Stable, small, unruptured, low hCG: methotrexate with follow-up
+P1|What is a heterotopic pregnancy?|One pregnancy in the uterus and one outside at the same time
+@breech|Obstetrics|Baby presenting bottom first|UO|breech
+>A scan at 36 weeks shows the baby sitting with its head up.
+R1|What is the presentation?|Breech
+RM3|Match the type.|Frank (extended)=Hips flexed, knees straight;Complete (flexed)=Hips and knees flexed;Footling=One or both feet below the buttocks
+R1|Which type is commonest at term?|Frank breech
+R1|What is offered at 36 to 37 weeks?|External cephalic version
+R2|Name three contraindications to it.|Placenta praevia, multiple pregnancy, ruptured membranes, recent bleeding, abnormal CTG, need for caesarean anyway
+R1|Name a manoeuvre for the after-coming head.|Mauriceau-Smellie-Veit, Burns-Marshall, or forceps
+P1|What is the main danger of footling breech?|Cord prolapse
+P1|Name two causes of breech.|Prematurity, uterine anomaly, fibroid, placenta praevia, polyhydramnios, multiple pregnancy
+@testis_tumour|Gynaecology|Painless testicular lump|U|seminoma|testic
+>A 32-year-old man has a painless, firm testicular lump. The slide is shown.
+R1|What is the diagnosis?|Seminoma
+R1|Describe the slide.|Sheets of large clear cells with prominent nucleoli, and septa with lymphocytes
+R1|What is the main risk factor?|Undescended testis (cryptorchidism)
+RM4|Match the tumour.|Seminoma=Very sensitive to radiotherapy;Yolk sac tumour=Raised AFP, young children;Choriocarcinoma=Very high hCG, early spread by blood;Leydig cell tumour=Reinke crystals, early puberty or breast growth
+R1|Which markers are tested?|AFP, beta-hCG, LDH
+R1|What is the operation?|Radical orchidectomy through the groin
+P1|Why not biopsy through the scrotum?|Risk of seeding tumour to other lymph nodes
+P1|To which nodes does it spread first?|Para-aortic nodes
+@eclampsia|Obstetrics|Fits in late pregnancy|UO|eclamp|mgso4|magnesium s|\bPIH\b|hypertens
+>A woman at 36 weeks with headache and blood pressure of 170/115 has a fit.
+R1|What is the diagnosis?|Eclampsia
+R1|Define pre-eclampsia.|Blood pressure 140/90 or more after 20 weeks with proteinuria or organ damage
+R1|Which drug stops and prevents fits?|Magnesium sulphate: 4 g IV over 5 to 20 minutes, then 1 g per hour for 24 hours
+R2|What are the signs of magnesium toxicity, and the antidote?|Loss of knee jerk, slow breathing, low urine output; calcium gluconate 10%, 10 mL IV
+R1|Which drugs lower the blood pressure?|IV labetalol or hydralazine, or oral nifedipine
+R1|What is the definitive treatment?|Delivery of the baby and placenta once the mother is stable
+R1|What does HELLP stand for?|Haemolysis, Elevated Liver enzymes, Low Platelets
+P1|How is it prevented in high-risk women?|Aspirin 75 to 150 mg daily from 12 weeks, and calcium if intake is low
+@twins|Obstetrics|Uterus larger than dates|O|\btwins?\b|multiple preg
+>The first-trimester scan of a woman with severe vomiting is shown.
+R1|What is the diagnosis?|Twin pregnancy
+RM2|Match the ultrasound sign.|Lambda sign=Two placentas (dichorionic);T sign=One placenta (monochorionic)
+R2|Name four complications for the mother.|Vomiting, anaemia, pre-eclampsia, gestational diabetes, bleeding, caesarean
+R2|Name three for the babies.|Preterm birth, poor growth, twin-twin transfusion, malpresentation, cord problems
+R1|Which twins get twin-twin transfusion?|Monochorionic
+R1|When is delivery planned for uncomplicated dichorionic and monochorionic twins?|37 weeks and 36 weeks
+P1|On which day must an egg split to give dichorionic identical twins?|Within 3 days of fertilisation
+@pph|Obstetrics|Heavy bleeding after birth|O|\bPPH\b|postpartum h|post.?partum bl
+>A mother of five loses 1200 mL of blood after a normal birth. The uterus is soft.
+R1|What is the diagnosis?|Primary postpartum haemorrhage from uterine atony
+R1|How is it defined?|Loss of 500 mL or more within 24 hours of vaginal birth (1000 mL or more is major)
+R2|Name the four Ts.|Tone, Trauma, Tissue, Thrombin
+R3|Give the steps in order.|Call for help, ABC, massage uterus, empty bladder, oxytocin, ergometrine, carboprost, misoprostol, tranexamic acid within 3 hours; then balloon, B-Lynch suture, artery ligation, hysterectomy
+R1|In whom are ergometrine and carboprost avoided?|Ergometrine: hypertension. Carboprost: asthma
+R1|What is the balloon called?|Bakri balloon
+P1|What late hormone problem may follow?|Sheehan syndrome: no milk, no periods
+@prolapse|Gynaecology|Something coming down|O|prolapse|cystocele|rectocele|procident
+>A 65-year-old mother of six feels a lump at the vagina. The finding is shown.
+R1|What is the diagnosis?|Uterovaginal prolapse
+RM4|Match the prolapse.|Cystocele=Bladder, front wall;Rectocele=Rectum, back wall;Enterocele=Small bowel, upper back wall;Procidentia=Whole uterus outside
+R1|Which ligaments support the uterus most?|Transverse cervical (cardinal) and uterosacral ligaments
+R2|Name three risk factors.|Many vaginal births, menopause, chronic cough, constipation, obesity, heavy lifting
+R2|What is the treatment?|Pelvic floor exercises, ring pessary, vaginal oestrogen; vaginal hysterectomy with repair
+P1|Which system grades it?|POP-Q
+@endometriosis|Gynaecology|Painful periods and infertility|U|endometrio(sis|ma)|chocolate|danazol
+>A 30-year-old has severe period pain, pain on intercourse and infertility. The finding is shown.
+R1|What is the diagnosis?|Endometriosis (chocolate cyst of the ovary)
+R1|What is endometriosis?|Endometrial glands and stroma outside the uterus
+R1|What is the gold standard test?|Laparoscopy with biopsy
+R2|Name three common sites.|Ovary, pouch of Douglas, uterosacral ligaments, pelvic peritoneum
+R2|What is the treatment?|NSAID, combined pill or progestogen, GnRH analogue; laparoscopic removal, IVF if infertile
+R1|How does danazol act, and why is it little used?|Weak androgen that suppresses FSH and LH; causes acne, hair growth and deep voice
+P1|How does adenomyosis differ?|Glands lie in the muscle wall; the uterus is evenly large and tender
+@growth_doppler|Obstetrics|Doppler of the cord|U|doppler|\bIUGR\b|\bFGR\b|growth restrict
+>The Doppler study of a small baby at 32 weeks is shown.
+R1|Which vessel is studied?|Umbilical artery
+R1|What is the abnormality?|Absent end-diastolic flow
+R1|What does it mean?|High resistance in the placenta with fetal growth restriction
+RM2|Match the type.|Symmetrical=Early cause: chromosomes, infection;Asymmetrical=Late placental insufficiency, head spared
+R2|What is the management?|Close Doppler and CTG monitoring, steroids, magnesium if very preterm, deliver by about 34 weeks (30 to 32 if reversed flow)
+P1|What does brain sparing mean on Doppler?|Low resistance in the middle cerebral artery
+@candida_preg|Obstetrics|Heart disease in pregnancy|O|cardiac dis|heart disease|mitral
+>A woman with rheumatic mitral stenosis is 30 weeks pregnant and breathless.
+R1|Which valve lesion is commonest in pregnancy in Pakistan?|Mitral stenosis
+R1|Which scale grades her symptoms?|NYHA class I to IV
+R2|When is the heart under most strain?|28 to 32 weeks, labour, and just after delivery
+R2|How is labour managed?|Left side, epidural, oxygen, limit fluids, shorten the second stage with forceps or ventouse
+R1|Which drug is avoided in the third stage?|Ergometrine (use slow oxytocin)
+P1|Name two conditions in which pregnancy is best avoided.|Pulmonary hypertension, Eisenmenger syndrome, severe left ventricular failure, Marfan with a wide aorta
+@menopause|Gynaecology|Hot flushes at 51|O|menopaus|\bHRT\b
+>A 51-year-old has had no period for 14 months, with hot flushes and poor sleep.
+R1|How is menopause defined?|No periods for 12 months, with no other cause
+R1|What are the hormone changes?|High FSH, low oestradiol
+R2|Name four effects.|Hot flushes, night sweats, mood change, vaginal dryness, osteoporosis, heart disease
+R1|Why does a woman with a uterus need progestogen with oestrogen?|To prevent endometrial cancer
+R2|Name three contraindications to HRT.|Breast or endometrial cancer, unexplained bleeding, past clot, active liver disease
+P1|What helps hot flushes when HRT cannot be used?|SSRI or SNRI such as venlafaxine, gabapentin, fezolinetant
+P1|At what age is menopause called premature?|Before 40
+@inversion|Obstetrics|Mass at the vagina after pulling the cord|O|uterine inversion|inverted uter|uterine rupture
+>Straight after pulling on the cord the mother collapses and a mass appears at the vagina.
+R1|What is the diagnosis?|Acute uterine inversion
+R1|What is the usual cause?|Pulling the cord with a relaxed uterus, or a placenta in the fundus
+R1|Why is shock out of proportion to blood loss?|Neurogenic (vagal) shock from stretching of the ligaments
+R2|What is the management?|Call for help, resuscitate, push the uterus back at once (Johnson manoeuvre), leave the placenta until after; then O'Sullivan hydrostatic method; surgery (Haultain, Huntington)
+P1|When is oxytocin given?|After the uterus is back in place
+@female_exam_cs|Obstetrics|Caesarean section|UO|c(a)?esar|\bLSCS\b|c.?section|perineal (inj|tear)|episiot
+>The picture shows an operation to deliver a baby.
+R1|Which uterine incision is used most?|Transverse lower segment incision
+R1|Why is it better than a classical incision?|Less bleeding, better healing, lower risk of rupture later (about 0.5% against 4 to 9%)
+R2|Name four indications.|Past classical section, placenta praevia, fetal distress, obstructed labour, malpresentation, cord prolapse
+R2|Name four complications.|Bleeding, infection, bladder or ureter injury, clots, later praevia and accreta
+RM4|Match the perineal tear.|First degree=Skin only;Second degree=Perineal muscles;Third degree=Anal sphincter;Fourth degree=Rectal mucosa
+P1|Which episiotomy is preferred?|Mediolateral, at 45 to 60°
+@child_defs|Community Medicine|Mother and child health: definitions|U|neonatal (care|mort|period)|mortality|perinatal|maternal mort
+>Match each term with its definition.
+RM5|Match the term.|Neonatal period=First 28 days;Perinatal mortality=Stillbirths and deaths in the first 7 days;Infant mortality rate=Deaths under 1 year per 1000 live births;Maternal mortality ratio=Maternal deaths per 100,000 live births;Under-5 mortality rate=Deaths before 5 years per 1000 live births
+R1|What is a maternal death?|Death in pregnancy or within 42 days of its end, from a cause related to it
+R1|Name the leading cause of maternal death in Pakistan.|Haemorrhage, especially postpartum
+R2|Name four parts of essential newborn care.|Dry and warm, skin to skin, breastfeed within 1 hour, clean cord care, vitamin K, eye care, vaccines
+P1|What are the "three delays"?|Delay in deciding to seek care, in reaching care, and in receiving care

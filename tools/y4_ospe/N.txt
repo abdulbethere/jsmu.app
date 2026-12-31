@@ -1,0 +1,472 @@
+@subdural|Neurology|CT brain after a fall 1|U|subdural|\bSDH\b
+>An elderly man who takes warfarin becomes drowsy days after a minor fall. His CT is shown.
+R1|What is the diagnosis?|Subdural haematoma
+R1|Describe the CT shape.|Crescent-shaped collection that crosses suture lines
+R1|Which vessels bleed?|Bridging veins
+R2|Name three risk factors.|Old age, alcohol misuse, anticoagulants, brain atrophy, shaken baby
+R2|What is the management?|ABC, reverse anticoagulation, neurosurgical referral; burr holes or craniotomy if large, midline shift over 5 mm or falling GCS
+P1|How does a chronic one look on CT?|Dark (hypodense), an acute one is bright
+@extradural|Neurology|CT brain after a fall 2|UO|epidural h|extradural|\bEDH\b
+>A young man is hit on the temple, wakes, then collapses two hours later. His CT is shown.
+R1|What is the diagnosis?|Extradural (epidural) haematoma
+R1|Describe the CT shape.|Biconvex (lens-shaped) collection that does not cross suture lines
+R1|Which vessel is torn?|Middle meningeal artery
+R1|What is the period of recovery before collapse called?|Lucid interval
+R1|What is the treatment?|Urgent craniotomy and evacuation
+P1|What does a dilated pupil on the same side mean?|Uncal herniation pressing on the third nerve
+P1|Which bone is usually fractured?|Temporal bone (pterion)
+@ich_sah|Neurology|Sudden severe headache|UO|subarachnoid|intracerebral|intraparenchymal|\bSAH\b|\bICH\b|h(a)?emorrhagic stroke
+>A 50-year-old has the worst headache of his life with neck stiffness. His CT is shown.
+R1|What is the diagnosis?|Subarachnoid haemorrhage
+R1|What is the commonest non-traumatic cause?|Ruptured berry aneurysm
+P1|What is the commonest site of berry aneurysms?|Anterior communicating artery junction
+R1|What does lumbar puncture show if CT is normal?|Xanthochromia, after 12 hours
+R1|Which drug prevents vasospasm?|Nimodipine
+R1|What is the definitive treatment?|Endovascular coiling or surgical clipping
+RM2|Match the bleed.|Hypertensive intracerebral haemorrhage=Basal ganglia (putamen);Cerebral amyloid angiopathy=Lobar bleed in the elderly
+P1|What small aneurysms cause hypertensive bleeds?|Charcot-Bouchard microaneurysms
+@contusion|Neurology|CT brain after a road accident|UO|contusion
+>A motorcyclist without a helmet is confused. His CT is shown.
+R1|What is the diagnosis?|Cerebral contusion (haemorrhagic)
+R1|Which sites are affected most?|Frontal poles, orbital surface and temporal poles
+R1|What do coup and contrecoup mean?|Coup: injury under the point of impact. Contrecoup: injury on the opposite side
+R2|What is the management?|ATLS, neuro-observation, repeat CT, treat raised pressure, surgery if there is large mass effect
+R2|Name three ways to lower intracranial pressure.|Raise the head 30°, mannitol or hypertonic saline, sedation, normal carbon dioxide or brief hyperventilation, CSF drainage
+P1|What are the components of Cushing's triad?|High blood pressure, slow pulse, irregular breathing
+@mca_stroke|Neurology|Sudden weakness of one side|UO|isch(a)?emic|\bMCA\b|\bstroke\b
+>A 65-year-old with atrial fibrillation has sudden right-sided weakness, worse in the face and arm, and cannot speak. The CT is shown.
+R1|What is the diagnosis?|Acute ischaemic stroke
+R1|Which artery is blocked?|Left middle cerebral artery
+R1|What is the first investigation, and why?|Non-contrast CT brain, to exclude haemorrhage
+R1|What is the time limit for IV thrombolysis?|4.5 hours from onset
+R2|What else is in the acute management?|Aspirin after 24 hours (at once if not thrombolysed), thrombectomy for large vessel block, swallow test, glucose control, DVT prevention
+R2|What is long-term prevention?|Anticoagulation for atrial fibrillation, blood pressure and lipid control, stop smoking
+RM3|Match the artery with the deficit.|Middle cerebral=Face and arm weakness, aphasia;Anterior cerebral=Leg weakness;Posterior cerebral=Homonymous hemianopia
+P1|What is the earliest histological change?|Red neurones at 12 to 24 hours
+@hsv_enceph|Neurology|Fever with odd behaviour and seizures|UO|encephalitis|\bHSV\b
+>A woman has fever, confusion and a seizure. Her MRI is shown.
+R1|What is the diagnosis?|Herpes simplex encephalitis
+R1|Which lobe is affected?|Temporal lobe
+R1|What confirms it?|CSF PCR for HSV
+R1|What is the treatment?|IV aciclovir 10 mg/kg every 8 hours for 14 to 21 days, started at once
+P1|What does the CSF show?|Lymphocytes and raised red cells, raised protein, normal glucose
+P1|Which inclusions are seen?|Cowdry type A intranuclear inclusions
+RM4|Match the encephalitis.|Rabies=Negri bodies;HIV=Microglial nodules with multinucleated giant cells;JC virus=Progressive multifocal leucoencephalopathy;Measles=Subacute sclerosing panencephalitis
+@bact_meningitis|Neurology|Fever, headache and stiff neck|UO|meningit
+>A student has fever, headache and neck stiffness. Answer on diagnosis and CSF findings.
+R1|What is the most likely diagnosis?|Acute bacterial (pyogenic) meningitis
+R1|Name the two bedside signs.|Kernig and Brudzinski signs
+RM4|Match the CSF picture.|Neutrophils, low glucose, high protein=Bacterial;Lymphocytes, normal glucose=Viral;Lymphocytes, low glucose, very high protein=Tuberculous;India ink positive=Cryptococcal
+RM4|Match the organism by patient.|Newborn=Group B streptococcus and E. coli;Young adult=Neisseria meningitidis;Elderly or immunosuppressed=Listeria monocytogenes;After neurosurgery=Staphylococcus aureus
+R1|What is the empirical treatment in adults?|IV ceftriaxone with vancomycin, plus dexamethasone; add ampicillin over age 50
+R2|Name three contraindications to lumbar puncture.|Raised intracranial pressure or focal signs, infection at the site, bleeding disorder, shock
+P1|What should never delay antibiotics?|Waiting for CT or lumbar puncture
+@meningococcal|Neurology|Fever with a non-blanching rash|UO|meningococ|waterhouse|purpur|prophyla
+>A child with fever and drowsiness has the rash shown.
+R1|What is the diagnosis?|Meningococcal septicaemia with meningitis
+R1|Describe the organism.|Neisseria meningitidis: Gram-negative intracellular diplococci
+R1|What is adrenal haemorrhage in this disease called?|Waterhouse-Friderichsen syndrome
+R1|What is the treatment?|Immediate IV ceftriaxone or benzylpenicillin, fluids and intensive care
+R1|What prophylaxis is given to close contacts?|Rifampicin, ciprofloxacin or ceftriaxone
+P1|Which immune defect predisposes?|Deficiency of terminal complement (C5 to C9)
+P1|Which vaccine is needed for Hajj?|Quadrivalent meningococcal ACWY vaccine
+@brain_abscess|Neurology|Headache, fever and a ring lesion|O|brain abscess|cerebral abscess
+>A boy with chronic ear discharge has headache, vomiting and fever. The scan is shown.
+R1|What is the diagnosis?|Brain abscess
+R1|What is the scan finding?|Ring-enhancing lesion with surrounding oedema
+R2|Name three sources.|Ear or sinus infection, congenital cyanotic heart disease, endocarditis, lung abscess, trauma
+R1|Which lobe is affected in ear disease?|Temporal lobe (or cerebellum)
+R2|What is the treatment?|IV ceftriaxone with metronidazole (add vancomycin) for 6 to 8 weeks, aspiration or excision, treat the source, anticonvulsant
+R1|Why is lumbar puncture avoided?|Risk of brain herniation
+P1|Name two other causes of a ring lesion.|Glioblastoma, metastasis, tuberculoma, toxoplasmosis, neurocysticercosis
+@naegleria|Neurology|Meningitis after swimming|UO|naeglaria|naegleria|amoeb|\bPAM\b
+>A healthy young man develops headache, fever and confusion five days after swimming in a warm, unchlorinated pool in Karachi.
+R1|What is the diagnosis?|Primary amoebic meningoencephalitis
+R1|Name the organism.|Naegleria fowleri
+R1|How does it reach the brain?|Through the nose, along the olfactory nerve across the cribriform plate
+R1|What is seen in fresh CSF?|Motile trophozoites with many neutrophils; no bacteria on Gram stain
+R1|What is the treatment?|IV and intrathecal amphotericin B with miltefosine, rifampicin and azithromycin
+R1|What is the outcome?|Over 95% die, usually within 1 to 2 weeks
+R2|How can it be prevented?|Chlorinate pools and tanks, use boiled or sterile water for ablution and nasal rinsing, nose clips
+@hydrocephalus|Neurosurgery|Large head in an infant|UO|hydroceph|aqueduct
+>An infant has a rapidly growing head and downward gaze. The scan is shown.
+R1|What is the diagnosis?|Obstructive hydrocephalus
+R1|What is the commonest congenital site of block?|Aqueduct of Sylvius (aqueduct stenosis)
+R2|Name three signs in an infant.|Large head, bulging fontanelle, sunset eyes, dilated scalp veins, irritability
+R1|Which scan is first in a young infant?|Cranial ultrasound through the fontanelle
+R1|What is the treatment?|Ventriculoperitoneal shunt or endoscopic third ventriculostomy
+R2|Name three shunt complications.|Block, infection, over-drainage with subdural, disconnection
+P1|How do communicating and obstructive types differ?|Communicating: poor absorption at the arachnoid villi. Obstructive: block within the ventricles
+P1|Give the triad of normal pressure hydrocephalus.|Gait disturbance, dementia, urinary incontinence
+@medulloblastoma|Neurosurgery|Child with morning vomiting and unsteadiness|U|medulloblast|posterior fossa
+>A 6-year-old has morning headache, vomiting and an unsteady walk. The scan is shown.
+R1|What is the most likely diagnosis?|Medulloblastoma
+R1|Where is it?|Midline cerebellum (vermis), filling the fourth ventricle
+R1|What complication is seen on the scan?|Obstructive hydrocephalus
+R1|What is the typical histology?|Small round blue cells with Homer Wright rosettes
+R2|Which molecular groups have the best and worst outlook?|WNT is best; group 3 with MYC amplification is worst
+R1|How does it spread?|Through the CSF ("drop metastases")
+R2|What is the treatment?|Surgical removal, craniospinal radiotherapy (avoid under 3 years) and chemotherapy
+P1|Which posterior fossa tumour is cystic with a nodule?|Pilocytic astrocytoma
+@brain_tumour_match|Neurosurgery|Brain tumours: matching|U|meningioma|gli?oblastoma|astrocytoma|pituitary adenoma|brain tumou?r
+>Match each brain tumour with its feature.
+RM5|Match the tumour.|Meningioma=Dural-based, psammoma bodies;Glioblastoma=Necrosis with palisading, crosses the corpus callosum;Pituitary adenoma=Bitemporal hemianopia;Pilocytic astrocytoma=Rosenthal fibres;Medulloblastoma=Homer Wright rosettes
+R1|What is the WHO grade of glioblastoma?|Grade 4
+R1|What is the commonest brain tumour in adults overall?|Metastasis
+P1|Which gene change in glioma means a better outlook?|IDH mutation (also MGMT promoter methylation)
+P1|Which tumour shows a "fried egg" pattern?|Oligodendroglioma
+@meningioma|Neurosurgery|Mass attached to the dura|U|meningioma
+>A 55-year-old woman has headaches and a seizure. The scan is shown.
+R1|What is the diagnosis?|Meningioma
+R1|From which cells does it arise?|Arachnoid cap cells
+R2|Give two imaging features.|Extra-axial, dural-based, evenly enhancing mass with a dural tail
+R1|What is seen on histology?|Whorls of meningothelial cells and psammoma bodies
+R1|What is the treatment?|Observation if small; surgical removal if it causes symptoms
+P1|Why does it occur more in women?|Many carry progesterone receptors
+P1|Which inherited disease causes several of them?|Neurofibromatosis type 2
+@myasthenia|Neurology|Drooping lids that worsen by evening|UO|myasthen|\bMG\b
+>A young woman has drooping lids and double vision that worsen towards evening.
+R1|What is the diagnosis?|Myasthenia gravis
+R1|What is the target of the antibody?|Acetylcholine receptor at the neuromuscular junction
+R2|Name three investigations.|Anti-AChR (or anti-MuSK) antibodies, repetitive nerve stimulation, single-fibre EMG, ice pack test, CT chest
+R1|Why is CT chest done?|To look for thymoma or thymic hyperplasia
+R2|What is the treatment?|Pyridostigmine, steroid with azathioprine, thymectomy
+R2|How is a myasthenic crisis managed?|Intensive care with ventilation if vital capacity falls, IVIG or plasma exchange, treat the trigger
+P1|Name two drugs to avoid.|Aminoglycosides, fluoroquinolones, beta blockers, magnesium
+P1|How does Lambert-Eaton syndrome differ?|Weakness improves with use, calcium channel antibodies, small cell lung cancer
+@gbs|Neurology|Weakness rising up the legs|U|guillain|\bGBS\b
+>A child has weakness spreading from legs to arms two weeks after diarrhoea. Reflexes are absent.
+R1|What is the diagnosis?|Guillain-Barré syndrome
+R1|Which infection often comes first?|Campylobacter jejuni
+R1|What does the CSF show?|High protein with normal cells (albuminocytological dissociation)
+R1|What must be monitored?|Forced vital capacity, with heart rate and blood pressure
+R1|What is the treatment?|IV immunoglobulin or plasma exchange; steroids do not help
+P1|What do nerve conduction studies show?|Demyelination: slow conduction, conduction block
+P1|Which notifiable disease must be excluded in a child with acute flaccid paralysis?|Poliomyelitis (stool samples)
+@parkinson|Neurology|Tremor and slowness|UO|parkinson
+>A 66-year-old has a resting tremor of one hand and small steps.
+R2|Give the main clinical features.|Bradykinesia, rigidity, resting "pill-rolling" tremor, postural instability
+R1|Where are the neurones lost?|Pars compacta of the substantia nigra
+R1|Which inclusion is seen?|Lewy bodies (alpha-synuclein)
+RM5|Match the drug with its action.|Levodopa with carbidopa=Dopamine precursor with decarboxylase inhibitor;Pramipexole=Dopamine agonist;Selegiline=MAO-B inhibitor;Entacapone=COMT inhibitor;Trihexyphenidyl=Antimuscarinic
+R1|Why is carbidopa added?|It blocks breakdown of levodopa outside the brain, so less nausea and more reaches the brain
+R1|Name two late side effects of levodopa.|Dyskinesia, "on-off" and wearing-off effects, hallucinations
+P1|Which antiemetic is safe?|Domperidone (avoid metoclopramide)
+@ms|Neurology|Young woman with vision loss and numbness|U|multiple scler|optic neurit|\bMS\b
+>A 28-year-old woman had painful loss of vision last year and now has leg numbness. The MRI is shown.
+R1|What is the diagnosis?|Multiple sclerosis
+R1|What are the lesions at right angles to the ventricles called?|Dawson fingers
+R1|What does the CSF show?|Oligoclonal bands
+R1|What was the eye problem?|Optic neuritis
+R2|What is the treatment?|High-dose IV methylprednisolone for relapse; disease-modifying drugs such as interferon beta, fingolimod or ocrelizumab
+P1|What is an electric shock down the spine on neck flexion called?|Lhermitte sign
+P1|What is worsening of symptoms with heat called?|Uhthoff phenomenon
+@duchenne|Neurology|Boy who climbs up his own legs|U|duchenne|gower|muscular dys
+>A 5-year-old boy falls often and has large calves.
+R1|What is the diagnosis?|Duchenne muscular dystrophy
+R1|What is the sign of climbing up his legs called?|Gowers sign
+R1|How is it inherited?|X-linked recessive
+R1|Which protein is missing?|Dystrophin
+R2|Which investigations will you do?|Very high creatine kinase, genetic test, muscle biopsy, ECG and echo
+R1|What is the usual cause of death?|Respiratory failure or cardiomyopathy
+P1|Which drug slows the disease?|Corticosteroid (prednisolone or deflazacort)
+P1|How does Becker dystrophy differ?|Later and milder, with reduced or abnormal dystrophin
+@status|Neurology|Seizure that does not stop|UO|status epil
+>A patient is brought in still convulsing after 10 minutes.
+R1|What is the diagnosis?|Status epilepticus: a seizure of 5 minutes or more, or repeated seizures without recovery
+R1|What are the first steps?|Airway, oxygen, recovery position, IV access, check glucose
+R3|Give the drug steps in order.|1: IV lorazepam (or buccal midazolam or rectal diazepam), repeated once. 2: IV levetiracetam, phenytoin or valproate. 3: anaesthesia with propofol, midazolam or thiopental in ICU
+R2|Name four causes.|Stopping anticonvulsants, stroke, infection, low glucose or sodium, alcohol withdrawal, trauma, tumour
+P1|What must be monitored with IV phenytoin?|ECG and blood pressure
+P1|What is given with glucose to a malnourished or alcoholic patient?|IV thiamine
+@seizure_types|Neurology|Seizure types and their drugs|UO|absence|seizure|epilep|\bfits?\b|valpro|impaired aware
+>Match each seizure type, then answer on history and drugs. The EEG of a child with brief staring spells is shown.
+R1|What does the EEG show, and what is the diagnosis?|3 Hz spike-and-wave discharges; absence seizures
+RM4|Match the seizure with the preferred drug.|Absence=Ethosuximide;Focal=Carbamazepine or lamotrigine;Generalised tonic-clonic=Valproate;Infantile spasms=ACTH or vigabatrin
+RM5|Match the drug with its side effect.|Phenytoin=Gum hypertrophy and hirsutism;Valproate=Liver toxicity and neural tube defects;Carbamazepine=Low sodium and agranulocytosis;Lamotrigine=Stevens-Johnson syndrome;Vigabatrin=Visual field loss
+R1|What is a focal seizure with impaired awareness often accompanied by?|Automatisms such as lip smacking
+P1|Which drugs are safest in a woman planning pregnancy?|Levetiracetam and lamotrigine
+P1|Which anticonvulsants make the contraceptive pill fail?|Enzyme inducers: phenytoin, carbamazepine, phenobarbital
+@fits_hx|Neurology|Observed station: history of fits|O|pseudo|history of (fits|seizure)|seizure h|fits
+>Take a history from a patient with fits, and from a witness.
+R2|What will you ask about before, during and after the event?|Before: aura, trigger, posture. During: length, jerking, eyes, tongue biting, incontinence, colour. After: confusion, headache, weakness
+R2|What past history matters?|Birth injury, febrile fits, head injury, meningitis, family history, alcohol, drugs, sleep loss, missed doses
+RM4|Match the feature.|Tongue bitten at the side=Epileptic seizure;Eyes held shut=Functional (pseudo) seizure;Confusion afterwards=Epileptic seizure;Side-to-side head shaking lasting many minutes=Functional (pseudo) seizure
+R1|What safety advice will you give?|No driving, swimming alone, heights or open fires; take medicines regularly
+P1|Which blood test may help within 20 minutes?|Prolactin (raised after an epileptic seizure)
+@headache_match|Neurology|Headache: types and treatment|UO|migrain|tension.?(type)?|cluster|headache
+>Match each headache with its features.
+RM4|Match the headache.|Migraine=One-sided, throbbing, with nausea and light sensitivity;Tension-type=Band-like on both sides, no nausea;Cluster=Severe pain round one eye with tearing;Giant cell arteritis=Scalp tenderness and jaw pain after age 50
+R1|What is the treatment of an acute migraine?|NSAID or a triptan, with an antiemetic
+R1|How do triptans work, and when are they avoided?|5-HT1B/1D agonists; avoid in ischaemic heart disease and uncontrolled hypertension
+R2|Name three drugs that prevent migraine.|Propranolol, topiramate, amitriptyline, valproate, CGRP antibodies
+R1|How is an acute cluster headache treated and prevented?|High-flow oxygen and sumatriptan injection; verapamil for prevention
+R1|What is migraine without aura?|Typical migraine attacks lasting 4 to 72 hours with no preceding visual or sensory symptoms
+P2|Name four red flags in a headache history.|Sudden and worst ever, fever, focal signs, age over 50, worse lying or coughing, papilloedema, cancer
+@headache_hx|Neurology|Observed station: headache history|O|headache h|history (of|taking).*headache|headache
+>Take a history from a patient with headache.
+R2|What will you ask about the pain?|Site, onset, character, spread, timing, severity, what makes it worse or better (SOCRATES)
+R2|Which associated symptoms matter?|Nausea, light or sound sensitivity, aura, fever, neck stiffness, vision, weakness, fits
+R2|What else will you ask?|Painkiller use, sleep, stress, caffeine, periods, contraceptive pill, family history, trauma
+R1|What do daily painkillers over months cause?|Medication-overuse headache
+R1|What is the first treatment of tension-type headache?|Reassurance, stress and sleep management, paracetamol or NSAID; amitriptyline to prevent
+@local_anaesthetics|Pharmacology|Local anaesthetics: matching|UO|local an(a)?esth|lidocaine|bupivac
+>Answer on local anaesthetics.
+R1|How do they work?|Block voltage-gated sodium channels from inside the nerve
+RM4|Match the drug.|Procaine=Ester, short acting;Lidocaine=Amide, medium acting;Bupivacaine=Long acting, most cardiotoxic;Cocaine=Constricts blood vessels
+R1|Why is adrenaline added?|Slows absorption, lasts longer, less bleeding and less toxicity
+R1|Where must adrenaline be avoided?|Fingers, toes, nose, ears, penis (end arteries)
+R1|Why do they work poorly in infected tissue?|Acid pH keeps the drug ionised, so less enters the nerve
+R1|Which fibres are blocked first?|Small myelinated and unmyelinated pain fibres
+P1|How is severe toxicity treated?|Stop, ABC, benzodiazepine for fits, IV lipid emulsion 20%
+P1|What is the maximum dose of lidocaine with and without adrenaline?|7 mg/kg with, 3 to 4.5 mg/kg without
+@antipsychotics|Pharmacology|Antipsychotics and lithium: matching|UO|antipsych|clozap|lithium|haloper
+>Match each drug with its side effect.
+RM5|Match the drug.|Clozapine=Agranulocytosis;Haloperidol=Extrapyramidal effects;Olanzapine=Weight gain and diabetes;Lithium=Tremor and diabetes insipidus;Risperidone=High prolactin
+R1|Which receptor do typical antipsychotics block?|Dopamine D2
+RM4|Match the movement disorder with its timing.|Acute dystonia=Hours to days;Akathisia=Days to weeks;Parkinsonism=Weeks to months;Tardive dyskinesia=Months to years
+R1|What is the treatment of acute dystonia?|IV or IM procyclidine, benztropine or diphenhydramine
+R2|What is neuroleptic malignant syndrome and its treatment?|Fever, rigidity, confusion, raised CK. Stop the drug, cool, give dantrolene or bromocriptine
+P1|What is monitored with lithium?|Serum level (0.6 to 1.0 mmol/L), kidney and thyroid function
+@antidepressants|Pharmacology|Antidepressants: matching|UO|\bSSRI|antidepress|serotonin syn|bupropion|fluoxet
+>Match each drug with its class.
+RM5|Match the drug with its class.|Fluoxetine=SSRI;Venlafaxine=SNRI;Amitriptyline=Tricyclic;Phenelzine=MAO inhibitor;Bupropion=Noradrenaline and dopamine reuptake inhibitor
+R1|How long do they take to work?|2 to 4 weeks
+R2|Name three side effects of SSRIs.|Nausea, sexual dysfunction, insomnia, low sodium, bleeding
+R2|Give the triad of serotonin syndrome and its antidote.|Mental changes, autonomic overactivity, neuromuscular excitability (clonus); cyproheptadine
+R1|Which antidepressant also helps people stop smoking?|Bupropion (avoid in epilepsy)
+P1|What is the danger in tricyclic overdose, and the antidote?|Arrhythmia with wide QRS; IV sodium bicarbonate
+P1|Which foods must be avoided with MAO inhibitors?|Tyramine-rich foods such as aged cheese
+@abuse_match|Pharmacology|Drugs of abuse: matching|UO|abuse|\bPCP\b|phencycl|opioid|heroin|cannabi|vareniclin
+>Match each drug with its effect or receptor.
+RM5|Match the drug.|Heroin=Mu opioid agonist, pinpoint pupils;Cocaine=Blocks dopamine reuptake, dilated pupils;Phencyclidine=NMDA antagonist, violent behaviour, nystagmus;Cannabis=CB1 receptor, red eyes and hunger;LSD=5-HT2A agonist, hallucinations
+R1|What is the antidote to opioid overdose?|Naloxone
+R2|Name four signs of opioid withdrawal.|Yawning, runny nose, dilated pupils, gooseflesh, cramps, diarrhoea
+R1|Which drugs treat opioid dependence?|Methadone, buprenorphine; naltrexone to prevent relapse
+R1|What is varenicline?|A partial agonist at nicotinic α4β2 receptors, used to stop smoking
+P1|How does caffeine act?|Blocks adenosine receptors
+P1|What is the most dangerous alcohol withdrawal state, and its treatment?|Delirium tremens; benzodiazepine with thiamine
+@abuse_hx|Psychiatry|Observed station: substance use history|O|(drug|substance) (abuse|use)|heroin|opioid hist
+>Take a history from a young man who uses heroin.
+R2|What will you ask about the drug?|Type, route, amount, how often, how long, last use, cost, other drugs and alcohol
+R2|Name the features of dependence.|Craving, loss of control, tolerance, withdrawal, neglect of other interests, continued use despite harm
+R2|What harms will you ask about?|Overdose, hepatitis and HIV, injection infections, crime, family, job, mood and suicidal thoughts
+R1|What does CAGE screen for?|Alcohol problem: Cut down, Annoyed, Guilty, Eye-opener
+R2|What is the plan?|Assess motivation, detoxification, maintenance or naltrexone, psychological and family support, test for hepatitis B, C and HIV
+@benzodiazepines|Pharmacology|Benzodiazepines and sedatives|O|benzodiaz|anxiolytic|sedativ|buspiron|zolpid|barbit
+>Answer on benzodiazepines and related drugs.
+R1|How do benzodiazepines act?|Increase the frequency of chloride channel opening at GABA-A receptors
+R1|How do barbiturates differ?|They increase the duration of opening and depress breathing more
+R2|Name four uses.|Anxiety, status epilepticus, insomnia, alcohol withdrawal, muscle spasm, premedication
+R1|What is the antidote?|Flumazenil
+R1|Name one non-sedating anxiolytic.|Buspirone (5-HT1A partial agonist)
+RM3|Match the drug with its duration.|Midazolam=Short;Lorazepam=Intermediate;Diazepam=Long
+P1|Which three are safer in liver disease?|Lorazepam, oxazepam and temazepam
+@stimulants|Pharmacology|CNS stimulants and ADHD|UO|stimulant|\bADHD\b|methylphen|amphet
+>A 7-year-old boy cannot sit still, interrupts and loses his things at school and at home for over a year.
+R1|What is the diagnosis?|Attention deficit hyperactivity disorder
+R2|What are the criteria?|Six or more symptoms of inattention or hyperactivity-impulsivity for 6 months, in two or more settings, starting before age 12
+R1|What is the first-line drug?|Methylphenidate
+R1|How does it work?|Blocks reuptake of dopamine and noradrenaline
+R2|Name three side effects.|Poor appetite, insomnia, slow growth, fast pulse, tics
+R1|Name one non-stimulant drug.|Atomoxetine
+R1|What is the first step in a child under 6?|Parent training and behavioural therapy
+P1|What should be monitored?|Height, weight, pulse and blood pressure
+@alzheimer|Neurology|Forgetfulness in an elderly man|O|alzheim|dementia
+>A 74-year-old man has had slowly worsening memory for three years. Brain histology is shown.
+R1|What is the diagnosis?|Alzheimer disease
+R2|Name the two key histological findings.|Extracellular amyloid (neuritic) plaques and intracellular neurofibrillary tangles of tau
+R1|Where does atrophy begin?|Hippocampus and medial temporal lobe
+R1|Which transmitter is reduced?|Acetylcholine
+R2|Name the drugs used.|Donepezil, rivastigmine, galantamine; memantine for moderate to severe disease
+R2|Name three reversible causes to exclude.|Hypothyroidism, B12 deficiency, depression, normal pressure hydrocephalus, subdural haematoma, drugs
+P1|Which gene raises the risk of the late-onset form?|APOE ε4
+@bell_palsy|Neurology|Sudden facial weakness|O|bell'?s? palsy|facial palsy|facial n
+>A 35-year-old woke with weakness of one side of the face, including the forehead.
+R1|What is the diagnosis?|Bell palsy (lower motor neurone facial palsy)
+R1|How do you tell it from a stroke?|The forehead is spared in an upper motor neurone lesion
+R2|What else will you check?|Ear for vesicles (Ramsay Hunt syndrome), parotid, eardrum, other cranial nerves and limbs
+R1|What is the treatment?|Prednisolone within 72 hours; aciclovir may be added
+R1|How is the eye protected?|Artificial tears by day, ointment and taping at night
+R1|What is the outlook?|About 70 to 85% recover fully, mostly within 3 weeks to 3 months
+P1|What is Bell's phenomenon?|The eye rolls up when the patient tries to close the lid
+@spinal_injury|Neurosurgery|Back or neck injury after a fall|UO|spinal (cord )?(injury|shock|fracture|trauma)|cervical spine|lumbar fracture|\bL1\b
+>A labourer fell from a roof and cannot move his legs. The MRI is shown.
+R1|What is the injury?|Burst or compression fracture of the lumbar spine with pressure on the cord or cauda equina
+R2|What are the first steps?|ATLS, full spinal immobilisation, log-roll, oxygen and blood pressure support, catheter, urgent MRI
+R1|What is spinal shock?|Temporary loss of all reflexes, tone and sensation below the injury
+R1|What is neurogenic shock?|Low blood pressure with a slow pulse and warm skin, from loss of sympathetic tone (above T6)
+RM3|Match the cord syndrome.|Central cord=Arms weaker than legs;Brown-Séquard=Weakness on one side, loss of pain on the other;Anterior cord=Loss of power and pain, joint sense spared
+R1|Which reflex returns first?|Bulbocavernosus reflex
+P1|At what vertebral level does the cord end in adults?|L1 to L2
+R1|Which level of injury stops the diaphragm?|C3 to C5
+@lumbar_puncture|Neurology|Procedure on the lower back|O|lumbar punct|\bLP\b
+>Answer on lumbar puncture.
+R1|At which space is it done, and which line marks it?|L3-L4 or L4-L5; the line joining the iliac crests (Tuffier line)
+R2|Name three indications.|Meningitis, subarachnoid haemorrhage with normal CT, Guillain-Barré syndrome, multiple sclerosis, intrathecal drugs
+R2|Name three contraindications.|Raised pressure with a mass, skin infection at the site, bleeding disorder or anticoagulants, shock
+R1|What is the normal CSF pressure?|About 7 to 18 cm of water (up to 15 mmHg)
+R1|What is the commonest complication?|Post-puncture headache, worse on sitting up
+P2|List the layers passed by the needle.|Skin, fat, supraspinous, interspinous, ligamentum flavum, epidural space, dura, arachnoid
+P1|How is a severe post-puncture headache treated?|Fluids, caffeine, epidural blood patch
+@gcs|Neurology|Level of consciousness|O|\bGCS\b|glasgow
+>A man after a crash opens his eyes to pain, makes sounds without words, and pulls his hand away from pain.
+R1|What is his GCS?|8: E2, V2, M4
+RM4|Match the motor score.|6=Obeys commands;5=Localises pain;4=Withdraws from pain;3=Abnormal flexion
+R1|What is the lowest possible score?|3
+R1|At what score is intubation considered?|8 or less
+RM3|Match the severity.|13 to 15=Mild;9 to 12=Moderate;3 to 8=Severe
+P1|What does a score of M2 mean?|Extension to pain (decerebrate)
+@herniation|Neurology|Raised pressure in the skull|O|herniat|raised (icp|intracran)
+>Answer on brain herniation in a patient with a large bleed.
+RM4|Match the herniation.|Subfalcine=Cingulate gyrus under the falx;Uncal=Temporal lobe over the tentorium;Tonsillar=Cerebellar tonsils through the foramen magnum;Transcalvarial=Through a skull defect
+R1|What causes death in tonsillar herniation?|Compression of the medulla (cardiorespiratory centres)
+R1|Which nerve is compressed in uncal herniation?|Third cranial nerve (dilated pupil on the same side)
+R1|What are Duret haemorrhages?|Small bleeds in the midbrain and pons caused by downward herniation
+R2|How will you lower the pressure?|Head up 30°, mannitol or hypertonic saline, controlled ventilation, sedation, surgery
+@schizophrenia|Psychiatry|Hearing voices|UO|schizophren|hallucinat|formication
+>A 22-year-old man hears two voices discussing him and believes his thoughts are being broadcast, for eight months.
+R1|What is the diagnosis?|Schizophrenia
+R2|Name four first-rank symptoms.|Third-person voices, voices commenting, thought echo, thought insertion, withdrawal or broadcasting, passivity, delusional perception
+R1|How long must it last (DSM-5)?|6 months, with at least 1 month of active symptoms
+RM4|Match the hallucination.|Formication=Insects crawling under the skin, cocaine or alcohol withdrawal;Hypnagogic=On falling asleep;Hypnopompic=On waking;Visual=Suggests an organic cause
+R1|What is the first-line drug?|A second-generation antipsychotic such as risperidone or olanzapine
+R1|When is clozapine used?|After failure of two antipsychotics
+P1|Give two features of poor outlook.|Early slow onset, negative symptoms, family history, no trigger, poor support
+@psychosis_hx|Psychiatry|Observed station: history of psychosis|O|(schizophren|hallucinat|psychosis).*(h(istory|x))|h(istory|x).*(schizophren|hallucinat|psychosis)|schizophren|hallucin
+>Take a history from a young man brought by his family because he hears voices.
+R2|How do you begin?|Greet, introduce, ensure safety and privacy, open question, stay calm and do not argue with beliefs
+R2|What will you ask about voices?|Number, familiar or not, what they say, second or third person, commands to harm, when, how he responds
+R2|Which other symptoms do you ask for?|Paranoid ideas, thought interference, being controlled, mood, sleep, self-care, work
+R2|Which risks must be assessed?|Suicide, harm to others, neglect, drug use
+R1|What else completes the history?|Past illness, family history, drugs, medical illness, insight, and an account from the family
+@depression|Psychiatry|Low mood for a month|UO|depress(?!ant)|\bECT\b|suicid
+>A 30-year-old woman has had low mood, poor sleep and no interest in life for four weeks.
+R1|What is the diagnosis?|Major depressive disorder
+R2|How many symptoms are needed and for how long?|Five or more for at least 2 weeks, including low mood or loss of interest
+R3|Name six symptoms.|Low mood, loss of interest, sleep change, appetite or weight change, low energy, guilt, poor concentration, slowing or agitation, suicidal thoughts
+R1|What must always be asked?|Suicidal thoughts, plans and past attempts
+R2|What is the treatment?|SSRI and cognitive behavioural therapy; continue for at least 6 months after recovery
+R1|Give one indication for ECT.|Severe depression with suicide risk, refusal of food, psychosis, catatonia or drug failure
+P1|Name two high-risk features for suicide.|Male, older, living alone, past attempt, written plan, drug misuse, physical illness
+@mania|Psychiatry|Overactive and overspending|U|mania|bipolar
+>A 25-year-old man has slept two hours a night for ten days, talks fast and has spent all his savings.
+R1|What is the diagnosis?|Bipolar I disorder, manic episode
+R2|Name four features of mania.|High or irritable mood, less need for sleep, fast speech, racing thoughts, big ideas, distractibility, risky behaviour
+R1|How long must symptoms last?|At least 1 week (any length if admitted)
+R1|How does hypomania differ?|At least 4 days, no psychosis, no marked loss of function, no admission
+R1|What is the drug of choice for long-term prevention?|Lithium
+R1|What is used in acute mania?|An antipsychotic such as olanzapine, or lithium or valproate; stop any antidepressant
+P1|What is the danger of an antidepressant alone?|It may trigger mania
+@ocd|Psychiatry|Repeated hand washing|UO|\bOCD\b|obsess
+>A young woman washes her hands 50 times a day because of thoughts of dirt that she knows are excessive.
+R1|What is the diagnosis?|Obsessive-compulsive disorder
+R1|What is an obsession?|A repeated, unwanted, intrusive thought, image or urge, recognised as one's own, that causes distress
+R1|What is a compulsion?|A repeated act or mental ritual done to reduce the distress
+R2|What will you ask in the history?|Content, time taken each day, resistance, effect on life, checking or counting, mood, suicide risk, tics, family history
+R1|What is the best psychological treatment?|Exposure and response prevention (CBT)
+R1|What is the drug treatment?|High-dose SSRI; clomipramine as second line
+P1|How does obsessive-compulsive personality differ?|The person sees the behaviour as right (ego-syntonic)
+@ptsd_panic|Psychiatry|Anxiety disorders: matching|U|\bPTSD\b|panic|phobia|anxiety
+>Match each description with its diagnosis.
+RM5|Match the disorder.|Post-traumatic stress disorder=Flashbacks and nightmares over 1 month after a trauma;Acute stress disorder=Same symptoms, 3 days to 1 month;Panic disorder=Sudden attacks of intense fear with fear of more;Generalised anxiety disorder=Worry about many things for 6 months;Agoraphobia=Fear of places where escape is hard
+R1|What is the first-line drug for PTSD and panic disorder?|SSRI
+R1|What psychological treatment is used in PTSD?|Trauma-focused CBT or EMDR
+R2|Name four symptoms of a panic attack.|Palpitations, sweating, shaking, breathlessness, chest pain, dizziness, tingling, fear of dying
+P1|Which illnesses mimic a panic attack?|Thyrotoxicosis, arrhythmia, asthma, phaeochromocytoma, low glucose
+@somatic|Psychiatry|Many symptoms, normal tests|U|somat|conversion|hypochond|factitious|maling
+>Match each description with its diagnosis.
+RM5|Match the disorder.|Somatic symptom disorder=Distressing symptoms with excessive worry over 6 months;Illness anxiety disorder=Fear of serious disease with few symptoms;Conversion disorder=Loss of function that does not fit any nerve lesion;Factitious disorder=Signs produced to be a patient;Malingering=Signs faked for money or gain
+R1|What is indifference to a serious-looking deficit called?|La belle indifférence
+R2|How is somatic symptom disorder managed?|One regular doctor, planned visits, avoid needless tests, CBT, treat depression
+P1|What is the primary gain in conversion disorder?|Relief from inner conflict
+@sexual|Psychiatry|Sexual disorders: matching|U|paraphil|sexual dys|erectile|voyeur
+>Match each term with its meaning.
+RM4|Match the paraphilic disorder.|Voyeurism=Watching unsuspecting people undress;Exhibitionism=Exposing genitals to strangers;Fetishism=Arousal from objects;Frotteurism=Rubbing against a non-consenting person
+R1|What is the first-line drug for erectile dysfunction?|Sildenafil (PDE-5 inhibitor)
+R1|When is sildenafil contraindicated?|With nitrates
+R1|How is premature ejaculation treated?|SSRI, with the squeeze or stop-start technique
+P1|What do normal morning erections suggest?|A psychological cause
+P1|Name two physical causes of erectile dysfunction.|Diabetes, vascular disease, low testosterone, drugs such as beta blockers
+@delirium|Psychiatry|Sudden confusion in a hospital patient|O|delirium
+>A 78-year-old becomes confused and sees insects two days after hip surgery. He is worse at night.
+R1|What is the diagnosis?|Delirium
+RM4|Match the feature.|Sudden onset, changes through the day=Delirium;Slow onset over months=Dementia;Clouded consciousness=Delirium;Clear consciousness until late=Dementia
+R2|Name four causes.|Infection, drugs, pain, low oxygen, low sodium or glucose, urinary retention, constipation, withdrawal
+R2|What is the management?|Find and treat the cause, calm well-lit room, clock and family, glasses and hearing aids; low-dose haloperidol only if unsafe
+P1|Which type is often missed?|Hypoactive (quiet) delirium
+@cn346_exam|Neurology|Observed station: cranial nerves III, IV and VI|O|\b3,? ?4,? ?(and|&)? ?6|III,? ?IV|CN ?3|abducens|cranial nerve ?(3|iii|6)
+>Examine the third, fourth and sixth cranial nerves.
+R2|What do you inspect first?|Ptosis, squint, pupil size and symmetry, head tilt
+R1|How do you test movement?|H pattern with the head still; ask about double vision
+R1|How do you test the pupils?|Direct and consensual light reflex, then near reflex
+RM3|Match the palsy.|Third nerve=Ptosis, eye down and out, large pupil;Fourth nerve=Double vision going downstairs, head tilt away;Sixth nerve=Cannot look outwards
+R1|Why is a sixth nerve palsy a "false localising sign"?|Its long course is stretched by raised intracranial pressure
+P1|A third nerve palsy that spares the pupil is usually due to what?|Diabetes (microvascular)
+@cn5_exam|Neurology|Observed station: trigeminal nerve|O|\bCN ?5|trigem|cranial nerve ?(5|v)\b
+>Examine the fifth cranial nerve.
+R1|How is sensation tested?|Light touch and pinprick on forehead, cheek and jaw, comparing sides
+R1|How is the motor part tested?|Feel masseter and temporalis while clenching; open the jaw against resistance
+R1|To which side does the jaw deviate?|Towards the weak side
+R1|What are the limbs of the corneal reflex?|Afferent: ophthalmic division of V. Efferent: facial nerve
+R1|What does a brisk jaw jerk mean?|Upper motor neurone lesion above the pons
+P1|What is the first-line drug for trigeminal neuralgia?|Carbamazepine
+@cn7_exam|Neurology|Observed station: facial nerve|O|facial n(erve)?|\bCN ?7|cranial nerve ?(7|vii)
+>Examine the seventh cranial nerve.
+R2|Which movements do you test?|Raise eyebrows, close eyes tightly, blow out cheeks, show teeth, purse lips, tense the neck (platysma)
+R1|What do you see at rest?|Loss of forehead creases and nasolabial fold, drooping mouth
+RM2|Match the lesion.|Whole side of the face weak=Lower motor neurone lesion;Forehead spared=Upper motor neurone lesion
+R2|Which other functions does it carry?|Taste from the front two thirds of the tongue, tears, saliva, stapedius (loss causes loud sounds)
+R1|Name three causes of a lower motor neurone palsy.|Bell palsy, Ramsay Hunt syndrome, parotid tumour, cholesteatoma, temporal bone fracture
+@cn1112_exam|Neurology|Observed station: cranial nerves XI and XII|O|\b11,? ?(and|&|,)? ?12|\bXI\b|\bXII\b|hypogloss|accessory
+>Examine the accessory and hypoglossal nerves.
+R1|How do you test the accessory nerve?|Shrug the shoulders (trapezius) and turn the head (sternocleidomastoid) against resistance
+R1|Which muscle turns the head to the left?|Right sternocleidomastoid
+R2|How do you test the hypoglossal nerve?|Look at the tongue in the mouth for wasting and fasciculation, put it out, move side to side, push against the cheek
+R1|To which side does the tongue deviate in a lower motor neurone lesion?|Towards the side of the lesion
+P1|What commonly injures the accessory nerve?|Lymph node surgery in the posterior triangle
+@motor_exam|Neurology|Observed station: lower limb power and reflexes|O|power|reflex|knee jerk|ankle jerk|motor exam|biceps
+>Examine the power and reflexes of the lower limbs.
+R1|What do you do before testing power?|Inspect for wasting and fasciculation, then test tone and clonus
+RM5|Match the movement with its root.|Hip flexion=L1, L2;Knee extension=L3, L4;Ankle dorsiflexion=L4, L5;Big toe extension=L5;Ankle plantar flexion=S1, S2
+RM4|Match the reflex with its root.|Biceps=C5, C6;Triceps=C7, C8;Knee=L3, L4;Ankle=S1, S2
+R1|How do you bring out a weak reflex?|Reinforcement (Jendrassik manoeuvre)
+R2|How do upper and lower motor neurone signs differ?|UMN: spastic tone, brisk reflexes, up-going plantar. LMN: wasting, fasciculation, low tone, lost reflexes, down-going plantar
+P1|Which grading scale is used for power?|MRC scale, 0 to 5
+@sensory_exam|Neurology|Observed station: lower limb sensation|O|sensory|sensation|neuropathy
+>Examine the sensation of the lower limbs of a diabetic patient.
+R2|Which types of sensation do you test?|Light touch, pinprick, temperature, vibration (128 Hz fork), joint position
+RM4|Match the dermatome.|L1=Groin;L4=Inner leg;L5=Dorsum of the foot;S1=Outer foot and sole edge
+RM2|Match the tract.|Dorsal columns=Vibration and joint position;Spinothalamic tract=Pain and temperature
+R1|What is the pattern in diabetic neuropathy?|Glove and stocking loss
+R1|What does the Romberg test show?|Loss of joint position sense
+P1|Which tool screens the diabetic foot?|10 g monofilament
+@visual_pathway|Neurology|Visual pathway lesions|O|visual path|hemianop
+>Match each lesion on the visual pathway with its field defect. The diagram shows sites 1 to 5.
+RM5|Match the site.|Site 1, optic nerve=Blindness of one eye;Site 2, optic chiasm=Bitemporal hemianopia;Site 3, optic tract=Opposite homonymous hemianopia;Site 4, Meyer loop=Opposite upper quadrantanopia;Site 5, parietal radiation=Opposite lower quadrantanopia
+P1|Why is the macula spared in an occipital stroke?|Double blood supply from the middle and posterior cerebral arteries
+P1|Where do optic tract fibres relay?|Lateral geniculate body
+P1|Which tumour compresses the chiasm from below?|Pituitary adenoma
+@tetanus_rabies|Neurology|Lockjaw after a dirty wound|O|tetanus|rabies|\bpolio
+>An unvaccinated farmer has a stiff jaw and painful spasms a week after a foot injury.
+R1|What is the diagnosis?|Tetanus
+R1|Name the organism and toxin.|Clostridium tetani; tetanospasmin
+R1|How does the toxin act?|Blocks release of GABA and glycine from inhibitory interneurones
+R2|What is the management?|Clean the wound, human tetanus immunoglobulin, metronidazole, diazepam and magnesium, airway and ICU care, vaccination
+R1|What is the arched back called?|Opisthotonus
+PM3|Match the disease.|Rabies=Fear of water, Negri bodies;Polio=Uneven flaccid paralysis, sensation normal;Botulism=Descending flaccid paralysis
+P1|What is given after a rabid dog bite?|Wound washing for 15 minutes, rabies immunoglobulin round the wound, vaccine on days 0, 3, 7 and 14
+@neural_tube|Neurosurgery|Baby born without a skull vault|U|neural tube|anenceph
+>The defect was found on antenatal ultrasound.
+RM4|Match the defect.|Anencephaly=Absent skull vault and forebrain;Encephalocele=Brain tissue through a skull defect;Myelomeningocele=Cord and meninges in a sac;Spina bifida occulta=Hidden vertebral defect
+R1|When does the neural tube close?|By the end of the 4th week (day 28)
+R1|How are these defects prevented?|Folic acid from before conception
+R1|Which marker is raised in the mother's blood?|Alpha-fetoprotein
+P1|Which amniotic fluid enzyme supports the diagnosis?|Acetylcholinesterase
+P1|What happens to amniotic fluid volume in anencephaly?|Polyhydramnios, as the fetus cannot swallow
+@neurocutaneous|Neurology|Muscle disease: matching|U|polymyos|myopath|dystroph
+>Match each muscle or nerve disease with its feature.
+PM5|Match the disease.|Duchenne dystrophy=Absent dystrophin, large calves;Myotonic dystrophy=Cannot let go of a handshake, CTG repeats;Polymyositis=Proximal weakness, CD8 T cells in the endomysium;Dermatomyositis=Heliotrope rash, perifascicular atrophy;Myasthenia gravis=Fatigable weakness
+R1|Which enzyme rises most in muscle disease?|Creatine kinase
+P1|How do myopathy and neuropathy differ clinically?|Myopathy: proximal, reflexes kept, sensation normal. Neuropathy: distal, reflexes lost, sensation affected
+P1|Which common drug group causes myopathy?|Statins (also steroids)

@@ -1,0 +1,408 @@
+@hashimoto|Endocrinology|Thyroid histology 1|U|hashimoto
+>A 45-year-old woman has a firm goitre, weight gain and tiredness. The thyroid biopsy is shown.
+R1|What is the diagnosis?|Hashimoto thyroiditis
+R2|Describe two histological features.|Dense lymphocytes with germinal centres, and Hürthle (oxyphil) cells lining small follicles
+R1|Which antibodies are found?|Anti-thyroid peroxidase (anti-TPO) and anti-thyroglobulin
+R1|What are the expected hormone results?|High TSH and low free T4
+R1|What is the treatment?|Levothyroxine for life
+P1|Which cancer is it linked with?|Primary B-cell lymphoma of the thyroid (also papillary carcinoma)
+P1|Which HLA types are linked?|HLA-DR3 and DR5
+@cretinism|Endocrinology|Infant with a large tongue|UO|cretin|congenital hypothy|juvenile hypothy|hypothyroid(ism)? .*child
+>A 4-month-old is sleepy and constipated with a hoarse cry, large tongue and umbilical hernia.
+R1|What is the diagnosis?|Congenital hypothyroidism (cretinism)
+R1|What is the commonest cause worldwide where iodine is adequate?|Thyroid dysgenesis (absent or ectopic gland)
+R2|Name four signs.|Large tongue, puffy face, umbilical hernia, prolonged jaundice, constipation, low tone, dry skin, wide fontanelle
+R1|What do blood tests show?|High TSH, low free T4
+R1|What does the knee X-ray show?|Delayed bone age, with absent or small epiphyses
+R1|What is the treatment?|Levothyroxine 10 to 15 micrograms/kg/day, started within 2 weeks of birth
+P1|What happens if treatment is late?|Permanent intellectual disability and short stature
+P1|How is it detected early?|Heel-prick TSH screening at 2 to 5 days
+@graves|Endocrinology|Weight loss, tremor and a goitre|UO|graves|hyperthyroid|thyrotox
+>A 30-year-old woman has weight loss, palpitations, heat intolerance and the appearance shown.
+R1|What is the diagnosis?|Graves disease
+R1|What is the antibody?|TSH receptor stimulating antibody (TRAb)
+R2|Name three signs special to Graves disease.|Eye disease with proptosis, pretibial myxoedema, thyroid acropachy, bruit over a diffuse goitre
+R1|What are the hormone results?|Low TSH with high free T4 and T3
+R2|Name the three treatments.|Antithyroid drugs with propranolol, radioactive iodine, thyroidectomy
+R2|Name four complications of thyroidectomy.|Bleeding with airway block, recurrent laryngeal nerve injury, hypocalcaemia, hypothyroidism, thyroid storm
+P1|How is the patient prepared for surgery?|Made euthyroid with carbimazole and beta blocker, then Lugol's iodine for 7 to 10 days
+P1|When is radioactive iodine contraindicated?|Pregnancy, breastfeeding, and active severe eye disease
+@antithyroid|Pharmacology|Antithyroid drugs|U|antithyroid|carbimaz|methimaz|propylthio|\bPTU\b
+>Answer on drugs used in hyperthyroidism.
+RM4|Match the drug with its action.|Carbimazole=Blocks thyroid peroxidase;Propylthiouracil=Blocks peroxidase and T4 to T3 conversion;Potassium iodide=Blocks hormone release and shrinks vessels;Propranolol=Controls symptoms
+R1|What is the most serious side effect of thionamides?|Agranulocytosis: stop and check blood count if sore throat or fever
+R1|Which drug is preferred in the first trimester?|Propylthiouracil
+R1|And after the first trimester?|Carbimazole (methimazole)
+P1|What is the serious liver risk of propylthiouracil?|Fulminant hepatitis
+P1|What is the order of treatment in thyroid storm?|Propranolol, propylthiouracil, then iodine at least 1 hour later, with hydrocortisone
+@goitre|Endocrinology|Neck swelling|UO|goit(re|er)|plummer(?!.?vin)|multinodular|thyroid swelling|thyroid pic
+>A woman has the neck swelling shown, which moves on swallowing.
+R1|What is the swelling?|Goitre (enlarged thyroid)
+R2|Which three investigations come first?|TSH with free T4, ultrasound of the neck, fine needle aspiration of a suspicious nodule
+R1|What is a toxic multinodular goitre called?|Plummer disease
+R1|How does it differ from Graves disease?|Older patient, nodular gland, no eye signs or skin changes, patchy uptake
+R2|Give three indications for surgery.|Pressure symptoms, suspected cancer, retrosternal extension, toxicity, appearance
+P1|What does Pemberton sign show?|Thoracic inlet block by a retrosternal goitre: flushed face on raising the arms
+P1|What is the commonest cause of goitre worldwide?|Iodine deficiency
+@thyroid_ca_match|Endocrinology|Thyroid cancers: matching|U|thyroid (ca|carc)|papillary (ca|thyroid|histo)|follicular (ca|thyroid|ade)|medullary|anaplastic
+>Match each thyroid cancer with its features. The slide shows the commonest type.
+R1|Identify the tumour on the slide.|Papillary thyroid carcinoma
+RM4|Match the cancer.|Papillary=Orphan Annie nuclei and psammoma bodies, spreads to nodes;Follicular=Capsular and vascular invasion, spreads by blood;Medullary=Amyloid, raised calcitonin, MEN 2;Anaplastic=Elderly, very rapid growth, worst outlook
+R1|Why can FNAC not diagnose follicular carcinoma?|It cannot show capsular or vascular invasion
+RM3|Match the gene.|Papillary=BRAF;Medullary=RET;Follicular=RAS
+R2|What is the treatment of papillary carcinoma?|Lobectomy or total thyroidectomy, node dissection if involved, radioactive iodine for higher risk, TSH suppression with levothyroxine
+P1|Which tumour marker follows papillary and follicular cancer?|Thyroglobulin
+@thyroid_nodule|Endocrinology|Single thyroid nodule|UO|solitary|thyroid nodule|cold nodule
+>A 40-year-old man has a single thyroid nodule. TSH is normal.
+R1|What is the first imaging test?|Ultrasound of the neck
+R1|What is the key test for a suspicious nodule?|Fine needle aspiration cytology
+R2|Name four features that suggest cancer.|Male, age under 20 or over 60, past neck radiation, hard and fixed, hoarseness, lymph nodes, rapid growth
+R1|When is an isotope scan useful?|When TSH is low; a hot nodule is rarely malignant
+P2|Name three ultrasound features of malignancy.|Hypoechoic, microcalcification, irregular margin, taller than wide
+P1|Which system reports thyroid cytology?|Bethesda system
+@thyroid_exam|Endocrinology|Observed station: thyroid examination|O|thyroid.*exam|exam.*thyroid|thyroid
+>Examine this patient's thyroid gland and status.
+R2|What do you look for on inspection?|Swelling, scars, movement on swallowing and tongue protrusion, dilated veins
+R1|How do you palpate?|From behind with the neck slightly flexed; one lobe at a time, while the patient swallows
+R2|What do you describe?|Size, surface, consistency, tenderness, mobility, lower border, nodes, position of the trachea
+R1|Where do you percuss and listen?|Percuss the manubrium for retrosternal extension; listen over the lobes for a bruit
+R2|How do you check thyroid status?|Hands (tremor, sweating, pulse), eyes (lid lag, proptosis), proximal muscle power, reflexes, shins, speech and skin
+R1|Name one sign of hypothyroidism in the reflexes.|Slow relaxation of the ankle jerk
+@cushing|Endocrinology|Round face and purple striae|UO|cushing
+>A woman has taken pills from a hakeem for joint pain for a year. She has the appearance shown.
+R1|What is the diagnosis?|Cushing syndrome, from exogenous steroids
+R2|Name four signs.|Moon face, central obesity, buffalo hump, wide purple striae, thin skin and bruising, proximal weakness, hypertension
+R2|Name two screening tests.|Overnight 1 mg dexamethasone suppression, 24-hour urinary free cortisol, late-night salivary cortisol
+R1|What is the ACTH level when tablets are the cause?|Low
+R1|How are the steroids stopped?|Taper slowly, to avoid adrenal crisis
+RM3|Match the cause with ACTH.|Pituitary adenoma (Cushing disease)=High, suppresses with high-dose dexamethasone;Ectopic ACTH, lung cancer=High, does not suppress;Adrenal tumour=Low
+P1|What is seen on the blood sugar and potassium?|High glucose, low potassium
+@addison|Endocrinology|Dark skin with low blood pressure|U|addison|adrenal insuff
+>A man has weight loss, dizziness on standing and darkening of the skin and gums.
+R1|What is the diagnosis?|Addison disease (primary adrenal insufficiency)
+R1|What causes the pigmentation?|High ACTH and its precursor POMC, which stimulates melanocytes
+R1|What are the electrolytes?|Low sodium, high potassium, often low glucose
+R1|What confirms it?|Short Synacthen (ACTH stimulation) test
+R1|What is the treatment?|Hydrocortisone with fludrocortisone
+R2|Name two causes.|Autoimmune (commonest in the West), tuberculosis, meningococcal haemorrhage, metastases
+R1|How is an adrenal crisis treated?|IV hydrocortisone 100 mg and IV saline with dextrose at once
+P1|What are the sick-day rules?|Double the hydrocortisone when ill; never stop it
+@corticosteroids|Pharmacology|Corticosteroids: action and duration|U|corticoster|steroid (class|dur)|glucocort|duration of action
+>Answer on corticosteroids.
+R1|Where is the glucocorticoid receptor?|In the cytoplasm; the complex moves to the nucleus and changes gene transcription
+RM4|Match the drug.|Hydrocortisone=Short acting;Prednisolone=Intermediate acting;Dexamethasone=Long acting, no salt retention;Fludrocortisone=Mainly mineralocorticoid
+R2|How do they reduce inflammation?|Lipocortin (annexin-1) blocks phospholipase A2, and NF-kappa B is inhibited, so fewer prostaglandins and cytokines
+R3|Name six side effects.|Weight gain, diabetes, hypertension, osteoporosis, infection, peptic ulcer, cataract, glaucoma, thin skin, mood change, adrenal suppression
+P1|Which steroid matures fetal lungs?|Betamethasone or dexamethasone
+@dka|Endocrinology|Vomiting and deep breathing in a diabetic|UO|\bDKA\b|ketoacid
+>A 16-year-old with type 1 diabetes has vomiting and abdominal pain. Glucose 28 mmol/L (504 mg/dL), pH 7.12, bicarbonate 9, ketones +++.
+R1|What is the diagnosis?|Diabetic ketoacidosis
+R1|What does the blood gas show?|High anion gap metabolic acidosis with respiratory compensation
+R1|What is the breathing pattern called?|Kussmaul breathing
+R3|Give the treatment in order.|IV normal saline, IV insulin 0.1 unit/kg/hour, potassium replacement once K is known, add dextrose when glucose falls to about 14 mmol/L (250 mg/dL), treat the trigger
+R1|Why does potassium need care?|Total body potassium is low, and insulin drives it into cells
+P1|What is the feared complication in children?|Cerebral oedema
+P1|When is DKA resolved?|pH above 7.3, bicarbonate above 15 to 18 and ketones cleared
+@t1dm|Endocrinology|Thirsty child losing weight|O|type 1|\bT1DM\b|juvenile diab
+>A 9-year-old has thirst, passes a lot of urine and has lost weight. Random glucose is 19 mmol/L (342 mg/dL).
+R1|What is the diagnosis?|Type 1 diabetes mellitus
+R1|Which antibodies support it?|Anti-GAD, islet cell, IA-2 and zinc transporter antibodies
+R2|Give the diagnostic glucose values.|Fasting 7.0 mmol/L (126 mg/dL) or more, 2-hour or random with symptoms 11.1 (200) or more, HbA1c 6.5% or more
+R1|What is the treatment?|Basal-bolus insulin for life
+R2|What will you teach the family?|Injection technique and rotating sites, glucose checks, diet, recognising and treating low glucose, sick-day rules
+R1|How is mild hypoglycaemia treated?|15 g of fast sugar, recheck in 15 minutes, then a snack
+P1|Which other autoimmune diseases are screened?|Thyroid disease and coeliac disease
+@insulin_use|Endocrinology|Device for injection|O|insulin pen|insulin (inj|type|admin)|lipohyp
+>You are asked to explain this device to a patient.
+R1|Identify it.|Insulin pen
+R2|Which sites are used, and why rotate them?|Abdomen, thigh, upper arm, buttock; rotation prevents lipohypertrophy
+R2|List the steps.|Wash hands, check insulin type and expiry, fit a new needle, prime 2 units, set the dose, inject at 90°, hold for 10 seconds, dispose of the needle safely
+RM4|Match the insulin.|Lispro or aspart=Rapid acting;Regular=Short acting;NPH=Intermediate acting;Glargine=Long acting
+R1|How is insulin stored?|Unopened in the fridge at 2 to 8 °C, never frozen; the one in use at room temperature for about 4 weeks
+@antidiabetics|Pharmacology|Drugs for type 2 diabetes: matching|U|antidiab|metformin|sulfonylurea|sulphonylurea|gliptin|gliflozin|\bT2DM\b
+>Match each drug with its action and side effect.
+RM5|Match the drug with its action.|Metformin=Lowers liver glucose output;Glibenclamide=Closes K-ATP channels, insulin release;Pioglitazone=PPAR-gamma activator;Sitagliptin=DPP-4 inhibitor;Empagliflozin=SGLT2 inhibitor
+RM5|Match the drug with its side effect.|Metformin=Lactic acidosis, GI upset;Sulfonylurea=Hypoglycaemia, weight gain;Pioglitazone=Fluid retention, heart failure;Acarbose=Flatulence;SGLT2 inhibitor=Genital infection, ketoacidosis
+R1|What is the first-line drug?|Metformin with lifestyle change
+P1|When is metformin stopped?|eGFR below 30, or around iodinated contrast if kidney function is poor
+P1|Which classes protect the heart and kidneys?|SGLT2 inhibitors and GLP-1 agonists
+@diabetic_foot|Endocrinology|Ulcer on the sole|UO|diabetic foot|foot ulcer|gangrene
+>A man with long-standing diabetes has the painless ulcer shown.
+R1|What is the diagnosis?|Diabetic foot ulcer (neuropathic)
+R2|Name the three factors that cause it.|Neuropathy, poor blood supply, infection
+R2|How do neuropathic and ischaemic ulcers differ?|Neuropathic: painless, pressure points, warm foot, pulses present. Ischaemic: painful, toes and edges, cold foot, pulses absent
+R1|Which tests are done?|Monofilament test, pulses and ankle-brachial index, X-ray for osteomyelitis, wound culture, HbA1c
+R2|What is the management?|Debridement, off-loading, antibiotics, glucose control, revascularisation, foot-care advice; amputation as a last resort
+P1|Which system grades the ulcer?|Wagner classification
+@acromegaly|Endocrinology|Large hands and changing face|UO|acromeg
+>A man says his rings and shoes no longer fit.
+R1|What is the diagnosis?|Acromegaly
+R1|What is the cause?|Growth hormone-secreting pituitary adenoma
+R2|Name four signs.|Large hands and feet, prominent jaw and brow, wide-spaced teeth, large tongue, sweating, carpal tunnel syndrome
+R1|What is the screening test?|Serum IGF-1
+R1|What confirms it?|Failure of growth hormone to fall below 1 ng/mL (0.4 with sensitive assays) in an oral glucose tolerance test
+R2|What is the treatment?|Transsphenoidal surgery; then octreotide, cabergoline or pegvisomant; radiotherapy
+P1|What is the leading cause of death?|Cardiovascular disease
+P1|What is it called before the growth plates close?|Gigantism
+@short_stature|Endocrinology|Child shorter than classmates|UO|short stature|growth hormone def|constitutional|familial short
+>A 10-year-old boy is below the 3rd centile for height.
+RM5|Match the cause with the finding.|Familial short stature=Bone age equals age, short parents;Constitutional delay=Delayed bone age, late puberty in family;Growth hormone deficiency=Delayed bone age, slow growth, chubby;Turner syndrome=Girl with webbed neck, 45,X;Hypothyroidism=Delayed bone age, high TSH
+R1|What is the definition of short stature?|Height below the 3rd centile, or more than 2 SD below the mean for age and sex
+R2|Which investigations will you do?|Growth chart and parental heights, bone age X-ray of the left hand, TSH, blood count, coeliac screen, IGF-1, karyotype in girls
+R1|How do you calculate mid-parental height in a boy?|(Father + mother + 13 cm) ÷ 2
+P1|How is growth hormone deficiency confirmed?|Failed response to two growth hormone stimulation tests
+@turner|Endocrinology|Girl with webbed neck|O|turner
+>A 15-year-old girl is short and has not started her periods.
+R1|What is the diagnosis?|Turner syndrome
+R1|What is the karyotype?|45,X
+R2|Name four features.|Short stature, webbed neck, shield chest with wide nipples, low hairline, cubitus valgus, lymphoedema at birth
+R1|What are the ovaries like?|Streak ovaries, with primary amenorrhoea and high FSH
+R1|Which heart defects are seen?|Bicuspid aortic valve and coarctation of the aorta
+R2|What is the treatment?|Growth hormone in childhood, oestrogen at puberty then with progesterone, heart checks
+P1|Which kidney anomaly is typical?|Horseshoe kidney
+@pituitary_drugs|Pharmacology|Hypothalamic and pituitary drugs: matching|U|\bGnRH|leuprol|octreot|bromocript|cabergol|somatost|pituitary (drug|pharm)|desmopress
+>Match each drug with its use.
+RM5|Match the drug.|Octreotide=Acromegaly, variceal bleeding;Cabergoline=Prolactinoma;Leuprolide=Prostate cancer, endometriosis;Desmopressin=Central diabetes insipidus;Somatropin=Growth hormone deficiency
+R1|Why must GnRH agonists be given continuously to suppress sex hormones?|Pulses stimulate FSH and LH; continuous use down-regulates the receptors
+P1|What is the early "flare" with leuprolide, and how is it prevented?|A brief rise in testosterone; give an antiandrogen such as bicalutamide first
+P1|Name one side effect of cabergoline.|Nausea, low blood pressure on standing, impulse control problems
+R1|Name one GnRH antagonist.|Ganirelix, cetrorelix or degarelix
+@tetany|Endocrinology|Hand spasm after thyroid surgery|O|trousseau|hypoparathy|hypocalc|chvostek
+>A day after thyroidectomy a woman has tingling round the mouth. Her hand cramps when a cuff is inflated.
+R1|What is the sign?|Trousseau sign (carpal spasm)
+R1|What is the cause?|Hypocalcaemia from hypoparathyroidism
+R1|Name the sign of facial twitching on tapping the facial nerve.|Chvostek sign
+R1|What does the ECG show?|Long QT interval
+R1|What is the emergency treatment?|IV calcium gluconate 10%, 10 mL slowly, with ECG monitoring
+R1|What is the long-term treatment?|Oral calcium and calcitriol
+R1|What are the blood results in hypoparathyroidism?|Low calcium, high phosphate, low PTH
+P1|Which other ion must be corrected?|Magnesium
+@hyperpara|Endocrinology|Kidney stones and high calcium|O|parathyroid aden|hyperparathy|brown tumou?r
+>A woman has kidney stones, bone pain, constipation and low mood. Calcium is high.
+R1|What is the diagnosis?|Primary hyperparathyroidism
+R1|What is the commonest cause?|Single parathyroid adenoma
+R1|What are the blood results?|High calcium, low phosphate, raised (or not suppressed) PTH
+R1|Which scan finds the gland?|Sestamibi scan with neck ultrasound
+R1|What is the treatment?|Parathyroidectomy
+R2|What is the emergency treatment of severe hypercalcaemia?|IV saline, then zoledronate; calcitonin for quick effect
+P1|What are the skeletal changes?|Subperiosteal bone resorption, brown tumours, "salt and pepper" skull
+P1|Which syndromes include it?|MEN 1 and MEN 2A
+@siadh_di|Endocrinology|Sodium and water: matching|U|\bSIADH\b|conivap|insipidus|tolvap
+>Match each condition with its findings.
+RM3|Match the disorder.|SIADH=Low serum sodium, concentrated urine;Central diabetes insipidus=High sodium, dilute urine, responds to desmopressin;Nephrogenic diabetes insipidus=High sodium, dilute urine, no response to desmopressin
+R2|Name three causes of SIADH.|Small cell lung cancer, brain disease, pneumonia, SSRI, carbamazepine
+R1|How do conivaptan and tolvaptan work?|They block vasopressin receptors (V1a and V2; V2 only)
+R1|What is the first treatment of mild SIADH?|Fluid restriction
+R1|What happens if sodium is corrected too fast?|Osmotic demyelination syndrome (keep to 8 to 10 mmol/L in 24 hours)
+P1|Which drug causes nephrogenic diabetes insipidus?|Lithium
+P1|How is nephrogenic diabetes insipidus treated?|Low-salt diet, thiazide, amiloride if due to lithium
+@nephron|Nephrology|Nephron and diuretics: diagram|U|nephron|\bPCT\b|\bNHE3?\b|loop diuretic|site of action
+>The diagram shows a nephron with sites 1 to 4 marked.
+RM4|Match the site with the diuretic.|Site 1, proximal tubule=Acetazolamide;Site 2, thick ascending limb=Furosemide;Site 3, distal tubule=Hydrochlorothiazide;Site 4, collecting duct=Spironolactone
+RM3|Match the transporter.|Proximal tubule=Na/H exchanger (NHE3);Thick ascending limb=Na-K-2Cl cotransporter;Distal tubule=Na-Cl cotransporter
+R1|Which enzyme in the proximal tubule helps bicarbonate absorption?|Carbonic anhydrase
+R1|Where is most sodium reabsorbed?|Proximal tubule (about 65%)
+P1|Which segment is not permeable to water?|Ascending limb of the loop of Henle
+P1|Where does ADH act?|Collecting duct, V2 receptors, inserting aquaporin-2
+@diuretics|Pharmacology|Diuretics: uses and side effects|U|diuretic|thiazide|furosem|spironol|k.?sparing
+>Match each diuretic with its use and side effect.
+RM5|Match the drug with its use.|Furosemide=Acute pulmonary oedema;Hydrochlorothiazide=Hypertension, calcium stones;Acetazolamide=Glaucoma, altitude sickness;Mannitol=Raised intracranial pressure;Spironolactone=Cirrhotic ascites, Conn syndrome
+RM5|Match the drug with its side effect.|Furosemide=Hearing loss, low calcium;Thiazide=High calcium, glucose and uric acid;Acetazolamide=Metabolic acidosis;Spironolactone=High potassium, gynaecomastia;Mannitol=Pulmonary oedema from volume overload
+R1|Name two diuretics that cause low potassium.|Loop and thiazide diuretics
+P1|Which potassium-sparing drug does not cause gynaecomastia?|Eplerenone (also amiloride)
+@uti|Nephrology|Fever with loin pain|UO|\bUTI\b|pyeloneph|dysuria|flank pain
+>A 28-year-old woman has fever with rigors, right loin pain and burning urine.
+R1|What is the diagnosis?|Acute pyelonephritis
+R1|What is the commonest organism?|Escherichia coli
+R2|What does urine testing show?|Pus cells, nitrites, leucocyte esterase and white cell casts; culture above 100,000 colonies per mL
+R2|What will you ask in the history?|Frequency, urgency, burning, blood, fever, vomiting, pregnancy, past episodes, stones, sexual history, diabetes, catheter
+R2|What is the treatment?|Fluids, analgesia, ciprofloxacin or ceftriaxone for 7 to 14 days guided by culture; admit if vomiting, septic or pregnant
+R2|Name two complications.|Abscess, sepsis, papillary necrosis, emphysematous pyelonephritis (diabetics)
+P1|Why are UTIs commoner in women?|Short urethra close to the anus
+P1|What is the first-line drug for simple cystitis?|Nitrofurantoin
+@uti_child|Nephrology|Child with repeated urine infections|U|\bVUR\b|reflux|\bUTI\b.*(child|paed)|(child|paed).*\bUTI\b
+>A 3-year-old girl has had three urine infections. Her imaging is shown.
+R1|Which test is shown?|Voiding (micturating) cystourethrogram
+R1|What does it show?|Vesicoureteric reflux
+RM5|Match the grade.|Grade I=Into the ureter only;Grade II=Up to the kidney, no dilatation;Grade III=Mild to moderate dilatation;Grade IV=Marked dilatation, blunted calyces;Grade V=Gross dilatation, tortuous ureter
+R1|How should urine be collected in an infant?|Clean catch, catheter or suprapubic aspiration, not a bag for culture
+R2|What is the management?|Treat infection, prevent constipation, low-dose antibiotics for higher grades, surgery or endoscopic injection if it persists
+P1|Which scan shows renal scars?|DMSA scan
+P1|What is the long-term risk?|Hypertension and chronic kidney disease
+@urine_culture|Nephrology|Urine culture plate|U|\bCLED\b|culture|agar
+>A urine sample is cultured on the plate shown.
+R1|Which agar is often used for urine, and why?|CLED agar: supports urinary pathogens and stops Proteus from swarming
+R1|What does yellow colour on CLED mean?|Lactose fermenter such as E. coli
+R1|What count is significant in a midstream sample?|100,000 (10⁵) or more colonies per mL
+RM3|Match the organism.|E. coli=Lactose fermenter, indole positive;Proteus mirabilis=Swarms, urease positive, struvite stones;Staphylococcus saprophyticus=Young sexually active women, novobiocin resistant
+P1|What do pink colonies on MacConkey agar mean?|Lactose fermentation
+P1|How should a midstream sample be taken?|Clean, discard the first part, catch the middle, send within 2 hours or refrigerate
+@disc_test|Nephrology|Plate with antibiotic discs|U|dis[ck] diff|zone of inhib|kirby|sensitivity test
+>The plate shown was reported with the patient's urine culture.
+R1|Name the test.|Disc diffusion (Kirby-Bauer) antibiotic sensitivity test
+R1|What is the clear area round a disc called?|Zone of inhibition
+R1|What does a wide zone mean?|The organism is sensitive to that antibiotic
+R1|Which agar is used?|Mueller-Hinton agar
+P1|What is the MIC?|The lowest concentration of a drug that stops visible growth
+P1|What does a "keyhole" between clavulanate and cephalosporin discs show?|Extended-spectrum beta-lactamase (ESBL)
+@nephrotic|Nephrology|Swollen child with frothy urine|UO|nephrotic|minimal change|\bMCD\b
+>A 4-year-old has puffy eyes in the morning, swollen legs and frothy urine.
+R1|What is the diagnosis?|Nephrotic syndrome
+R2|Give the four defining features.|Heavy proteinuria (over 40 mg/m²/hour, or over 3.5 g/day in adults), low albumin, oedema, high lipids
+R1|What is the commonest cause in children?|Minimal change disease
+R1|What does electron microscopy show?|Loss (effacement) of podocyte foot processes
+R1|What is the first-line treatment?|Prednisolone 60 mg/m²/day for 4 to 6 weeks, then alternate days
+R1|What defines remission?|Urine protein nil or trace for 3 days in a row
+R2|Name three complications.|Infection (pneumococcal peritonitis), thrombosis, shock from low volume, kidney injury, growth delay
+P1|Which gene causes steroid-resistant disease?|NPHS2 (podocin)
+@nephritic|Nephrology|Dark urine after a sore throat|O|\bPSGN\b|streptococcal glom|nephritic|post.?strep|haematuria|hematuria
+>A 7-year-old has cola-coloured urine, puffy face and high blood pressure two weeks after a throat infection.
+R1|What is the diagnosis?|Post-streptococcal glomerulonephritis (nephritic syndrome)
+R2|Give four features of nephritic syndrome.|Haematuria with red cell casts, low urine output, hypertension, mild oedema, raised creatinine
+R1|What do blood tests show?|Low C3 with raised ASO or anti-DNase B
+R1|What does electron microscopy show?|Subepithelial "humps"
+R1|What is the immunofluorescence pattern?|Granular ("starry sky") IgG and C3
+R2|What is the treatment?|Salt and fluid restriction, furosemide, blood pressure control, penicillin to clear infection; most children recover
+P1|How does IgA nephropathy differ in timing?|Haematuria comes within 1 to 3 days of the infection, with normal C3
+@glomerular_match|Nephrology|Glomerular disease: matching|U|\bFSGS\b|glomerul|\bMPGN\b|membranous|tram.?track|wire loop
+>Match each glomerular disease with its feature.
+RM6|Match the disease.|Minimal change disease=Foot process effacement;FSGS=Segmental scarring, HIV and obesity;Membranous nephropathy=Spikes, anti-PLA2R;MPGN=Tram-track basement membrane;Goodpasture syndrome=Linear IgG;Diabetic nephropathy=Kimmelstiel-Wilson nodules
+R1|What is the commonest nephrotic cause in adults?|FSGS or membranous nephropathy, depending on the population
+R1|Which infection is linked to MPGN?|Hepatitis C
+P1|Which lupus nephritis class is most severe and common, and its light microscopy?|Class IV (diffuse); wire loops
+P1|What is the commonest glomerulonephritis worldwide?|IgA nephropathy
+@rpgn|Nephrology|Kidney biopsy 1|UO|crescent|\bRPGN\b|rapidly prog
+>A man's creatinine has tripled in three weeks, with red cell casts. The kidney biopsy is shown.
+R1|What is the lesion?|Cellular crescent in Bowman's space
+R1|What is the diagnosis?|Rapidly progressive (crescentic) glomerulonephritis
+R1|What are crescents made of?|Parietal epithelial cells, macrophages and fibrin
+RM3|Match the type.|Type I=Anti-GBM, linear;Type II=Immune complex, granular;Type III=ANCA, pauci-immune
+R2|What is the treatment?|IV methylprednisolone with cyclophosphamide or rituximab; plasma exchange for anti-GBM disease
+P1|Which disease adds lung bleeding to anti-GBM nephritis?|Goodpasture syndrome
+P1|Which ANCA goes with granulomatosis with polyangiitis?|c-ANCA (anti-PR3)
+@ckd|Nephrology|Chronic kidney disease|UO|\bCKD\b|chronic (kidney|renal)|dialys
+>A diabetic man has an eGFR of 25 mL/min for six months, with tiredness and itching.
+R1|What is the diagnosis and stage?|Chronic kidney disease, stage 4 (eGFR 15 to 29)
+R1|How is it defined?|Low eGFR (under 60) or kidney damage for more than 3 months
+R1|Name the two commonest causes.|Diabetes and hypertension
+R2|Why is there anaemia, and how is it treated?|Low erythropoietin; iron and erythropoietin injections
+R2|What are the bone mineral changes?|High phosphate, low calcium, high PTH, low active vitamin D
+R2|Name four urgent indications for dialysis (AEIOU).|Acidosis, high potassium (Electrolytes), Intoxication, fluid Overload, Uraemia (pericarditis, encephalopathy)
+R1|Which drugs slow progression?|ACE inhibitor or ARB, and SGLT2 inhibitor
+P1|What do the ultrasound kidneys look like, and which cause is an exception?|Small and bright; diabetes, polycystic disease and amyloid may be normal or large
+@kidney_stone|Urology|Severe loin-to-groin pain|UO|nephrolith|kidney stone|renal (stone|calc|colic)|ureteric|staghorn
+>A man has sudden severe loin pain spreading to the groin. The X-ray is shown.
+R1|What is the diagnosis?|Kidney stone (nephrolithiasis)
+R1|What is the best imaging?|Non-contrast CT of the kidneys, ureters and bladder
+RM4|Match the stone.|Calcium oxalate=Commonest, envelope-shaped crystals;Struvite=Staghorn, Proteus infection;Uric acid=Not seen on plain X-ray, acid urine;Cystine=Hexagonal crystals
+R2|What is the treatment by size?|Under 5 mm: fluids, NSAID, tamsulosin. Up to 2 cm: ESWL or ureteroscopy. Over 2 cm or staghorn: percutaneous nephrolithotomy
+R1|What is an emergency with a stone?|Fever with a blocked kidney: drain by stent or nephrostomy
+R2|What advice prevents calcium stones?|Drink over 2.5 L a day, less salt and animal protein, normal calcium intake, thiazide if urine calcium is high
+P1|Name the three narrow points of the ureter.|Pelviureteric junction, pelvic brim, vesicoureteric junction
+@bladder_stone|Urology|Pelvic X-ray|O|bladder stone|vesical calc
+>A man has pain at the end of passing urine, with sudden stopping of the stream. The X-ray is shown.
+R1|What does the X-ray show?|A round radio-opaque shadow in the pelvis: bladder stone
+R2|Name two causes.|Bladder outflow obstruction (prostate, stricture), infection, neurogenic bladder, foreign body or catheter
+R1|What is the treatment?|Cystolitholapaxy (endoscopic) or open cystolithotomy, and treat the cause
+P1|Which cancer is linked with long-standing stones?|Squamous cell carcinoma of the bladder
+P1|In children, what is the usual background?|Poor diet, low in protein and phosphate, with dehydration
+@hydronephrosis|Urology|Swollen kidney|O|hydroneph
+>The scan shows a kidney with a dilated collecting system.
+R1|What is the diagnosis?|Hydronephrosis
+R2|Name four causes.|Stone, pelviureteric junction obstruction, stricture, tumour, large prostate, pregnancy, reflux
+R1|What is the first imaging test?|Ultrasound
+R1|What is the treatment?|Relieve the block: stent, nephrostomy, or catheter if at the bladder outlet, then treat the cause
+P1|Which scan shows function and obstruction?|MAG3 or DTPA renogram
+P1|What happens if it is infected?|Pyonephrosis, which needs urgent drainage
+@bph|Urology|Old man with a poor urine stream|UO|\bBPH\b|benign prost
+>A 68-year-old man has a weak stream, hesitancy and gets up four times at night.
+R1|What is the diagnosis?|Benign prostatic hyperplasia
+R1|Which zone is affected?|Transition zone
+R1|What do you feel on rectal examination?|Smooth, enlarged, firm, non-tender gland with a preserved median groove
+R1|Which hormone drives it?|Dihydrotestosterone
+RM2|Match the drug.|Tamsulosin=Relaxes smooth muscle (alpha-1A blocker);Finasteride=Shrinks the gland (5-alpha reductase inhibitor)
+R1|What is the standard operation?|Transurethral resection of the prostate (TURP)
+P1|What causes confusion after TURP?|TURP syndrome: low sodium from absorbed irrigation fluid
+P1|Which score measures symptoms?|International Prostate Symptom Score
+@prostate_ca|Urology|Hard prostate and back pain|U|prostat.*(ca|cancer|carc)|gleason|\bPSA\b
+>A 72-year-old has back pain and a hard, irregular prostate. PSA is 85 ng/mL.
+R1|What is the diagnosis?|Prostate carcinoma with probable bone metastases
+R1|Which zone does it arise from?|Peripheral zone
+R1|How is it confirmed?|MRI and guided prostate biopsy
+R1|Which system grades it?|Gleason score (sum of the two main patterns)
+R2|Which gene changes are typical?|TMPRSS2-ETS fusion and loss of PTEN
+R1|What kind of bone metastases are seen?|Osteoblastic (sclerotic)
+R2|What is the treatment of metastatic disease?|Androgen deprivation (GnRH agonist or orchidectomy) with abiraterone or docetaxel
+P1|What else can raise PSA?|BPH, prostatitis, catheter, recent ejaculation or biopsy
+@bladder_ca|Urology|Painless blood in urine|U|bladder (ca|carc|tum)|urothelial
+>A 65-year-old smoker has painless haematuria. The cystoscopy picture is shown.
+R1|What is the most likely diagnosis?|Bladder (urothelial, transitional cell) carcinoma
+R1|What is the gold standard test?|Cystoscopy with biopsy
+R2|Name three risk factors.|Smoking, aniline dyes and rubber work, cyclophosphamide, pelvic radiation
+R1|Which infection leads to squamous cell carcinoma?|Schistosoma haematobium
+R2|What is the treatment?|Transurethral resection with intravesical mitomycin or BCG if superficial; radical cystectomy with chemotherapy if muscle is invaded
+P1|What decides the outlook?|Invasion of the detrusor muscle
+@rcc|Urology|Kidney mass|U|renal cell|\bRCC\b|hypernephroma
+>A man has blood in the urine, loin pain and a mass. The specimen or slide is shown.
+R1|What is the diagnosis?|Renal cell carcinoma
+R1|What is the commonest type?|Clear cell
+R1|Why are the cells clear?|Glycogen and lipid dissolve during processing
+R1|Which gene is involved?|VHL on chromosome 3p
+R1|Give the classic triad.|Haematuria, loin pain, palpable mass (seen in about 10%)
+R2|Name two paraneoplastic effects.|High red cell count (erythropoietin), high calcium (PTHrP), hypertension (renin)
+R1|What is the treatment?|Partial or radical nephrectomy; immunotherapy or tyrosine kinase inhibitor if metastatic
+P1|How does it typically spread?|Through the renal vein to the lungs and bones
+@foley|Urology|Tube with a balloon|O|foley|catheter
+>Identify the device and answer the questions.
+R1|Identify the device.|Foley (self-retaining) urinary catheter
+R2|Give four indications.|Urinary retention, monitoring urine output, before surgery, incontinence with sores, bladder irrigation (three-way)
+R1|What does the second channel do?|Fills the balloon, usually with 10 mL of sterile water
+R1|What must be excluded after pelvic trauma?|Urethral injury (blood at the meatus)
+R2|List the steps of male catheterisation.|Consent, sterile field, clean, lidocaine gel and wait 3 to 5 minutes, hold the penis upright, insert to the hilt, see urine, fill the balloon, pull back gently, replace the foreskin, connect the bag
+R2|Name three complications.|Infection, urethral injury and stricture, false passage, bleeding, blockage, paraphimosis
+P1|Which size is usual in adults?|14 to 16 French
+@female_catheter|Urology|Observed station: female catheterisation|O|female cath|catheteri[sz]ation
+>Catheterise this female patient (model).
+R2|How do you prepare?|Confirm identity, explain, consent, chaperone, check allergy, sterile gloves and tray, position on the back with knees bent and apart
+R1|How do you clean?|Part the labia and wipe front to back, one swab for each stroke
+R1|Where is the urethral opening?|Below the clitoris and above the vaginal opening
+R1|How far is the catheter passed?|About 5 to 8 cm, until urine flows, then 2 to 3 cm more before filling the balloon
+R2|What do you do at the end?|Secure to the thigh, bag below the bladder, record size, balloon volume, urine colour and amount, dispose, thank the patient
+P1|How long is the female urethra?|About 4 cm
+@stricture|Urology|Contrast X-ray of the urethra|O|stricture|\bRUG\b|urethrogram
+>A man with a thin stream after an old injury has the study shown.
+R1|What is the investigation?|Retrograde urethrogram
+R1|What is the diagnosis?|Urethral stricture
+R2|Name three causes.|Trauma (straddle injury, pelvic fracture), catheter or instrument injury, gonorrhoea, lichen sclerosus
+R1|What does uroflowmetry show?|Low, flat, prolonged flow curve
+R2|What is the treatment?|Dilatation, optical internal urethrotomy, or urethroplasty for long or repeated strictures
+P1|Which part is injured in a straddle injury?|Bulbar urethra
+@epididymo_orchitis|Urology|Painful swollen scrotum|O|epididym|orchitis|torsion
+>A 24-year-old has two days of scrotal pain, fever and burning urine.
+R1|What is the diagnosis?|Acute epididymo-orchitis
+R1|Which organisms are likely at this age, and in older men?|Chlamydia and gonorrhoea under 35; E. coli over 35
+RM4|Match the finding.|Pain eased by lifting the testis (Prehn sign)=Epididymo-orchitis;Cremasteric reflex absent=Torsion;Sudden onset, high-lying testis=Torsion;Increased flow on Doppler=Epididymo-orchitis
+R2|What is the treatment?|Ceftriaxone IM with doxycycline (or a fluoroquinolone in older men), rest, scrotal support, analgesia, treat partners
+R1|How soon must torsion be operated on?|Within 6 hours; do not wait for a scan
+P1|Which virus causes orchitis?|Mumps
+@pkd|Nephrology|Large kidneys on CT|O|polycystic kid|\bA?D?PKD\b
+>A 40-year-old with hypertension has large kidneys. His father had dialysis. The CT is shown.
+R1|What is the diagnosis?|Autosomal dominant polycystic kidney disease
+R1|Which genes are involved?|PKD1 (chromosome 16) and PKD2 (chromosome 4)
+R2|Name three features outside the kidney.|Berry aneurysms, liver cysts, mitral valve prolapse, colonic diverticula
+R1|What is the first screening test in relatives?|Ultrasound
+R2|What is the management?|ACE inhibitor, high water intake, treat infections, tolvaptan in fast progressors, dialysis or transplant
+@urine_colour|Nephrology|Urine colour: matching|U|urine colou?r|colou?r of urine
+>Match the colour of the urine with the cause.
+RM6|Match the cause.|Cola or smoky=Glomerulonephritis;Red, clears on spinning=Haematuria;Orange=Rifampicin;Dark yellow-brown, frothy=Bilirubin (jaundice);Milky=Chyluria or pus;Turns black on standing=Alkaptonuria
+R1|What does a positive blood dipstick with no red cells mean?|Myoglobin or free haemoglobin
+P1|Which casts point to glomerulonephritis?|Red cell casts
+P1|What does frothy urine suggest?|Heavy proteinuria
+@haematuria_hx|Urology|Observed station: history of blood in urine|O|h(a)?ematuria|urin.*h(istory|x)
+>Take a history from a 60-year-old man with blood in his urine.
+R2|What will you ask about the bleeding?|Onset, amount, clots, start, end or throughout the stream, painful or painless
+R1|What does the timing suggest?|Start: urethra. End: bladder neck or prostate. Throughout: bladder or above
+R2|Which associated symptoms matter?|Fever, loin pain, burning, poor stream, weight loss, bone pain
+R2|Which risk factors will you ask for?|Smoking, dye or rubber work, stones, anticoagulants, trauma, travel, tuberculosis, family history
+R1|What is painless haematuria in an older smoker until proven otherwise?|Cancer of the urinary tract
+R2|What are the first investigations?|Urine microscopy and culture, creatinine, CT urogram, cystoscopy
