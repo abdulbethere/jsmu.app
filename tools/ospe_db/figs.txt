@@ -1,0 +1,154 @@
+# key | OpenStax figure no. in the crawl | crop (fractions) or - | labels to ask (text in the picture, =name shown, @n = nth copy) | words left visible
+# ---- Year 1
+y1/sarcomere|21|0,0.55,1,1|Thin (actin) filament;Thick (myosin) filament;H zone;M line;A band;I band|
+y1/bilam|517|-|Blastocyst cavity=Blastocyst cavity (primary yolk sac);Hypoblast;Epiblast;Amnion;Amniotic cavity;Cytotrophoblast;Syncytiotrophoblast|
+y1/neurul|107|-|Neural plate (neuroectoderm)=Neural plate;Neural fold;Neural crest;Neural groove;Neural tube|
+y1/longbone|626|-|Articular cartilage;Epiphyseal line;Medullary cavity;Endosteum;Periosteum;Nutrient artery;Spongy bone;Diaphysis|
+y1/bonecells|630|-|Osteocyte;Osteoblast;Osteogenic cell;Osteoclast|
+y1/compact|631|0,0,1,0.58|Concentric lamellae;Osteon;Circumferential lamellae;Trabeculae;Lymphatic vessel;Periosteal artery;Interstitial lamellae;Perforating canal.=Perforating (Volkmann) canal;Central canal=Central (Haversian) canal|
+y1/growth|637|-|Reserve zone;Proliferative zone;Maturation and hypertrophy=Zone of maturation and hypertrophy;Calcified matrix=Zone of calcified matrix;Zone of ossification|
+y1/scapula|680|0,0.33,1,1|Coracoid process;Subscapular fossa;Spine;Infraspinous fossa;Supraspinous fossa;Glenoid cavity;Inferior angle|Rightscapula
+y1/humerus|681|-|Greater tubercle;Lesser tubercle;Intertubercular groove (sulcus)=Intertubercular sulcus;Deltoid tuberosity;Capitulum;Trochlea;Olecranon fossa;Anatomical neck|Anterior view;Posteriorview
+y1/forearm|682|0,0,0.56,1|Trochlear notch;Head of radius;Radial tuberosity;Interosseous membrane;Styloid process of ulna;Styloid process of radius;Coronoid process|Right forearm
+y1/hand|683|0,0.36,0.5,1|Hamate;Capitate;Pisiform;Triquetrum;Lunate;Scaphoid;Trapezium;Trapezoid|Left hand
+y1/hipbone|689|-|Iliac fossa;Iliac crest;Anterior superior iliac spine;Posterior superior iliac spine;Acetabulum;Pubic tubercle;Ischial spine|
+y1/femur|692|-|Greater trochanter;Intertrochanteric line;Gluteal tuberosity;Lesser trochanter;Linea aspera;Adductor tubercle;Intercondylar fossa;Neck|Anteriorview;Posteriorview
+y1/tibia|694|-|Head of fibula;Tibial tuberosity;Soleal line;Interosseous membrane;Medial malleolus;Lateral malleolus|Right leg
+y1/shoulder|713|-|Tendon of supraspinatus muscle=Tendon of supraspinatus;Subacromial bursa;Glenoid labrum;Coracoacromial ligament;Synovial membrane;Acromioclavicular ligament|
+y1/hip|715|0,0,1,0.34|Articular cartilage;Acetabular labrum;Ligament of the head of the femur;Articular capsule;Synovial cavity|
+y1/knee|716|0,0,0.5,0.48|Suprapatellar bursa;Prepatellar bursa;Infrapatellar fat pad;Patella;Lateral meniscus;Posterior cruciate ligament|
+y1/epiderm|601|-|Stratum corneum;Stratum lucidum;Stratum granulosum;Stratum spinosum;Stratum basale;Melanocyte;Merkel cell|
+y1/cartil|590|-|Chondrocytes in lacunae;Collagen fiber in matrix=Collagen fibres in matrix;Elastic fibers in matrix=Elastic fibres in matrix|
+y1/membrane|542|-|Glycoprotein: protein with carbohydrate attached=Glycoprotein;Glycolipid: lipid with carbohydrate attached=Glycolipid;Peripheral membrane protein;Cholesterol;Integral membrane protein;Channel protein;Phospholipid bilayer|
+y1/cell|551|-|Ribosomes;Nucleolus;Lysosome;Golgi apparatus;Centrosome;Mitochondria;Peroxisome;Rough endoplasmic reticulum|
+y1/tonic|546|-|Hypertonic;Isotonic;Hypotonic|H20;H201
+y1/granulo|217|-|Eosinophil;Neutrophil;Basophil|
+y1/heartext|229|0,0,1,0.49|Superior vena cava;Left subclavian artery;Ligamentum arteriosum;Pulmonary trunk;Right coronary artery;Auricle of left atrium;Brachiocephalic trunk;Left common carotid artery|
+y1/heartint|232|-|Fossa ovalis;Tricuspid valve;Moderator band;Chordae tendineae;Papillary muscle;Aortic valve;Interventricular septum;Trabeculae carneae|
+y1/valves|235|-|Tricuspid valve;Bicuspid (mitral) valve=Mitral (bicuspid) valve;Aortic valve;Pulmonary valve|Right;Left;side of;heart;Anterior;Posterior
+y1/coron|238|0,0,0.6,0.5|Right coronary artery;Circumflex artery;Anterior interventricular artery;Great cardiac vein;Small cardiac vein;Marginal artery|Anterior view
+y1/conduct|241|-|Sinoatrial (SA) node=SA node;Atrioventricular (AV) node=AV node;Atrioventricular (AV) bundle (bundle of His)=Bundle of His;Right and left bundle branches;Purkinje fibers=Purkinje fibres;Bachman's bundle=Bachmann bundle|Right atrium;Left atrium;Right ventricle;Left ventricle
+y1/ecg|246|-|P wave;QRS complex;T wave;PR interval;QT interval;S-T segment=ST segment|Millivolts;5 mm
+y1/auscult|253|-|Aortic valve=Aortic area;Pulmonary valve=Pulmonary area;Mitral valve=Mitral area;Tricuspid valve=Tricuspid area|
+y1/hearttube|259|0,0,1,0.62|Truncus arteriosus;Bulbus cordis;Primitive ventricle;Primitive atrium;Sinus venosus|
+y1/thymus|340|0.5,0,1,1|Thymocytes;Cortex;Medulla;Trabecula;Macrophage;Fibrous capsule|
+y1/node|341|-|Efferent lymphatic vessels;Germinal centers=Germinal centres;Subcapsular sinus;Afferent lymphatic vessels;Trabeculae;Cortex|
+y1/spleen|342|-|Red pulp;White pulp;Germinal center=Germinal centre;Central artery or arteriole=Central arteriole;Venous sinus;Marginal zone;Hilum|
+y1/airway|369|-|Cilia;Pseudostratified columnar epithelia=Pseudostratified columnar epithelium;Seromucous gland in submucosa=Seromucous gland;+0.16,0.05=Goblet cell;+0.27,0.05=Lumen of trachea|
+y1/larynx|371|0,0.47,1,1|Epiglottis;Cuneiform cartilage;Corniculate cartilage;Arytenoid cartilage;Vocal fold;Vestibular fold;Cricoid cartilage|Right lateral
+y1/alveolus|375|-|Type I alveolar cell;Type II alveolar cell;Respiratory membrane;Alveolar duct;Capillary;Alveolar pores;Lumen of bronchiole|
+y1/lungs|377|-|Superior lobe;Middle lobe;Inferior lobe@2=Inferior lobe;Main (primary) bronchus=Primary bronchus;Lobar (secondary) bronchus=Lobar bronchus;Segmental (tertiary) bronchus=Segmental bronchus;Cardiac notch|Right lung;Left lung
+y1/respcen|384|0,0,1,0.62|Pneumotaxic center=Pneumotaxic centre;Apneustic center=Apneustic centre;Ventral respiratory group (VRG)=Ventral respiratory group;Dorsal respiratory group (DRG)=Dorsal respiratory group|Pons;Medulla;(-);(+)
+y1/shunts|333|-|Ductus arteriosus;Foramen ovale;Ductus venosus;Umbilical arteries;Umbilical vein;Placenta|
+y1/interc|60|-|Innermost intercostal;Internal intercostal;External intercostal;Serratus anterior;Pectoralis minor;Sternum|
+y1/volumes|382|0,0,0.46,1|Inspiratory reserve volume;Tidal volume;Expiratory reserve volume;Residual volume|6000;5000;4000;3000;2000;1000;Milliliters
+y1/rotator|65|0.57,0.5,1,1|Teres minor;Supraspinatus;Infraspinatus;Teres major;Latissimus dorsi (near its origin)=Latissimus dorsi;Triceps brachii: long head=Long head of triceps|
+y1/leg|74|-|Tibialis anterior;Fibularis longus;Popliteus;Tibialis posterior;Flexor hallucis longus;Plantaris;Extensor digitorum longus;Calcaneal (Achilles) tendon=Calcaneal tendon|
+y1/thigh|71|0,0,0.6,0.5|Iliacus;Pectineus;Adductor longus;Gracilis;Sartorius;Vastus medialis;Tensor fascia latae=Tensor fasciae latae|
+# ---- Year 2
+y2/jaw|52|-|Temporalis;Lateral pterygoid;Medial pterygoid;Masseter|Chewing
+y2/tongmus|53|0,0,0.55,1|Styloglossus;Hyoglossus;Genioglossus;Dorsal surface of tongue;Mandible bone=Mandible|(a)
+y2/pelvicfl|61|-|Pubococcygeus;Iliococcygeus;Sacrum;Urethral canal;Rectal canal|Pelvic
+y2/perineum|62|-|Ischiocavernosus;Bulbospongiosus (aka bulbocavernosus)=Bulbospongiosus;Transverse perineal muscles=Superficial transverse perineal muscle;External anal sphincter;Levator ani;Gluteus maximus|Male;Female
+y2/vesicles|108|-|Prosencephalon (Forebrain)=Prosencephalon;Mesencephalon (Midbrain)=Mesencephalon;Rhombencephalon (Hindbrain)=Rhombencephalon;Telencephalon;Diencephalon;Metencephalon;Myelencephalon|week;Lateral;embryo;(a);(b);Three;Five;secondary;brain;primary
+y2/lobes|112|-|Precentral gyrus;Postcentral gyrus;Central sulcus;Lateral sulcus;Occipital lobe;Temporal lobe;Parieto-occipital sulcus|
+y2/basal|114|-|Lateral ventricle;Caudate=Caudate nucleus;Putamen;Corpus callosum;Globus pallidus|Frontalsection
+y2/cord|119|-|Posterior (dorsal) columns=Posterior (dorsal) column;Posterior (dorsal) horn;Lateral horn;Central canal;Anterior (ventral) horn;Lateral columns=Lateral column|
+y2/willis|120|-|Anterior communicating artery;Middle cerebral artery;Internal carotid artery;Posterior communicating artery;Superior cerebellar artery;Basilar artery;Vertebral artery;Posterior cerebral artery|
+y2/sinuses|121|-|Superior sagittal sinus;Inferior sagittal sinus;Straight sinus;Great cerebral vein;Confluence of sinuses;Occipital sinus;Dura mater|
+y2/csf|123|-|Arachnoid granulation;Choroid plexus;Interventricular foramen;Third ventricle;Cerebral aqueduct;Fourth ventricle;Median aperture;Lateral aperture|
+y2/cranial|128|-|Oculomotor nerve II=Oculomotor nerve;Trochlear nerve IV=Trochlear nerve;Trigeminal nerve V=Trigeminal nerve;Abducens nerve VI=Abducens nerve;Facial nerve VII=Facial nerve;Hypoglossal nerve XII=Hypoglossal nerve;Vagus nerve X=Vagus nerve|
+y2/ear|134|-|Malleus;Incus;Vestibule;Cochlea;Eustachian tube;Round window;Tympanic membrane|External ear;Middle ear;Inner ear
+y2/cochlea|136|-|Scala vestibuli;Cochlear duct=Cochlear duct (scala media);Scala tympani;Tectorial membrane;Basilar membrane;Spiral ganglion|
+y2/macula|140|-|Utricle (cut)=Utricle;Saccule;Otoliths;Hair cell;Otolithic membrane|Head;Force of
+y2/eyemus|143|-|Superior oblique muscle=Superior oblique;Lateral rectus muscle=Lateral rectus;Inferior rectus muscle=Inferior rectus;Inferior oblique muscle=Inferior oblique;Superior rectus muscle=Superior rectus;Medial rectus;Common tendinous ring|Lateral view;Anterior
+y2/eye|144|-|Choroid;Lens;Iris;Fovea centralis;Retina;Optic disc (blind spot)=Optic disc;Scleral venous sinus (canal of schlemm)=Canal of Schlemm;Cornea|
+y2/retina|145|0.45,0.55,1,1|Choroid;Pigment epithelium;Rods and cones;Bipolar cells;Ganglion cells;Optic nerve axons|LIGHT;(b)
+y2/ascend|148|-|Thalamus;Medial lemniscus;Nucleus gracilis;Fasciculus gracilis;Fasciculus cuneatus;Lateral spinothalamic tract;Dorsal root ganglion;Post-central gyrus=Postcentral gyrus|Finetouch;Painand;sensations;Midbrain;Medulla;Spinal cord
+y2/visual|151|-|Optic nerves=Optic nerve;Optic chiasm;Optic tract;Lateral geniculate nucleus of thalamus=Lateral geniculate nucleus;Pituitary gland|Left visual field;Right visual field;Inferior view;Left side;Right side
+y2/cst|157|0,0,1,0.9|Pre-central gyrus=Precentral gyrus;Cerebral peduncle;Pyramids;Decussation of pyramids=Pyramidal decussation;Lateral corticospinal tract;Anterior corticospinal tract|Midbrain;Medulla;Spinal cord
+y2/limbic|169|-|Cingulate gyrus;Corpus callosum;Amygdala;Hippocampus;Thalamus;Hypothalamic nuclei|
+y2/speech|178|-|Broca's area;Wernicke's area|
+y2/peduncle|186|-|Superior peduncle=Superior cerebellar peduncle;Middle peduncle=Middle cerebellar peduncle;Inferior peduncle=Inferior cerebellar peduncle;Pons;Olive|
+y2/pit|194|-|Thalamus;Hypothalamus;Infundibulum;Anterior pituitary;Posterior pituitary|
+y2/thyroid|199|0,0,1,0.29|Thyroid cartilage;Superior thyroid artery;Isthmus of the thyroid;Common carotid arteries=Common carotid artery;Trachea;Hyoid bone|
+y2/thyhist|199|0,0.76,1,1|Parafollicular cell=Parafollicular (C) cell;Colloid-containing follicle=Colloid;Follicle cells (cuboidal epithelium)=Follicular cells|
+y2/pancreas|205|-|Splenic artery;Common bile duct;Pancreatic duct;Duodenum of small intestine=Duodenum;Spleen;Alpha cells;Beta cells;Exocrine acinus|
+y2/ecarotid|315|-|Superficial temporal=Superficial temporal artery;Maxillary=Maxillary artery;Occipital=Occipital artery;Facial=Facial artery;Lingual=Lingual artery;Internal carotid=Internal carotid artery;Vertebral=Vertebral artery|
+y2/aorta|317|0,0.42,1,1|Celiac trunk=Coeliac trunk;Superior mesenteric=Superior mesenteric artery;Inferior mesenteric=Inferior mesenteric artery;Renal=Renal artery;Gonadal=Gonadal artery;Splenic=Splenic artery;Common iliac=Common iliac artery;Left gastric=Left gastric artery|
+y2/portal|332|-|Hepatic portal=Portal vein;Superior mesenteric=Superior mesenteric vein;Splenic=Splenic vein;Inferior mesenteric=Inferior mesenteric vein;Superior rectal=Superior rectal vein;Ileocolic=Ileocolic vein|
+y2/pharynx|370|-|Hard palate;Soft palate;Nasopharynx;Oropharynx;Laryngopharynx;Epiglottis;Esophagus=Oesophagus|
+y2/gutwall|396|-|Submucosal plexus (plexus of Meissner)=Submucosal (Meissner) plexus;Myenteric plexus=Myenteric (Auerbach) plexus;Circular muscle;Longitudinal muscle;Mesentery;Muscularis mucosae;Lymphatic tissue|
+y2/mouth|400|-|Palatoglossal arch;Palatopharyngeal arch;Palatine tonsil;Uvula;Lingual frenulum;Opening duct of submandibular gland=Opening of submandibular duct;Hard palate|Anteriorview
+y2/tongue|401|-|Epiglottis;Palatine tonsil;Lingual tonsil;Terminal sulcus=Sulcus terminalis;Circumvallate papilla;Fungiform papilla;Filiform papilla;Foliate papillae|
+y2/salivary|402|-|Parotid salivary gland=Parotid gland;Parotid duct;Sublingual salivary gland=Sublingual gland;Submandibular salivary gland=Submandibular gland;Submandibular duct|
+y2/oes|406|-|Upper esophageal sphincter=Upper oesophageal sphincter;Lower esophageal sphincter=Lower oesophageal sphincter;Trachea;Stomach|
+y2/stomach|408|-|Cardia;Fundus;Body;Lesser curvature;Pyloric antrum;Rugae of mucosa=Rugae;Oblique layer;Greater curvature|
+y2/gastric|409|-|Parietal cell;Chief cell;Gastric pit;Enteroendocrine cell;Lamina propria;Submucosa;Oblique layer|
+y2/villus|412|-|Lacteal;Absorptive cells;Goblet cell;Intestinal crypt;Duodenal gland=Duodenal (Brunner) gland;Muscularis mucosae|
+y2/colon|414|-|Cecum=Caecum;Vermiform appendix;Right colic (hepatic) flexure=Hepatic flexure;Left colic (splenic) flexure=Splenic flexure;Sigmoid colon;Rectum;Transverse colon|
+y2/liver|418|-|Central vein;Sinusoids;Plates of hepatocytes;Portal venule;Portal arteriole;Bile duct;Interlobular vein (to hepatic vein)=Interlobular vein|
+y2/biliary|420|-|Left hepatic duct;Right hepatic duct;Cystic duct;Common hepatic duct;Common bile duct;Fundus=Fundus of gall bladder;Neck=Neck of gall bladder|
+y2/pelvis|454|0.5,0,1,1|Ureter;Seminal vesicle;Prostate gland=Prostate;Ductus deferens;Epididymis;Urinary bladder;Pubic bone;Testis|(b)
+y2/bladder|455|0,0,0.5,1|Detrusor muscle;Ureteral openings=Ureteric openings;Internal urethral sphincter;External urethral sphincter;Peritoneum;Ureter|
+y2/kidney|459|-|Major calyx;Minor calyx;Renal pelvis;Pyramid=Renal pyramid;Papilla=Renal papilla;Renal column;Cortex=Renal cortex;Capsule=Renal capsule|
+y2/nephron|461|-|Glomerular capsule;Efferent arteriole;Afferent arteriole;Proximal convoluted tubule;Loop of the nephron=Loop of Henle;Peritubular capillary network=Peritubular capillaries|
+y2/jga|464|-|Podocyte;Efferent arteriole;Macula densa;Juxtaglomerular cells;Afferent arteriole;Proximal convoluted tubule|
+y2/testis|495|-|Efferent ductule;Head of epididymis;Tail of epididymis;Rete testis;Seminiferous tubule lobules=Seminiferous tubules;Tunica albuginea;Ductus deferens|
+y2/semtub|496|0.31,0.05,1,1|Sertoli (sustentacular) cell=Sertoli cell;Leydig (interstitial) cells=Leydig cells;Spermatogonia;Primary spermatocytes;Lumen;Early spermatids|(b)
+y2/sperm|497|-|Acrosome;Nucleus;Mitochondria;Centriole;Mid-piece;Tail|
+y2/penis|498|0,0,1,0.48|Deep dorsal vein;Corpora cavernosa;Cavernosal arteries;Corpus spongiosum;Spongy urethra;Prepuce|Flaccid;Erect
+y2/femrep|500|0,0,1,0.52|Uterus;Posterior fornix of uterus=Posterior fornix;Bladder;Rectum;Cervix;Pubic symphysis;Urethra;Ovary|
+y2/follicle|503|0,0,1,0.6|Primordial follicle;Primary follicle;Secondary follicle;Tertiary follicle;Ovulating follicle;Corpus luteum|
+y2/uterus|505|-|Infundibulum;Ampulla;Isthmus;Fimbriae;Ovarian ligament;Suspensory ligament;Uterine artery and vein;Cervix|
+y2/placenta|520|-|Chorionic villi;Umbilical vein;Umbilical artery;Amnion;Chorion;Maternal blood supply in intervillus space=Intervillous space|
+y2/skulllat|648|-|Coronal suture;Squamous suture;Lambdoid suture;Pterion;Zygomatic arch;Mastoid process;Styloid process;External acoustic meatus|Right lateral
+y2/skullbase|651|0,0,1,0.55|Foramen ovale;Foramen spinosum;Foramen lacerum;Jugular foramen;Foramen magnum;Occipital condyle;Stylomastoid foramen;Entrance to carotid canal=Carotid canal|
+y2/orbit|659|-|Optic canal;Superior orbital fissure;Infraorbital foramen;Lacrimal bone;Zygomatic bone;Ethmoid bone;Maxilla|
+y2/tmj|712|-|Mandibular fossa;Articular tubercle;Articular disc;Articular capsule;Mandibular condyle;Superior joint cavity;Inferior joint cavity|
+y2/tastebud|132|-|Circumvallate papilla;Fungiform papilla;Filiform papilla;Foliate papilla;Taste pore;Basal cell|
+y2/olf|133|0,0,0.5,0.5|Olfactory bulb;Olfactory tract;Nasal conchae;Olfactory epithelium|
+# dropped y2/pupil
+# ---- Year 3 ("*" = cover every name, no points; "" = use as published)
+y3/kaposi|364|-||
+y3/bronchus|376|0,0.5,1,1|Mucus;Goblet cell;Basement membrane;Mast cell;Eosinophil;Smooth muscle;Neutrophil|(b)
+y3/oajoint|708|0.5,0,1,1|Decreased joint space;Exposed bone;Worn cartilage|
+y3/plaque|303|0.52,0,1,0.93|*|
+y3/rahands|362|0,0,0.53,0.92||
+y3/nines|619|-|Head and neck 9%=9%, head and neck;Upper limbs 9% each=9% each, upper limbs;Trunk 36%=36%, trunk;Genitalia 1%=1%, genitalia;Lower limbs 18% each=18% each, lower limbs|
+y3/giardia|734|-|*|
+y3/candida|735|-|*|
+y3/taenia|737|0,0,0.45,0.9||
+y3/autoclave|843|-||
+y3/hepa|851|0,0,0.45,0.9||
+y3/memfilter|852|0,0,1,0.9||
+y3/catalase|866|0.5,0.18,1,1||
+y3/falcip|1237|-|ring form=Ring form (early trophozoite);schizont=Schizont|
+y3/amastig|949|0.56,0,1,0.92||
+y3/leishulcer|1242|0.58,0,1,0.9||
+y3/mannitol|1083|0,0,0.46,0.9||
+y3/staphsem|1083|0.5,0,1,0.9||
+y3/tubercle|951|0.3,0,1,1|*|
+y3/strep|1087|-||
+y3/anthrax|1093|0,0,0.52,0.88||
+y3/diphth|1120|0.31,0,1,1||
+y3/pneumcxr|1121|0,0,0.72,1||
+y3/pneumogram|1122|0,0,0.48,0.9||
+y3/choc|1123|-||
+y3/mantoux|1126|0,0,1,0.88||
+y3/influenza|1129|-|hemagglutinin (H)=Haemagglutinin;lipid envelope=Lipid envelope;M2 ion channel;ribonucleoprotein=Ribonucleoprotein (segmented RNA);capsid=Capsid;neuraminidase (N)=Neuraminidase|
+y3/measles|1130|0,0.55,0.52,0.93||
+y3/varicella|1132|0,0,0.68,0.8||
+y3/zoster|1133|0,0,0.32,0.8||
+y3/legion|1136|0,0.15,1,0.82|*|
+y3/thrush|1181|-||
+y3/ascarisegg|1200|0.76,0,1,0.8||
+y3/ascaris|1200|0.38,0,0.73,0.8||
+y3/trichegg|1203|0.42,0,0.55,0.85||
+y3/scolex|1205|0,0,0.51,0.85||
+y3/taeniaegg|1205|0.65,0,1,0.85||
+y3/hivgraph|1234|-||
+y3/tetanus|1253|-||
+y3/leprosy|1255|0,0,0.48,0.88||
+y3/sickle|894|0.52,0.17,1,0.88||
+y3/jaundice|1195|0.76,0.45,1,0.85|*|
