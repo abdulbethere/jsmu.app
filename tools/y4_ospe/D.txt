@@ -1,6 +1,6 @@
 @skin_layers|Dermatology|Normal skin: layers of the epidermis|U|stratum|layers? of (the )?epidermis
->The diagram shows normal thick skin. Answer the questions on the epidermis.
-R3|Name any three layers of the epidermis.|From the surface: stratum corneum, stratum lucidum (thick skin only), stratum granulosum, stratum spinosum, stratum basale
+>The diagram shows normal thick skin, with layers A to E from the surface inwards.
+RM5|Match the layers of the epidermis.|Layer A=Stratum corneum;Layer B=Stratum lucidum (thick skin only);Layer C=Stratum granulosum;Layer D=Stratum spinosum;Layer E=Stratum basale
 R1|Which layer has no nuclei?|Stratum corneum (the lucidum is also anucleate)
 R1|Which layer contains the melanocytes?|Stratum basale
 R1|Which is the generative (dividing) layer?|Stratum basale
@@ -30,7 +30,7 @@ R2|What is the treatment?|Benzathine penicillin G 2.4 million units IM, single d
 P1|How does chancroid differ clinically?|Painful, ragged, soft ulcer with tender nodes that may suppurate (Haemophilus ducreyi)
 P1|Name the reaction with fever and headache within 24 hours of treatment.|Jarisch-Herxheimer reaction
 @bact_skin|Dermatology|Bacterial skin infections: matching|U|folliculitis|erysipelas
->The pictures show common bacterial skin infections. Match them, then answer the questions.
+>Match these common bacterial skin infections, then answer the questions.
 RM4|Match the infection with its description.|Folliculitis=Small pus-filled red papules around hairs;Erysipelas=Raised, painful, sharply demarcated red plaque;Cellulitis=Diffuse redness with ill-defined borders;Impetigo=Superficial vesicles with honey-coloured crusts
 R2|Name the two organisms that cause most of these infections.|Streptococcus pyogenes and Staphylococcus aureus
 P2|Which skin layer is mainly involved in erysipelas and in cellulitis?|Erysipelas: upper dermis with superficial lymphatics. Cellulitis: deep dermis and subcutaneous fat
@@ -103,7 +103,7 @@ P2|Give two histological features.|Parakeratosis, elongated rete ridges (acantho
 R2|Outline the treatment.|Emollients, topical steroid with vitamin D analogue; then phototherapy; then methotrexate, ciclosporin or biologics
 P1|Which type follows a streptococcal sore throat?|Guttate psoriasis
 @genital_warts|Dermatology|Genital growths|O|genital wart|condyloma|acuminat
->A patient has painless, soft, cauliflower-like growths in the genital area.
+>A patient has painless, soft, cauliflower-like growths in the genital area. The histology is shown.
 R1|What is the diagnosis?|Condylomata acuminata (genital warts)
 R1|Which virus types cause most of them?|Human papillomavirus 6 and 11
 R2|How do they differ from condylomata lata?|Condylomata lata are flat, moist, broad-based lesions of secondary syphilis; syphilis serology is positive
@@ -142,8 +142,8 @@ R2|List four features that suggest change into melanoma.|Asymmetry, irregular bo
 P1|Name the commonest subtype of melanoma.|Superficial spreading melanoma
 P1|What is the correct biopsy for a suspicious mole?|Complete excision biopsy with a narrow margin (not a shave)
 P1|Which mutation is commonest in cutaneous melanoma?|BRAF V600E
-@leishmania|Dermatology|Non-healing ulcer after travel|U|leishman
->A man from Balochistan has a painless ulcer with a raised edge for three months.
+@leishmania|Dermatology|Non-healing sore after travel|U|leishman
+>A man from Balochistan has a painless, crusted sore on the cheek for three months.
 R1|What is the diagnosis?|Cutaneous leishmaniasis
 R1|Name the vector.|Female phlebotomine sandfly
 R2|How will you confirm it?|Slit-skin smear or biopsy from the edge with Giemsa stain showing amastigotes (Leishman-Donovan bodies) in macrophages; PCR or NNN culture
@@ -529,8 +529,8 @@ R2|Name four associated conditions.|Pregnancy, hypothyroidism, diabetes, rheumat
 R2|What is the treatment?|Night wrist splint, steroid injection; surgical release if severe or persistent
 P1|Which test confirms it?|Nerve conduction studies
 P1|Why is palm sensation spared?|The palmar cutaneous branch passes over the retinaculum
-@osteomyelitis|Orthopaedics|Discharging sinus over the tibia|O|osteomyel
->A boy has a sinus over the shin that has discharged on and off for a year. The X-ray is shown.
+@osteomyelitis|Orthopaedics|Discharging sinus over a long bone|O|osteomyel
+>A patient has a sinus over the thigh that has discharged on and off for years. The X-ray is shown.
 R1|What is the diagnosis?|Chronic osteomyelitis
 R1|What is the dead bone called?|Sequestrum
 R1|What is the new bone around it called?|Involucrum
@@ -548,14 +548,14 @@ R1|What is the management?|Gentle passive movement by physiotherapy; most recove
 P1|Which roots are injured in Klumpke palsy, and what results?|C8 and T1: claw hand, sometimes Horner syndrome
 P1|Which nerve injury causes wrist drop?|Radial nerve
 @spondylolisthesis|Orthopaedics|Slipped vertebra|U|spondylolis
->An adult has low back pain with leg pain on walking. The lateral lumbar X-ray is shown.
-R1|What is the diagnosis?|Spondylolisthesis (forward slip of one vertebra on the next)
-R1|Which level is affected most in the isthmic type?|L5 on S1
+>An adult has low back pain with leg pain on walking. The MRI of the lumbar spine is shown.
+P1|What is the diagnosis?|Spondylolisthesis (forward slip of one vertebra on the next)
+P1|Which level is affected most in the isthmic type?|L5 on S1
 P1|What is a defect of the pars interarticularis called, and its oblique X-ray sign?|Spondylolysis; "Scottie dog with a collar"
 P1|Which system grades the slip?|Meyerding, I to IV by quarters of the vertebral body
-R2|What is the management?|Analgesia, core-strengthening physiotherapy, avoid hyperextension; fusion for severe slip or nerve deficit
+P2|What is the management?|Analgesia, core-strengthening physiotherapy, avoid hyperextension; fusion for severe slip or nerve deficit
 @psoriatic_joint|Rheumatology|Sausage-shaped finger|O|psoriatic arth
->A patient with scaly plaques has a swollen whole finger.
+>A patient with scaly plaques has nail changes and a whole swollen finger.
 R1|What is this finding called?|Dactylitis (sausage digit)
 R1|What is the diagnosis?|Psoriatic arthritis
 R1|Which joints are typical?|Distal interphalangeal joints

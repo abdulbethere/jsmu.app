@@ -65,7 +65,7 @@ async def main():
     await pg.locator('.trow .trck').first.click();await pg.locator('.trow .tx').first.click();await pg.wait_for_timeout(300)
     chk('LEARNING OBJECTIVES' in await pg.locator('.trdet').first.inner_text() and await pg.evaluate('sylAll().d')==1,'topic opens and ticks off')
     chk(not await pg.evaluate("MCQS.some(q=>q.mod==='RM')||'RM' in QMOD"),'research is syllabus only')
-    for v in ['ospe','viva']:
+    for v in ['viva']:
       await pg.evaluate(f"go('{v}')");await pg.wait_for_timeout(200);chk('Coming soon' in await pg.evaluate('document.body.innerText'),f'Y4 {v} says Coming soon')
     for v in ['flash','notes','battle','fstudy']:
       await pg.evaluate(f"go('{v}')");await pg.wait_for_timeout(200);chk(await pg.evaluate('S.view')=='dash',f'{v} hidden in Y4')

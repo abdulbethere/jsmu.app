@@ -18,7 +18,7 @@ R1|What is the treatment?|Levothyroxine 10 to 15 micrograms/kg/day, started with
 P1|What happens if treatment is late?|Permanent intellectual disability and short stature
 P1|How is it detected early?|Heel-prick TSH screening at 2 to 5 days
 @graves|Endocrinology|Weight loss, tremor and a goitre|UO|graves|hyperthyroid|thyrotox
->A 30-year-old woman has weight loss, palpitations, heat intolerance and the appearance shown.
+>A 30-year-old woman has weight loss, palpitations, heat intolerance, staring eyes and a smooth goitre.
 R1|What is the diagnosis?|Graves disease
 R1|What is the antibody?|TSH receptor stimulating antibody (TRAb)
 R2|Name three signs special to Graves disease.|Eye disease with proptosis, pretibial myxoedema, thyroid acropachy, bruit over a diffuse goitre
@@ -36,7 +36,7 @@ R1|And after the first trimester?|Carbimazole (methimazole)
 P1|What is the serious liver risk of propylthiouracil?|Fulminant hepatitis
 P1|What is the order of treatment in thyroid storm?|Propranolol, propylthiouracil, then iodine at least 1 hour later, with hydrocortisone
 @goitre|Endocrinology|Neck swelling|UO|goit(re|er)|plummer(?!.?vin)|multinodular|thyroid swelling|thyroid pic
->A woman has the neck swelling shown, which moves on swallowing.
+>A woman has a swelling in the front of the neck that moves on swallowing.
 R1|What is the swelling?|Goitre (enlarged thyroid)
 R2|Which three investigations come first?|TSH with free T4, ultrasound of the neck, fine needle aspiration of a suspicious nodule
 R1|What is a toxic multinodular goitre called?|Plummer disease
@@ -178,7 +178,7 @@ R1|What is the long-term treatment?|Oral calcium and calcitriol
 R1|What are the blood results in hypoparathyroidism?|Low calcium, high phosphate, low PTH
 P1|Which other ion must be corrected?|Magnesium
 @hyperpara|Endocrinology|Kidney stones and high calcium|O|parathyroid aden|hyperparathy|brown tumou?r
->A woman has kidney stones, bone pain, constipation and low mood. Calcium is high.
+>A woman has kidney stones, bone pain, constipation and low mood. Calcium is high. The hand X-ray is shown.
 R1|What is the diagnosis?|Primary hyperparathyroidism
 R1|What is the commonest cause?|Single parathyroid adenoma
 R1|What are the blood results?|High calcium, low phosphate, raised (or not suppressed) PTH
@@ -230,7 +230,7 @@ R2|What is the management?|Treat infection, prevent constipation, low-dose antib
 P1|Which scan shows renal scars?|DMSA scan
 P1|What is the long-term risk?|Hypertension and chronic kidney disease
 @urine_culture|Nephrology|Urine culture plate|U|\bCLED\b|culture|agar
->A urine sample is cultured on the plate shown.
+>A urine sample is cultured on MacConkey agar. The plate is shown.
 R1|Which agar is often used for urine, and why?|CLED agar: supports urinary pathogens and stops Proteus from swarming
 R1|What does yellow colour on CLED mean?|Lactose fermenter such as E. coli
 R1|What count is significant in a midstream sample?|100,000 (10⁵) or more colonies per mL
@@ -325,7 +325,7 @@ R1|What is the standard operation?|Transurethral resection of the prostate (TURP
 P1|What causes confusion after TURP?|TURP syndrome: low sodium from absorbed irrigation fluid
 P1|Which score measures symptoms?|International Prostate Symptom Score
 @prostate_ca|Urology|Hard prostate and back pain|U|prostat.*(ca|cancer|carc)|gleason|\bPSA\b
->A 72-year-old has back pain and a hard, irregular prostate. PSA is 85 ng/mL.
+>A 72-year-old has back pain and a hard, irregular prostate. PSA is 85 ng/mL. The biopsy is shown.
 R1|What is the diagnosis?|Prostate carcinoma with probable bone metastases
 R1|Which zone does it arise from?|Peripheral zone
 R1|How is it confirmed?|MRI and guided prostate biopsy
@@ -343,7 +343,7 @@ R1|Which infection leads to squamous cell carcinoma?|Schistosoma haematobium
 R2|What is the treatment?|Transurethral resection with intravesical mitomycin or BCG if superficial; radical cystectomy with chemotherapy if muscle is invaded
 P1|What decides the outlook?|Invasion of the detrusor muscle
 @rcc|Urology|Kidney mass|U|renal cell|\bRCC\b|hypernephroma
->A man has blood in the urine, loin pain and a mass. The specimen or slide is shown.
+>A man has blood in the urine, loin pain and a mass. The slide is shown.
 R1|What is the diagnosis?|Renal cell carcinoma
 R1|What is the commonest type?|Clear cell
 R1|Why are the cells clear?|Glycogen and lipid dissolve during processing
@@ -387,15 +387,15 @@ R1|How soon must torsion be operated on?|Within 6 hours; do not wait for a scan
 P1|Which virus causes orchitis?|Mumps
 @pkd|Nephrology|Large kidneys on CT|O|polycystic kid|\bA?D?PKD\b
 >A 40-year-old with hypertension has large kidneys. His father had dialysis. The CT is shown.
-R1|What is the diagnosis?|Autosomal dominant polycystic kidney disease
-R1|Which genes are involved?|PKD1 (chromosome 16) and PKD2 (chromosome 4)
-R2|Name three features outside the kidney.|Berry aneurysms, liver cysts, mitral valve prolapse, colonic diverticula
-R1|What is the first screening test in relatives?|Ultrasound
-R2|What is the management?|ACE inhibitor, high water intake, treat infections, tolvaptan in fast progressors, dialysis or transplant
+P1|What is the diagnosis?|Autosomal dominant polycystic kidney disease
+P1|Which genes are involved?|PKD1 (chromosome 16) and PKD2 (chromosome 4)
+P2|Name three features outside the kidney.|Berry aneurysms, liver cysts, mitral valve prolapse, colonic diverticula
+P1|What is the first screening test in relatives?|Ultrasound
+P2|What is the management?|ACE inhibitor, high water intake, treat infections, tolvaptan in fast progressors, dialysis or transplant
 @urine_colour|Nephrology|Urine colour: matching|U|urine colou?r|colou?r of urine
 >Match the colour of the urine with the cause.
-RM6|Match the cause.|Cola or smoky=Glomerulonephritis;Red, clears on spinning=Haematuria;Orange=Rifampicin;Dark yellow-brown, frothy=Bilirubin (jaundice);Milky=Chyluria or pus;Turns black on standing=Alkaptonuria
-R1|What does a positive blood dipstick with no red cells mean?|Myoglobin or free haemoglobin
+PM6|Match the cause.|Cola or smoky=Glomerulonephritis;Red, clears on spinning=Haematuria;Orange=Rifampicin;Dark yellow-brown, frothy=Bilirubin (jaundice);Milky=Chyluria or pus;Turns black on standing=Alkaptonuria
+P1|What does a positive blood dipstick with no red cells mean?|Myoglobin or free haemoglobin
 P1|Which casts point to glomerulonephritis?|Red cell casts
 P1|What does frothy urine suggest?|Heavy proteinuria
 @haematuria_hx|Urology|Observed station: history of blood in urine|O|h(a)?ematuria|urin.*h(istory|x)

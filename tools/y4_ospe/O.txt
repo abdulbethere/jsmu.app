@@ -132,7 +132,7 @@ R2|What is the treatment?|Lid hygiene with warm compresses and dilute baby shamp
 P1|Name two complications.|Stye, chalazion, trichiasis, loss of lashes, dry eye, marginal keratitis
 P1|Which skin disease goes with posterior blepharitis?|Acne rosacea
 @angle_closure|Ophthalmology|Sudden painful red eye with haloes|UO|angle.?clos|closed angle|\bPACG\b
->A 60-year-old woman has sudden severe eye pain, vomiting and haloes round lights. The eye is shown.
+>A 60-year-old woman has sudden severe eye pain, vomiting and haloes round lights. The eye is red, with a hazy cornea and a fixed, mid-dilated pupil.
 R1|What is the diagnosis?|Acute angle-closure glaucoma
 R2|Give four signs.|Red eye, hazy cornea, fixed mid-dilated oval pupil, shallow anterior chamber, stony hard eye, reduced vision
 R2|What is the emergency treatment?|IV acetazolamide 500 mg, topical timolol and apraclonidine, topical steroid, pilocarpine once pressure falls, IV mannitol if needed
@@ -167,7 +167,7 @@ R1|What is the treatment?|Usually clears by itself; cold compresses, lubricants,
 PM3|Match the feature.|Mild discomfort, bright red=Episcleritis;Severe boring pain, wakes at night=Scleritis;Bluish-red hue=Scleritis
 P1|Name one systemic association.|Rheumatoid arthritis, inflammatory bowel disease, gout
 @scleritis|Ophthalmology|Deep eye pain in rheumatoid arthritis|U|scleritis
->A woman with long-standing rheumatoid arthritis has severe, boring eye pain that wakes her at night.
+>A woman with long-standing rheumatoid arthritis has severe, boring eye pain that wakes her at night. The same condition is shown.
 R1|What is the diagnosis?|Scleritis (necrotising if there are white avascular areas)
 R1|What is the most common systemic association?|Rheumatoid arthritis
 P1|What is painless scleral thinning in rheumatoid arthritis called?|Scleromalacia perforans
@@ -214,7 +214,7 @@ R1|Which nodes must be examined?|Preauricular and submandibular nodes
 R2|What is the treatment?|Wide excision with margin control and reconstruction; radiotherapy or exenteration for advanced disease
 P1|Which skin lesion may precede it?|Actinic keratosis
 @squint_eso|Ophthalmology|Child with an eye turned in|UO|esotrop|squint|hirschberg|accommodative
->A 3-year-old has the eye position shown. Vision has not been tested before.
+>A 3-year-old's left eye turns inwards all the time. Vision has not been tested before.
 R1|What is the diagnosis?|Esotropia (convergent squint)
 R1|Which light test estimates the angle?|Hirschberg corneal reflex test: each 1 mm shift is about 7° (15 prism dioptres)
 R1|Which test shows a manifest squint?|Cover-uncover test

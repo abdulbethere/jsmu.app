@@ -43,7 +43,7 @@ R1|What causes peau d'orange?|Blocked dermal lymphatics
 P1|Which drug is used in HER2 positive disease and what must be checked?|Trastuzumab; heart function by echo
 P1|What is Paget disease of the nipple?|Eczema-like nipple change from underlying ductal carcinoma
 @fibroadenoma|Gynaecology|Mobile breast lump in a young woman|U|fibroadenoma|breast lump
->A 20-year-old has a smooth, firm, very mobile breast lump.
+>A 20-year-old has a smooth, firm, very mobile breast lump. The histology is shown.
 R1|What is the diagnosis?|Fibroadenoma ("breast mouse")
 R1|Which imaging is used under age 35 to 40?|Ultrasound
 R1|What is seen on histology?|Proliferation of both stroma and glands, with compressed ducts
@@ -97,7 +97,7 @@ R1|What is given to a Rh negative mother?|Anti-D immunoglobulin
 P1|What is recurrent miscarriage, and one treatable cause?|Two or three or more losses; antiphospholipid syndrome (aspirin with heparin)
 P1|What are the signs of septic miscarriage?|Fever, foul discharge, tender uterus: IV antibiotics and evacuation
 @molar|Obstetrics|Very large uterus in early pregnancy|UO|molar|mole|\bGTD\b|trophoblast
->A woman at 12 weeks has vomiting, bleeding and a uterus of 18 weeks size. The picture is shown.
+>A woman at 12 weeks has vomiting, bleeding and a uterus of 18 weeks size. The scan is shown.
 R1|What is the diagnosis?|Complete hydatidiform mole
 R1|What is the ultrasound sign?|Snowstorm appearance
 RM4|Match the feature.|46,XX, all from the father=Complete mole;69,XXY triploid=Partial mole;Fetal parts present=Partial mole;Very high beta-hCG=Complete mole
@@ -135,7 +135,7 @@ R2|Which first tests are done for the couple?|Semen analysis, day 21 progesteron
 R1|What is infertility?|No pregnancy after 12 months of regular unprotected intercourse
 P1|What is the gold standard for tubal patency?|Laparoscopy with dye test
 @uterine_anomaly|Gynaecology|Uterine anomalies: matching|UO|bicornuate|septate|didelph|m(u|ü)llerian|uterine anomal|unicorn
->The scan or X-ray shows a uterine anomaly.
+>The contrast X-ray shows a uterus with two widely separated horns.
 RM4|Match the anomaly.|Didelphys=Two uteri and two cervices;Bicornuate=Two horns, one cervix, indented fundus;Septate=Normal outer fundus with a dividing wall;Unicornuate=One horn and one tube
 R1|From which ducts does the uterus form?|Paramesonephric (Müllerian) ducts
 R2|Name three problems they cause.|Miscarriage, preterm birth, malpresentation, painful periods
@@ -214,8 +214,8 @@ RM2|Match the fast breathing cut-off.|2 to 12 months=50 or more a minute;12 mont
 P1|How is severe dehydration treated in a child over 1 year?|Plan C: 100 mL/kg Ringer lactate, 30 mL/kg in 30 minutes, then 70 mL/kg in 2.5 hours
 P1|What does chest indrawing with danger signs mean?|Severe pneumonia: first antibiotic dose and refer
 @gyn_instruments|Gynaecology|Gynaecology instruments: matching|UO|sims|cusco|sponge.?hold|hegar|vulsell|uterine sound|curette(?! )|metal cath|speculum
->Match each instrument with its use. The picture shows one of them.
-R1|Identify the instrument in the picture.|Cusco bivalve speculum
+>Match each instrument with its use.
+R1|Which two-bladed speculum holds itself open once it is locked?|Cusco bivalve speculum
 RM6|Match the instrument.|Cusco speculum=Smear and swab, stays open by itself;Sims speculum=Prolapse and fistula examination;Sponge-holding forceps=Cleaning the skin, holding the cervix in pregnancy;Hegar dilator=Dilates the cervix;Vulsellum=Grips the cervix;Uterine sound=Measures the length of the uterine cavity
 R1|In which position is a Sims speculum used?|Left lateral (Sims) position
 R1|Name one complication of dilatation and curettage.|Perforation, infection, Asherman syndrome, cervical injury
@@ -292,7 +292,7 @@ R2|Name the "3 Ps" behind slow labour.|Power (contractions), Passenger (size, po
 R2|What is active management of the third stage?|Oxytocin 10 units IM, controlled cord traction, delayed cord clamping; check uterine tone
 P1|How often is the fetal heart checked in the second stage?|Every 5 minutes
 @vag_discharge|Gynaecology|Vaginal discharge: matching|UO|vaginal disch|trichomon|clue|candid|bacterial vagin|discharge
->Match each discharge with its cause. The wet film of one patient is shown.
+>Match each discharge with its cause. The Gram stain from one patient is shown.
 RM3|Match the cause.|Grey, fishy, pH over 4.5=Bacterial vaginosis;White, curd-like, itchy, pH normal=Candidiasis;Yellow-green, frothy, strawberry cervix=Trichomoniasis
 R1|What is the cell studded with bacteria called?|Clue cell
 RM3|Match the treatment.|Bacterial vaginosis=Metronidazole;Candidiasis=Clotrimazole or fluconazole;Trichomoniasis=Metronidazole, treat the partner too
@@ -339,9 +339,9 @@ R2|Name three complications.|Shock, DIC, kidney failure, postpartum haemorrhage,
 R1|What is a uterus filled with blood in its muscle called?|Couvelaire uterus
 R2|What is the management?|Resuscitate, blood and clotting tests, urgent caesarean if the baby is alive and distressed; vaginal birth if the baby has died and mother is stable
 P1|Is ultrasound needed for the diagnosis?|No, it is clinical; a scan may miss it
-@ectopic|Obstetrics|Early pregnancy with pain and fainting|O|ectopic
->A woman 7 weeks after her last period has one-sided pain, spotting and dizziness. Her pregnancy test is positive.
-R1|What is the diagnosis?|Ectopic pregnancy, probably ruptured
+@ectopic|Obstetrics|Early pregnancy with one-sided pain|O|ectopic
+>A woman 7 weeks after her last period has one-sided pain and spotting. Her pregnancy test is positive. The view at laparoscopy is shown.
+R1|What is the diagnosis?|Ectopic (tubal) pregnancy
 R1|What is the commonest site?|Ampulla of the fallopian tube
 R2|Name four risk factors.|Past ectopic, pelvic infection, tubal surgery, IUD in place, IVF, smoking
 R1|What does a scan show?|Empty uterus with an adnexal mass and free fluid
@@ -397,7 +397,7 @@ R1|In whom are ergometrine and carboprost avoided?|Ergometrine: hypertension. Ca
 R1|What is the balloon called?|Bakri balloon
 P1|What late hormone problem may follow?|Sheehan syndrome: no milk, no periods
 @prolapse|Gynaecology|Something coming down|O|prolapse|cystocele|rectocele|procident
->A 65-year-old mother of six feels a lump at the vagina. The finding is shown.
+>A 65-year-old mother of six feels a lump coming down at the vagina, worse on standing and coughing.
 R1|What is the diagnosis?|Uterovaginal prolapse
 RM4|Match the prolapse.|Cystocele=Bladder, front wall;Rectocele=Rectum, back wall;Enterocele=Small bowel, upper back wall;Procidentia=Whole uterus outside
 R1|Which ligaments support the uterus most?|Transverse cervical (cardinal) and uterosacral ligaments
@@ -446,7 +446,7 @@ R1|Why is shock out of proportion to blood loss?|Neurogenic (vagal) shock from s
 R2|What is the management?|Call for help, resuscitate, push the uterus back at once (Johnson manoeuvre), leave the placenta until after; then O'Sullivan hydrostatic method; surgery (Haultain, Huntington)
 P1|When is oxytocin given?|After the uterus is back in place
 @female_exam_cs|Obstetrics|Caesarean section|UO|c(a)?esar|\bLSCS\b|c.?section|perineal (inj|tear)|episiot
->The picture shows an operation to deliver a baby.
+>Answer on the operation to deliver a baby through the abdomen.
 R1|Which uterine incision is used most?|Transverse lower segment incision
 R1|Why is it better than a classical incision?|Less bleeding, better healing, lower risk of rupture later (about 0.5% against 4 to 9%)
 R2|Name four indications.|Past classical section, placenta praevia, fetal distress, obstructed labour, malpresentation, cord prolapse

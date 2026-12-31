@@ -1,0 +1,353 @@
+skin_layers|Batch 27: 1 Jan, Shift B
+skin_tumour_match|Batch 27: 1 Jan, Shift A|Batch 25: 31 Jan, Shift 2
+skin_tumour_pics|Batch 27: 3 Jan, Shift D
+genital_ulcer|Batch 27: 1 Jan, Shift A|Batch 26: 13 Jan, Shift 2; 14 Jan, Shift 2|Batch 25: 31 Jan, Shift 2|Batch 2022
+bact_skin|Batch 27: 1 Jan, Shift B|Batch 26: 9 Jan, Shift 2; 11 Jan, Shift 1; 11 Jan, Shift 2|2024
+carbuncle|Batch 27: 3 Jan, Shift C|Batch 26: 9 Jan, Shift 1; 9 Jan, Shift 2; 11 Jan, Shift 1; 11 Jan, Shift 2; 13 Jan, Shift 1|2024|Batch 2023|2019
+bites_match|Batch 27: 3 Jan, Shift C
+heliotrope|Batch 27: 3 Jan, Shift C|Batch 25: 30 Jan, Shift 1|2019
+shin_diabetes|Batch 27: 3 Jan, Shift D|2019
+target_lesions|Batch 27: 5 Jan, Shift A|Batch 2022
+gardener|Batch 27: 5 Jan, Shift A
+lichen_planus|Batch 27: 5 Jan, Shift B; 6 Jan, Shift D|2024
+psoriasis|Batch 27: 6 Jan, Shift D|Batch 26: 11 Jan, Shift 2|Batch 25: 30 Jan, Shift 2; 31 Jan, Shift 2|2024|Batch 2023|2019|2018
+genital_warts|Batch 26: 13 Jan, Shift 2|2019
+ring_rash|Batch 26: 11 Jan, Shift 1; 14 Jan, Shift 2|2019|2018
+tinea_capitis|Batch 26: 14 Jan, Shift 2|2024|2018
+fungal_lab|Batch 27: 5 Jan, Shift B; 6 Jan, Shift C; 6 Jan, Shift D|Batch 26: 11 Jan, Shift 1; 13 Jan, Shift 2; 14 Jan, Shift 2
+naevus_types|Batch 26: 9 Jan, Shift 1
+leishmania|Batch 25: 30 Jan, Shift 1
+tense_blisters|Batch 25: 30 Jan, Shift 1|2024|Batch 2023|2019
+flaccid_blisters|2024|Batch 2022
+gluten_rash|Batch 25: 30 Jan, Shift 1
+butterfly_rash|Batch 25: 30 Jan, Shift 1; 30 Jan, Shift 2; 31 Jan, Shift 2|2024|Batch 2023
+keloid|2024
+scabies|Batch 25: 30 Jan, Shift 2|Batch 2022|2018
+eczema|Batch 25: 31 Jan, Shift 2|Batch 2022|2019|2018
+acne|Batch 25: 31 Jan, Shift 2|Batch 2023|2018
+molluscum|Batch 25: 31 Jan, Shift 2|2018
+shingles|Batch 2023|2018
+sjs|Batch 2022
+scleroderma|Batch 2022
+skin_lesion_terms|2019
+bamboo_spine|Batch 27: 1 Jan, Shift A; 1 Jan, Shift B
+knee_xray|Batch 27: 1 Jan, Shift A; 1 Jan, Shift B|Batch 26: 9 Jan, Shift 1; 9 Jan, Shift 2; 11 Jan, Shift 1; 11 Jan, Shift 2|Batch 25: 30 Jan, Shift 1; 31 Jan, Shift 1; 31 Jan, Shift 2|2024|Batch 2023|Batch 2022|2019|2018
+ra_hand|Batch 27: 1 Jan, Shift A; 1 Jan, Shift B|Batch 26: 11 Jan, Shift 1|Batch 25: 30 Jan, Shift 1; 30 Jan, Shift 2; 31 Jan, Shift 1|2024|Batch 2023|Batch 2022|2018
+septic_joint|Batch 27: 1 Jan, Shift A; 1 Jan, Shift B; 3 Jan, Shift C; 3 Jan, Shift D|Batch 26: 13 Jan, Shift 2|Batch 25: 30 Jan, Shift 2; 31 Jan, Shift 1|Batch 2022|2019
+monteggia|Batch 27: 1 Jan, Shift A; 1 Jan, Shift B|Batch 26: 9 Jan, Shift 2; 11 Jan, Shift 1; 11 Jan, Shift 2|Batch 25: 31 Jan, Shift 1|2019
+hip_dislocation|Batch 27: 1 Jan, Shift A; 1 Jan, Shift B|Batch 26: 11 Jan, Shift 1; 11 Jan, Shift 2|Batch 25: 30 Jan, Shift 1; 31 Jan, Shift 1|Batch 2022
+fracture_match|Batch 27: 1 Jan, Shift A; 1 Jan, Shift B|Batch 26: 9 Jan, Shift 2; 11 Jan, Shift 1; 11 Jan, Shift 2|2019
+ankle_fracture|Batch 27: 3 Jan, Shift C; 3 Jan, Shift D|2019
+wrist_match|Batch 27: 3 Jan, Shift C; 3 Jan, Shift D; 5 Jan, Shift B|Batch 26: 9 Jan, Shift 2; 14 Jan, Shift 2|Batch 25: 30 Jan, Shift 1; 31 Jan, Shift 1; 31 Jan, Shift 2|2019
+colles|Batch 27: 3 Jan, Shift C; 3 Jan, Shift D; 5 Jan, Shift B|Batch 26: 9 Jan, Shift 2; 13 Jan, Shift 2; 14 Jan, Shift 2|Batch 25: 30 Jan, Shift 1; 31 Jan, Shift 1; 31 Jan, Shift 2|Batch 2023|Batch 2022|2019|2018
+supracondylar|Batch 25: 30 Jan, Shift 2|Batch 2023|2019
+elbow_dislocation|Batch 27: 6 Jan, Shift C|Batch 26: 13 Jan, Shift 1
+shoulder_dislocation|Batch 27: 1 Jan, Shift B; 6 Jan, Shift D|Batch 26: 11 Jan, Shift 1; 11 Jan, Shift 2|Batch 25: 30 Jan, Shift 1|2019|2018
+foot_drop|Batch 27: 6 Jan, Shift C; 6 Jan, Shift D|Batch 2023|Batch 2022|2018
+clavicle|Batch 27: 1 Jan, Shift A; 1 Jan, Shift B|Batch 26: 11 Jan, Shift 1; 11 Jan, Shift 2; 13 Jan, Shift 1|Batch 2022|2019|2018
+femoral_shaft|2019|2018
+neck_femur|Batch 27: 1 Jan, Shift A; 1 Jan, Shift B|Batch 26: 11 Jan, Shift 1; 11 Jan, Shift 2|2019|2018
+open_fracture|Batch 2022|2019|2018
+compartment|Batch 27: 6 Jan, Shift C|Batch 25: 30 Jan, Shift 2|Batch 2023|Batch 2022
+pelvic_fracture|Batch 25: 30 Jan, Shift 1; 30 Jan, Shift 2|2018
+gout|Batch 25: 30 Jan, Shift 1; 31 Jan, Shift 1; 31 Jan, Shift 2|2024|Batch 2023|Batch 2022|2019|2018
+osteomalacia|Batch 27: 3 Jan, Shift C; 3 Jan, Shift D|Batch 26: 9 Jan, Shift 1; 9 Jan, Shift 2|Batch 25: 31 Jan, Shift 2|2024|2019|2018
+rickets|Batch 27: 3 Jan, Shift C; 3 Jan, Shift D|Batch 26: 9 Jan, Shift 1; 9 Jan, Shift 2|2024|Batch 2023|Batch 2022|2019|2018
+osteoporosis|Batch 27: 1 Jan, Shift A; 3 Jan, Shift C; 3 Jan, Shift D|Batch 26: 9 Jan, Shift 2|Batch 25: 31 Jan, Shift 2|Batch 2022|2019|2018
+osteosarcoma|Batch 26: 11 Jan, Shift 2|Batch 25: 30 Jan, Shift 1|2024|Batch 2023|Batch 2022|2019
+bone_tumour_match|Batch 26: 11 Jan, Shift 2|Batch 25: 30 Jan, Shift 1|2024|Batch 2023|2019|2018
+pott_spine|2024
+clubfoot|Batch 27: 1 Jan, Shift B|Batch 26: 11 Jan, Shift 1|Batch 25: 31 Jan, Shift 1; 31 Jan, Shift 2|2024|Batch 2023|2019|2018
+spina_bifida|Batch 27: 1 Jan, Shift B|Batch 26: 11 Jan, Shift 2|Batch 25: 31 Jan, Shift 1; 31 Jan, Shift 2|2019
+facial_trauma|Batch 25: 30 Jan, Shift 1; 31 Jan, Shift 2|2024|2018
+knee_ligaments|Batch 27: 6 Jan, Shift D|Batch 26: 9 Jan, Shift 1; 9 Jan, Shift 2; 11 Jan, Shift 1; 11 Jan, Shift 2|Batch 25: 30 Jan, Shift 1
+sports_injury|Batch 27: 1 Jan, Shift B|Batch 26: 11 Jan, Shift 1|Batch 25: 30 Jan, Shift 1|2024
+carpal_tunnel|Batch 26: 11 Jan, Shift 1|2024|2019
+osteomyelitis|2019|2018
+erb_palsy|Batch 2023|Batch 2022|2019|2018
+spondylolisthesis|
+psoriatic_joint|Batch 26: 11 Jan, Shift 2|2024
+hip_dysplasia|2018
+diathermy|Batch 25: 30 Jan, Shift 2
+tbi_rehab|Batch 27: 1 Jan, Shift A|Batch 2023|Batch 2022
+frozen_shoulder|Batch 27: 1 Jan, Shift B|2019|2018
+paeds_rehab|Batch 27: 1 Jan, Shift A; 1 Jan, Shift B
+milestones|Batch 25: 31 Jan, Shift 1; 31 Jan, Shift 2
+stroke_rehab|Batch 27: 3 Jan, Shift C|Batch 26: 9 Jan, Shift 2; 13 Jan, Shift 1|2024|2019|2018
+knee_replacement|Batch 27: 3 Jan, Shift C
+neck_pain|Batch 27: 3 Jan, Shift D|2018
+disability|Batch 27: 3 Jan, Shift D|Batch 25: 31 Jan, Shift 2|Batch 2022|2018
+modalities|2019|2018
+amputee|Batch 2022
+muscle_power|Batch 2023|Batch 2022|2018
+cord_rehab|Batch 25: 31 Jan, Shift 2|Batch 2023|Batch 2022
+vasculitis|Batch 25: 31 Jan, Shift 2|2024
+trauma_shock|2024|Batch 2023|Batch 2022|2019|2018
+club_mimics|Batch 2023|Batch 2022
+adenoid_curette|Batch 27: 15 Dec, Shift B; 18 Dec, Shift C|Batch 25: 16 Dec, Shift 2; Day 1, Shift 2|2024 retake|Batch 2022
+mouth_gag|Batch 27: 16 Dec, Shift D; 17 Dec, Shift B|Batch 26 retake: 10 April|Batch 26: 19 Dec, Shift 1|Batch 25: 3 Jan, Shift 1|2019
+ent_forceps|Batch 27: 16 Dec, Shift C|Batch 25: 16 Dec, Shift 1; 17 Dec, Shift 1
+nasal_specula|Batch 27: 17 Dec, Shift A|Batch 25: 2 Jan, Shift 1; 3 Jan, Shift 2|2024|2019
+endotracheal_tube|Batch 27: 15 Dec, Shift A|Batch 2022|2019
+tracheostomy|Batch 26: 18 Dec, Shift 2|Batch 25|Batch 2022|2019
+myringotome|Batch 26 retake: 12 April|Batch 25: 9 Jan, Shift 1|Batch 2022|2019
+laryngoscope|Batch 25: 9 Jan, Shift 2|Batch 2023|2019
+tilley_forceps|Batch 26: 19 Dec, Shift 2|2019
+audiogram_snhl|Batch 27: 15 Dec, Shift A; 15 Dec, Shift B; 16 Dec, Shift C; 16 Dec, Shift D|Batch 26 retake: 10 April|Batch 26: 19 Dec, Shift 2|Batch 25: 16 Dec, Shift 1; 16 Dec, Shift 2; 17 Dec, Shift 1; 2 Jan, Shift 1; 3 Jan, Shift 1; 3 Jan, Shift 2|2024 retake|2024|Batch 2023|Batch 2022|2019
+audiogram_oto|Batch 27: 16 Dec, Shift C|Batch 26 retake: 10 April|Batch 26: 19 Dec, Shift 2|Batch 25: 3 Jan, Shift 1; 3 Jan, Shift 2|2024 retake|2024|2019
+audiogram_noise|Batch 27: 16 Dec, Shift C
+tympanogram|Batch 27: 15 Dec, Shift A; 15 Dec, Shift B|Batch 25: 16 Dec, Shift 1; 16 Dec, Shift 2; 17 Dec, Shift 1; 2 Jan, Shift 1; 3 Jan, Shift 1|2024 retake|2024|Batch 2023|Batch 2022|2019
+jna|Batch 27: 15 Dec, Shift A; 15 Dec, Shift B; 18 Dec, Shift D|2019
+ludwig|Batch 27: 15 Dec, Shift A|Batch 2022|2019
+external_ear|Batch 27: 15 Dec, Shift A|Batch 26: 19 Dec, Shift 1|Batch 25: 2 Jan, Shift 1; 3 Jan, Shift 1; 3 Jan, Shift 2|2024 retake|2024|Batch 2022|2019
+tm_perforation|Batch 27: 18 Dec, Shift C|Batch 26: 18 Dec, Shift 1; 18 Dec, Shift 2; 19 Dec, Shift 2|Batch 25: 3 Jan, Shift 1; 9 Jan, Shift 1|2024 retake|Batch 2022|2019
+ear_wax|Batch 27: 15 Dec, Shift A|Batch 26 retake: 12 April|Batch 25: 2 Jan, Shift 1; 3 Jan, Shift 1; 3 Jan, Shift 2|2024|Batch 2023|2019
+quinsy|Batch 27: 15 Dec, Shift B|Batch 25: 2 Jan, Shift 1; 3 Jan, Shift 1; 9 Jan, Shift 1|2024|Batch 2023|Batch 2022
+nasal_polyp|Batch 27: 15 Dec, Shift B|Batch 25: 9 Jan, Shift 2|Batch 2022|2019
+vocal_nodules|Batch 27: 16 Dec, Shift C; 17 Dec, Shift A|Batch 25: 16 Dec, Shift 2|2024|Batch 2023
+vocal_polyp|Batch 27: 17 Dec, Shift A|Batch 25: Day 1, Shift 2|2019
+parotid_mass|Batch 27: 16 Dec, Shift C; 16 Dec, Shift D|Batch 25: 16 Dec, Shift 1; 17 Dec, Shift 1|2024|Batch 2022|2019
+septal_haematoma|Batch 27: 16 Dec, Shift C; 16 Dec, Shift D|Batch 25: 2 Jan, Shift 1|2024|Batch 2023|2019
+leukoplakia|Batch 27: 16 Dec, Shift D|2019
+aphthous|Batch 27: 16 Dec, Shift D; 17 Dec, Shift B|Batch 26 retake: 12 April|2024
+coin_oesophagus|Batch 27: 17 Dec, Shift A|Batch 25: 9 Jan, Shift 1|2024 retake|Batch 2022
+achalasia|Batch 27: 17 Dec, Shift B|Batch 26: 19 Dec, Shift 1|Batch 25: Day 1, Shift 2|2024|Batch 2023
+bppv|Batch 27: 17 Dec, Shift B|Batch 26: 19 Dec, Shift 2|Batch 25: 16 Dec, Shift 2; Day 1, Shift 2
+adenoid_xray|Batch 26 retake: 10 April|Batch 26: 19 Dec, Shift 2|Batch 25: 16 Dec, Shift 1; 17 Dec, Shift 1|2024|2019
+sinusitis|Batch 27: 18 Dec, Shift C|Batch 26: 18 Dec, Shift 1|Batch 2023|Batch 2022|2019
+rhinolith|Batch 26 retake: 10 April|Batch 25: 16 Dec, Shift 1; 17 Dec, Shift 1; 2 Jan, Shift 1; 3 Jan, Shift 1; 3 Jan, Shift 2|2024|Batch 2022|2019
+laryngomalacia|Batch 25: 16 Dec, Shift 2
+npc|Batch 25: 16 Dec, Shift 2
+otitis_externa|Batch 26 retake: 10 April
+retropharyngeal|Batch 25
+mastoiditis|Batch 26: 18 Dec, Shift 2|Batch 25: 3 Jan, Shift 1; 9 Jan, Shift 2|Batch 2023
+epiglottitis|2019
+diphtheria|Batch 2022|2019
+pharyngeal_pouch|Batch 26 retake: 12 April
+oesophageal_web|Batch 26: 19 Dec, Shift 1
+nasal_fracture|
+submucous_fibrosis|
+neck_midline|Batch 27: 18 Dec, Shift D
+cholesteatoma|Batch 2022
+deviated_septum|2019
+laryngeal_papilloma|2019
+tuning_fork|Batch 27: 18 Dec, Shift D|Batch 25: 9 Jan, Shift 1|2024 retake|2024|Batch 2023|Batch 2022|2019
+ear_exam|Batch 27: 17 Dec, Shift A|Batch 26: 18 Dec, Shift 1; 18 Dec, Shift 2|Batch 25: 9 Jan, Shift 1|Batch 2023|Batch 2022|2019
+nose_exam|Batch 26 retake: 12 April|Batch 26: 19 Dec, Shift 1|Batch 25|2024|Batch 2023|Batch 2022|2019
+oral_exam|Batch 27: 18 Dec, Shift C|Batch 25: 9 Jan, Shift 2|2024
+neck_exam|Batch 27: 17 Dec, Shift B; 18 Dec, Shift D|Batch 26: 19 Dec, Shift 2|Batch 25: Day 1, Shift 2|2024 retake|2024|Batch 2023|Batch 2022
+ear_discharge_hx|Batch 26: 18 Dec, Shift 1|Batch 25: 9 Jan, Shift 1|2024|Batch 2023|2019
+hoarseness_hx|Batch 27: 16 Dec, Shift C; 17 Dec, Shift A|Batch 26: 18 Dec, Shift 2|Batch 25|2024 retake|2019
+epistaxis_hx|Batch 27: 17 Dec, Shift A; 18 Dec, Shift D
+throat_pain_hx|Batch 27: 15 Dec, Shift B; 18 Dec, Shift D|Batch 25: 9 Jan, Shift 2|2024|Batch 2023|2019
+nasal_block_hx|Batch 27: 15 Dec, Shift B; 18 Dec, Shift C|Batch 26: 19 Dec, Shift 1|2024|Batch 2023
+ear_microscope|Batch 26: 18 Dec, Shift 1|Batch 2022|2019
+retinoscope|Batch 27: 20 Dec, Shift A|Batch 25|Batch 2023|Batch 2022|2019
+tonometer|Batch 27: 20 Dec, Shift B|Batch 25|Batch 2023|Batch 2022|2019|2016
+ishihara|Batch 27: 22 Dec, Shift C|Batch 2023|2019|2018 retake
+snellen|Batch 27: 22 Dec, Shift D; 23 Dec, Shift A|Batch 26 retake: 14 April|Batch 26: 1 Jan, Shift 2|2024|Batch 2023|Batch 2022|2019|2016
+retina_match|Batch 27: 20 Dec, Shift A; 22 Dec, Shift D; 23 Dec, Shift B|Batch 26: 31 Dec, Shift 2|Batch 25|Batch 2023|2016
+retinitis_pigmentosa|Batch 27: 20 Dec, Shift A; 22 Dec, Shift D; 23 Dec, Shift B|Batch 26: 31 Dec, Shift 2|Batch 25|Batch 2023
+retinoblastoma|Batch 27: 20 Dec, Shift A; 22 Dec, Shift D; 24 Dec, Shift C|Batch 25: 26 Dec, Shift 1|2024|Batch 2023|2019
+dendritic|Batch 27: 20 Dec, Shift A|Batch 25: 26 Dec, Shift 1|Batch 2023|Batch 2022|2019
+hzo|Batch 27: 20 Dec, Shift A|Batch 25: 26 Dec, Shift 1|Batch 2023|2016
+corneal_ulcer|Batch 27: 20 Dec, Shift A|Batch 25|2024|Batch 2022|2019|2016
+acanthamoeba|Batch 27: 20 Dec, Shift A|Batch 26: 1 Jan, Shift 2|Batch 25|2019|2016
+conjunctivitis_match|Batch 27: 20 Dec, Shift A|Batch 25: 26 Dec, Shift 1; 2 Jan, Shift 1|Batch 2022
+vkc|Batch 27: 20 Dec, Shift A; 23 Dec, Shift B|Batch 26: 31 Dec, Shift 1; 1 Jan, Shift 1|Batch 25: 26 Dec, Shift 1; 2 Jan, Shift 1|Batch 2023|Batch 2022
+lid_lumps|Batch 27: 20 Dec, Shift B; 22 Dec, Shift C|Batch 25|2024|Batch 2022|2019|2016
+stye|Batch 27: 22 Dec, Shift C|Batch 25: 2 Jan, Shift 1|2024|Batch 2022|2019
+blepharitis|Batch 27: 20 Dec, Shift B|Batch 25: 2 Jan, Shift 1|2024
+angle_closure|Batch 25
+open_angle|Batch 27: 20 Dec, Shift B; 22 Dec, Shift C; 22 Dec, Shift D|Batch 26: 31 Dec, Shift 2|Batch 25: 2 Jan, Shift 1; 2 Jan, Shift 2|2024|Batch 2023|2018 retake
+congenital_glaucoma|Batch 27: 22 Dec, Shift C; 24 Dec, Shift C|Batch 25: 2 Jan, Shift 1|2024|Batch 2023|2019
+episcleritis|Batch 27: 20 Dec, Shift B; 22 Dec, Shift C|Batch 25|2024
+scleritis|Batch 27: 20 Dec, Shift B; 22 Dec, Shift C|Batch 25|2024|2019
+corneal_fb|Batch 27: 22 Dec, Shift C; 23 Dec, Shift A|Batch 25: 2 Jan, Shift 1|2024
+hyphaema|Batch 27: 22 Dec, Shift C|Batch 25: 2 Jan, Shift 1|Batch 2022
+chemical_injury|Batch 27: 24 Dec, Shift C|Batch 25
+lid_bcc|Batch 27: 22 Dec, Shift C|Batch 26: 1 Jan, Shift 1|Batch 25: 26 Dec, Shift 1|2019
+lid_scc|Batch 27: 20 Dec, Shift B; 23 Dec, Shift A|Batch 25
+squint_eso|Batch 27: 22 Dec, Shift D|Batch 26: 31 Dec, Shift 2|Batch 25: 26 Dec, Shift 1; 26 Dec, Shift 2|2024|Batch 2023|Batch 2022|2019|2018 retake|2016
+squint_types|Batch 27: 22 Dec, Shift D|Batch 25: 26 Dec, Shift 2|2024
+uveitis|Batch 27: 22 Dec, Shift D|2018 retake
+disc_swelling|Batch 27: 22 Dec, Shift D
+iris_prolapse|Batch 27: 23 Dec, Shift A
+cataract|Batch 27: 23 Dec, Shift A; 23 Dec, Shift B|Batch 26 retake: 14 April|Batch 26: 31 Dec, Shift 2|Batch 25: 26 Dec, Shift 1; 26 Dec, Shift 2|2024|Batch 2022|2019
+morgagnian|Batch 26: 31 Dec, Shift 2|Batch 25: 26 Dec, Shift 1; 26 Dec, Shift 2|Batch 2022|2019
+keratoconus|Batch 27: 20 Dec, Shift A; 23 Dec, Shift B|Batch 26: 31 Dec, Shift 1|Batch 2023|Batch 2022
+diabetic_retina|Batch 27: 24 Dec, Shift C|Batch 26: 31 Dec, Shift 1; 1 Jan, Shift 2|2019|2018 retake|2016
+crvo|Batch 26: 1 Jan, Shift 1|Batch 25: 26 Dec, Shift 1|Batch 2022|2019
+crao|Batch 2022|2019
+pterygium|Batch 27: 24 Dec, Shift C|Batch 25: 26 Dec, Shift 1|Batch 2022|2019
+thyroid_eye|Batch 27: 24 Dec, Shift D|Batch 26: 31 Dec, Shift 1|Batch 25|Batch 2023|Batch 2022|2019
+dacryocystitis|Batch 27: 24 Dec, Shift D|Batch 26: 1 Jan, Shift 2|Batch 25|Batch 2023|Batch 2022|2019|2018 retake
+trachoma|Batch 26 retake: 14 April|Batch 25: 26 Dec, Shift 2
+bitot|Batch 26: 31 Dec, Shift 2|Batch 25|Batch 2022
+subconj|Batch 26: 1 Jan, Shift 2|2019
+refractive_errors|Batch 27: 20 Dec, Shift B; 23 Dec, Shift A; 24 Dec, Shift D|Batch 26: 1 Jan, Shift 1|Batch 25: 26 Dec, Shift 1|2024|Batch 2023|Batch 2022|2019
+rop|Batch 25: 26 Dec, Shift 2
+kf_ring|Batch 25
+ptosis|2019
+eye_drops|Batch 2022|2019|2016
+eom_exam|Batch 27: 23 Dec, Shift B|Batch 25|2024|Batch 2023|Batch 2022|2019|2016
+field_exam|Batch 27: 22 Dec, Shift D; 24 Dec, Shift C|Batch 26: 31 Dec, Shift 1|Batch 25|2024
+pupil_exam|Batch 27: 24 Dec, Shift D|2024|Batch 2023|2019
+fundoscopy_exam|Batch 26: 31 Dec, Shift 2; 1 Jan, Shift 1|Batch 25: 26 Dec, Shift 1|2019|2016
+subdural|Batch 27: 29 Dec, Shift A|Batch 25|2019|2018
+extradural|Batch 27: 30 Dec, Shift C|Batch 25|2018
+ich_sah|Batch 27: 6 Jan, Shift D|Batch 25: 25 Jan, Shift 1|Batch 2023|Batch 2022|2018
+contusion|Batch 26: 7 Jan, Shift 2|2024
+mca_stroke|Batch 26: 7 Jan, Shift 2; 14 Jan, Shift 2|Batch 25: 24 Jan, Shift 2|2024|2019|2018
+hsv_enceph|Batch 27: 29 Dec, Shift A; 29 Dec, Shift B|Batch 26: 6 Jan, Shift 2; 13 Jan, Shift 2|Batch 25: 24 Jan, Shift 2|Batch 2022|2018
+bact_meningitis|Batch 27: 5 Jan, Shift A; 30 Dec, Shift D|Batch 26: 6 Jan, Shift 1; 7 Jan, Shift 1|Batch 25: 25 Jan, Shift 1|2024|Batch 2023|Batch 2022|2019|2018
+meningococcal|Batch 27: 5 Jan, Shift A; 30 Dec, Shift D|Batch 26: 6 Jan, Shift 1
+brain_abscess|Batch 27: 6 Jan, Shift C|Batch 2022
+naegleria|Batch 27: 29 Dec, Shift A; 30 Dec, Shift D|Batch 26: 7 Jan, Shift 1; 13 Jan, Shift 2
+hydrocephalus|Batch 27: 30 Dec, Shift D|Batch 26: 6 Jan, Shift 1|2019|2018
+medulloblastoma|Batch 27: 29 Dec, Shift B; 30 Dec, Shift D|2024|Batch 2023
+brain_tumour_match|Batch 27: 30 Dec, Shift C|Batch 25: 24 Jan, Shift 2|2024|Batch 2023|Batch 2022|2018
+meningioma|Batch 27: 30 Dec, Shift C|Batch 2022
+myasthenia|Batch 27: 29 Dec, Shift A; 30 Dec, Shift C|Batch 26: 7 Jan, Shift 1|2024|Batch 2023
+gbs|Batch 27: 29 Dec, Shift B; 30 Dec, Shift C|2019|2018
+parkinson|Batch 26: 6 Jan, Shift 2; 14 Jan, Shift 2|Batch 25: 24 Jan, Shift 2|2024|Batch 2022
+ms|Batch 26: 7 Jan, Shift 1|Batch 2022|2018
+duchenne|Batch 25: 24 Jan, Shift 2|2018
+status|Batch 27: 5 Jan, Shift B; 30 Dec, Shift C|Batch 25: 24 Jan, Shift 2
+seizure_types|Batch 27: 6 Jan, Shift D|Batch 26: 6 Jan, Shift 2|2024|Batch 2022
+fits_hx|Batch 27: 5 Jan, Shift A; 5 Jan, Shift B|Batch 26: 13 Jan, Shift 1|2019
+headache_match|Batch 27: 30 Dec, Shift D|Batch 26: 7 Jan, Shift 2|Batch 25: 25 Jan, Shift 1|2024|Batch 2022
+headache_hx|Batch 27: 5 Jan, Shift A; 5 Jan, Shift B; 6 Jan, Shift C; 6 Jan, Shift D|2024
+local_anaesthetics|Batch 27: 30 Dec, Shift C|Batch 25: 25 Jan, Shift 1|2024|Batch 2023|Batch 2022|2018
+antipsychotics|Batch 27: 29 Dec, Shift B; 30 Dec, Shift C|Batch 26: 7 Jan, Shift 2|Batch 2023|Batch 2022|2019|2018
+antidepressants|Batch 27: 5 Jan, Shift A; 30 Dec, Shift D|Batch 26: 7 Jan, Shift 1|2024|Batch 2022
+abuse_match|Batch 27: 29 Dec, Shift A|Batch 26: 6 Jan, Shift 2|2024|2018
+abuse_hx|Batch 26: 14 Jan, Shift 2|2024|2018
+benzodiazepines|Batch 27: 6 Jan, Shift D|2024|Batch 2022|2019|2018
+stimulants|Batch 27: 29 Dec, Shift A; 30 Dec, Shift C|Batch 26: 6 Jan, Shift 2|Batch 25|2024
+alzheimer|Batch 27: 5 Jan, Shift B|Batch 2023|Batch 2022
+bell_palsy|Batch 2022
+spinal_injury|Batch 26: 7 Jan, Shift 1; 13 Jan, Shift 2|Batch 25: 24 Jan, Shift 2|2024|2018
+lumbar_puncture|Batch 26: 7 Jan, Shift 1|Batch 2023|Batch 2022|2019|2018
+gcs|Batch 26: 7 Jan, Shift 1|Batch 2022
+herniation|Batch 26: 7 Jan, Shift 1|2024
+schizophrenia|Batch 27: 6 Jan, Shift C; 6 Jan, Shift D|Batch 26: 6 Jan, Shift 2; 7 Jan, Shift 1|Batch 25: 25 Jan, Shift 1|2024|Batch 2023|Batch 2022|2019|2018
+psychosis_hx|Batch 27: 6 Jan, Shift C; 6 Jan, Shift D|2024
+depression|Batch 27: 5 Jan, Shift A; 5 Jan, Shift B|Batch 25: 24 Jan, Shift 2|Batch 2022|2019|2018
+mania|Batch 27: 30 Dec, Shift D|Batch 2023|Batch 2022
+ocd|Batch 27: 29 Dec, Shift B|Batch 26: 6 Jan, Shift 1; 13 Jan, Shift 2|Batch 25: 24 Jan, Shift 2|2024|Batch 2023|Batch 2022|2019
+ptsd_panic|Batch 27: 29 Dec, Shift B|Batch 26: 6 Jan, Shift 1; 7 Jan, Shift 2|2024|2018
+somatic|Batch 26: 6 Jan, Shift 1|Batch 25: 24 Jan, Shift 2|Batch 2022|2019
+sexual|Batch 27: 29 Dec, Shift A|2019
+delirium|
+cn346_exam|Batch 27: 6 Jan, Shift D|2024
+cn5_exam|Batch 26: 13 Jan, Shift 2
+cn7_exam|Batch 27: 6 Jan, Shift C; 6 Jan, Shift D|Batch 25: 24 Jan, Shift 2|Batch 2023|2019
+cn1112_exam|Batch 25|2024
+motor_exam|Batch 27: 6 Jan, Shift C|Batch 26: 14 Jan, Shift 2|2024|Batch 2023|2018
+sensory_exam|Batch 27: 5 Jan, Shift A; 5 Jan, Shift B|2018
+visual_pathway|
+tetanus_rabies|Batch 27: 29 Dec, Shift A|2018
+neural_tube|Batch 26: 6 Jan, Shift 2
+neurocutaneous|2018
+hashimoto|Batch 27: 14 Jan, Shift A; 14 Jan, Shift B; 15 Jan, Shift C|Batch 26: 21 Jan, Shift 1; 21 Jan, Shift 2; 22 Jan, Shift 1|Batch 25|2024
+cretinism|Batch 27: 14 Jan, Shift A; 14 Jan, Shift B; 19 Jan, Shift C|Batch 26: 21 Jan, Shift 2; 22 Jan, Shift 1; 25 Jan, Shift 2|Batch 25|2024
+graves|Batch 27: 14 Jan, Shift A; 14 Jan, Shift B; 15 Jan, Shift C; 15 Jan, Shift D; 19 Jan, Shift D|Batch 26: 21 Jan, Shift 2; 25 Jan, Shift 1; 25 Jan, Shift 2|Batch 25|2024|2019
+antithyroid|Batch 27: 15 Jan, Shift C; 15 Jan, Shift D|Batch 26: 21 Jan, Shift 2|Batch 25
+goitre|Batch 27: 14 Jan, Shift A; 14 Jan, Shift B; 15 Jan, Shift C|Batch 26: 21 Jan, Shift 2; 22 Jan, Shift 1; 22 Jan, Shift 2; 25 Jan, Shift 1|Batch 25|2024|Batch 2022
+thyroid_ca_match|Batch 27: 14 Jan, Shift B; 15 Jan, Shift C|Batch 26: 22 Jan, Shift 1|Batch 25
+thyroid_nodule|Batch 27: 14 Jan, Shift A|Batch 26: 21 Jan, Shift 2; 22 Jan, Shift 2; 25 Jan, Shift 1|Batch 25
+thyroid_exam|Batch 27: 17 Jan, Shift A; 17 Jan, Shift B; 19 Jan, Shift D
+cushing|Batch 27: 14 Jan, Shift A; 15 Jan, Shift D|Batch 26: Day 1; 23 Jan, Shift 2; 25 Jan, Shift 2|Batch 25|2024
+addison|Batch 27: 15 Jan, Shift C|Batch 26: 21 Jan, Shift 1; 22 Jan, Shift 1|Batch 25|2024
+corticosteroids|Batch 27: 14 Jan, Shift A; 15 Jan, Shift C|Batch 25|2024
+dka|Batch 27: 15 Jan, Shift D; 17 Jan, Shift A|Batch 26: 22 Jan, Shift 2; Day 1; 23 Jan, Shift 2|Batch 25|2024
+t1dm|Batch 27: 19 Jan, Shift C; 19 Jan, Shift D|Batch 26: Day 1; 23 Jan, Shift 2|Batch 25|2024
+insulin_use|Batch 26: 25 Jan, Shift 1
+antidiabetics|Batch 27: 14 Jan, Shift A|Batch 26: 22 Jan, Shift 1|2024
+diabetic_foot|Batch 2023|Batch 2022|2019
+acromegaly|Batch 27: 17 Jan, Shift B|Batch 26: 22 Jan, Shift 2|2024
+short_stature|Batch 27: 15 Jan, Shift C; 15 Jan, Shift D; 17 Jan, Shift B|Batch 26: 22 Jan, Shift 2|Batch 25
+turner|Batch 27: 15 Jan, Shift C; 15 Jan, Shift D|Batch 26: 22 Jan, Shift 2|Batch 25|Batch 2023|Batch 2022|2019
+pituitary_drugs|Batch 27: 14 Jan, Shift B|Batch 26: 22 Jan, Shift 2
+tetany|Batch 27: 17 Jan, Shift A|Batch 25
+hyperpara|Batch 27: 19 Jan, Shift C|Batch 2023
+siadh_di|Batch 27: 14 Jan, Shift A; 14 Jan, Shift B|Batch 26: 22 Jan, Shift 2; Day 1; 23 Jan, Shift 2|Batch 25|2024
+nephron|Batch 27: 14 Jan, Shift A; 14 Jan, Shift B; 15 Jan, Shift C; 15 Jan, Shift D|Batch 26: 21 Jan, Shift 1; 21 Jan, Shift 2; 22 Jan, Shift 1; 22 Jan, Shift 2|2024
+diuretics|Batch 27: 14 Jan, Shift A; 14 Jan, Shift B; 15 Jan, Shift C; 15 Jan, Shift D|Batch 26: 21 Jan, Shift 1; 21 Jan, Shift 2; 22 Jan, Shift 1; 22 Jan, Shift 2|2024
+uti|Batch 27: 14 Jan, Shift A; 14 Jan, Shift B; 15 Jan, Shift C; 15 Jan, Shift D; 17 Jan, Shift B|Batch 26: 21 Jan, Shift 2; Day 1; 23 Jan, Shift 2; 25 Jan, Shift 2|Batch 25|2024
+uti_child|Batch 27: 14 Jan, Shift A; 15 Jan, Shift C|Batch 26: 22 Jan, Shift 1; 22 Jan, Shift 2|Batch 25|2024
+urine_culture|Batch 26: 22 Jan, Shift 1; 22 Jan, Shift 2; Day 1; 23 Jan, Shift 2; 25 Jan, Shift 1; 25 Jan, Shift 2|Batch 25
+disc_test|Batch 26: 22 Jan, Shift 1; 25 Jan, Shift 2
+nephrotic|Batch 27: 14 Jan, Shift B; 15 Jan, Shift D; 19 Jan, Shift D|Batch 26: 21 Jan, Shift 1; 21 Jan, Shift 2|Batch 25|2024
+nephritic|Batch 27: 15 Jan, Shift D; 17 Jan, Shift A|Batch 26: 21 Jan, Shift 1|Batch 25|2024
+glomerular_match|Batch 27: 15 Jan, Shift D; 19 Jan, Shift D|Batch 26: 21 Jan, Shift 1|2024
+rpgn|Batch 27: 15 Jan, Shift D; 17 Jan, Shift A
+ckd|Batch 26: 21 Jan, Shift 1|Batch 25|2024
+kidney_stone|Batch 27: 17 Jan, Shift A; 19 Jan, Shift C; 19 Jan, Shift D|Batch 26: 22 Jan, Shift 1; 22 Jan, Shift 2; 23 Jan, Shift 2|2024
+bladder_stone|Batch 27: 19 Jan, Shift C|2024
+hydronephrosis|Batch 27: 19 Jan, Shift D
+bph|Batch 27: 14 Jan, Shift A
+prostate_ca|Batch 27: 14 Jan, Shift B
+bladder_ca|Batch 27: 15 Jan, Shift C
+rcc|Batch 26: 25 Jan, Shift 1|2024
+foley|Batch 27: 17 Jan, Shift A; 19 Jan, Shift C; 19 Jan, Shift D|Batch 26: 21 Jan, Shift 2; Day 1; 23 Jan, Shift 2; 25 Jan, Shift 2|2019
+female_catheter|Batch 27: 17 Jan, Shift B|Batch 26: 23 Jan, Shift 2
+stricture|Batch 27: 17 Jan, Shift B
+epididymo_orchitis|Batch 27: 19 Jan, Shift D
+pkd|
+urine_colour|
+haematuria_hx|Batch 27: 14 Jan, Shift A|Batch 26: 25 Jan, Shift 1
+pcos|Batch 27: 10 Jan, Shift A|Batch 26: 18 Jan, Shift 2|Batch 25|2024|Batch 2022
+progestins|Batch 27: 10 Jan, Shift A; 10 Jan, Shift B; 12 Jan, Shift D|Batch 26: 18 Jan, Shift 1; 18 Jan, Shift 2; 20 Jan, Shift 2|Batch 25|2024
+iucd|Batch 27: 10 Jan, Shift A; 12 Jan, Shift D|Batch 26: 18 Jan, Shift 2; 20 Jan, Shift 2|Batch 25|Batch 2022|2019|2016
+fetal_diameters|Batch 2022|2019|2016
+breast_ca|Batch 27: 10 Jan, Shift A|Batch 26: 20 Jan, Shift 1; 23 Jan, Shift 2|2024|2019
+fibroadenoma|Batch 26: 18 Jan, Shift 1; 23 Jan, Shift 2|Batch 25
+contraception|Batch 27: 10 Jan, Shift A; 12 Jan, Shift D|Batch 26: 18 Jan, Shift 2|Batch 25|Batch 2022|2019|2018|2016
+emergency_contra|Batch 2023
+pap|Batch 27: 10 Jan, Shift B; 19 Jan, Shift D|Batch 25|2024|2018|2016
+cervical_ca|Batch 26: 18 Jan, Shift 1|Batch 25|Batch 2022|2019|2018
+miscarriage|Batch 27: 10 Jan, Shift B; 12 Jan, Shift C|Batch 26: 18 Jan, Shift 1|Batch 25|2024|Batch 2022|2019|2018|2016
+molar|Batch 27: 10 Jan, Shift B|Batch 25|2024|Batch 2023|Batch 2022|2018|2016
+serms|Batch 27: 10 Jan, Shift A; 10 Jan, Shift B; 12 Jan, Shift D|Batch 26: 18 Jan, Shift 2; 23 Jan, Shift 2|Batch 25
+antenatal|Batch 27: 10 Jan, Shift B|Batch 26: 20 Jan, Shift 2; 23 Jan, Shift 2; 25 Jan, Shift 2|Batch 25|2024|Batch 2023|Batch 2022|2019|2018|2016
+hsg|Batch 27: 10 Jan, Shift B; 12 Jan, Shift C|2018
+uterine_anomaly|Batch 26: 18 Jan, Shift 1|Batch 25
+ovarian_match|Batch 27: 12 Jan, Shift C|Batch 26: 18 Jan, Shift 2; 20 Jan, Shift 2; 25 Jan, Shift 1|Batch 25|2024|Batch 2022|2019|2016
+teratoma|Batch 27: 12 Jan, Shift C; 19 Jan, Shift C|Batch 26: 18 Jan, Shift 2; 20 Jan, Shift 2|Batch 25|Batch 2023|Batch 2022
+serous_ca|Batch 27: 17 Jan, Shift A|Batch 26: 25 Jan, Shift 1|Batch 25
+fibroid|Batch 26: 20 Jan, Shift 1|2016
+bartholin|Batch 27: 12 Jan, Shift C
+teratogens|Batch 27: 12 Jan, Shift C|Batch 25|2024|Batch 2023
+preterm|Batch 27: 12 Jan, Shift C
+imnci|Batch 27: 12 Jan, Shift C|Batch 26: 18 Jan, Shift 2|Batch 25
+gyn_instruments|Batch 27: 12 Jan, Shift D|Batch 26: 20 Jan, Shift 2|Batch 25|2018|2016
+pid|Batch 27: 12 Jan, Shift D|Batch 26: 20 Jan, Shift 1|Batch 25|2019
+endometrial|Batch 27: 12 Jan, Shift D; 17 Jan, Shift A; 17 Jan, Shift B|Batch 26: 18 Jan, Shift 2|Batch 25|2024|Batch 2023|Batch 2022|2019
+anaemia_preg|Batch 27: 12 Jan, Shift D; 19 Jan, Shift D|Batch 25|Batch 2023|Batch 2022|2019|2018|2016
+nutrition|Batch 27: 12 Jan, Shift D|2024
+forceps|Batch 27: 17 Jan, Shift A|Batch 26: 18 Jan, Shift 2|Batch 2023|Batch 2022|2019|2016
+ventouse|Batch 27: 17 Jan, Shift B|2019|2016
+ctg|Batch 27: 17 Jan, Shift A|Batch 25
+labour_care|Batch 27: 17 Jan, Shift B|Batch 26: 23 Jan, Shift 2|Batch 2022|2019|2016
+vag_discharge|Batch 27: 17 Jan, Shift B|Batch 26: 25 Jan, Shift 1|Batch 25|2018
+sti_match|Batch 27: 10 Jan, Shift A; 10 Jan, Shift B|Batch 26: 20 Jan, Shift 1|Batch 25|2024
+gdm|Batch 27: 19 Jan, Shift C|Batch 25|Batch 2023|2019|2018
+pa_exam|Batch 27: 19 Jan, Shift C|Batch 26: 25 Jan, Shift 1; 25 Jan, Shift 2|Batch 25|2024|2019|2018|2016
+pv_bleeding_hx|Batch 27: 19 Jan, Shift C|Batch 2022|2019|2018
+abruption|Batch 2022|2019|2016
+ectopic|Batch 27: 19 Jan, Shift D|Batch 26: 25 Jan, Shift 2|2024|Batch 2022|2019|2018
+breech|Batch 27: 10 Jan, Shift A; 19 Jan, Shift D|Batch 25|2024
+testis_tumour|Batch 26: 20 Jan, Shift 2|Batch 25|Batch 2023|Batch 2022|2019
+eclampsia|Batch 2023|Batch 2022|2019|2018|2016
+twins|
+pph|Batch 2023|Batch 2022|2019
+prolapse|2016
+endometriosis|Batch 2023
+growth_doppler|Batch 27: 10 Jan, Shift B|Batch 26: 20 Jan, Shift 2
+candida_preg|2016
+menopause|2016
+inversion|2016
+female_exam_cs|2024|Batch 2023|Batch 2022
+child_defs|Batch 25|2024

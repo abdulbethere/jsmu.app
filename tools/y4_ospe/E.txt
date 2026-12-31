@@ -1,5 +1,5 @@
 @adenoid_curette|ENT|Surgical instrument: curved blade|UO|adenoid curette
->Identify the instrument in the picture.
+>A curved instrument with a cutting blade and a cage is used to remove tissue from the nasopharynx of a child.
 R1|Identify the instrument.|St Clair Thomson adenoid curette (with cage)
 R1|What is it used for?|Adenoidectomy
 R2|Name three complications of its use.|Primary haemorrhage, injury to the Eustachian tube opening, injury to the pharynx or soft palate, dental injury, velopharyngeal insufficiency
@@ -24,15 +24,15 @@ P2|Define primary and reactionary haemorrhage.|Primary: during the operation. Re
 P1|Which vessel is the main source of tonsil bleeding?|Tonsillar branch of the facial artery (the paratonsillar vein is the commonest venous source)
 P1|How soon should a broken nose be reduced?|Before swelling, or after it settles at 5 to 7 days and within 2 weeks
 @nasal_specula|ENT|Specula: identify and use|UO|killian|thud[iu]c|speculum|clair thom
->The instrument shown is used to examine the nose.
-R1|Identify the instrument.|Nasal speculum
+>The instrument shown is used on the nose.
+R1|Identify the instrument.|Nasal speculum (this one is the long-bladed Killian type)
 R1|What is it used for?|Anterior rhinoscopy, nasal packing, removal of foreign bodies, minor nasal procedures
 RM4|Match the speculum with its use.|Thudicum speculum=Anterior rhinoscopy in clinic;Killian long-bladed speculum=Septal surgery (SMR, septoplasty);St Clair Thomson speculum=Septal surgery and deep nasal view;Lempert speculum=Endaural ear incision
 R2|How do SMR and septoplasty differ?|SMR removes most of the cartilage and is avoided in children; septoplasty is conservative, removes only the deviated part and can be done in children
 P1|What must be left in SMR to stop the nose collapsing?|An L-shaped dorsal and caudal strut of about 1 cm
 R1|Name one complication of septal surgery.|Septal haematoma, abscess, perforation, saddle nose
 @endotracheal_tube|ENT|Airway device: tube with a cuff|U|endotracheal|\bETT\b
->Identify the tube in the picture.
+>A clear plastic tube with a bevelled tip, an inflatable cuff and a pilot balloon is passed through the larynx.
 R1|Identify the device.|Cuffed endotracheal tube
 R2|Give three indications.|General anaesthesia, airway protection when GCS is 8 or less, respiratory failure, upper airway obstruction
 R1|What does the cuff do?|Seals the trachea against aspiration and air leak
@@ -41,8 +41,9 @@ P1|What is the best confirmation of correct placement?|End-tidal carbon dioxide 
 P1|Give the size formula for an uncuffed tube in a child.|(Age ÷ 4) + 4 mm
 P1|When is tracheostomy preferred?|When ventilation is expected beyond about 7 to 14 days
 @tracheostomy|ENT|Airway device in the neck|O|tracheostom
->Identify the device and answer the questions.
+>Identify the device in the picture and answer the questions.
 R1|Identify the device.|Tracheostomy tube
+PM6|Match the numbered part.|1=Cuff;2=Face plate (flange);3=Outer cannula;4=Pilot balloon;5=Inner cannula;6=Obturator
 R2|Give three indications.|Upper airway obstruction, prolonged ventilation, airway protection, clearing of secretions, major head and neck surgery
 R1|At which tracheal rings is the opening made?|Second to fourth
 R2|Name two early and two late complications.|Early: bleeding, pneumothorax, tube displacement or block. Late: tracheal stenosis, tracheocutaneous fistula, tracheo-innominate fistula
@@ -50,7 +51,7 @@ R1|What does post-operative care include?|Suction, humidified air, regular clean
 P1|What is the advantage of an inner cannula?|It can be removed and cleaned without taking out the outer tube
 P1|Which emergency airway is quicker in "cannot intubate, cannot oxygenate"?|Cricothyroidotomy
 @myringotome|ENT|Fine knife for the ear|O|myringotom
->You are shown a myringotome. Answer on its use.
+>A myringotome is laid out on the instrument tray. Answer on its use.
 R1|What is the operation called?|Myringotomy: an incision in the tympanic membrane to drain the middle ear
 RM2|Match the disease with the incision.|Acute suppurative otitis media=Curved incision, posteroinferior quadrant;Otitis media with effusion=Small radial incision, anteroinferior quadrant
 R2|Give two indications.|Acute otitis media with bulging drum or complication, otitis media with effusion, to insert a grommet
@@ -124,9 +125,9 @@ R1|What is the commonest source?|Dental infection of the second or third lower m
 R1|What is the main danger?|Airway obstruction
 R2|What is the treatment?|Secure the airway (awake intubation or tracheostomy), IV co-amoxiclav or ceftriaxone with metronidazole, incision and drainage, remove the tooth
 P1|Name one way it can spread.|Along the parapharyngeal space to the mediastinum
-@external_ear|ENT|External ear: three pictures|U|cauliflower|perichondritis|h(a)?ematoma (of )?(the )?(pinna|auri)|auricular h
->Pictures A to C show problems of the pinna.
-RM3|Match the picture with the diagnosis.|Picture A=Auricular haematoma;Picture B=Perichondritis;Picture C=Cauliflower ear
+@external_ear|ENT|External ear: two pictures|U|cauliflower|perichondritis|h(a)?ematoma (of )?(the )?(pinna|auri)|auricular h
+>Pictures A and B show problems of the pinna.
+RM2|Match the picture with the diagnosis.|Picture A=Auricular haematoma;Picture B=Perichondritis
 R1|What causes an auricular haematoma?|Blunt trauma, as in wrestlers and boxers
 R1|Where does the blood collect?|Between the perichondrium and the cartilage
 R2|How is it treated?|Incision or aspiration with sterile technique, pressure dressing, antibiotic cover
@@ -220,8 +221,8 @@ R2|What is the treatment?|Topical steroid (triamcinolone paste), chlorhexidine m
 P1|How long do minor ulcers take to heal?|7 to 10 days, without a scar
 P1|When should an ulcer be biopsied?|When it has not healed after 3 weeks
 @coin_oesophagus|ENT|X-ray of a child who swallowed something|O|foreign body.*(o?esoph)|(o?esoph).*foreign|\bcoin\b
->A 4-year-old is drooling and refuses food. The X-ray is shown.
-R1|What do you see?|A round radio-opaque foreign body (coin) in the upper oesophagus
+>A child is drooling and refuses food. The X-ray is shown.
+R1|What do you see?|A round radio-opaque foreign body (coin) in the oesophagus
 R1|How do you know it is in the oesophagus and not the trachea?|It is face-on in the frontal view; in the trachea it lies edge-on
 R1|Where do foreign bodies lodge most often?|At the cricopharyngeal sphincter
 R1|How is it removed?|Rigid or flexible oesophagoscopy under general anaesthesia
@@ -291,7 +292,7 @@ R1|What is the treatment?|Radiotherapy, with chemotherapy in advanced disease
 P1|Why is there deafness?|Eustachian tube blockage causes otitis media with effusion
 P2|What is Trotter's triad?|Conductive deafness, facial pain in the trigeminal area and palatal palsy, all on one side
 @otitis_externa|ENT|Painful ear canal|U|otitis ext
->A swimmer has severe ear pain, worse on moving the pinna. The ear canal is shown.
+>A swimmer has severe ear pain, worse on moving the pinna. The ear canal is red, swollen and full of debris.
 R1|What is the diagnosis?|Acute diffuse otitis externa
 R1|Name two causative organisms.|Pseudomonas aeruginosa, Staphylococcus aureus
 R2|What is the treatment?|Aural toilet, topical antibiotic with steroid drops, a wick if the canal is closed, analgesia, keep dry
@@ -299,7 +300,7 @@ P1|What does black, spore-like debris suggest?|Otomycosis (Aspergillus niger)
 P2|Who gets malignant otitis externa and how is it treated?|Elderly diabetics; prolonged IV antipseudomonal antibiotics with glucose control
 P1|Which nerve is affected first in the malignant form?|Facial nerve
 @retropharyngeal|ENT|Lateral neck X-ray|O|retropharyn
->A 3-year-old has fever, drooling and a stiff neck. The lateral neck X-ray is shown.
+>A patient has fever, painful swallowing and a stiff neck. The lateral neck X-ray is shown.
 R1|What does the X-ray show?|Widened prevertebral soft tissue shadow
 R1|What is the diagnosis?|Retropharyngeal abscess
 R1|What is the usual cause in children?|Suppuration of retropharyngeal lymph nodes after a throat infection
@@ -317,7 +318,7 @@ R2|What is the treatment?|IV antibiotics, myringotomy, cortical mastoidectomy wi
 R2|Name four intracranial complications.|Meningitis, extradural or subdural abscess, brain abscess, lateral sinus thrombosis, otitic hydrocephalus
 P1|What is an abscess along the sternomastoid called?|Bezold abscess
 @epiglottitis|ENT|Child sitting forward and drooling|O|epiglottit|thumb
->A 4-year-old has high fever, drooling and stridor and sits leaning forward. The X-ray is shown.
+>A 4-year-old has high fever, drooling and stridor and sits leaning forward. The X-ray shows the same sign in an older patient.
 R1|What is the sign on the lateral neck X-ray?|Thumb sign
 R1|What is the diagnosis?|Acute epiglottitis
 R1|Name the classic organism.|Haemophilus influenzae type b
@@ -325,7 +326,7 @@ R1|What must you not do?|Do not examine the throat with a tongue depressor or la
 R2|What is the management?|Keep calm with oxygen, call anaesthetist and ENT, intubate in theatre, IV ceftriaxone
 P1|How does croup differ on X-ray and by cause?|Steeple sign; parainfluenza virus
 @diphtheria|ENT|Grey membrane in the throat|O|diphther
->An unvaccinated child has fever, a "bull neck" and the throat shown.
+>An unvaccinated child has fever, a "bull neck" and a thick grey membrane on the throat that bleeds when touched.
 R1|What is the diagnosis?|Diphtheria
 R1|Describe the membrane.|Grey-white, firmly attached, bleeds when removed
 R1|Name the organism and the culture medium.|Corynebacterium diphtheriae; Löffler serum or tellurite agar
@@ -362,8 +363,8 @@ R1|What is the main cause?|Areca nut (chaliya, gutka, paan)
 R1|What do you find on examination?|Pale, stiff mucosa with fibrous bands and reduced mouth opening
 R1|Why is it important?|It is premalignant, with a risk of squamous cell carcinoma
 R2|What is the treatment?|Stop areca nut, iron and vitamins, local steroid with hyaluronidase, mouth-opening exercises, surgical release of bands
-@neck_midline|ENT|Midline neck swelling in a child|O|thyroglossal|thyroid cyst|branchial
->A 6-year-old has a midline neck swelling that moves up when the tongue is put out.
+@neck_midline|ENT|Midline neck swelling|O|thyroglossal|thyroid cyst|branchial
+>A young woman has had a midline neck swelling since childhood. It moves up when the tongue is put out.
 R1|What is the diagnosis?|Thyroglossal duct cyst
 R1|Why does it move with tongue protrusion?|It is attached to the foramen caecum of the tongue by the duct
 R1|What is the operation?|Sistrunk operation: remove the cyst, the tract and the middle of the hyoid bone

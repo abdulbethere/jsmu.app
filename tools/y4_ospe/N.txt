@@ -144,7 +144,7 @@ R1|What is the treatment?|IV immunoglobulin or plasma exchange; steroids do not 
 P1|What do nerve conduction studies show?|Demyelination: slow conduction, conduction block
 P1|Which notifiable disease must be excluded in a child with acute flaccid paralysis?|Poliomyelitis (stool samples)
 @parkinson|Neurology|Tremor and slowness|UO|parkinson
->A 66-year-old has a resting tremor of one hand and small steps.
+>A 66-year-old has a resting tremor of one hand and small steps. Histology of the substantia nigra from a similar patient is shown.
 R2|Give the main clinical features.|Bradykinesia, rigidity, resting "pill-rolling" tremor, postural instability
 R1|Where are the neurones lost?|Pars compacta of the substantia nigra
 R1|Which inclusion is seen?|Lewy bodies (alpha-synuclein)
@@ -291,7 +291,7 @@ R1|How is the eye protected?|Artificial tears by day, ointment and taping at nig
 R1|What is the outlook?|About 70 to 85% recover fully, mostly within 3 weeks to 3 months
 P1|What is Bell's phenomenon?|The eye rolls up when the patient tries to close the lid
 @spinal_injury|Neurosurgery|Back or neck injury after a fall|UO|spinal (cord )?(injury|shock|fracture|trauma)|cervical spine|lumbar fracture|\bL1\b
->A labourer fell from a roof and cannot move his legs. The MRI is shown.
+>A labourer fell from a roof and cannot move his legs. The CT is shown.
 R1|What is the injury?|Burst or compression fracture of the lumbar spine with pressure on the cord or cauda equina
 R2|What are the first steps?|ATLS, full spinal immobilisation, log-roll, oxygen and blood pressure support, catheter, urgent MRI
 R1|What is spinal shock?|Temporary loss of all reflexes, tone and sensation below the injury
@@ -318,7 +318,7 @@ R1|At what score is intubation considered?|8 or less
 RM3|Match the severity.|13 to 15=Mild;9 to 12=Moderate;3 to 8=Severe
 P1|What does a score of M2 mean?|Extension to pain (decerebrate)
 @herniation|Neurology|Raised pressure in the skull|O|herniat|raised (icp|intracran)
->Answer on brain herniation in a patient with a large bleed.
+>Answer on brain herniation. The CT shows a large bleed pushing the brain across the midline.
 RM4|Match the herniation.|Subfalcine=Cingulate gyrus under the falx;Uncal=Temporal lobe over the tentorium;Tonsillar=Cerebellar tonsils through the foramen magnum;Transcalvarial=Through a skull defect
 R1|What causes death in tonsillar herniation?|Compression of the medulla (cardiorespiratory centres)
 R1|Which nerve is compressed in uncal herniation?|Third cranial nerve (dilated pupil on the same side)
@@ -419,7 +419,7 @@ RM2|Match the lesion.|Whole side of the face weak=Lower motor neurone lesion;For
 R2|Which other functions does it carry?|Taste from the front two thirds of the tongue, tears, saliva, stapedius (loss causes loud sounds)
 R1|Name three causes of a lower motor neurone palsy.|Bell palsy, Ramsay Hunt syndrome, parotid tumour, cholesteatoma, temporal bone fracture
 @cn1112_exam|Neurology|Observed station: cranial nerves XI and XII|O|\b11,? ?(and|&|,)? ?12|\bXI\b|\bXII\b|hypogloss|accessory
->Examine the accessory and hypoglossal nerves.
+>Examine the accessory and hypoglossal nerves. The picture shows a patient asked to put out the tongue.
 R1|How do you test the accessory nerve?|Shrug the shoulders (trapezius) and turn the head (sternocleidomastoid) against resistance
 R1|Which muscle turns the head to the left?|Right sternocleidomastoid
 R2|How do you test the hypoglossal nerve?|Look at the tongue in the mouth for wasting and fasciculation, put it out, move side to side, push against the cheek
