@@ -1,3 +1,4 @@
+# superseded by tools/build_ospe_db.py (texts in tools/ospe_db/). Kept for reference, do not run.
 """Build data/y3/ospe.js (Third Year image OSPE stations) from the curated station JSON.
 
 Usage: python3 tools/build_y3_ospe.py third_year_ospe.json

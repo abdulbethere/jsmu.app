@@ -12,6 +12,7 @@ Sources, in tools/ospe_db/:
         fill|question|answer / also accepted / ..|note       num|question|value;tolerance;unit|note
         pick|question|*right;wrong;..|note                   hot|question|x,y,rx,ry;..|note
         say|question|marking point;..|model answer           line|question|answer
+  old_y3.txt    the first 87 Third Year stations, under their old ids
   digest/       which topics each recalled sitting held (exam, shift, observed or not)
   pins.json     size and labelled points of every picture (built by figs.py from figs.txt, which holds the sources)
 Writes tools/ospe_db/yN.jsonl (the full database, one station a line) and data/yN/ospe.js (what the site loads).
@@ -22,7 +23,11 @@ from PIL import Image
 H=os.path.dirname(os.path.abspath(__file__));ROOT=os.path.dirname(H);D=os.path.join(H,'ospe_db')
 MODS={1:'FLHCR',2:'GNPSEU',3:'ABMTVD'};EXAM={1:{'24':'2019','27':'2023','28':'2024','29':'2025','30':'2026'},2:{'28':'2024','29':'2025'},3:{'25':'2022','26':'2023','27':'2024','28':'2025'}}
 IDX=open(os.path.join(ROOT,'index.html'),encoding='utf-8').read()
-PINS=json.load(open(os.path.join(D,'pins.json')));FIGS=json.load(open(os.path.join(D,'figsrc.json')))
+PINS=json.load(open(os.path.join(D,'pins.json')));FIGS={**json.load(open(os.path.join(D,'figsrc.json'))),**json.load(open(os.path.join(D,'photosrc.json')))}
+for y_ in (4,5):   # pictures that the Fourth and Final Year stations already use
+    for l_ in open(os.path.join(H,f'y{y_}_ospe','images.txt'),encoding='utf-8'):
+        c_=[z.strip() for z in l_.split('|')]
+        if l_[0]!='#' and len(c_)>5:FIGS[f'y{y_}/{c_[0]}']=[[c_[4],f'https://pmc.ncbi.nlm.nih.gov/articles/PMC{c_[1]}/',c_[5],'cropped' if c_[3]!='full' else 0]]
 e=lambda s:html.escape(s.strip(),quote=False).replace('＝','=')
 sp=lambda s:[e(x) for x in s.split(';') if x.strip()]
 OWNC=[['jsmu.app drawing','','own work',0]]
@@ -116,7 +121,7 @@ def rec(y,k,s,i):  # the full database record of a station
         if q[1]:o['answer_text' if t in('say','short_answer') else 'explanation']=q[1]
         return o
     return {'id':f'Y{y}-OSPE-{i:03d}','year':y,'module':s['mod'],'subject':s['subj'],'title':s['title'],'category':{'U':'unobserved','O':'observed','UO':'both'}[s['kind']],
-      'classification':'recalled' if any(q[3]=='R' for q in s['qs']) else 'reconstructed','exams':[{'batch':b,'exam_year':EXAM[Y].get(b[6:8]),'sittings':d} for b,d in s.get('seen',[])],'times_asked':len({b.replace(' retake','') for b,_ in s.get('seen',[])}),
+      'classification':'recalled' if any(q[3]=='R' for q in s['qs']) else 'reconstructed','exams':[{'batch':b,'exam_year':EXAM[y].get(b[6:8]),'sittings':d} for b,d in s.get('seen',[])],'times_asked':len({b.replace(' retake','') for b,_ in s.get('seen',[])}),
       'stem':s['stem'],'image':f"img/ospe/{s['img']}.jpg" if s.get('img') else None,'reference_image':f"img/ospe/{s['ref']}.jpg" if s.get('ref') else None,
       'image_source':[{'credit':c[0],'source':c[1],'licence':c[2],'edited':bool(c[3])} for c in s.get('cr',[])],'time_limit_s':300,'total_marks':sum(q[2] for q in s['qs']),'questions':[Q(q) for q in s['qs']]}
 def slim(s): # drop empty tails so that the file the phone loads stays small
@@ -130,7 +135,8 @@ def main(years):
         if y==1:
             from ospe_old import Y1OLD;base=66;body={'base':base,'old':Y1OLD(digests(1)),'list':new}
         elif y==3:
-            from ospe_old import Y3OLD;pre=Y3OLD(digests(3));base=len(pre);assert base==87;body=pre+new
+            o=parse(3,[f'{D}/old_y3.txt']);pre=[slim(o[str(i)]) for i in range(87)];base=87;body=pre+new;was=json.load(open(f'{D}/y3_first87.json'))
+            assert len(o)==87 and all(s['mod']==w['mod'] and sum(q[2] for q in s['qs'])==sum(q[2] for q in w['qs']) for s,w in zip(pre,was)),[(i,s['mod'],w['mod'],s['subj'],w['subj'],sum(q[2] for q in s['qs']),sum(q[2] for q in w['qs'])) for i,(s,w) in enumerate(zip(pre,was)) if (s['mod'],sum(q[2] for q in s['qs']))!=(w['mod'],sum(q[2] for q in w['qs']))]
         else:base=0;body=new
         js=json.dumps(body,ensure_ascii=False,separators=(',',':'))
         os.makedirs(f'{ROOT}/data/y{y}',exist_ok=True)

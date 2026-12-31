@@ -1,0 +1,553 @@
+# The first 87 Third Year stations. The key is the station's id, and the total marks may never change (students' scores).
+@0|A|Community Medicine|Population pyramid: young population|U|own_pyr1
+~population pyramid|pyramid
+>This chart shows the people of a country by age and sex.
+R1 fill|What is this chart called?|Population pyramid / age pyramid / age-sex pyramid / population-pyramid|
+R1 pick|What does the broad base tell you?|*High birth rate;Low death rate in the old;Few children;More women than men|
+P1 fill|In which stage of the demographic transition is a country with a broad base and a sharply narrow top: early expanding or declining?|Early expanding / early expanding stage / expanding|
+P1 num|There are 40 people under 15 and 4 aged 65 or over for every 56 of working age. Work out the dependency ratio in percent.|78.6;1;%|44 divided by 56, times 100.
+@1|A|Community Medicine|Population pyramid: shrinking population|U|own_pyr3
+~population pyramid|pyramid
+>This chart shows the people of a country by age and sex.
+R1 pick|What kind of pyramid is this?|*Constrictive (declining);Expansive;Stationary;Inverted by mistake|
+P1 fill|What has happened to the birth rate in this country?|Fallen / low / it has fallen / decreased / falling / it is low|
+P1 say|Name one health need that will grow here.|Care of old people;Long-term diseases such as heart disease and dementia|
+@2|A|Community Medicine|Population pyramid: stable population|U|own_pyr2
+~population pyramid|pyramid
+>This chart shows the people of a country by age and sex.
+R1 pick|What kind of pyramid is this?|*Stationary;Expansive;Constrictive;Skewed by migration|
+P1 fill|Compare the birth rate and the death rate: equal or very different?|Equal / almost equal / same / nearly equal / the same|
+P1 say|Name two sources of population data.|Census;Registration of births and deaths;Household surveys such as the PDHS|
+@3|A|Community Medicine|Chain of infection|U|
+~chain of infection
+>An infection spreads in a hospital ward.
+R1 order|Put the links of the chain in order, starting from the agent.|Infectious agent;Reservoir;Portal of exit;Mode of transmission;Portal of entry;Susceptible host|
+P1 fill|Which link does hand washing break?|Mode of transmission / transmission|
+P1 fill|Which link does a vaccine act on?|Susceptible host / host|
+P1 fill|What do we call the place where an agent normally lives and multiplies?|Reservoir|
+@4|A|Forensic Medicine|Rigor mortis|U|
+~rigor
+>A body is found with stiff limbs. The jaw and the elbows cannot be bent.
+R1 fill|What is this change called?|Rigor mortis / rigor|
+P1 fill|Lack of which molecule keeps the muscle fibres locked?|ATP / adenosine triphosphate|
+P1 pick|In which muscles is it usually noticed first?|*Eyelids, jaw and neck;Toes;Thighs;Hands|
+@5|A|Forensic Medicine|Postmortem lividity|U|livid
+~lividity
+>The back of a body lying face up is shown.
+R1 fill|Name this colour change after death.|Livor mortis / postmortem lividity / lividity / post mortem lividity / hypostasis / postmortem hypostasis / postmortem staining|
+P1 fill|What force makes the blood settle here?|Gravity|
+P1 fill|A cherry-red colour can mean poisoning by which gas?|Carbon monoxide / co|Cold storage and cyanide can also give this colour.
+P1 say|Why are some areas pale?|They were pressed against the surface;Blood could not enter the compressed vessels|
+@6|A|Forensic Medicine|Autopsy incision|U|own_incis
+~autopsy
+>The dashed line shows where the body is opened.
+R1 pick|Name this incision.|*Y-shaped incision;I-shaped incision;Modified Y-shaped incision from behind the ears;Coronal incision|The I-shaped cut runs straight from chin to pubis.
+P1 fill|Which structure in the midline is passed on one side, not cut?|Umbilicus / navel|
+P1 say|What is the purpose of a medicolegal autopsy?|Find the cause and manner of death;Estimate the time since death;Identify the body and collect evidence|
+@7|A|Microbiology|Gram stain: the four steps|U|gramsteps
+~Gram stain|Gram steps|stains . Gram|staining
+>The cells are shown after each step of the stain.
+R1 drag|Name the reagent of each step.|Carbol fuchsin;Methylene blue|
+P1 fill|Which step is the mordant?|Iodine / step 2 / gram iodine / 2|
+P1 fill|What colour are Gram-negative cells after the last step?|Pink / red / pink or red|
+P1 fill|Which thick wall layer holds the purple dye?|Peptidoglycan|
+@8|A|Microbiology|Streptococcus pneumoniae|U|pneumogram
+~pneumoniae|optochin
+>A Gram-stained smear and a high-power view of the organism are shown.
+R1 fill|The cocci lie in which arrangement?|Pairs / diplococci / in pairs / diplococcus|
+P1 match|Match the test with its result in this organism.|Optochin=Sensitive;Bile solubility=Soluble;Catalase=Negative|Gamma haemolysis|
+P1 fill|Which structure protects it from phagocytes?|Capsule / polysaccharide capsule|
+P1 fill|Name the test in which its capsule swells.|Quellung reaction / quellung|
+@9|A|Microbiology|Gram stain: a mixed smear|U|grammix
+~Gram stain|Gram steps|staining
+>Two kinds of bacteria are mixed on this Gram-stained slide.
+R1 match|Match the bacterium with its colour.|Staphylococcus aureus=Purple;Escherichia coli=Pink|Green|
+P1 fill|Which reagent is the counterstain?|Safranin|
+P1 fill|Which step is the most easily overdone and turns Gram-positive cells pink?|Decolorisation / alcohol / decolorization / decolourisation / decolorizing / acetone|
+@10|A|Microbiology|Autoclave|U|autoclave
+~autoclave|sterilisation
+>This machine is used in every hospital.
+R1 fill|Name it.|Autoclave|
+P1 match|Match the setting.|Temperature=121 °C;Pressure=15 psi;Time=15 minutes|160 °C|
+P1 fill|Spores of which organism test its work?|Geobacillus stearothermophilus / bacillus stearothermophilus / g stearothermophilus|
+@11|A|Microbiology|Acid-fast stain|U|
+~acid-fast|mycobacteria stains
+>A sputum smear shows thin red rods on a blue background.
+R1 fill|Name the stain.|Ziehl-Neelsen / ziehl neelsen / zn / acid-fast stain / zn stain / acid fast / ziehl-neelsen stain|
+P1 fill|Which acids in the cell wall hold the red dye?|Mycolic acids / mycolic acid / mycolic|
+P1 order|Put the steps of the stain in order.|Carbol fuchsin with heat;Acid-alcohol;Methylene blue|
+P1 fill|On which egg-based medium does the organism grow?|Lowenstein-Jensen / lj / lowenstein jensen / lowenstein-jensen medium / lj medium / löwenstein-jensen|
+@12|A|Pathology|Cell adaptation: match the patient|U|
+~adaptation
+>Cells change when their surroundings change.
+R1 match|Match the patient with the change.|Heart in long-standing high blood pressure=Hypertrophy;Leg in a plaster cast=Atrophy;Airway of a smoker=Metaplasia;Prostate of an old man=Hyperplasia|Necrosis|
+P1 fill|Which change means more cells?|Hyperplasia|
+P1 fill|Which change means larger cells?|Hypertrophy|
+P1 fill|Which cell type replaces the columnar lining in a smoker's bronchus?|Squamous / stratified squamous / squamous epithelium / squamous cells|
+@13|A|Pathology|The uterus in pregnancy|U|
+~uterus adaptation|adaptation|hyperplasia
+>A gravid uterus is much larger than a normal one.
+R1 pick|Which changes make it grow?|*Hypertrophy and hyperplasia;Only metaplasia;Atrophy;Dysplasia|
+P1 fill|Which hormone mainly drives this?|Oestrogen / estrogen|
+P1 fill|Is this growth physiological or pathological?|Physiological|
+@14|A|Pathology|Adaptations and dysplasia|U|
+~adaptation
+>Match each description of a bronchial cell.
+R1 match|Match the description with the term.|Small cell with fewer organelles=Atrophy;One mature type replaced by another=Metaplasia;Disordered growth with abnormal nuclei=Dysplasia|Apoptosis|
+P1 fill|Which of these can lead on to cancer if the cause stays?|Dysplasia|
+P1 fill|Which protein-breaking pathway shrinks a cell in atrophy?|Ubiquitin-proteasome / ubiquitin proteasome pathway / ubiquitin / proteasome / ubiquitin-proteasome pathway|Autophagy also takes part.
+@15|A|Pathology|Atrophy of the brain|U|brains
+~atrophy
+>Left halves of the brain from four very old people are shown.
+R1 fill|Which adaptation makes the gyri thin and the sulci wide?|Atrophy / cerebral atrophy|
+P1 fill|Name one disease in which this is severe.|Alzheimer disease / alzheimer / alzheimers disease / dementia|
+P1 say|Name other causes of atrophy.|Disuse;Loss of nerve supply;Less blood supply;Poor nutrition;Loss of hormones;Pressure|
+@16|A|Pathology|Metaplasia in the airway|U|
+~metaplasia
+>The bronchus of a man who has smoked for 30 years has lost its cilia.
+R1 fill|What is this change called?|Squamous metaplasia / metaplasia|
+P1 fill|Can it go back to normal if he stops smoking: yes or no?|Yes|
+P1 fill|What protective function is lost?|Mucociliary clearance / mucus clearance / ciliary clearance / cilia / mucociliary escalator / mucus secretion|
+@17|A|Pathology|Types of necrosis|U|
+~necrosis match|necrosis pictures|necrosis
+>Match the tissue with the kind of cell death.
+R1 match|Match the example with the type of necrosis.|Infarct of the kidney=Coagulative;Infarct of the brain=Liquefactive;Tuberculous lymph node=Caseous;Pancreas in acute pancreatitis=Fat;Vessel wall in vasculitis=Fibrinoid|Apoptosis|
+P1 match|Match the nuclear change with its meaning.|Pyknosis=Shrinks and darkens;Karyorrhexis=Breaks into pieces;Karyolysis=Fades away|Divides|
+P1 fill|In which type is the outline of the cells kept for some days?|Coagulative / coagulative necrosis|
+@18|A|Pathology|Apoptosis pathways|U|
+~apoptosis
+>A cell is dying without causing inflammation.
+R1 order|Put the mitochondrial pathway in order.|Cell stress or DNA damage;BAX and BAK open the mitochondrial membrane;Cytochrome c leaks out;Caspase 9 is activated;Caspases 3 and 6 break down the cell|
+P1 fill|Which initiator caspase belongs to the death receptor pathway?|Caspase 8 / 8 / caspase-8|
+P1 fill|Name one protein that blocks apoptosis.|BCL2 / bcl-2 / bcl-xl / mcl1|
+@19|A|Pathology|Granuloma|U|granu
+~granuloma
+>The arrows point to large cells in this section.
+R1 fill|Name the cells at the arrows.|Langhans giant cells / giant cells / multinucleated giant cells / langhans / langhans giant cell|
+P1 fill|Epithelioid cells come from which cell?|Macrophage / macrophages / monocyte / histiocyte|
+P1 fill|Which cytokine from T cells activates them?|Interferon gamma / ifn-gamma / ifn gamma / ifn-γ / interferon-gamma|
+@20|A|Pathology|Fatty change of the liver|U|steat
+~fatty liver
+>A section of liver from a patient is shown.
+R1 fill|What fills the round, empty spaces?|Fat / triglyceride / lipid / fat droplets / triglycerides|
+P1 fill|Name one common cause.|Alcohol / obesity / diabetes / metabolic syndrome|
+P1 fill|Name a stain that shows fat in a frozen section.|Oil red O / sudan iii / sudan iv / sudan black / sudan|
+@21|A|Pathology|From metaplasia to cancer|U|
+~metaplasia
+>A biopsy of the bronchus shows flat cells in layers in place of tall cells with cilia.
+R1 order|Put the changes in order of time.|Normal ciliated columnar epithelium;Squamous metaplasia;Dysplasia;Carcinoma in situ;Invasive squamous cell carcinoma|
+P1 fill|Which cells change their programme in metaplasia: stem cells or mature cells?|Stem cells / stem / reserve cells|
+P1 fill|Lack of which vitamin can cause squamous metaplasia?|Vitamin A / a|
+@22|A|Pharmacology|Agonists and inverse agonists|U|own_dose1
+~receptor|agonist graphs
+>The curves show how four drugs change the activity of a receptor that is partly active at rest.
+R2 drag|Name each drug.|Allosteric enhancer|
+P1 fill|Which kind of drug gives less than the full response even when all receptors are filled?|Partial agonist|
+P1 pick|Which word means the ability to give a response after binding?|*Intrinsic activity (efficacy);Affinity;Potency;Clearance|
+@23|A|Pharmacology|Competitive and non-competitive antagonists|U|own_dose2
+~receptor|agonist graphs
+>The dose-response curve of a drug is drawn alone and with two antagonists.
+R2 drag|Name each curve.|Inverse agonist|
+P1 pick|What does a competitive antagonist change?|*ED50 goes up, maximum stays;ED50 stays, maximum falls;Both fall;Nothing|
+P1 fill|How can the effect of a competitive antagonist be overcome?|More agonist / higher dose of agonist / increase the agonist / raise the agonist dose / increasing the agonist / increase agonist dose|
+@24|A|Pharmacology|Potency and efficacy|U|own_dose3
+~receptor|agonist graphs|potency
+>The dose-response curves of three drugs are shown: 1 is drug A, 2 is drug B and 3 is drug C.
+R1 pick|Which drug is the most potent?|*Drug A;Drug B;Drug C;All are equal|
+P1 pick|Which drug has the lowest efficacy?|*Drug C;Drug A;Drug B;All are equal|
+P1 fill|What is LD50 divided by ED50 called?|Therapeutic index / ti|
+@25|A|Pharmacology|Organ bath and recording|U|
+~organ bath|PowerLab
+>A piece of gut hangs in an organ bath joined to a computer.
+R1 order|Put the path of the signal in order.|Muscle pulls;Transducer turns pull into voltage;Amplifier makes it larger;Converter turns it into digital numbers;Computer draws the curve|
+P1 fill|Which gas mixture runs through the bath: oxygen with 5 percent of what?|Carbon dioxide / co2|
+P1 fill|Name a physiological salt solution used for mammalian gut.|Tyrode / krebs / tyrode solution / krebs solution / ringer / de jalon|
+@26|M|Forensic Medicine|Gun barrels: rifled and smooth|U|own_bore
+~firearm
+>Two gun barrels are shown from the front.
+R1 drag|Name the parts of the inside of barrel A.|Choke;Chamber|
+P1 fill|Which barrel belongs to a shotgun: A or B?|B|
+P1 fill|What does rifling make the bullet do?|Spin / rotate / spins / it spins|
+@27|M|Forensic Medicine|Rifled cartridge|U|own_round
+~firearm|bullet label
+>A cartridge is cut open.
+R1 drag|Name the parts.|Wad;Pellets|
+P1 fill|Which part does the firing pin strike?|Primer / percussion cap / primer (percussion cap)|
+P1 fill|Which part carries the marks of the barrel?|Bullet|
+@28|M|Forensic Medicine|Identifying the weapon|U|own_bore
+~firearm
+>A bullet is taken from a body and compared with a test bullet from the suspect's gun.
+R1 fill|Which barrel left spiral marks on the bullet: A or B?|A|
+P1 fill|Which instrument compares two bullets side by side?|Comparison microscope|
+P1 fill|What is the inside diameter of a rifled barrel, measured between two lands, called?|Calibre / caliber / bore|
+@29|M|Forensic Medicine|Shotgun cartridge: pellets and wad|U|own_shell
+~shotgun|firearm
+>A shotgun cartridge is cut open.
+R1 drag:1,2|Name the two parts.|Bullet;Jacket|
+P1 fill|What is the job of the wad: seal the gases or light the powder?|Seal the gases / seals the gases / seal gases / seal|
+P1 fill|What does a wad found inside a wound tell you: near or far shot?|Near / near shot / close / close range|
+@30|M|Forensic Medicine|Fracture of the leg|U|legfx
+~fractures|RTA|osteomyelitis
+>An X-ray of a leg after a road accident is shown.
+R1 fill|Which bone has the fracture at the white arrow?|Tibia|
+P1 fill|The black arrow shows a fracture of which bone?|Fibula|
+P1 fill|A leg fracture made by the front of a car is called which fracture?|Bumper fracture / bumper|
+P1 fill|What is a fracture with a wound that opens to the outside called?|Open fracture / open / compound / compound fracture|
+@31|M|Forensic Medicine|Shotgun cartridge: all parts|U|own_shell
+~shotgun|firearm
+>A shotgun cartridge is cut open.
+R2 drag|Name the parts.|Bullet;Jacket|
+P1 pick|At which range do the pellets enter as one mass?|*Up to about 1 to 2 metres;About 10 metres;About 20 metres;More than 50 metres|
+@32|M|Forensic Medicine|Entrance wound|U|gsw
+~entrance|firearm muzzle|gunshot
+>A firearm wound of the chest is shown.
+R1 fill|Is this an entrance or an exit wound?|Entrance / entrance wound / entry / entry wound|
+P1 fill|What is the scraped rim around the hole called?|Abrasion collar / contusion collar / abrasion ring|
+P1 fill|Which way are the edges turned: in or out?|In / inwards / inverted / inward|
+@33|M|Forensic Medicine|How a cartridge fires|U|own_round
+~firearm|bullet label
+>A cartridge is cut open.
+R1 order|Put the events of firing in order.|Firing pin strikes the primer;Primer flash lights the powder;Gas pressure rises;Bullet leaves the case;Bullet spins through the barrel|
+P1 fill|What does smokeless powder mainly contain?|Nitrocellulose|
+P1 fill|Which metal is the core of most bullets made of?|Lead|
+@34|M|Forensic Medicine|Close-range firearm wound|U|gswab
+~entrance|firearm muzzle|gunshot
+>Look at wound A on the left. The skin around it is black.
+R1 fill|What is the black deposit?|Soot / smoke / carbon / blackening|
+P1 fill|What are grains of powder driven into the skin called?|Tattooing / stippling / peppering / powder tattooing|
+P1 fill|Can tattooing be washed off: yes or no?|No|
+@35|M|Forensic Medicine|Shotgun and range|U|own_shell
+~shotgun
+>A shotgun with this kind of cartridge was used.
+R1 match|Match the wound with the range.|One round hole with burning and soot=Contact or very close;One hole with small satellite holes around it=A few metres;Only separate small holes=More than about 10 metres|Inside the barrel|
+P1 fill|What is the narrow end of a shotgun barrel called?|Choke|
+P1 fill|What does it do to the spread of the pellets: more or less?|Less / reduces / reduces it / decreases|
+@36|M|Forensic Medicine|Entrance and exit wound|U|gswab
+~entrance|firearm muzzle|gunshot
+>Two wounds made by one bullet are shown.
+R1 match|Match the wound.|A=Entrance wound;B=Exit wound|Stab wound|
+P1 match|Match the feature.|Abrasion collar=Entrance wound;Edges turned out, no soot=Exit wound|Incised wound|
+P1 fill|In the skull, on which side is the hole wider in an entrance wound: inner or outer table?|Inner / inner table|This is called bevelling.
+@37|M|Forensic Medicine|Zones around an entrance wound|U|own_wound
+~firearm muzzle|entrance|muzzle mark
+>The zones around an entrance wound are drawn.
+R1 drag|Name the zones.|Ligature mark;Lividity|
+P1 fill|Which zone comes from the bullet being wiped clean on the skin?|Grease collar / dirt collar / grease / grease (dirt) collar / wipe / bullet wipe|
+P1 fill|Which zone is still seen when a shot is fired from far away: tattooing or abrasion collar?|Abrasion collar|
+@38|M|Forensic Medicine|Range of a rifled weapon|U|
+~firearm|intermediate gunshot|bullet
+>Four wounds come from the same pistol.
+R1 match|Match the wound with the range.|Muzzle mark and torn, star-shaped edges=Contact;Burning and soot around the hole=Close;Tattooing without soot=Intermediate;Only a hole with an abrasion collar=Distant|Exit wound|
+P1 fill|What colour is the muscle track in a contact wound because of carbon monoxide?|Cherry red / cherry-red / pink / bright red|
+P1 pick|Tattooing from a handgun is usually seen up to about|*60 to 100 cm;5 metres;20 metres;100 metres|
+@39|M|Forensic Medicine|Depressed skull fracture|U|skullfx
+~skull fracture|skull fractures|fracture
+>A CT scan of the head after an assault is shown.
+R1 fill|The frontal bone is pushed inwards. Name the fracture.|Depressed fracture / depressed skull fracture / depressed / signature fracture|
+P1 fill|What other name does it have because it can copy the shape of the weapon?|Signature fracture / signature|
+P1 match|Match the fracture with its cause.|Pond fracture=Soft skull of a baby;Ring fracture=Fall from a height on the feet;Hinge fracture=Heavy blow or crush at the side of the head|Strangling|
+P1 fill|Black eyes and a watery leak from the nose suggest a fracture of which fossa?|Anterior / anterior cranial fossa / anterior fossa|
+@40|M|Forensic Medicine|Bleeding inside the skull|U|y4/extradural
+~EDH|epidural|subdural
+>A CT scan of the head after a blow to the temple is shown.
+R1 fill|Name the bleed.|Extradural haematoma / epidural haematoma / extradural / epidural / epidural hematoma / extradural hematoma / edh / epidural hemorrhage / extradural haemorrhage|
+P1 fill|Which artery is usually torn?|Middle meningeal artery / middle meningeal|
+P1 match|Match the bleed with its shape or source.|Extradural=Lens-shaped;Subdural=Crescent-shaped, torn bridging veins;Subarachnoid=Blood in the sulci and cisterns|Ring-shaped|
+P1 fill|What is the time of clear consciousness before collapse called?|Lucid interval|
+@41|M|Forensic Medicine|Sex from the pelvis|U|pelves
+~pelvis
+>Two pelvic bones are shown, one on the left and one on the right.
+R1 fill|Which one is female: left or right?|Left / the left one|
+P1 match|Match the feature with the sex.|Wide subpubic angle=Female;Heart-shaped inlet=Male|Child|
+P1 fill|What is the groove in front of the sacroiliac joint that is deeper in women called?|Preauricular sulcus / preauricular|
+P1 say|Why should you not rely on one feature alone?|Features overlap between people;More features give a safer answer|
+@42|M|Forensic Medicine|Tooth and age|U|tooth
+~teeth|dentition|tooth|Gustafson
+>A tooth is cut lengthwise.
+R2 drag:1,2,4,5|Name the parts.|Plaque;Alveolar bone|
+P1 num|How many milk teeth does a child have in all?|20;0;|
+P1 fill|Whose method uses six changes in the tooth to find the age of an adult?|Gustafson / gustafsons method / gustafson method|
+@43|M|Forensic Medicine|Fingerprints|U|own_fprint
+~fingerprint
+>Three fingerprint patterns are drawn.
+R2 match|Match the pattern.|A=Arch;B=Loop;C=Whorl|Composite|
+P1 fill|Which pattern is the most common?|Loop / loops|About 65 percent.
+P1 fill|What is the study of fingerprints called?|Dactylography / dactyloscopy / galton system / dermatoglyphics|
+@44|M|Pathology|Giant cell tumour of bone|U|gct
+~bone tumours
+>A tumour from the end of the femur of a 30 year old is shown.
+R1 fill|Name the large cells with many nuclei.|Osteoclast-like giant cells / giant cells / osteoclasts / multinucleated giant cells / osteoclast like giant cells|
+P1 fill|In which part of a long bone does it grow?|Epiphysis / end / epiphyseal|
+P1 pick|What does the X-ray usually look like?|*Soap bubble;Sunburst;Onion skin;Nidus|
+@45|M|Pathology|Osteoarthritis|U|oajoint
+~osteoarthritis|OA label|arthritis match
+>A joint with long-standing wear is shown.
+R1 drag|Name the changes.|Pannus;Tophus|
+P1 fill|Bony swellings of the end joints of the fingers are called which nodes?|Heberden / heberden nodes / heberdens nodes|
+P1 fill|What are the loose bits of cartilage and bone in the joint called?|Joint mice / loose bodies|
+@46|M|Pathology|Osteomyelitis|U|y4/osteomyelitis
+~osteomyelitis
+>An X-ray of the leg of a patient with fever and bone pain is shown.
+R1 fill|Which organism is the most common cause?|Staphylococcus aureus / s aureus / staph aureus|
+P1 match|Match the word with its meaning.|Sequestrum=Dead piece of bone;Involucrum=New bone around the dead bone;Cloaca=Opening through which pus leaves|Normal marrow|
+P1 fill|Which organism is typical in sickle cell disease?|Salmonella|
+@47|T|Community Medicine|Chickenpox|U|varicella
+~chickenpox
+>A child has an itchy rash with fever.
+R1 fill|What is the diagnosis?|Chickenpox / varicella / chicken pox|
+P1 fill|Which virus causes it?|Varicella-zoster virus / vzv / varicella zoster / hhv-3 / varicella zoster virus|
+P1 pick|How do the spots look at one time?|*In different stages;All in one stage;Only on the palms;Only on the lips|
+P1 fill|What is the disease called when the virus wakes up later in one dermatome?|Shingles / herpes zoster / zoster|
+@48|T|Community Medicine|Measles|U|measles
+~measles|EPI|vaccine
+>A child has fever, cough, red eyes and a rash that began behind the ears.
+R1 fill|What is the diagnosis?|Measles / rubeola|
+P1 fill|What are the white spots inside the cheek called?|Koplik spots / koplik|
+P1 fill|Which vitamin is given to lower deaths?|Vitamin A / a|
+P1 pick|At which ages is the vaccine given in the EPI of Pakistan?|*9 months and 15 months;Birth and 6 weeks;6 and 10 weeks;5 and 10 years|
+@49|T|Forensic Medicine|Hanging: typical and atypical|U|ligat
+~hanging
+>The neck of a person found hanging is shown.
+R1 fill|What is the mark on the neck called?|Ligature mark / ligature|
+P1 match|Match the type with its meaning.|Typical hanging=Knot at the back of the neck;Atypical hanging=Knot at any other place;Partial hanging=Feet or knees touch the ground|Hands around the neck|
+P1 pick|Which direction does the mark of hanging usually have?|*Oblique and not complete;Level and complete;Vertical;Only on the back|
+@50|T|Microbiology|Tuberculin skin test|U|mantoux
+~PPD|TB PPD
+>A test is done on the forearm.
+R1 fill|Name the test.|Mantoux test / mantoux / tuberculin skin test / tuberculin test / ppd / tuberculin / tst|
+P1 fill|What is measured: redness or induration?|Induration|
+P1 pick|When is it read?|*After 48 to 72 hours;After 20 minutes;After 6 hours;After 2 weeks|
+P1 fill|Which type of hypersensitivity is it?|Type IV / type 4 / iv / 4 / delayed / delayed type|
+@51|T|Microbiology|Pneumonia and its causes|U|
+~pneumonia match|lobar pneumonia|legionella|mycoplasma
+>Match each patient with pneumonia.
+R1 match|Match the patient with the organism.|Healthy adult with rusty sputum=Streptococcus pneumoniae;Patient on a ventilator=Pseudomonas aeruginosa;Hotel guest with diarrhoea and low sodium=Legionella;Student with a dry cough=Mycoplasma pneumoniae|Clostridium tetani|
+P1 fill|Which bacteria cause lung abscess after aspiration: aerobes or anaerobes?|Anaerobes / anaerobic / anaerobic bacteria|
+P1 order|Put the stages of lobar pneumonia in order.|Congestion;Red hepatisation;Grey hepatisation;Resolution|
+@52|T|Microbiology|Catalase test|U|catalase
+~catalase
+>A drop of hydrogen peroxide is put on bacteria.
+R1 fill|Which gas makes the bubbles?|Oxygen / o2|
+P1 match|Match the organism with the result.|Staphylococcus=Positive;Streptococcus=Negative|Not possible|
+P1 fill|Which test do you do next to prove Staphylococcus aureus?|Coagulase / coagulase test|
+P1 fill|Which medium does Staphylococcus aureus turn yellow?|Mannitol salt agar / mannitol salt / msa / mannitol|
+@53|T|Microbiology|Oxidase test|U|
+~oxidase
+>A colony rubbed on a test strip turns the strip purple.
+R1 fill|What is the result of the oxidase test: positive or negative?|Positive|
+P1 fill|Which enzyme does it show?|Cytochrome c oxidase / cytochrome oxidase|
+P1 match|Match the organism with the result.|Pseudomonas=Positive;Escherichia coli=Negative|Turns green|
+P1 fill|Which oxidase-positive diplococci cause meningitis?|Neisseria meningitidis / neisseria / meningococcus|
+@54|T|Pathology|Lung carcinoma|U|
+~lung carcinoma|lung SCC
+>A heavy smoker has a grey-white tumour near the main bronchus with a hollow centre. The biopsy shows keratin pearls.
+R1 fill|What is the diagnosis?|Squamous cell carcinoma / scc / squamous cell carcinoma of the lung / squamous carcinoma|
+P1 fill|Which hormone-like substance raises his calcium?|PTHrP / parathyroid hormone related peptide / pth related peptide / parathyroid hormone-related protein / pth-rp|
+P1 match|Match the marker with the tumour.|TTF-1=Adenocarcinoma;p40=Squamous cell carcinoma;Chromogranin=Small cell carcinoma|Lipoma|
+@55|T|Pathology|Saddle embolus|U|saddle
+~saddle embolus|embolus
+>A CT scan of the chest with contrast is shown. The arrow points to a filling defect.
+R1 fill|Which vessel is blocked?|Pulmonary artery / pulmonary arteries / pulmonary trunk|
+P1 fill|Where do most of these clots come from?|Deep veins of the leg / leg veins / dvt / deep leg veins / deep vein thrombosis / deep veins of leg / legs|
+P1 say|Name the three factors that lead to a clot.|Damage of the endothelium;Slow or turbulent flow;Blood that clots easily|Virchow triad.
+@56|T|Pathology|Tuberculosis of the lung|U|tubercle
+~granuloma|TB histopath|TB granuloma
+>A section of lung from a patient with cough and weight loss is shown.
+R1 fill|What is this rounded lesion called?|Granuloma / tubercle|
+P1 fill|What is the cheese-like centre called?|Caseous necrosis / caseation / caseating necrosis|
+P1 fill|What is the first lung lesion with its lymph node called?|Ghon complex / ghon / primary complex|
+P1 fill|Which rapid test finds the organism and rifampicin resistance?|GeneXpert / xpert / gene xpert / xpert mtb/rif / pcr|
+@57|T|Pathology|Chest X-ray in COPD|U|emph
+~emphysema|COPD
+>The chest X-ray of a long-term smoker is shown.
+R1 fill|Which disease with large, over-filled lungs do you suspect?|Emphysema / copd|
+P1 fill|What happens to the FEV1 to FVC ratio?|Falls / low / reduced / decreases / below 0.7 / decreased / it falls|
+P1 match|Match the type with its cause.|Centriacinar=Smoking;Panacinar=Alpha-1 antitrypsin deficiency|Asbestos|
+P1 fill|Which enzyme breaks down the walls of the alveoli?|Elastase / neutrophil elastase|
+@58|T|Pathology|Chronic bronchitis and emphysema|U|
+~chronic bronchitis|emphysema
+>Two smokers come to the chest clinic.
+R1 match|Match the patient with the disease.|Blue, swollen, cough with much sputum=Chronic bronchitis;Thin, breathless, barrel chest=Emphysema|Lobar pneumonia|
+P1 fill|Which index compares gland thickness with wall thickness?|Reid index / reid|Above 0.4 in chronic bronchitis.
+P1 pick|How is chronic bronchitis defined?|*Cough with sputum for 3 months in 2 years running;Any cough for one week;Cough with blood;Wheeze at night|
+@59|V|Pathology|Kaposi sarcoma|U|kaposi
+~Kaposi|vascular tumour
+>Purple patches on the skin of a patient with HIV are shown.
+R1 fill|What is the diagnosis?|Kaposi sarcoma / kaposi / kaposis sarcoma|
+P1 fill|Which virus causes it?|HHV-8 / hhv8 / human herpesvirus 8 / human herpes virus 8 / kshv|
+P1 match|Match the vessel tumour with its behaviour.|Haemangioma=Benign;Kaposi sarcoma=Intermediate;Angiosarcoma=Malignant|Not a tumour|
+@60|V|Pathology|Cavernous haemangioma|U|cavh
+~vascular tumour|vascular tumours
+>A section of a soft, dark red lump is shown.
+R1 fill|What fills the wide spaces?|Blood / red blood cells / red cells|
+P1 fill|What is the diagnosis?|Cavernous haemangioma / haemangioma / cavernous hemangioma / hemangioma|
+P1 fill|A red lump on the gum of a pregnant woman that bleeds easily is called what?|Pyogenic granuloma / granuloma gravidarum / pregnancy tumour / lobular capillary haemangioma|
+@61|V|Pathology|Myocardial infarction|U|mi
+~MI \(|infarct|ACS|CAD
+>A section of heart muscle from a man who died after chest pain is shown.
+R1 fill|What type of necrosis is this?|Coagulative / coagulative necrosis|
+P1 fill|Which blood test is the best marker?|Troponin / troponin i / troponin t / cardiac troponin|
+P1 order|Put the changes after an infarct in order.|Wavy fibres, few changes;Coagulative necrosis with neutrophils;Macrophages remove dead muscle;Granulation tissue;Scar of collagen|
+P1 fill|In which days is rupture of the heart most likely: 3 to 7 or 30 to 60?|3 to 7 / 3-7 / 3 to 7 days / 3-7 days|
+@62|V|Pathology|Atherosclerosis|U|plaque
+~atherosclerosis
+>A cross section of an artery is shown.
+R1 fill|What narrows the lumen of this artery?|Atherosclerotic plaque / plaque / atheroma / atherosclerosis|
+P1 fill|What are macrophages full of fat called?|Foam cells / foam cell|
+P1 order|Put the steps in order.|Damage of the endothelium;LDL enters the intima;Macrophages take up oxidised LDL;Smooth muscle cells move in;Fibrous cap forms|
+P1 fill|Which artery is affected most often?|Abdominal aorta / aorta|
+@63|D|Forensic Medicine|Lead poisoning: blood film|U|stip
+~lead poisoning|basophilic stippling|lead
+>The arrows point to red cells with blue dots.
+R1 fill|What are the blue dots called?|Basophilic stippling / punctate basophilia / stippling|
+P1 fill|Which metal causes this?|Lead / pb|
+P1 fill|What is the blue line on the gums called?|Burton line / burtonian line / burton|
+P1 fill|Name one chelating drug used.|EDTA / calcium edta / dimercaprol / bal / succimer / dmsa|
+@64|D|Forensic Medicine|Whiplash injury|U|
+~whiplash|railway spine
+>A driver's car is hit from behind. Next day the neck is stiff and painful.
+R1 fill|Name this injury.|Whiplash / whiplash injury|
+P1 order|Put the movements of the head in order.|Body is pushed forward;Neck is over-extended;Neck is thrown into flexion|
+P1 fill|Which part of the spine is injured?|Cervical / cervical spine / neck|
+P1 fill|Which part of the seat lowers the risk?|Head rest / headrest / head restraint|
+@65|D|Forensic Medicine|Copper in the eye|U|y4/kf_ring
+~KF|metals
+>The eye of a young patient with liver disease and tremor is shown.
+R1 fill|Name the coloured ring at the edge of the cornea.|Kayser-Fleischer ring / kayser fleischer / kf ring / kayser fleischer ring / kayser-fleischer|
+P1 fill|Which metal is deposited?|Copper / cu|
+P1 fill|Which blood protein is low in this disease?|Ceruloplasmin / caeruloplasmin|
+@66|D|Forensic Medicine|Chronic arsenic poisoning|U|arsen
+~arsenic
+>The palms of a man who drinks from a deep well are shown.
+R1 fill|Which poison causes these hard, rough palms?|Arsenic|
+P1 fill|What are the white lines across the nails called?|Mees lines / mees / aldrich-mees lines|
+P1 fill|Acute poisoning looks like which infection with rice-water stools?|Cholera|
+P1 fill|Name one antidote.|BAL / dimercaprol / british anti-lewisite / dmsa / succimer|
+@67|D|Microbiology|Entamoeba histolytica|U|
+~histolytica
+>A stool sample from a patient with bloody diarrhoea shows round cysts.
+R1 num|How many nuclei does the mature cyst have?|4;0;|
+P1 fill|What do the trophozoites contain when they invade?|Red blood cells / red cells / erythrocytes / rbcs / rbc / ingested red cells|
+P1 fill|What is the shape of the ulcer in the colon?|Flask-shaped / flask / flask shaped|
+P1 fill|Which drug kills the trophozoites?|Metronidazole / tinidazole|
+@68|D|Pathology|Gastric carcinoma|U|
+~signet|gastric
+>The stomach of a 60 year old man is stiff and thick like a leather bottle.
+R1 fill|What is this kind of stomach called?|Linitis plastica / leather bottle stomach|
+P1 match|Match the type with its feature.|Intestinal type=Forms glands, linked to Helicobacter pylori;Diffuse type=Signet ring cells, loss of E-cadherin|Smooth muscle|
+P1 fill|What is a swollen node above the left clavicle in this disease called?|Virchow node / virchow / troisier sign|
+@69|D|Pathology|Signet ring cells|U|signet
+~signet
+>A biopsy from the stomach is shown.
+R1 fill|Name these cells with the nucleus pushed to the side.|Signet ring cells / signet ring / signet-ring cells|
+P1 fill|What fills the cells?|Mucin / mucus|
+P1 fill|Which gene is lost in the inherited form?|CDH1 / e-cadherin / cdh-1|
+P1 fill|What is the spread of these cells to the ovary called?|Krukenberg tumour / krukenberg / krukenberg tumor|
+@70|D|Pathology|Oral squamous cell carcinoma|U|oscc
+~oral SCC
+>A biopsy from an ulcer of the mouth is shown.
+R1 fill|The round pink whorls are called what?|Keratin pearls / keratin pearl / squamous pearls|
+P1 fill|What is the diagnosis?|Squamous cell carcinoma / scc / squamous carcinoma|
+P1 say|Name risk factors that are common in Pakistan.|Gutka, betel nut and paan;Tobacco;Alcohol;HPV 16|
+@71|D|Pathology|Pleomorphic adenoma|U|pleo
+~pleomorphic adenoma|salivary
+>A section of a slow, painless lump in front of the ear is shown.
+R1 fill|What is the diagnosis?|Pleomorphic adenoma / mixed tumour / pleomorphic adenoma of the parotid|
+P1 fill|Which gland is the usual site?|Parotid / parotid gland|
+P1 pick|Which tissues are mixed in it?|*Epithelium and myoepithelium in a chondromyxoid stroma;Bone and muscle;Fat and nerve;Lymphoid tissue only|
+P1 fill|What is a cancer that starts in it called?|Carcinoma ex pleomorphic adenoma|
+@72|D|Pharmacology|Drugs for gout|U|y4/gout
+~gout
+>The joint of a patient with a high uric acid is shown.
+R1 match|Match the drug with its action.|Colchicine=Stops microtubules;Allopurinol=Blocks xanthine oxidase;Probenecid=More uric acid in the urine|Blocks histamine|
+P1 fill|What are the crystals made of?|Monosodium urate / urate / uric acid / sodium urate|
+P1 fill|Which drug should not be started during an attack?|Allopurinol|
+@73|D|Pathology|Adenoid cystic carcinoma|U|acc
+~salivary
+>A tumour of a salivary gland is shown.
+R1 fill|The sieve-like pattern of holes is called what?|Cribriform / cribriform pattern|
+P1 fill|Along which structures does this tumour spread and cause pain?|Nerves / nerve / perineural|
+P1 fill|Is it benign or malignant?|Malignant|
+@74|D|Pathology|Warthin tumour|U|warthin
+~Warthin|salivary
+>A parotid lump from an old smoker is shown.
+R1 fill|What is the diagnosis?|Warthin tumour / warthin / papillary cystadenoma lymphomatosum / warthin tumor|
+P1 fill|What tissue lies under the double layer of pink cells?|Lymphoid tissue / lymphoid / lymphocytes|
+P1 fill|Which habit is the main risk?|Smoking|
+@75|D|Pathology|Mucoepidermoid carcinoma|U|mec
+~salivary
+>A tumour with small cysts and pale, foamy cells is shown.
+R1 fill|What is the diagnosis?|Mucoepidermoid carcinoma|
+P1 pick|Which cells does it contain?|*Mucous, squamous and intermediate cells;Only fat cells;Only plasma cells;Osteoclasts|
+P1 fill|Is it the most common malignant or benign salivary tumour?|Malignant|
+@76|D|Pathology|White patch of the mouth|U|leuko
+~leukoplakia|oral SCC|oral lesions
+>A white patch on the tongue cannot be scraped off.
+R1 fill|What is this patch called?|Leukoplakia / leucoplakia|
+P1 fill|Which cancer can follow?|Squamous cell carcinoma / scc / oral squamous cell carcinoma|
+P1 fill|Which red patch has an even higher risk?|Erythroplakia|
+@77|D|Pathology|Salivary gland tumours|U|
+~salivary
+>Match each lump of a salivary gland.
+R1 match|Match the clue with the tumour.|Most common, benign, may come back=Pleomorphic adenoma;Smoker, may be on both sides=Warthin tumour;Most common malignant=Mucoepidermoid carcinoma;Spreads along nerves=Adenoid cystic carcinoma|Lipoma|
+P1 fill|A parotid lump with facial weakness suggests what: benign or malignant?|Malignant|
+P1 fill|Which gland has mostly benign tumours: parotid or minor glands?|Parotid|
+@78|D|Microbiology|Scarlet fever|U|straw
+~scarlet|streptococcus
+>The tongue of a child with fever, sore throat and a rough red rash looks like this.
+R1 fill|What is this tongue called?|Strawberry tongue / strawberry|
+P1 fill|Which organism causes scarlet fever?|Streptococcus pyogenes / s pyogenes / group a streptococcus|
+P1 fill|Which toxin causes the rash?|Erythrogenic toxin / pyrogenic exotoxin / streptococcal pyrogenic exotoxin / erythrogenic|
+@79|D|Pathology|Osler-Weber-Rendu syndrome|U|hht
+~HHT|Osler
+>A patient has had nosebleeds since childhood. The tongue is shown.
+R1 fill|What are the red spots?|Telangiectasias / telangiectasia / dilated vessels / telangiectases|
+P1 fill|How is this disease inherited?|Autosomal dominant / dominant|
+P1 fill|Which anaemia do the bleeds cause?|Iron deficiency anaemia / iron deficiency / iron deficiency anemia / microcytic|
+P1 pick|Where else can abnormal vessels lie?|*Lung, liver and brain;Hair and nails;Lens of the eye;Cartilage|
+@80|D|Pathology|Familial adenomatous polyposis|U|fap
+~FAP|polyposis|polyps
+>The colon of a young person is opened.
+R1 fill|What is the diagnosis?|Familial adenomatous polyposis / fap|
+P1 fill|Which gene is changed?|APC / apc gene|
+P1 num|What is the smallest number of polyps for the classic diagnosis?|100;0;|
+P1 fill|What will develop without surgery?|Colon cancer / colorectal cancer / colorectal carcinoma / colon carcinoma / adenocarcinoma / cancer|
+@81|D|Pathology|Peutz-Jeghers polyp|U|pjs
+~Peutz|polyps
+>A polyp from the small intestine is shown.
+R1 fill|What tissue makes the tree-like branches?|Smooth muscle / muscle|
+P1 fill|What kind of polyp is it?|Hamartomatous / hamartoma / hamartomatous polyp|
+P1 fill|Which gene is changed?|STK11 / lkb1|
+P1 fill|Where do you look for dark spots on the patient?|Lips / mouth / lips and mouth / buccal mucosa / around the mouth|
+@82|D|Pathology|From adenoma to colon cancer|U|
+~colon ca|colon carcinoma|MSI
+>A small polyp of the colon grows for ten years.
+R1 order|Put the genetic steps in order.|Loss of APC;Mutation of KRAS;Loss of SMAD4 and TP53;Invasive carcinoma|
+P1 fill|Which inherited syndrome comes from faulty mismatch repair?|Lynch syndrome / hnpcc / lynch|
+P1 match|Match the side with the usual sign.|Right colon=Iron deficiency anaemia;Left colon=Change of bowel habit and obstruction|Vomiting blood|
+@83|D|Pathology|Cirrhosis|U|
+~cirrhosis
+>The liver at autopsy is small, hard and covered with nodules.
+R1 fill|What is the diagnosis?|Cirrhosis / liver cirrhosis|
+P1 fill|What tissue lies between the nodules?|Fibrous tissue / collagen / fibrosis / scar / fibrous septa|
+P1 match|Match the sign with its cause.|Oesophageal varices=Portal hypertension;Ascites=Low albumin and portal hypertension;Spider naevi=Too much oestrogen|High calcium|
+@84|D|Pathology|Gallstones|U|y5/gallstones_us
+~gallstones
+>An ultrasound of the right upper abdomen of a woman with pain after fatty meals is shown.
+R1 fill|What lies in the gall bladder?|Gallstones / stones / gall stones / gallstone / stone|
+P1 match|Match the stone with its cause.|Cholesterol stone=Obesity and pregnancy;Black pigment stone=Haemolysis;Brown pigment stone=Infection of the bile ducts|Lead poisoning|
+P1 fill|Which stones are the most common in the West: cholesterol or pigment?|Cholesterol|
+P1 fill|Name one complication.|Cholecystitis / pancreatitis / cholangitis / obstructive jaundice / jaundice / gallstone ileus / acute cholecystitis|
+@85|D|Pathology|Viral hepatitis|U|
+~acute hepatitis|hepatitis
+>A biopsy in acute hepatitis shows swollen liver cells and small pink bodies.
+R1 match|Match the finding.|Ballooning=Swollen, damaged liver cell;Councilman (acidophil) body=Dead, shrunken liver cell;Ground-glass cell=Chronic hepatitis B|Amoeba|
+P1 match|Match the virus with its route.|Hepatitis A=Food and water;Hepatitis B=Blood, sex and birth;Hepatitis E=Water, dangerous in pregnancy|Mosquito bite|
+P1 fill|Which marker is the only one positive in the window period of hepatitis B?|Anti-HBc IgM / anti-hbc / igm anti-hbc / hbc antibody / anti hbc / anti hbc igm|
+P1 fill|Which hepatitis virus most often becomes chronic in adults?|Hepatitis C / c / hcv|
+@86|D|Pathology|Crohn disease|U|crohn
+~Crohn
+>An endoscopy of the ileum shows a surface like cobblestones.
+R1 fill|What is the likely diagnosis?|Crohn disease / crohn / crohns disease / crohns|
+P1 match|Match the feature with the disease.|Skip lesions, whole wall=Crohn disease;Starts in the rectum, only mucosa=Ulcerative colitis|Coeliac disease|
+P1 fill|Which special lesion on biopsy supports it?|Granuloma / non-caseating granuloma / granulomas / noncaseating granuloma|

@@ -38,22 +38,3 @@ def Y1OLD(dg):
         if not u['q']:del u['q']
         o[i]=u
     return o
-def Y3OLD(dg):
-    P=json.load(open(D+'/y3_first87.json'));N=json.load(open(D+'/y3_first87_new.json'));out=[]
-    from PIL import Image
-    for i,s in enumerate(P):
-        n=N.get(str(i),{});x={'mod':s['mod'],'subj':s['subj'],'title':n.get('title',s['title']),'kind':'U','stem':n.get('stem','Study the picture and answer.'),'img':s['img'],'cr':[]}
-        im=Image.open(f"{D}/../../img/ospe/{s['img']}.jpg");x['w'],x['h']=im.size;x['qs']=[]
-        for k,q in enumerate(s['qs']):
-            q=n.get('q',{}).get(str(k),q)
-            if len(q)>5:q=list(q);q[3]='R' if k==0 else 'P';x['qs'].append(q);continue
-            y=auto(q);
-            if y:y[3]='P';x['qs'].append(y)
-            else:x['qs'].append([q[0],q[1],q[2],'P'])
-        rx=n.get('rx')
-        if rx:
-            v=seen(dg,rx,'3' if s['mod'] in 'AB' else '4')
-            if v:x['seen']=v
-        assert sum(q[2] for q in x['qs'])==sum(q[2] for q in s['qs']),i
-        out.append(x)
-    return out

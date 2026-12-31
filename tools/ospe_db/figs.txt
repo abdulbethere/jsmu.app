@@ -180,3 +180,9 @@ y2/hyoid|662|0,0.36,1,0.66|Greater horn;Lesser horn;Body|
 y3/mydri|171|-||
 y3/ribosome|881|-|*|
 y2/neckmus|55|-|Digastric;Mylohyoid;Stylohyoid;Thyrohyoid;Omohyoid;Sternohyoid;Sternothyroid;Hyoid bone;Geniohyoid|
+y3/tooth|404|-|Enamel;Dentin=Dentine;Gingiva (gum)=Gingiva;Pulp cavity;Cementum;Periodontal ligament;Root canal|
+y3/pelves|691|-|*|
+y3/gramsteps|1031|0,0.13,1,1|Crystal violet;Iodine;Alcohol;Safranin|Step 1;Step 2;Step 3;Step 4
+y3/grammix|1032|-||
+y3/betahaem|1507|0,0.02,0.515,0.93|*|
+y3/ljcol|1354|-||
