@@ -11,8 +11,8 @@ P1 fill|Which muscle layer is found only in the stomach?|Oblique / oblique layer
 ~stomach histo
 >A diagram of the stomach wall with one gland enlarged.
 R4 drag:1,2,3,4|Name the cells and parts.|Goblet cell;Mucous neck cell|
-R3 match|Match the cell with its product.|Parietal cell=Hydrochloric acid and intrinsic factor;Chief cell=Pepsinogen;G cell=Gastrin;Surface mucous cell=Mucus and bicarbonate|Secretin|
-R1 fill|What type of epithelium lines the stomach?|Simple columnar / simple columnar epithelium|
+P3 match|Match the cell with its product.|Parietal cell=Hydrochloric acid and intrinsic factor;Chief cell=Pepsinogen;G cell=Gastrin;Surface mucous cell=Mucus and bicarbonate|Secretin|
+P1 fill|What type of epithelium lines the stomach?|Simple columnar / simple columnar epithelium|
 P2 say|How do you tell the stomach from the duodenum on a slide?|Stomach has gastric pits and glands, no villi;Duodenum has villi with goblet cells;Duodenum has Brunner glands in the submucosa|
 
 @gastsec|G|Physiology|Gastric acid secretion|U|
@@ -28,7 +28,7 @@ P1 fill|Which hormone from D cells switches acid secretion off?|Somatostatin|
 ~enzymes|GI hormones
 >Match and complete the table on digestive hormones and enzymes.
 R4 match|Match each one with its action.|Secretin=Bicarbonate-rich pancreatic juice;Cholecystokinin=Gall bladder contraction;Enterokinase=Turns trypsinogen into trypsin;Lipase=Digests triglyceride;Motilin=Starts the migrating motor complex|Lowers blood calcium|
-R2 match|Match the hormone with its cell.|Secretin=S cell;Cholecystokinin=I cell;Gastrin=G cell|Kupffer cell|
+P2 match|Match the hormone with its cell.|Secretin=S cell;Cholecystokinin=I cell;Gastrin=G cell|Kupffer cell|
 R1 fill|Which enzyme activates the other pancreatic proenzymes?|Trypsin|
 P1 pick|Which stimulus releases most cholecystokinin?|*Fat and protein in the duodenum;Acid in the stomach;Glucose in the blood;Stretch of the colon|
 
@@ -36,7 +36,7 @@ P1 pick|Which stimulus releases most cholecystokinin?|*Fat and protein in the du
 ~oesophagus histo
 >The food pipe is shown with its two sphincters.
 R2 say|What are the layers of the oesophageal wall?|Mucosa with non-keratinised stratified squamous epithelium;Submucosa with mucous glands;Muscularis externa;Adventitia, with serosa only on the abdominal part|
-R2 say|Which muscle is found in the wall along its length?|Upper third: skeletal muscle;Middle third: mixed;Lower third: smooth muscle|
+P2 say|Which muscle is found in the wall along its length?|Upper third: skeletal muscle;Middle third: mixed;Lower third: smooth muscle|
 P2 say|What changes in Barrett oesophagus and why?|Squamous lining becomes columnar with goblet cells;Long-term acid reflux;Risk of adenocarcinoma|
 P1 say|Name the constrictions of the oesophagus.|At the start (cricopharyngeus);Aortic arch and left bronchus;At the diaphragm, T10|
 
@@ -79,15 +79,15 @@ P1 fill|Which cells at the base of the crypts make lysozyme?|Paneth cells / pane
 >The large intestine is shown from the front.
 R4 drag|Name the parts.|Jejunum;Descending colon|
 R2 say|What are the external features of the large intestine?|Taeniae coli;Haustra;Appendices epiploicae|
-R2 match|Match the part with its main artery.|Caecum=Ileocolic artery;Transverse colon, right two thirds=Middle colic artery;Descending colon=Left colic artery;Upper rectum=Superior rectal artery|Splenic artery|
+P2 match|Match the part with its main artery.|Caecum=Ileocolic artery;Transverse colon, right two thirds=Middle colic artery;Descending colon=Left colic artery;Upper rectum=Superior rectal artery|Splenic artery|
 P1 fill|Which flexure is the watershed area and is at risk in ischaemia?|Splenic flexure / splenic / left colic flexure|
 
 @appx|G|Histology|Appendix|O|
 ~appendix
 >The slide shows a narrow tube with a ring of lymphoid follicles.
-R1 say|Identify the organ and give your points.|Appendix;Lymphoid follicles in the mucosa and submucosa all round;No villi;Complete outer longitudinal muscle, no taeniae|
-R1 say|What is the commonest position of the appendix?|Retrocaecal|
-R1 say|Where is the base marked on the surface?|McBurney point;One third of the way from the right anterior superior iliac spine to the umbilicus|
+P1 say|Identify the organ and give your points.|Appendix;Lymphoid follicles in the mucosa and submucosa all round;No villi;Complete outer longitudinal muscle, no taeniae|
+P1 say|What is the commonest position of the appendix?|Retrocaecal|
+P1 say|Where is the base marked on the surface?|McBurney point;One third of the way from the right anterior superior iliac spine to the umbilicus|
 P1 say|Why does the pain of appendicitis start at the umbilicus?|Visceral afferents enter at T10;Later the parietal peritoneum is irritated and the pain moves to the right iliac fossa|
 P1 say|What is its blood supply?|Appendicular artery from the ileocolic artery;It is an end artery|
 
@@ -95,8 +95,8 @@ P1 say|What is its blood supply?|Appendicular artery from the ileocolic artery;I
 ~liver histo
 >Part of a liver lobule with a portal triad is shown.
 R4 drag|Name the structures.|Kupffer cell;Lymph node|
-R2 match|Match the cell with its job.|Kupffer cell=Eats old red cells and bacteria;Ito (stellate) cell=Stores vitamin A;Hepatocyte=Makes albumin and bile|Makes gastrin|
-R1 fill|Name the space between the hepatocyte and the sinusoid.|Space of Disse / disse / perisinusoidal space|
+P2 match|Match the cell with its job.|Kupffer cell=Eats old red cells and bacteria;Ito (stellate) cell=Stores vitamin A;Hepatocyte=Makes albumin and bile|Makes gastrin|
+P1 fill|Name the space between the hepatocyte and the sinusoid.|Space of Disse / disse / perisinusoidal space|
 P1 fill|Which zone of the liver acinus suffers first in hypoxia?|Zone 3 / 3 / zone iii / centrilobular|
 P1 fill|Which cell makes collagen in cirrhosis?|Ito cell / stellate cell / hepatic stellate cell / ito|
 
@@ -106,13 +106,13 @@ P1 fill|Which cell makes collagen in cirrhosis?|Ito cell / stellate cell / hepat
 R3 match|Match the structure with what it is or holds.|Ligamentum teres=Remnant of the left umbilical vein;Ligamentum venosum=Remnant of the ductus venosus;Falciform ligament=Joins the liver to the anterior abdominal wall;Hepatoduodenal ligament=Holds the portal triad|Remnant of the urachus|
 R1 fill|What is the area of liver without peritoneum called?|Bare area / bare area of liver|
 R2 say|What passes through the porta hepatis?|Hepatic ducts;Hepatic artery branches;Portal vein branches;Nerves and lymphatics|From front to back: duct, artery, vein.
-R1 fill|Squeezing the hepatoduodenal ligament to stop liver bleeding is called what?|Pringle manoeuvre / pringle maneuver / pringle|
+P1 fill|Squeezing the hepatoduodenal ligament to stop liver bleeding is called what?|Pringle manoeuvre / pringle maneuver / pringle|
 
 @portalv|G|Anatomy|Portal vein and portosystemic sites|UO|portal
 ~portocaval|portosystemic|liver
 >The veins that drain the gut are shown.
 P4 drag|Name the veins.|Inferior vena cava;Hepatic vein|
-R2 match|Match the portosystemic site with its sign in portal hypertension.|Lower oesophagus=Oesophageal varices;Umbilicus=Caput medusae;Lower rectum=Anorectal varices|Varicocele|
+P2 match|Match the portosystemic site with its sign in portal hypertension.|Lower oesophagus=Oesophageal varices;Umbilicus=Caput medusae;Lower rectum=Anorectal varices|Varicocele|
 P1 fill|Which vein joins the splenic vein to form the portal vein?|Superior mesenteric vein / smv / superior mesenteric|They join behind the neck of the pancreas.
 P1 pick|The portal vein forms at which vertebral level?|*L2;T10;L4;S1|
 
@@ -120,7 +120,7 @@ P1 pick|The portal vein forms at which vertebral level?|*L2;T10;L4;S1|
 ~gall bladder|bile duct
 >The bile passages are shown.
 R4 drag|Name the ducts and parts.|Pancreatic duct;Hepatic artery|
-R1 fill|Which artery supplies the gall bladder?|Cystic artery / cystic|It is usually a branch of the right hepatic artery.
+P1 fill|Which artery supplies the gall bladder?|Cystic artery / cystic|It is usually a branch of the right hepatic artery.
 R1 fill|Which hormone makes the gall bladder contract?|Cholecystokinin / cck|
 P1 fill|Calot triangle is searched in surgery for which vessel?|Cystic artery / cystic|
 P2 say|What does the gall bladder do to bile?|Stores it;Concentrates it by absorbing sodium and water;Releases it after a fatty meal|
@@ -129,7 +129,7 @@ P2 say|What does the gall bladder do to bile?|Stores it;Concentrates it by absor
 ~duodenum|pancreas parts
 >The pancreas is shown in the curve of the duodenum, with a high-power view of its cells.
 R4 drag:1,2,3,4,5|Name the structures.|Stomach;Left kidney|
-R2 match|Match the part of the pancreas with its relation.|Head=Lies in the curve of the duodenum;Neck=In front of the start of the portal vein;Tail=Reaches the hilum of the spleen|Lies behind the left kidney|
+P2 match|Match the part of the pancreas with its relation.|Head=Lies in the curve of the duodenum;Neck=In front of the start of the portal vein;Tail=Reaches the hilum of the spleen|Lies behind the left kidney|
 R1 fill|A ring of pancreas around the duodenum is called what?|Annular pancreas / annular|It blocks the duodenum and gives bilious vomiting.
 P1 fill|Into which part of the duodenum does the common bile duct open?|Second part / second / 2nd / 2nd part / descending part|
 
@@ -154,8 +154,8 @@ P1 fill|Which dermatome is at the umbilicus?|T10|
 >The abdominal aorta and its branches are shown.
 R4 drag|Name the arteries.|Middle colic artery;Lumbar artery|
 R2 match|Match the ventral branch with its gut region.|Coeliac trunk=Foregut;Superior mesenteric artery=Midgut;Inferior mesenteric artery=Hindgut|Cloacal membrane|
-R1 fill|At which vertebral level does the aorta divide?|L4|
-R2 match|Match the branch with its level.|Coeliac trunk=T12;Superior mesenteric artery=L1;Inferior mesenteric artery=L3|S1|
+P1 fill|At which vertebral level does the aorta divide?|L4|
+P2 match|Match the branch with its level.|Coeliac trunk=T12;Superior mesenteric artery=L1;Inferior mesenteric artery=L3|S1|
 
 @inguinal|G|Anatomy|Inguinal canal and hernias|UO|
 ~inguinal ring|inguinal canal
@@ -195,7 +195,7 @@ P1 fill|Which of ALT and AST is more specific for the liver?|ALT / alanine trans
 ~steatorrhoea
 >A 40 year old man passes pale, bulky stool that floats.
 R1 say|What is this condition?|Steatorrhoea;Excess fat in the stool|
-R2 say|Name some causes.|Chronic pancreatitis;Cystic fibrosis;Bile duct obstruction;Coeliac disease|
+P2 say|Name some causes.|Chronic pancreatitis;Cystic fibrosis;Bile duct obstruction;Coeliac disease|
 R2 say|How is dietary fat digested and absorbed?|Bile salts emulsify it;Pancreatic lipase with colipase splits it;Micelles carry it to the enterocyte;Triglyceride is rebuilt and leaves in chylomicrons|
 R2 say|What does each lipoprotein carry?|Chylomicron: dietary triglyceride;VLDL: triglyceride from the liver;LDL: cholesterol to tissues;HDL: cholesterol back to the liver|
 P1 say|Which vitamins will he lack?|Fat-soluble vitamins A, D, E and K|
@@ -203,46 +203,46 @@ P1 say|Which vitamins will he lack?|Fat-soluble vitamins A, D, E and K|
 @lactose|G|Biochemistry|Lactose intolerance|O|
 ~lactose intolerance
 >A student gets bloating and loose stool after milk but not after yoghurt.
-R1 say|What is the diagnosis?|Lactose intolerance|
-R1 say|Which enzyme is missing and where is it?|Lactase;Brush border of the small intestine|
-R1 say|Which two sugars make lactose?|Glucose;Galactose|
-R2 say|Why does the stool become loose?|Lactose stays in the lumen and holds water;Bacteria ferment it to gas and acids|
+P1 say|What is the diagnosis?|Lactose intolerance|
+P1 say|Which enzyme is missing and where is it?|Lactase;Brush border of the small intestine|
+P1 say|Which two sugars make lactose?|Glucose;Galactose|
+P2 say|Why does the stool become loose?|Lactose stays in the lumen and holds water;Bacteria ferment it to gas and acids|
 R1 say|Why can the student take yoghurt?|Its bacteria have already broken down much of the lactose|
 P1 say|How is it different from cow milk allergy?|Allergy is an immune reaction to milk protein;Intolerance is an enzyme lack|
 
 @galact|G|Biochemistry|Galactosaemia|O|
 ~galactosaemia
 >A newborn has vomiting, jaundice and cloudy lenses after starting milk.
-R1 say|What is the likely diagnosis?|Classic galactosaemia|
+P1 say|What is the likely diagnosis?|Classic galactosaemia|
 R1 say|Which enzyme is lacking?|Galactose-1-phosphate uridyltransferase (GALT)|
 R1 say|Why does a cataract form?|Aldose reductase turns galactose into galactitol;Galactitol pulls water into the lens|
 R1 say|Name other complications.|Liver damage;Intellectual disability;Hypoglycaemia;E. coli sepsis|
-R1 say|How is it treated?|Stop lactose and galactose: no breast milk, use a soy formula|
+P1 say|How is it treated?|Stop lactose and galactose: no breast milk, use a soy formula|
 P1 say|What would the Benedict and glucose oxidase urine tests show?|Benedict positive;Glucose oxidase negative|
 
 @g6pd|G|Biochemistry|G6PD deficiency and the HMP shunt|O|
 ~G6PD
 >A man passes dark urine two days after taking primaquine.
 R1 say|What is the diagnosis?|G6PD deficiency with haemolysis|Not von Gierke disease, which lacks glucose-6-phosphatase.
-R1 say|Which pathway is affected?|HMP shunt (pentose phosphate pathway)|
-R2 say|Why do the red cells break?|Less NADPH is made;Glutathione cannot be kept reduced;Hydrogen peroxide damages haemoglobin and the membrane|
+P1 say|Which pathway is affected?|HMP shunt (pentose phosphate pathway)|
+P2 say|Why do the red cells break?|Less NADPH is made;Glutathione cannot be kept reduced;Hydrogen peroxide damages haemoglobin and the membrane|
 R1 say|What are Heinz bodies?|Clumps of oxidised, denatured haemoglobin|
-R1 say|How is it inherited?|X-linked recessive|
+P1 say|How is it inherited?|X-linked recessive|
 P1 say|Name other triggers.|Fava beans;Sulfa drugs;Infection|
 
 @ppb|G|Biochemistry|Benedict and other sugar tests|U|
 ~Seliwanoff|Benedict
 >Test tubes with sugar solutions are on the bench.
-R3 match|Match the test with what it detects.|Benedict test=Reducing sugars;Seliwanoff test=Ketoses such as fructose;Iodine test=Starch;Barfoed test=Reducing monosaccharides|Proteins|
+P3 match|Match the test with what it detects.|Benedict test=Reducing sugars;Seliwanoff test=Ketoses such as fructose;Iodine test=Starch;Barfoed test=Reducing monosaccharides|Proteins|
 R2 order|Put the Benedict colours in order from no sugar to the most sugar.|Blue;Green;Yellow;Orange;Brick red|
-R1 fill|Which common sugar does not reduce Benedict reagent?|Sucrose|
+P1 fill|Which common sugar does not reduce Benedict reagent?|Sucrose|
 P1 fill|Which ion in the reagent is reduced?|Copper / cupric ion / cu2+ / copper ions / cupric|
 
 @saliva|G|Physiology|Saliva and salivary glands|UO|salivary
 ~saliva|salivary glands
 >The three pairs of salivary glands are shown.
 P4 drag|Name the glands and ducts.|Lacrimal gland;Lingual tonsil|
-R2 match|Match the gland with its secretion.|Parotid gland=Serous;Submandibular gland=Mixed, mostly serous;Sublingual gland=Mixed, mostly mucous|Only bile|
+P2 match|Match the gland with its secretion.|Parotid gland=Serous;Submandibular gland=Mixed, mostly serous;Sublingual gland=Mixed, mostly mucous|Only bile|
 R1 fill|Name the starch-splitting enzyme of saliva.|Ptyalin / salivary amylase / amylase / alpha amylase|
 R1 pick|Which antibody is found in saliva?|*IgA;IgE;IgD;IgM|
 P1 pick|At rest, which gland gives most of the saliva?|*Submandibular;Parotid;Sublingual;Minor glands|

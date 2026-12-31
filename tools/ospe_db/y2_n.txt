@@ -3,21 +3,21 @@
 ~precentral|gyri|cerebrum
 >The left cerebral hemisphere is shown from the side.
 R4 drag|Name the gyri, sulci and lobes.|Calcarine sulcus;Insula|
-R3 match|Match the Brodmann area with its function.|Area 4=Primary motor cortex;Areas 3, 1, 2=Primary somatosensory cortex;Areas 44 and 45=Motor speech;Area 17=Primary visual cortex|Smell|
+P3 match|Match the Brodmann area with its function.|Area 4=Primary motor cortex;Areas 3, 1, 2=Primary somatosensory cortex;Areas 44 and 45=Motor speech;Area 17=Primary visual cortex|Smell|
 R1 fill|Which artery supplies most of this surface?|Middle cerebral artery / mca / middle cerebral|
 
 @speechst|N|Physiology|Speech areas and aphasia|U|speech
 ~Wernicke|44
 >Two language areas are marked on the left hemisphere.
 R2 drag|Name the two areas.|Primary auditory cortex;Prefrontal cortex|
-R2 match|Match the area with the effect of damage.|Broca's area=Slow, broken speech with good understanding;Wernicke's area=Fluent speech that makes no sense;Arcuate fasciculus=Cannot repeat words|Loss of smell|
+P2 match|Match the area with the effect of damage.|Broca's area=Slow, broken speech with good understanding;Wernicke's area=Fluent speech that makes no sense;Arcuate fasciculus=Cannot repeat words|Loss of smell|
 P1 fill|Which hemisphere holds language in most people?|Left / dominant / left hemisphere|
 P1 fill|Which artery supplies both areas?|Middle cerebral artery / mca / middle cerebral|
 
 @cortexh|N|Histology|Cerebral cortex|O|
 ~cerebral cortex
 >The slide shows grey matter with six layers and large triangular cells.
-R1 say|Identify the slide.|Cerebral cortex;Pyramidal cells with their tips towards the surface|
+P1 say|Identify the slide.|Cerebral cortex;Pyramidal cells with their tips towards the surface|
 R3 say|Name the six layers from outside in.|Molecular;External granular;External pyramidal;Internal granular;Internal pyramidal (ganglionic);Multiform|
 R1 say|Where are Betz cells?|Layer V;Primary motor cortex|
 R1 say|What are the bands of Baillarger?|Horizontal nerve fibres in layers IV and V|
@@ -46,7 +46,7 @@ R1 fill|Name the resting tremor of Parkinson disease.|Pill-rolling / pill rollin
 ~brain vesicles
 >The embryonic brain is shown at two stages.
 R4 drag|Name the vesicles.|Notochord;Neuropore|
-R3 match|Match the vesicle with what it forms.|Telencephalon=Cerebral hemispheres;Diencephalon=Thalamus and hypothalamus;Metencephalon=Pons and cerebellum;Myelencephalon=Medulla oblongata|Spinal ganglia|
+P3 match|Match the vesicle with what it forms.|Telencephalon=Cerebral hemispheres;Diencephalon=Thalamus and hypothalamus;Metencephalon=Pons and cerebellum;Myelencephalon=Medulla oblongata|Spinal ganglia|
 R1 pick|Which flexure bends at the midbrain?|*Cephalic flexure;Cervical flexure;Pontine flexure;Lumbar flexure|
 P1 fill|Failure of the front neuropore to close causes which defect?|Anencephaly|
 
@@ -54,8 +54,8 @@ P1 fill|Failure of the front neuropore to close causes which defect?|Anencephaly
 ~circle of Willis|brain arteries
 >The arteries on the base of the brain are shown.
 R4 drag|Name the arteries.|Ophthalmic artery;Anterior spinal artery|
-R4 match|Match the patient with the blocked artery.|Weak leg more than arm on the opposite side=Anterior cerebral artery;Weak face and arm with aphasia=Middle cerebral artery;Homonymous hemianopia with macular sparing=Posterior cerebral artery;Vertigo, hoarse voice, crossed loss of pain=Posterior inferior cerebellar artery|Superficial temporal artery|
-R1 fill|In which space does the circle lie?|Subarachnoid space / subarachnoid / interpeduncular cistern|
+P4 match|Match the patient with the blocked artery.|Weak leg more than arm on the opposite side=Anterior cerebral artery;Weak face and arm with aphasia=Middle cerebral artery;Homonymous hemianopia with macular sparing=Posterior cerebral artery;Vertigo, hoarse voice, crossed loss of pain=Posterior inferior cerebellar artery|Superficial temporal artery|
+P1 fill|In which space does the circle lie?|Subarachnoid space / subarachnoid / interpeduncular cistern|
 P1 fill|An aneurysm of the posterior communicating artery presses on which nerve?|Oculomotor nerve / oculomotor / third nerve / cn iii / cn 3 / iii|
 
 @sinusst|N|Anatomy|Dural venous sinuses|U|sinuses
@@ -63,14 +63,14 @@ P1 fill|An aneurysm of the posterior communicating artery presses on which nerve
 >The dural folds and their venous sinuses are shown.
 R4 drag|Name the sinuses and structures.|Cavernous sinus;Sigmoid sinus|
 R1 fill|Which paired sinus becomes the internal jugular vein?|Sigmoid sinus / sigmoid|
-R2 match|Match the bleed with its source.|Extradural haematoma=Middle meningeal artery at the pterion;Subdural haematoma=Bridging veins;Subarachnoid haemorrhage=Berry aneurysm|Emissary vein|
-R1 fill|Which cranial nerve gives most of the sensation of the dura above the tentorium?|Trigeminal nerve / trigeminal / cn v / v / fifth nerve|Below the tentorium it is C2, C3 and the vagus.
+P2 match|Match the bleed with its source.|Extradural haematoma=Middle meningeal artery at the pterion;Subdural haematoma=Bridging veins;Subarachnoid haemorrhage=Berry aneurysm|Emissary vein|
+P1 fill|Which cranial nerve gives most of the sensation of the dura above the tentorium?|Trigeminal nerve / trigeminal / cn v / v / fifth nerve|Below the tentorium it is C2, C3 and the vagus.
 
 @cavern|N|Anatomy|Cavernous sinus|UO|
 ~cavernous sinus
 >A boil on the upper lip is followed by fever, a swollen eye and double vision.
-R3 match|Match the structure with its place.|Internal carotid artery=Inside the sinus;Abducens nerve=Inside the sinus, beside the artery;Oculomotor nerve=Lateral wall|Outside the skull|
-R1 fill|Which nerve is usually affected first?|Abducens nerve / abducens / sixth nerve / cn vi / vi / 6th nerve|
+P3 match|Match the structure with its place.|Internal carotid artery=Inside the sinus;Abducens nerve=Inside the sinus, beside the artery;Oculomotor nerve=Lateral wall|Outside the skull|
+P1 fill|Which nerve is usually affected first?|Abducens nerve / abducens / sixth nerve / cn vi / vi / 6th nerve|
 R1 fill|Which vein connects the face with the sinus?|Superior ophthalmic vein / ophthalmic vein / superior ophthalmic|
 P2 say|Why can infection from the face reach the sinus?|Facial vein joins the ophthalmic veins;These veins have no valves, so blood can run backwards|
 
@@ -78,8 +78,8 @@ P2 say|Why can infection from the face reach the sinus?|Facial vein joins the op
 ~CSF|LP
 >The path of cerebrospinal fluid is shown.
 R4 drag|Name the structures.|Lateral ventricle;Central canal|
-R2 order|Put the path of CSF in order.|Lateral ventricles;Interventricular foramen;Third ventricle;Cerebral aqueduct;Fourth ventricle;Subarachnoid space;Arachnoid granulations|
-R1 fill|At which level is an adult lumbar puncture usually done?|L3-L4 / l4-l5 / l3 l4 / l4 l5 / between l3 and l4 / between l4 and l5|The cord ends at L1 to L2.
+P2 order|Put the path of CSF in order.|Lateral ventricles;Interventricular foramen;Third ventricle;Cerebral aqueduct;Fourth ventricle;Subarachnoid space;Arachnoid granulations|
+P1 fill|At which level is an adult lumbar puncture usually done?|L3-L4 / l4-l5 / l3 l4 / l4 l5 / between l3 and l4 / between l4 and l5|The cord ends at L1 to L2.
 R1 pick|What is the normal CSF pressure lying on the side?|*About 60 to 200 mm of water;5 to 10 mm of water;400 to 500 mm of water;120 to 160 mm of mercury|
 R1 fill|What must you look for in the eyes before a lumbar puncture?|Papilloedema / papilledema / raised intracranial pressure|
 
@@ -95,8 +95,8 @@ P2 say|Why is glucose low in bacterial meningitis?|Bacteria and neutrophils use 
 @pcr|N|Biochemistry|Polymerase chain reaction|U|
 ~PCR
 >Viral DNA from a CSF sample is being copied.
-R3 order|Put the PCR steps in order.|Heat to about 95 °C to separate the strands;Cool to about 55 °C so primers bind;Warm to 72 °C so the enzyme builds new DNA;Repeat 25 to 35 times|
-R2 match|Match the item with its job.|Taq polymerase=Builds DNA and survives heat;Primers=Mark where copying starts;dNTPs=Building blocks of the new strand|Cuts DNA at fixed sites|
+P3 order|Put the PCR steps in order.|Heat to about 95 °C to separate the strands;Cool to about 55 °C so primers bind;Warm to 72 °C so the enzyme builds new DNA;Repeat 25 to 35 times|
+P2 match|Match the item with its job.|Taq polymerase=Builds DNA and survives heat;Primers=Mark where copying starts;dNTPs=Building blocks of the new strand|Cuts DNA at fixed sites|
 R1 fill|What kind of PCR is used for an RNA virus?|Reverse transcriptase PCR / rt-pcr / rt pcr / reverse transcription pcr|
 P1 num|How many copies come from one DNA molecule after 5 cycles?|32;0;|2 multiplied by itself 5 times.
 
@@ -120,9 +120,9 @@ P2 say|What is Weber syndrome?|Third nerve palsy on the side of the lesion;Weakn
 @medmed|N|Anatomy|Medial medullary syndrome|O|
 ~medial medullary
 >A man has weakness of the right arm and leg, and the tongue turns to the left when put out.
-R1 say|Where is the lesion?|Left medial medulla|
-R1 say|Which artery is blocked?|Anterior spinal artery or a branch of the vertebral artery|
-R2 say|Explain each sign.|Pyramid: weakness of the opposite side;Medial lemniscus: loss of vibration and position sense on the opposite side;Hypoglossal nerve: tongue turns to the side of the lesion|
+P1 say|Where is the lesion?|Left medial medulla|
+P1 say|Which artery is blocked?|Anterior spinal artery or a branch of the vertebral artery|
+P2 say|Explain each sign.|Pyramid: weakness of the opposite side;Medial lemniscus: loss of vibration and position sense on the opposite side;Hypoglossal nerve: tongue turns to the side of the lesion|
 P1 say|How is the lateral medullary syndrome different?|PICA or vertebral artery;Vertigo, hoarseness, Horner syndrome;Loss of pain on the same side of the face and opposite side of the body|
 
 @pedst|N|Anatomy|Cerebellar peduncles|U|peduncle
@@ -137,7 +137,7 @@ P1 fill|Which artery supplies the upper surface of the cerebellum?|Superior cere
 ~spinal cord
 >A cross section of the spinal cord is shown.
 R3 drag|Name the parts.|Dorsal root ganglion;Pia mater|
-R2 match|Match the part with its content.|Posterior column=Fine touch, vibration, position;Anterior horn=Lower motor neurones;Lateral horn=Preganglionic sympathetic neurones|Purkinje cells|
+P2 match|Match the part with its content.|Posterior column=Fine touch, vibration, position;Anterior horn=Lower motor neurones;Lateral horn=Preganglionic sympathetic neurones|Purkinje cells|
 R1 pick|Which tract lies nearest the midline in the cervical posterior column?|*Fasciculus gracilis;Fasciculus cuneatus;Lateral spinothalamic tract;Rubrospinal tract|
 P1 fill|Which artery supplies the front two thirds of the cord?|Anterior spinal artery / anterior spinal|
 
@@ -145,24 +145,24 @@ P1 fill|Which artery supplies the front two thirds of the cord?|Anterior spinal 
 ~ascending tracts|tracts functions
 >Two sensory pathways are shown from the body to the cortex.
 R4 drag|Name the parts of the pathways.|Pyramids;Red nucleus|
-R3 match|Match the tract with what it carries.|Dorsal column pathway=Vibration and position;Lateral spinothalamic tract=Pain and temperature;Anterior spinothalamic tract=Crude touch;Spinocerebellar tract=Position sense to the cerebellum|Voluntary movement|
-R1 fill|Where do the dorsal column fibres cross?|Medulla / medulla oblongata|As the internal arcuate fibres.
-R1 fill|Where do the spinothalamic fibres cross: spinal cord or medulla?|Spinal cord / cord|Within one or two segments.
+P3 match|Match the tract with what it carries.|Dorsal column pathway=Vibration and position;Lateral spinothalamic tract=Pain and temperature;Anterior spinothalamic tract=Crude touch;Spinocerebellar tract=Position sense to the cerebellum|Voluntary movement|
+P1 fill|Where do the dorsal column fibres cross?|Medulla / medulla oblongata|As the internal arcuate fibres.
+P1 fill|Where do the spinothalamic fibres cross: spinal cord or medulla?|Spinal cord / cord|Within one or two segments.
 
 @descst|N|Physiology|Descending tracts and motor neurone lesions|U|cst
 ~descending tracts|motor tracts
 >The main motor pathway is shown.
 R4 drag|Name the parts.|Medial lemniscus;Thalamus|
 R3 match|Match the tract with its job.|Lateral corticospinal tract=Skilled movements of the hand;Rubrospinal tract=Flexors of the upper limb;Vestibulospinal tract=Balance and extensors;Tectospinal tract=Head turning to sight and sound|Pain|
-R3 match|Match the sign with the lesion.|Spasticity and brisk reflexes=Upper motor neurone;Wasting and fasciculation=Lower motor neurone|Cerebellum|
-R1 fill|What percentage of fibres crosses at the pyramids: about 10, 50 or 90?|90 / 90% / about 90 / 85-90|
+P3 match|Match the sign with the lesion.|Spasticity and brisk reflexes=Upper motor neurone;Wasting and fasciculation=Lower motor neurone|Cerebellum|
+P1 fill|What percentage of fibres crosses at the pyramids: about 10, 50 or 90?|90 / 90% / about 90 / 85-90|
 
 @brownseq|N|Physiology|Brown-Séquard syndrome|UO|
 ~Brown-Sequard|cord lesion
 >A knife wound has cut the right half of the spinal cord at T8.
-R3 match|Match the loss with the side.|Weakness of the leg=Right side, below the wound;Loss of vibration and position=Right side, below the wound (posterior column);Loss of pain and temperature=Left side, below the wound|Both arms|
-R1 fill|Which tract is cut to cause the loss of pain?|Lateral spinothalamic tract / spinothalamic tract / spinothalamic / lateral spinothalamic|
-R2 say|Name causes of this syndrome.|Stab or gunshot wound;Tumour;Disc prolapse;Multiple sclerosis|
+P3 match|Match the loss with the side.|Weakness of the leg=Right side, below the wound;Loss of vibration and position=Right side, below the wound (posterior column);Loss of pain and temperature=Left side, below the wound|Both arms|
+P1 fill|Which tract is cut to cause the loss of pain?|Lateral spinothalamic tract / spinothalamic tract / spinothalamic / lateral spinothalamic|
+P2 say|Name causes of this syndrome.|Stab or gunshot wound;Tumour;Disc prolapse;Multiple sclerosis|
 P1 say|Why is the loss of pain on the other side?|Spinothalamic fibres cross in the cord soon after they enter|
 
 @painst|N|Physiology|Pain pathways|U|
@@ -176,10 +176,10 @@ P1 fill|Which grey matter around the aqueduct starts pain control?|Periaqueducta
 @spindle|N|Physiology|Muscle spindle, Golgi tendon organ and tendon reflexes|UO|
 ~muscle spindle|ankle jerk|biceps reflex|reflexes
 >The examiner hands you a tendon hammer.
-R2 match|Compare the two receptors.|Muscle spindle=Senses length, lies in parallel;Golgi tendon organ=Senses tension, lies in series|Senses temperature|
+P2 match|Compare the two receptors.|Muscle spindle=Senses length, lies in parallel;Golgi tendon organ=Senses tension, lies in series|Senses temperature|
 R3 match|Match the reflex with its root.|Biceps jerk=C5, C6;Triceps jerk=C7;Knee jerk=L3, L4;Ankle jerk=S1|T10|
-R1 fill|Which fibres bring the signal from the spindle?|Ia / group ia / ia fibres / type ia|
-R2 say|Show how you test the ankle jerk.|Expose and relax the leg, knee bent and turned out;Slightly dorsiflex the foot;Strike the Achilles tendon;Look for plantar flexion and compare sides|
+P1 fill|Which fibres bring the signal from the spindle?|Ia / group ia / ia fibres / type ia|
+P2 say|Show how you test the ankle jerk.|Expose and relax the leg, knee bent and turned out;Slightly dorsiflex the foot;Strike the Achilles tendon;Look for plantar flexion and compare sides|
 P1 fill|What do you ask the patient to do if a reflex is absent?|Jendrassik manoeuvre / clench the teeth / jendrassik / pull the hands apart / reinforcement / jendrassik maneuver|
 
 @corneal|N|Physiology|Corneal reflex|UO|
@@ -203,9 +203,9 @@ P1 fill|Name one disease diagnosed with an EEG.|Epilepsy / seizures|
 @ansst|N|Physiology|Autonomic nervous system|U|
 ~ANS
 >Compare the two parts of the autonomic nervous system.
-R3 match|Match the nerve ending with its transmitter.|All preganglionic fibres=Acetylcholine;Most postganglionic sympathetic fibres=Noradrenaline;Adrenal medulla=Adrenaline into the blood|Dopamine only|
-R3 match|Match the system with its effect.|Sympathetic on the pupil=Dilates it;Parasympathetic on the pupil=Constricts it;Sympathetic on the bronchi=Opens them;Parasympathetic on the heart=Slows it|Stops digestion of fat|
-R1 pick|What is the sympathetic outflow?|*T1 to L2;C1 to C8;S2 to S4;Cranial nerves III, VII, IX, X|
+P3 match|Match the nerve ending with its transmitter.|All preganglionic fibres=Acetylcholine;Most postganglionic sympathetic fibres=Noradrenaline;Adrenal medulla=Adrenaline into the blood|Dopamine only|
+P3 match|Match the system with its effect.|Sympathetic on the pupil=Dilates it;Parasympathetic on the pupil=Constricts it;Sympathetic on the bronchi=Opens them;Parasympathetic on the heart=Slows it|Stops digestion of fat|
+P1 pick|What is the sympathetic outflow?|*T1 to L2;C1 to C8;S2 to S4;Cranial nerves III, VII, IX, X|
 R1 fill|Which cranial nerve carries the parasympathetic fibres for the parotid gland?|Glossopharyngeal nerve / glossopharyngeal / cn ix / ix / ninth nerve|They relay in the otic ganglion.
 
 @glia|N|Histology|Neuroglia|U|
@@ -220,7 +220,7 @@ P1 fill|Which glial cell loses its myelin in multiple sclerosis?|Oligodendrocyte
 >The inner surface of the brain is shown.
 P3 drag|Name the structures.|Pineal gland;Fornix|
 R3 match|Match the fibre type with an example.|Commissural=Corpus callosum;Association=Superior longitudinal fasciculus;Projection=Internal capsule|Optic nerve|
-R1 fill|Which part of the internal capsule carries fibres for the head and neck?|Genu|
+P1 fill|Which part of the internal capsule carries fibres for the head and neck?|Genu|
 R1 pick|Which arteries often bleed into the internal capsule in high blood pressure?|*Lenticulostriate branches of the middle cerebral artery;Middle meningeal artery;Superior cerebellar artery;Anterior spinal artery|
 P1 fill|Damage to which limbic structure stops new memories forming?|Hippocampus|
 
@@ -234,18 +234,18 @@ P1 fill|Which repeated triplet is found in Huntington disease?|CAG|
 @serot|N|Biochemistry|Depression and serotonin|O|
 ~depression
 >A student has had low mood, poor sleep and no interest in work for two months.
-R1 say|What is the likely diagnosis?|Depression|
-R1 say|Which transmitters are low?|Serotonin;Noradrenaline;Dopamine|
+P1 say|What is the likely diagnosis?|Depression|
+P1 say|Which transmitters are low?|Serotonin;Noradrenaline;Dopamine|
 R1 say|From which amino acid is serotonin made?|Tryptophan|
-R1 say|Which hormone is made from serotonin?|Melatonin|
-R1 say|Give examples of excitatory and inhibitory transmitters.|Excitatory: glutamate;Inhibitory: GABA, glycine|
+P1 say|Which hormone is made from serotonin?|Melatonin|
+P1 say|Give examples of excitatory and inhibitory transmitters.|Excitatory: glutamate;Inhibitory: GABA, glycine|
 P1 say|How do SSRIs work?|Block the reuptake of serotonin;More stays in the synapse|
 
 @thermo|N|Physiology|Body temperature|O|
 ~thermometer
 >A clinical thermometer is on the table.
 R1 say|Where can you measure the temperature, and which site is closest to core?|Mouth, armpit, ear, rectum;Rectal is closest to core|
-R1 say|What is the normal temperature?|About 37 °C by mouth (36.5 to 37.5)|
+P1 say|What is the normal temperature?|About 37 °C by mouth (36.5 to 37.5)|
 R1 say|Where is the temperature centre?|Hypothalamus, preoptic area|
 R2 say|How does the body lose heat?|Radiation;Conduction;Convection;Evaporation|
 R1 say|How does fever start?|Pyrogens raise prostaglandin E2 in the hypothalamus;The set point goes up|
@@ -254,17 +254,17 @@ P1 say|Why does heat stroke differ from fever?|The set point is normal;Heat loss
 @cyan|N|Biochemistry|Cyanide and the electron transport chain|O|
 ~cyanide
 >A worker is brought unconscious from a factory fire. The breath smells of bitter almonds.
-R1 say|Which poison is likely?|Cyanide|
+P1 say|Which poison is likely?|Cyanide|
 R1 say|Which complex does it block?|Complex IV, cytochrome c oxidase;It binds the ferric iron|
 R1 say|How many ATP come from one NADH and one FADH2?|NADH 2.5;FADH2 1.5|
-R1 say|Where is the chain found?|Inner mitochondrial membrane|
+P1 say|Where is the chain found?|Inner mitochondrial membrane|
 P1 say|Name an antidote.|Hydroxocobalamin;Or nitrite with thiosulfate|
 
 @xero|N|Biochemistry|Xeroderma pigmentosum and DNA repair|O|
 ~xeroderma
 >A child has many freckles and skin cancers after little sun.
-R1 say|What is the diagnosis and how is it inherited?|Xeroderma pigmentosum;Autosomal recessive|
-R1 say|Which repair system is defective?|Nucleotide excision repair|
-R1 say|What does ultraviolet light do to DNA?|Makes pyrimidine (thymine) dimers|
+P1 say|What is the diagnosis and how is it inherited?|Xeroderma pigmentosum;Autosomal recessive|
+P1 say|Which repair system is defective?|Nucleotide excision repair|
+P1 say|What does ultraviolet light do to DNA?|Makes pyrimidine (thymine) dimers|
 R1 say|What charge do histones have and why?|Positive;Rich in lysine and arginine|
 P1 say|How is the child protected?|Avoid sunlight;Sunscreen and covering clothes;Regular skin checks|

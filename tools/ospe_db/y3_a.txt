@@ -2,8 +2,8 @@
 @screen|A|Community Medicine|Screening test: 2 by 2 table|U|
 ~sensitivity.specificity|screening terms
 >A new test is tried on 200 people. Of 100 with the disease, 95 test positive. Of 100 without it, 80 test negative.
-R1 num|What is the sensitivity in percent?|95;0;%|95 of 100 people with the disease.
-R1 num|What is the specificity in percent?|80;0;%|80 of 100 people without the disease.
+P1 num|What is the sensitivity in percent?|95;0;%|95 of 100 people with the disease.
+P1 num|What is the specificity in percent?|80;0;%|80 of 100 people without the disease.
 P1 num|How many false positives are there?|20;0;|
 P1 num|What is the positive predictive value in percent?|82.6;0.7;%|95 divided by 115.
 R3 match|Match the term with its meaning.|Sensitivity=Finds those who have the disease;Specificity=Clears those who do not have it;Reliability=Same result when repeated;Acceptability=People agree to take it|Number of new cases|
@@ -11,41 +11,41 @@ R3 match|Match the term with its meaning.|Sensitivity=Finds those who have the d
 @incid|A|Community Medicine|Incidence and prevalence|U|
 ~prevalence.incidence
 >A town has 10,000 people. On 1 January 200 have diabetes. During the year 98 more people get it.
-R1 num|What is the prevalence on 1 January, in percent?|2;0;%|200 of 10,000.
-R2 num|What is the incidence for the year, per 1000 people at risk?|10;0.1;per 1000|98 of the 9,800 who were free of it.
+P1 num|What is the prevalence on 1 January, in percent?|2;0;%|200 of 10,000.
+P2 num|What is the incidence for the year, per 1000 people at risk?|10;0.1;per 1000|98 of the 9,800 who were free of it.
 P1 fill|Which one rises when a treatment lengthens life without cure?|Prevalence|
 P1 fill|Which one is used to look for causes?|Incidence|
 
 @iceberg|A|Community Medicine|Iceberg of disease|O|
 ~iceberg|surveillance.screening
 >The examiner draws an iceberg floating in water.
-R1 say|What does the tip stand for?|Cases that the doctor sees;Clinical cases|
-R1 say|What does the part under water stand for?|Undiagnosed, mild, carrier and latent cases|
-R1 say|Give diseases that show this well, and one that does not.|High blood pressure, diabetes, polio;Not: rabies, tetanus|
-R1 say|What is screening?|Looking for unrecognised disease in people who seem healthy;By quick tests|
+P1 say|What does the tip stand for?|Cases that the doctor sees;Clinical cases|
+P1 say|What does the part under water stand for?|Undiagnosed, mild, carrier and latent cases|
+P1 say|Give diseases that show this well, and one that does not.|High blood pressure, diabetes, polio;Not: rabies, tetanus|
+P1 say|What is screening?|Looking for unrecognised disease in people who seem healthy;By quick tests|
 P2 say|What makes a disease good for screening?|Important health problem;Known early stage;Good, safe, acceptable test;Treatment exists;Cost is fair|
 
 @prevlev|A|Community Medicine|Levels of prevention|UO|
 ~levels of prevention|prevention
 >Match each action with its level.
-R4 match|Match the action with the level.|Stopping children from starting to smoke=Primordial;Vaccine or helmet=Primary;Pap smear=Secondary;Physiotherapy after a stroke=Tertiary|No prevention|
-R2 match|Match the level with its mode of action.|Primary=Health promotion and specific protection;Secondary=Early diagnosis and treatment;Tertiary=Limiting disability and rehabilitation|Burial|
-R1 fill|Iodised salt is which mode of primary prevention: health promotion or specific protection?|Specific protection|
+P4 match|Match the action with the level.|Stopping children from starting to smoke=Primordial;Vaccine or helmet=Primary;Pap smear=Secondary;Physiotherapy after a stroke=Tertiary|No prevention|
+P2 match|Match the level with its mode of action.|Primary=Health promotion and specific protection;Secondary=Early diagnosis and treatment;Tertiary=Limiting disability and rehabilitation|Burial|
+P1 fill|Iodised salt is which mode of primary prevention: health promotion or specific protection?|Specific protection|
 
 @phc|A|Community Medicine|Primary health care|O|
 ~primary health care|health system
 >The examiner asks about the Alma-Ata declaration.
-R1 say|What is primary health care and when was it declared?|Essential care for all, near home, at a cost people can pay;Alma-Ata, 1978|
+P1 say|What is primary health care and when was it declared?|Essential care for all, near home, at a cost people can pay;Alma-Ata, 1978|
 R1 say|Name its principles.|Equity;Community participation;Working between sectors;Right technology|
-R2 say|Name its elements.|Health education;Food and nutrition;Safe water and sanitation;Mother and child care;Vaccination;Local diseases;Common illnesses and injuries;Essential drugs|
+P2 say|Name its elements.|Health education;Food and nutrition;Safe water and sanitation;Mother and child care;Vaccination;Local diseases;Common illnesses and injuries;Essential drugs|
 R1 say|What does GOBI-FFF stand for?|Growth monitoring, Oral rehydration, Breast feeding, Immunisation;Female education, Family planning, Food supplements|
 P1 say|How is equity different from equality?|Equality: same share for all;Equity: share according to need|
 
 @pqli|A|Community Medicine|Determinants of health and PQLI|O|
 ~determinants
 >Two countries with the same income have very different health.
-R2 say|What decides the health of people?|Genes;Behaviour;Environment;Income and education;Health services|
-R1 say|What are the three parts of PQLI?|Infant mortality;Life expectancy at age one;Literacy|
+P2 say|What decides the health of people?|Genes;Behaviour;Environment;Income and education;Health services|
+P1 say|What are the three parts of PQLI?|Infant mortality;Life expectancy at age one;Literacy|
 P1 say|What are the parts of the Human Development Index?|Life expectancy at birth;Education;Income per person|
 P1 say|Which indicator is the most sensitive for a country's health?|Infant mortality rate|
 
@@ -68,8 +68,8 @@ P1 fill|What is used on bed nets against mosquitoes?|Permethrin / insecticide / 
 @epi|A|Community Medicine|EPI vaccines|U|
 ~EPI|vaccine
 >A mother brings her baby to the EPI centre.
-R3 match|Match the vaccine with its route.|BCG=Intradermal;Oral polio=Drops by mouth;Pentavalent=Intramuscular;Measles-rubella=Subcutaneous|Intravenous|
-R3 match|Match the vaccine with its type.|BCG=Live bacteria;Oral polio=Live virus;Injected polio=Killed virus;Tetanus=Toxoid;Hepatitis B=Recombinant protein|Antibody|
+P3 match|Match the vaccine with its route.|BCG=Intradermal;Oral polio=Drops by mouth;Pentavalent=Intramuscular;Measles-rubella=Subcutaneous|Intravenous|
+P3 match|Match the vaccine with its type.|BCG=Live bacteria;Oral polio=Live virus;Injected polio=Killed virus;Tetanus=Toxoid;Hepatitis B=Recombinant protein|Antibody|
 R1 fill|Which vaccines are given at birth in Pakistan? Name one.|BCG / opv / opv 0 / hepatitis b / oral polio / polio|
 P1 fill|What temperature must most vaccines be kept at, in °C?|2 to 8 / 2-8 / 2 - 8 / +2 to +8|
 P1 fill|Which vaccines are damaged by freezing: live ones or toxoids?|Toxoids / toxoid|
@@ -77,10 +77,10 @@ P1 fill|Which vaccines are damaged by freezing: live ones or toxoids?|Toxoids / 
 @health2|A|Community Medicine|Reservoir, host and carrier|O|
 ~reservoirs?|disease causation
 >A cook who feels well is the source of a typhoid outbreak.
-R1 say|What is this cook called?|Carrier;Sheds the germ without symptoms|
-R1 say|Name the types of carrier.|Incubatory;Convalescent;Healthy;Chronic|
-R1 say|What is a reservoir? Give the three types.|Where the germ lives and multiplies;Human, animal, soil or other non-living|
-R1 say|What is the difference between definitive and intermediate host?|Definitive: sexual or adult stage;Intermediate: asexual or larval stage|
+P1 say|What is this cook called?|Carrier;Sheds the germ without symptoms|
+P1 say|Name the types of carrier.|Incubatory;Convalescent;Healthy;Chronic|
+P1 say|What is a reservoir? Give the three types.|Where the germ lives and multiplies;Human, animal, soil or other non-living|
+P1 say|What is the difference between definitive and intermediate host?|Definitive: sexual or adult stage;Intermediate: asexual or larval stage|
 P1 say|Who is the definitive host in malaria?|The Anopheles mosquito|
 
 @sterm|A|Microbiology|Sterilisation and disinfection|U|
@@ -88,7 +88,7 @@ P1 say|Who is the definitive host in malaria?|The Anopheles mosquito|
 >Choose the right method for each item.
 R4 match|Match the item with the method.|Surgical instruments and linen=Autoclave;Glassware and oils=Hot air oven;Heat-sensitive plastic tubes=Ethylene oxide;Serum and antibiotic solutions=Filtration;Endoscopes=Glutaraldehyde|Pasteurisation|
 R2 match|Match the chemical with its use.|70% alcohol=Skin and hand rub;Hypochlorite=Blood spills;Lysol=Floors|Drinking|
-R1 fill|What does sterilisation kill that disinfection may not?|Spores / bacterial spores / endospores|
+P1 fill|What does sterilisation kill that disinfection may not?|Spores / bacterial spores / endospores|
 P1 num|At what temperature in °C is a hot air oven run for two hours?|160;0;°C|
 
 @filters|A|Microbiology|Filters|U|hepa
@@ -102,10 +102,10 @@ P1 num|What pore size in micrometres makes a liquid free of bacteria?|0.22;0.02;
 @media|A|Microbiology|Culture media|UO|betahaem
 ~culture media|MacConkey|agars|haemolysis
 >Bacteria grow on two plates of red agar.
-R1 fill|Name this medium.|Blood agar|
+P1 fill|Name this medium.|Blood agar|
 R1 fill|What is the clear zone around the colonies called?|Beta haemolysis / beta hemolysis / beta / complete haemolysis|
 R3 match|Match the medium with its use.|MacConkey agar=Lactose fermenters turn pink;Chocolate agar=Haemophilus and Neisseria;Lowenstein-Jensen=Mycobacterium tuberculosis;Amies medium=Transport of swabs|Growth of viruses|
-R1 fill|Give one organism that is pink on MacConkey agar.|E. coli / escherichia coli / klebsiella / e coli|
+P1 fill|Give one organism that is pink on MacConkey agar.|E. coli / escherichia coli / klebsiella / e coli|
 P1 fill|Which substance in MacConkey agar stops Gram-positive bacteria?|Bile salts / crystal violet / bile salt|
 
 @staph|A|Microbiology|Staphylococcus aureus|UO|staphsem
@@ -128,7 +128,7 @@ P1 fill|Which staphylococcus gives the yellow colour?|Staphylococcus aureus / au
 @strepd|A|Microbiology|Telling cocci apart|UO|strep
 ~Gram positive cocci|Gram cocci|bacitracin|optochin
 >A Gram-stained smear is shown.
-R1 fill|How are these cocci arranged?|Chains / in chains|
+P1 fill|How are these cocci arranged?|Chains / in chains|
 R4 match|Match the coccus with its key test.|Streptococcus pyogenes=Bacitracin sensitive;Streptococcus pneumoniae=Optochin sensitive;Streptococcus agalactiae=CAMP positive;Staphylococcus saprophyticus=Novobiocin resistant|Oxidase positive|
 R1 fill|Is Streptococcus catalase positive or negative?|Negative|
 P1 fill|Which disease of the heart may follow throat infection by group A streptococcus?|Rheumatic fever / acute rheumatic fever / rheumatic heart disease|
@@ -137,17 +137,17 @@ P1 fill|Which disease of the heart may follow throat infection by group A strept
 ~antibiotic sensitivity
 >A plate with bacteria and paper discs is on the table.
 R1 say|Name the method and the medium.|Kirby-Bauer disc diffusion;Mueller-Hinton agar|
-R1 say|What is the clear ring called and how is it read?|Zone of inhibition;Measured in mm and compared with a table|
-R1 say|What is the MIC?|Lowest concentration that stops visible growth|
+P1 say|What is the clear ring called and how is it read?|Zone of inhibition;Measured in mm and compared with a table|
+P1 say|What is the MIC?|Lowest concentration that stops visible growth|
 P1 say|What is the MBC?|Lowest concentration that kills 99.9 percent|
 P1 say|Which strip gives the MIC on a plate?|E-test|
 
 @tsi|A|Microbiology|Triple sugar iron agar|O|
 ~TSI
 >A slant tube is yellow at the bottom, red on the slope and has black in the middle.
-R1 say|Name the medium and its three sugars.|Triple sugar iron agar;Glucose, lactose, sucrose|
-R1 say|What does the yellow bottom with a red slope mean?|Only glucose was fermented|
-R1 say|What does the black colour mean?|Hydrogen sulphide was made|
+P1 say|Name the medium and its three sugars.|Triple sugar iron agar;Glucose, lactose, sucrose|
+P1 say|What does the yellow bottom with a red slope mean?|Only glucose was fermented|
+P1 say|What does the black colour mean?|Hydrogen sulphide was made|
 R1 say|Which organisms do this?|Salmonella;Proteus|
 P1 say|What do cracks in the agar mean?|Gas was made|
 
@@ -164,7 +164,7 @@ R1 fill|Dark urine from massive haemolysis in malaria is called what?|Blackwater
 ~leishmania
 >A bone marrow smear is shown.
 R1 fill|What are the small bodies inside the cell called?|LD bodies / amastigotes / leishman-donovan bodies / amastigote / leishman donovan bodies|
-R1 fill|In which human cell do they live?|Macrophage / macrophages|
+P1 fill|In which human cell do they live?|Macrophage / macrophages|
 R1 fill|Which insect spreads it?|Sandfly / phlebotomus / sand fly|
 R1 fill|Which stage is injected by the insect?|Promastigote / promastigotes|
 P2 match|Match the species with the disease.|Leishmania donovani=Kala-azar;Leishmania tropica=Skin ulcer;Leishmania braziliensis=Nose and mouth disease|Malaria|
@@ -191,7 +191,7 @@ P1 fill|Which lung infection by a fungus is typical in AIDS?|Pneumocystis pneumo
 ~dengue|chikungunya
 >A patient from Karachi has had high fever, pain behind the eyes and this rash.
 R1 fill|What is the likely diagnosis?|Dengue / dengue fever|
-R1 fill|Which mosquito spreads it?|Aedes aegypti / aedes|
+P1 fill|Which mosquito spreads it?|Aedes aegypti / aedes|
 R1 fill|Which antigen is found in the first five days?|NS1 / ns1 antigen|
 R1 fill|Which blood cell count falls?|Platelets / platelet / platelet count / thrombocytes|
 R2 match|Match the infection with its clue.|Chikungunya=Severe joint pain that lasts;Yellow fever=Jaundice and black vomit;Dengue shock=Plasma leak and rising haematocrit|Stiff jaw|
@@ -200,17 +200,17 @@ P1 fill|Which common painkiller must not be given?|Aspirin / nsaids / ibuprofen|
 @giard|A|Microbiology|Faeco-oral germs and arboviruses|O|
 ~arboviruses|faeco-oral
 >A child has watery diarrhoea after drinking tanker water.
-R1 say|Name germs that spread by the faeco-oral route.|Hepatitis A and E;Polio;Typhoid and cholera;Entamoeba and Giardia|
-R1 say|What is an arbovirus? Give examples.|Virus spread by insects;Dengue, yellow fever, Japanese encephalitis, Crimean-Congo fever|
-R1 say|What is a spore, and which bacteria make it?|Resting form that survives heat;Bacillus and Clostridium|
+P1 say|Name germs that spread by the faeco-oral route.|Hepatitis A and E;Polio;Typhoid and cholera;Entamoeba and Giardia|
+P1 say|What is an arbovirus? Give examples.|Virus spread by insects;Dengue, yellow fever, Japanese encephalitis, Crimean-Congo fever|
+P1 say|What is a spore, and which bacteria make it?|Resting form that survives heat;Bacillus and Clostridium|
 P1 say|How do you make water safe at home?|Boil it;Chlorine;Filter;Sunlight in a clear bottle|
 
 @anthr|A|Microbiology|Anthrax bacillus|O|anthrax
 ~anthrax
 >A wool worker has this painless sore on the skin.
-R1 say|What is the shape and Gram reaction of Bacillus anthracis?|Large Gram-positive rods;Chains like bamboo|
+P1 say|What is the shape and Gram reaction of Bacillus anthracis?|Large Gram-positive rods;Chains like bamboo|
 R1 say|What is special about its capsule?|Made of protein: poly-D-glutamic acid|
-R1 say|What does the skin lesion look like?|Painless ulcer with a black scab|
+P1 say|What does the skin lesion look like?|Painless ulcer with a black scab|
 P1 say|Who is at risk?|People who work with animals, hides and wool|
 P1 say|Name the treatment.|Ciprofloxacin or doxycycline|
 
@@ -219,50 +219,50 @@ P1 say|Name the treatment.|Ciprofloxacin or doxycycline|
 >A section of lung is shown.
 R3 match|Match the part of the granuloma with its description.|Epithelioid cell=Changed macrophage;Langhans giant cell=Nuclei in a horseshoe;Centre=Caseous necrosis;Rim=Lymphocytes|Neutrophil abscess|
 R1 fill|Which cytokine made by Th1 cells is the key to its formation?|Interferon gamma / ifn-gamma / ifn gamma / ifn-γ / interferon-gamma|
-R1 fill|Which type of hypersensitivity is it?|Type IV / 4 / iv / type 4 / delayed|
+P1 fill|Which type of hypersensitivity is it?|Type IV / 4 / iv / type 4 / delayed|
 P2 match|Match the disease with its granuloma.|Tuberculosis=Caseating;Sarcoidosis=Non-caseating;Suture=Foreign body type|Never has a granuloma|
 P1 fill|Which cytokine must work to keep the granuloma, so its blockers can wake up tuberculosis?|TNF / tnf-alpha / tnf alpha / tnf-α / tumour necrosis factor|
 
 @pigm|A|Pathology|Pigments and calcification|O|
 ~pigments|calcification
 >Two slides show brown pigment in cells and blue deposits in a valve.
-R1 say|Name pigments found in cells.|Lipofuscin (wear and tear);Haemosiderin;Melanin;Carbon|
-R1 say|Which stain shows iron?|Prussian blue (Perls)|
-R2 say|What are the two types of calcification?|Dystrophic: dead tissue, normal calcium;Metastatic: normal tissue, high calcium|
+P1 say|Name pigments found in cells.|Lipofuscin (wear and tear);Haemosiderin;Melanin;Carbon|
+P1 say|Which stain shows iron?|Prussian blue (Perls)|
+P2 say|What are the two types of calcification?|Dystrophic: dead tissue, normal calcium;Metastatic: normal tissue, high calcium|
 P1 say|Give an example of each.|Dystrophic: old tuberculosis, aortic valve;Metastatic: hyperparathyroidism|
 
 @neop|A|Pathology|Neoplasia|O|
 ~neoplasia
 >The examiner asks how benign and malignant tumours differ.
-R2 say|How do they differ?|Differentiation;Rate of growth;Local invasion;Metastasis|
-R1 say|What is the most certain sign of malignancy?|Metastasis|
-R1 say|What is anaplasia?|Lack of differentiation;Large dark nuclei, odd mitoses, pleomorphism|
-R1 say|Name the ways of spread.|Lymph;Blood;Across body cavities|
+P2 say|How do they differ?|Differentiation;Rate of growth;Local invasion;Metastasis|
+P1 say|What is the most certain sign of malignancy?|Metastasis|
+P1 say|What is anaplasia?|Lack of differentiation;Large dark nuclei, odd mitoses, pleomorphism|
+P1 say|Name the ways of spread.|Lymph;Blood;Across body cavities|
 P1 say|How are grade and stage different?|Grade: how the cells look;Stage: how far it has spread (TNM)|
 
 @gangr|A|Pathology|Gangrene|U|y5/dry_gangrene
 ~gangrene
 >The foot of a patient with blocked arteries is shown.
 R1 fill|Is this dry or wet gangrene?|Dry / dry gangrene|
-R1 fill|Which necrosis is seen in dry gangrene?|Coagulative / coagulative necrosis|
+P1 fill|Which necrosis is seen in dry gangrene?|Coagulative / coagulative necrosis|
 R2 match|Compare the two.|Dry gangrene=Arteries blocked, clear line, slow spread;Wet gangrene=Infection, no clear line, foul smell|Never needs surgery|
 P1 fill|Which organism causes gas gangrene?|Clostridium perfringens / c perfringens / clostridium|
 
 @gravid|A|Pathology|Fat and fibrinoid necrosis|O|
 ~fat necrosis|fibrinoid
 >Chalky white spots are seen around the pancreas at operation.
-R1 say|What are they?|Fat necrosis;Fatty acids joined with calcium (saponification)|
-R1 say|Which enzyme causes this?|Pancreatic lipase|
-R1 say|Where else is fat necrosis seen?|Breast after an injury|
-R1 say|Where is fibrinoid necrosis seen?|Vessel walls;Malignant hypertension, vasculitis|
+P1 say|What are they?|Fat necrosis;Fatty acids joined with calcium (saponification)|
+P1 say|Which enzyme causes this?|Pancreatic lipase|
+P1 say|Where else is fat necrosis seen?|Breast after an injury|
+P1 say|Where is fibrinoid necrosis seen?|Vessel walls;Malignant hypertension, vasculitis|
 P1 say|Which blood tests rise in acute pancreatitis?|Lipase;Amylase|
 
 @paras|A|Pharmacology|Cholinergic drugs|UO|
 ~cholinergic drugs|acetylcholine|parasympathomimetics|edrophonium
 >Match the drugs that act like acetylcholine.
-R4 match|Match the drug with its use.|Pilocarpine=Acute glaucoma;Neostigmine=Myasthenia and reversal of muscle block;Bethanechol=Urine retention after surgery;Donepezil=Alzheimer disease;Physostigmine=Atropine poisoning|Asthma|
+P4 match|Match the drug with its use.|Pilocarpine=Acute glaucoma;Neostigmine=Myasthenia and reversal of muscle block;Bethanechol=Urine retention after surgery;Donepezil=Alzheimer disease;Physostigmine=Atropine poisoning|Asthma|
 R1 fill|Which short-acting drug was used to test for myasthenia gravis?|Edrophonium / tensilon|
-R2 match|Match the receptor with its place.|M2=Heart;M3=Glands and smooth muscle;Nn=Autonomic ganglia;Nm=Neuromuscular junction|Bone|
+P2 match|Match the receptor with its place.|M2=Heart;M3=Glands and smooth muscle;Nn=Autonomic ganglia;Nm=Neuromuscular junction|Bone|
 P1 fill|Which patients must not get these drugs: asthma or constipation?|Asthma|
 
 @atrop|A|Pharmacology|Atropine and the eye|UO|mydri
@@ -270,25 +270,25 @@ P1 fill|Which patients must not get these drugs: asthma or constipation?|Asthma|
 >The pupils of a patient after eye drops are shown.
 R1 fill|What is this change of the pupil called?|Mydriasis / dilated pupils / dilatation|
 R3 match|Match the drug with its use.|Ipratropium=COPD and asthma;Benztropine=Parkinsonism;Tropicamide=Eye examination;Hyoscine=Motion sickness|High blood sugar|
-R1 fill|Which drug makes the pupil dilate without loss of near focus: atropine or phenylephrine?|Phenylephrine|
-R1 say|What are the signs of atropine poisoning?|Dry mouth and hot, red skin;Dilated pupils;Fast heart;Confusion;Urine retention|
+P1 fill|Which drug makes the pupil dilate without loss of near focus: atropine or phenylephrine?|Phenylephrine|
+P1 say|What are the signs of atropine poisoning?|Dry mouth and hot, red skin;Dilated pupils;Fast heart;Confusion;Urine retention|
 P1 fill|In which eye disease is atropine dangerous?|Glaucoma / angle closure glaucoma / closed angle glaucoma / narrow angle glaucoma|
 
 @sympa|A|Pharmacology|Sympathomimetics|O|
 ~sympathomimetics|dobutamine
 >A patient in shock after a bee sting is brought in.
-R1 say|Which drug do you give, and by which route?|Adrenaline;Intramuscular, 0.5 mg of 1 in 1000|
-R1 say|Which receptors does it act on?|Alpha 1, beta 1, beta 2|
+P1 say|Which drug do you give, and by which route?|Adrenaline;Intramuscular, 0.5 mg of 1 in 1000|
+P1 say|Which receptors does it act on?|Alpha 1, beta 1, beta 2|
 R1 say|Which drug is chosen in septic shock?|Noradrenaline|
 R1 say|Which drug is used in cardiogenic shock?|Dobutamine;Beta 1 agonist|
-R1 say|Which beta 2 agonists relax the uterus?|Terbutaline;Ritodrine|
+P1 say|Which beta 2 agonists relax the uterus?|Terbutaline;Ritodrine|
 P1 say|Why is adrenaline mixed with a local anaesthetic?|Narrows vessels;The anaesthetic stays longer|
 
 @betab|A|Pharmacology|Beta blockers|O|
 ~beta blockers
 >A patient takes propranolol for shaking hands.
 R1 say|What does propranolol block?|Beta 1 and beta 2 receptors|
-R1 say|Name selective beta 1 blockers.|Atenolol;Metoprolol;Bisoprolol|
+P1 say|Name selective beta 1 blockers.|Atenolol;Metoprolol;Bisoprolol|
 R1 say|Which one is used as eye drops in glaucoma and how does it work?|Timolol;Less aqueous humour is made|
 R1 say|Who should not take propranolol?|Asthma;Slow heart or heart block;Care in diabetes: hides signs of low sugar|
 P1 say|Why must it not be stopped suddenly?|Rebound angina and high blood pressure|
@@ -297,15 +297,15 @@ P1 say|Why must it not be stopped suddenly?|Rebound angina and high blood pressu
 ~NM blockers|NMB|ganglion blockers|succinylcholine
 >A patient is given a drug to relax the muscles before intubation.
 R1 say|Name the two groups of muscle relaxants with an example.|Depolarising: succinylcholine;Non-depolarising: atracurium, rocuronium|
-R1 say|Which drug reverses the non-depolarising group?|Neostigmine with atropine;Sugammadex for rocuronium|
-R1 say|What are the dangers of succinylcholine?|High potassium;Malignant hyperthermia;Long apnoea if pseudocholinesterase is lacking|
+P1 say|Which drug reverses the non-depolarising group?|Neostigmine with atropine;Sugammadex for rocuronium|
+P1 say|What are the dangers of succinylcholine?|High potassium;Malignant hyperthermia;Long apnoea if pseudocholinesterase is lacking|
 P1 say|What is given for malignant hyperthermia?|Dantrolene|
-R1 say|Name a ganglion blocker.|Hexamethonium;Trimethaphan|
+P1 say|Name a ganglion blocker.|Hexamethonium;Trimethaphan|
 
 @routes|A|Pharmacology|Drug routes and kinetics|UO|
 ~routes match|drug routes|bioavailability
 >Compare the ways of giving a drug.
-R3 match|Match the route with its feature.|Intravenous=Bioavailability 100 percent;Oral=First pass through the liver;Sublingual=Avoids the liver at first, quick;Intradermal=Tests and BCG|Cannot be absorbed|
+P3 match|Match the route with its feature.|Intravenous=Bioavailability 100 percent;Oral=First pass through the liver;Sublingual=Avoids the liver at first, quick;Intradermal=Tests and BCG|Cannot be absorbed|
 R1 fill|Which area on the graph of plasma level against time shows bioavailability?|Area under the curve / auc|
 R1 num|A drug gives an AUC of 60 by mouth and 80 by vein at the same dose. What is its bioavailability in percent?|75;0;%|
 R2 match|Match the kinetics with its meaning.|First order=A constant fraction is removed per hour;Zero order=A constant amount is removed per hour|Nothing is removed|
@@ -314,8 +314,8 @@ P1 num|After how many half-lives is about 94 percent of a drug gone?|4;0;|
 @rx|A|Pharmacology|Writing a prescription|U|
 ~prescription|TI, Rx
 >Read the Latin short forms on a prescription.
-R4 match|Match the short form with its meaning.|b.d.=Twice a day;t.d.s.=Three times a day;h.s.=At bedtime;p.o.=By mouth;s.o.s.=If needed;stat=At once|Never|
-R1 fill|What does the sign Rx mean?|Take / recipe / you take / take thou|
+P4 match|Match the short form with its meaning.|b.d.=Twice a day;t.d.s.=Three times a day;h.s.=At bedtime;p.o.=By mouth;s.o.s.=If needed;stat=At once|Never|
+P1 fill|What does the sign Rx mean?|Take / recipe / you take / take thou|
 P2 say|Name the parts of a prescription.|Doctor's name and date;Patient's name, age and weight;Rx sign, drug, strength and form;Dose, times and duration;Signature|
 P1 num|A child of 12 kg needs 15 mg/kg of paracetamol per dose. How many mg is one dose?|180;0;mg|
 
@@ -324,32 +324,32 @@ P1 num|A child of 12 kg needs 15 mg/kg of paracetamol per dose. How many mg is o
 >Drugs that act on the bacterial ribosome are shown. The names are hidden.
 R3 match|Match the drug with its target.|Aminoglycosides=30S, misreading;Tetracyclines=30S, block tRNA;Macrolides=50S, block movement;Chloramphenicol=50S, block peptide bond|Cell wall|
 R3 match|Match the drug with its adverse effect.|Tetracycline=Stained teeth;Aminoglycoside=Damage to ear and kidney;Chloramphenicol=Grey baby and aplastic anaemia;Linezolid=Low platelets;Erythromycin=Long QT|Cough|
-R1 fill|Name one antibiotic group that is safe in pregnancy.|Penicillins / cephalosporins / penicillin / beta lactams / beta-lactams|
+P1 fill|Name one antibiotic group that is safe in pregnancy.|Penicillins / cephalosporins / penicillin / beta lactams / beta-lactams|
 P1 fill|Why does the grey baby syndrome occur: which liver enzyme is immature?|Glucuronyl transferase / udp-glucuronyl transferase / glucuronyltransferase|
 
 @antiv|A|Pharmacology|Antiviral drugs|U|
 ~antiviral
 >Match the antiviral drugs.
-R4 match|Match the drug with its target.|Aciclovir=Viral DNA polymerase, herpes;Oseltamivir=Neuraminidase, influenza;Zidovudine=Reverse transcriptase, HIV;Atazanavir=Protease, HIV;Sofosbuvir=NS5B polymerase, hepatitis C|Bacterial wall|
+P4 match|Match the drug with its target.|Aciclovir=Viral DNA polymerase, herpes;Oseltamivir=Neuraminidase, influenza;Zidovudine=Reverse transcriptase, HIV;Atazanavir=Protease, HIV;Sofosbuvir=NS5B polymerase, hepatitis C|Bacterial wall|
 P1 fill|Which viral enzyme turns aciclovir into its active form?|Thymidine kinase|
 P1 fill|What is the main adverse effect of zidovudine on the blood?|Anaemia / bone marrow suppression / anemia / marrow suppression|
 
 @antim|A|Pharmacology|Antimalarial drugs|U|
 ~antimalarial
 >A patient has malaria due to Plasmodium vivax.
-R1 fill|Which drug kills the sleeping forms in the liver?|Primaquine / tafenoquine|
-R1 fill|Which enzyme must be tested before it is given?|G6PD / glucose-6-phosphate dehydrogenase|
-R3 match|Match the drug with its adverse effect.|Quinine=Cinchonism: ringing ears, headache;Chloroquine=Damage to the retina;Mefloquine=Bad dreams and fits;Primaquine=Haemolysis|Grey baby|
-R1 fill|Which drug is given by vein in severe malaria?|Artesunate|
+P1 fill|Which drug kills the sleeping forms in the liver?|Primaquine / tafenoquine|
+P1 fill|Which enzyme must be tested before it is given?|G6PD / glucose-6-phosphate dehydrogenase|
+P3 match|Match the drug with its adverse effect.|Quinine=Cinchonism: ringing ears, headache;Chloroquine=Damage to the retina;Mefloquine=Bad dreams and fits;Primaquine=Haemolysis|Grey baby|
+P1 fill|Which drug is given by vein in severe malaria?|Artesunate|
 P1 fill|What does ACT stand for?|Artemisinin-based combination therapy / artemisinin combination therapy|
 
 @antid|A|Forensic Medicine|Antidotes and gastric lavage|UO|
 ~antidote|gastric lavage|lavage|kerosene
 >Four poisoned patients arrive together.
-R4 match|Match the poison with its antidote.|Paracetamol=N-acetylcysteine;Organophosphate=Atropine and pralidoxime;Morphine=Naloxone;Benzodiazepine=Flumazenil;Methanol=Fomepizole or ethanol|Vitamin C|
-R2 match|Match the type of antidote with an example.|Mechanical=Activated charcoal;Chemical=Dilute acid for alkali;Physiological=Atropine;Chelating=EDTA|Sterile water|
+P4 match|Match the poison with its antidote.|Paracetamol=N-acetylcysteine;Organophosphate=Atropine and pralidoxime;Morphine=Naloxone;Benzodiazepine=Flumazenil;Methanol=Fomepizole or ethanol|Vitamin C|
+P2 match|Match the type of antidote with an example.|Mechanical=Activated charcoal;Chemical=Dilute acid for alkali;Physiological=Atropine;Chelating=EDTA|Sterile water|
 R1 fill|Name one poison in which gastric lavage must not be done.|Sulphuric acid / kerosene / acid / corrosives / alkali / strong acid / sulfuric acid / corrosive acid|
-R1 say|How is the patient placed for lavage?|On the left side;Head low|
+P1 say|How is the patient placed for lavage?|On the left side;Head low|
 P1 fill|What is the best colour of the washings before you stop?|Clear / colourless / clear water|
 
 @snake|A|Forensic Medicine|Snake bite|O|
@@ -357,7 +357,7 @@ P1 fill|What is the best colour of the washings before you stop?|Clear / colourl
 >A farmer is bitten on the foot. After an hour the eyelids droop.
 R1 say|Which kind of snake is likely?|Cobra or krait;Nerve poison|
 R1 say|How does a viper bite differ?|Acts on blood and vessels;Swelling, bleeding, clotting failure|
-R1 say|What is the first aid?|Calm the patient and keep the limb still;No cuts, no suction, no tight band;Go to hospital quickly|
+P1 say|What is the first aid?|Calm the patient and keep the limb still;No cuts, no suction, no tight band;Go to hospital quickly|
 R1 say|What is the treatment?|Polyvalent antivenom by vein;Have adrenaline ready|
 P1 say|Which simple bedside test shows a viper bite?|20 minute whole blood clotting test|
 
@@ -381,7 +381,7 @@ P1 fill|At which age in years can a person in Pakistan usually give consent for 
 ~abrasion|bruise|laceration|graze|fabricated|injuries pictures
 >Match the wounds of a person after a fight.
 R3 match|Match the wound with its feature.|Laceration=Torn edges, tissue bridges;Incised wound=Clean edges, longer than deep;Stab wound=Deeper than long;Graze=Surface rubbed in one direction|Burn|
-R3 order|Put the colours of a bruise in order.|Red;Blue or purple;Green;Yellow;Normal skin|
+P3 order|Put the colours of a bruise in order.|Red;Blue or purple;Green;Yellow;Normal skin|
 R1 fill|Which pigment gives the green colour?|Biliverdin|
 R1 say|What suggests a self-made (fabricated) wound?|Shallow, many, side by side;In easy reach;No matching cuts in the clothes|
 P1 fill|A bruise that appears away from the blow is called what?|Ectopic bruise / migratory / ectopic / percolated / shifting bruise|
@@ -389,16 +389,16 @@ P1 fill|A bruise that appears away from the blow is called what?|Ectopic bruise 
 @pmchg|A|Forensic Medicine|Late changes after death|O|
 ~putrefaction|adipocere|mummification
 >A body is found after some weeks.
-R1 say|What is the first outside sign of putrefaction?|Green colour of the right lower abdomen|
-R1 say|What is adipocere and where does it form?|Fat changed into a waxy, greasy mass;Wet, warm places with little air|
-R1 say|What is mummification?|Drying of the body in hot, dry air;Features are kept|
+P1 say|What is the first outside sign of putrefaction?|Green colour of the right lower abdomen|
+P1 say|What is adipocere and where does it form?|Fat changed into a waxy, greasy mass;Wet, warm places with little air|
+P1 say|What is mummification?|Drying of the body in hot, dry air;Features are kept|
 R1 say|How do insects help?|Age of maggots gives the time since death|
 P1 say|Which organ resists putrefaction the longest?|Uterus that is not pregnant, or prostate|
 
 @rigor2|A|Forensic Medicine|Cooling, stiffness and cadaveric spasm|O|
 ~rigor|vitreous|lividity
 >A man is found dead holding a pistol tightly in his hand.
-R1 say|What is this grip called and what does it mean?|Cadaveric spasm;Strong evidence of suicide|
+P1 say|What is this grip called and what does it mean?|Cadaveric spasm;Strong evidence of suicide|
 R1 say|How is it different from rigor mortis?|Starts at once;Only some muscles, voluntary;Cannot be copied|
 R1 say|Give the usual timing of rigor mortis.|Starts in 1 to 2 hours;Whole body by about 12 hours;Goes by 24 to 36 hours, faster in heat|
 R1 say|Which eye fluid helps to find the time since death?|Vitreous humour;Potassium rises|
@@ -416,9 +416,9 @@ P1 fill|Which enzyme test is used for seminal stains?|Acid phosphatase|
 @infant|A|Forensic Medicine|Live born or stillborn|U|
 ~live-born|infanticide|newborn
 >The body of a newborn is found in a bin.
-R3 match|Match the finding with the child.|Lungs pink, spongy and float=Breathed after birth;Lungs dark, firm and sink=Did not breathe;Skin peeling, loose skull bones, no smell=Died in the womb (maceration)|Died of poison|
-R1 fill|What is the floating test of the lungs called?|Hydrostatic test / hydrostatic / raygat test / raygat|
-R1 say|What is the shaken baby triad?|Subdural haematoma;Bleeding in the retina;Brain swelling|
+P3 match|Match the finding with the child.|Lungs pink, spongy and float=Breathed after birth;Lungs dark, firm and sink=Did not breathe;Skin peeling, loose skull bones, no smell=Died in the womb (maceration)|Died of poison|
+P1 fill|What is the floating test of the lungs called?|Hydrostatic test / hydrostatic / raygat test / raygat|
+P1 say|What is the shaken baby triad?|Subdural haematoma;Bleeding in the retina;Brain swelling|
 P1 fill|Which ossification centre at the knee shows that a baby is full term?|Distal femur / lower end of femur / distal femoral / femur|
 
 @court|A|Forensic Medicine|Evidence and witnesses|O|
@@ -433,10 +433,10 @@ P1 say|Name the order of questioning.|Examination in chief;Cross-examination;Re-
 @ida|B|Pathology|Iron deficiency anaemia|U|y5/ida_nails
 ~IDA|anaemia
 >The nails of a pale woman are shown.
-R1 fill|What is this shape of nail called?|Koilonychia / spoon nails / spoon-shaped nails / spoon nail|
-R1 fill|What does the blood film show: microcytic or macrocytic cells?|Microcytic / microcytic hypochromic|
-R3 match|Match the test with the result in this disease.|Ferritin=Low;TIBC=High;Transferrin saturation=Low, below 16 percent|No change|
-R1 fill|Which hormone from the liver blocks iron absorption?|Hepcidin|
+P1 fill|What is this shape of nail called?|Koilonychia / spoon nails / spoon-shaped nails / spoon nail|
+P1 fill|What does the blood film show: microcytic or macrocytic cells?|Microcytic / microcytic hypochromic|
+P3 match|Match the test with the result in this disease.|Ferritin=Low;TIBC=High;Transferrin saturation=Low, below 16 percent|No change|
+P1 fill|Which hormone from the liver blocks iron absorption?|Hepcidin|
 P1 fill|What must you look for in an old man with this anaemia?|Colon cancer / bleeding from the gut / gi bleeding / gastrointestinal bleeding / colorectal cancer|
 
 @anamat|B|Pathology|Anaemias: match the film|U|y5/megaloblastic
@@ -444,17 +444,17 @@ P1 fill|What must you look for in an old man with this anaemia?|Colon cancer / b
 >A blood film is shown.
 P1 hot|Tap the neutrophil with too many lobes.|0.51,0.47,0.09,0.12|
 P1 fill|What is the large neutrophil with many lobes called?|Hypersegmented neutrophil / hypersegmented|
-R4 match|Match the film with the disease.|Target cells=Thalassaemia;Sickle-shaped cells=Sickle cell disease;Spherocytes=Hereditary spherocytosis;Schistocytes=Microangiopathic haemolysis;Macro-ovalocytes=Megaloblastic anaemia|Leukaemia only|
-R1 fill|Name one vitamin that is lacking in megaloblastic anaemia.|B12 / folate / vitamin b12 / folic acid / cobalamin|
+P4 match|Match the film with the disease.|Target cells=Thalassaemia;Sickle-shaped cells=Sickle cell disease;Spherocytes=Hereditary spherocytosis;Schistocytes=Microangiopathic haemolysis;Macro-ovalocytes=Megaloblastic anaemia|Leukaemia only|
+P1 fill|Name one vitamin that is lacking in megaloblastic anaemia.|B12 / folate / vitamin b12 / folic acid / cobalamin|
 P1 fill|Lack of which one damages the spinal cord?|B12 / vitamin b12 / cobalamin|
 
 @thal|B|Pathology|Beta thalassaemia|U|y5/thalassaemia
 ~thalassaemia
 >A child needs blood every month. The picture comes from this child's tests.
-R1 fill|How is this disease inherited?|Autosomal recessive / recessive|
-R1 num|Both parents are carriers. What is the risk in percent for each child to have the disease?|25;0;%|
+P1 fill|How is this disease inherited?|Autosomal recessive / recessive|
+P1 num|Both parents are carriers. What is the risk in percent for each child to have the disease?|25;0;%|
 R1 fill|Which test confirms it?|Haemoglobin electrophoresis / hb electrophoresis / electrophoresis / hplc / hemoglobin electrophoresis|
-R1 fill|Which haemoglobin is raised in a carrier?|HbA2 / a2 / hb a2|
+P1 fill|Which haemoglobin is raised in a carrier?|HbA2 / a2 / hb a2|
 P1 fill|Which mineral builds up after many transfusions?|Iron|
 P1 say|How can it be prevented?|Test before marriage;Cascade testing of relatives;Prenatal diagnosis|
 
@@ -462,7 +462,7 @@ P1 say|How can it be prevented?|Test before marriage;Cascade testing of relative
 ~sickle
 >A blood film from a child with painful hands is shown.
 R1 fill|What is the diagnosis?|Sickle cell disease / sickle cell anaemia / sickle cell anemia|
-R1 fill|Which amino acid replaces glutamic acid in the beta chain?|Valine|
+P1 fill|Which amino acid replaces glutamic acid in the beta chain?|Valine|
 P1 match|Match the crisis with its cause.|Aplastic crisis=Parvovirus B19;Painful crisis=Blocked small vessels;Sequestration=Blood trapped in the spleen|Iodine lack|
 P1 fill|Which drug raises fetal haemoglobin?|Hydroxyurea / hydroxycarbamide|
 
@@ -470,8 +470,8 @@ P1 fill|Which drug raises fetal haemoglobin?|Hydroxyurea / hydroxycarbamide|
 ~haemophilia|Bernard|platelets|TTP
 >Four patients with bleeding are seen in the clinic.
 R4 match|Match the disease with its fault.|Haemophilia A=Factor VIII;Haemophilia B=Factor IX;Bernard-Soulier=GpIb;Glanzmann=GpIIb/IIIa;TTP=ADAMTS13|Factor I only|
-R1 fill|Which clotting test is long in haemophilia: PT or aPTT?|aPTT / ptt / appt|
-R1 fill|How is haemophilia inherited?|X-linked recessive / x linked recessive / x-linked|
+P1 fill|Which clotting test is long in haemophilia: PT or aPTT?|aPTT / ptt / appt|
+P1 fill|How is haemophilia inherited?|X-linked recessive / x linked recessive / x-linked|
 R2 match|Match the bleeding with the fault.|Bleeding into joints=Clotting factor;Petechiae and nosebleeds=Platelets|Vitamin A|
 P1 fill|What is the most common inherited bleeding disorder?|Von Willebrand disease / vwd / von willebrand|
 

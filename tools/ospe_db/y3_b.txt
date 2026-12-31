@@ -2,9 +2,9 @@
 @tbdrug|T|Pharmacology|Tuberculosis drugs|U|ljcol
 ~TB drugs
 >Colonies of the germ on Lowenstein-Jensen medium are shown.
-R4 match|Match the drug with its adverse effect.|Isoniazid=Peripheral neuropathy;Rifampicin=Orange urine;Pyrazinamide=Raised uric acid;Ethambutol=Loss of red-green vision;Streptomycin=Damage to the ear|Stained teeth|
-R1 fill|Which vitamin is given with isoniazid?|Pyridoxine / b6 / vitamin b6|
-R1 num|How many months does the usual treatment last?|6;0;months|2 months of four drugs, then 4 months.
+P4 match|Match the drug with its adverse effect.|Isoniazid=Peripheral neuropathy;Rifampicin=Orange urine;Pyrazinamide=Raised uric acid;Ethambutol=Loss of red-green vision;Streptomycin=Damage to the ear|Stained teeth|
+P1 fill|Which vitamin is given with isoniazid?|Pyridoxine / b6 / vitamin b6|
+P1 num|How many months does the usual treatment last?|6;0;months|2 months of four drugs, then 4 months.
 P1 fill|Which drug blocks RNA polymerase?|Rifampicin / rifampin|
 P1 fill|What is TB called that resists isoniazid and rifampicin?|MDR / multidrug-resistant / multidrug resistant / mdr-tb / mdr tb|
 
@@ -12,60 +12,60 @@ P1 fill|What is TB called that resists isoniazid and rifampicin?|MDR / multidrug
 ~TB PPD|TB \(aerosol|IGRA|Ghon|mycobacteria
 >A skin test is being read.
 R1 fill|What is injected in this test?|PPD / purified protein derivative / tuberculin|
-R1 num|After how many hours is it read, at the latest?|72;0;hours|48 to 72 hours.
-R1 fill|What is measured: redness or induration?|Induration|
+P1 num|After how many hours is it read, at the latest?|72;0;hours|48 to 72 hours.
+P1 fill|What is measured: redness or induration?|Induration|
 R1 fill|Which blood test is not changed by BCG?|IGRA / quantiferon / interferon gamma release assay|
 R1 fill|What is the first lung focus plus its lymph node called?|Ghon complex / primary complex / ghon's complex|
-R2 match|Match the type with its feature.|Primary=Lower part of the upper lobe or upper part of the lower lobe;Secondary=Apex with cavities;Miliary=Tiny seeds through the blood|Only the skin|
+P2 match|Match the type with its feature.|Primary=Lower part of the upper lobe or upper part of the lower lobe;Secondary=Apex with cavities;Miliary=Tiny seeds through the blood|Only the skin|
 
 @tbcm|T|Community Medicine|Tuberculosis control|O|
 ~TB CM|TB DOTS
 >A labourer with smear-positive tuberculosis lives in one room with six others.
-R1 say|How does it spread?|Through the air by droplet nuclei;From untreated open lung cases|
-R2 say|What are the five parts of DOTS?|Government support;Sputum microscopy;Treatment watched by a person;Regular drug supply;Recording and reporting|
-R1 say|What do you do for the family?|Screen all contacts;Preventive treatment for small children and people with HIV;BCG for newborns|
+P1 say|How does it spread?|Through the air by droplet nuclei;From untreated open lung cases|
+P2 say|What are the five parts of DOTS?|Government support;Sputum microscopy;Treatment watched by a person;Regular drug supply;Recording and reporting|
+P1 say|What do you do for the family?|Screen all contacts;Preventive treatment for small children and people with HIV;BCG for newborns|
 P1 say|What advice do you give the patient?|Cover the mouth;Open windows;Do not miss a dose|
 
 @asthd|T|Pharmacology|Asthma: the airway and its drugs|U|bronchus
 ~asthma drugs|asthma
 >An airway in asthma is drawn.
 R3 drag|Label the airway.|Cartilage;Alveolus|
-R4 match|Match the drug with its action.|Salbutamol=Beta 2 agonist, quick relief;Budesonide=Steroid, controls inflammation;Montelukast=Blocks leukotriene receptor;Omalizumab=Antibody to IgE;Cromoglycate=Steadies mast cells|Kills bacteria|
-R1 fill|Which adverse effect in the mouth follows inhaled steroids?|Oral thrush / thrush / candidiasis / oral candidiasis|
-R1 fill|What simple step prevents it?|Rinse the mouth / rinsing the mouth / mouth rinse / spacer / gargle / rinse mouth|
+P4 match|Match the drug with its action.|Salbutamol=Beta 2 agonist, quick relief;Budesonide=Steroid, controls inflammation;Montelukast=Blocks leukotriene receptor;Omalizumab=Antibody to IgE;Cromoglycate=Steadies mast cells|Kills bacteria|
+P1 fill|Which adverse effect in the mouth follows inhaled steroids?|Oral thrush / thrush / candidiasis / oral candidiasis|
+P1 fill|What simple step prevents it?|Rinse the mouth / rinsing the mouth / mouth rinse / spacer / gargle / rinse mouth|
 P1 fill|Which drug for asthma has a narrow safe range and causes fits?|Theophylline / aminophylline|
 
 @asthcm|T|Pathology|Asthma|O|
 ~asthma(?! drugs)
 >A boy wheezes every spring at night.
-R1 say|What type of hypersensitivity is allergic asthma?|Type I;IgE and mast cells|
-R1 say|Which cytokines take part?|IL-4: IgE;IL-5: eosinophils;IL-13: mucus|
-R1 say|What is found in the sputum?|Curschmann spirals;Charcot-Leyden crystals;Eosinophils|
-R1 say|How does the airway change over time?|Thick basement membrane;More smooth muscle;More mucous glands|
+P1 say|What type of hypersensitivity is allergic asthma?|Type I;IgE and mast cells|
+P1 say|Which cytokines take part?|IL-4: IgE;IL-5: eosinophils;IL-13: mucus|
+P1 say|What is found in the sputum?|Curschmann spirals;Charcot-Leyden crystals;Eosinophils|
+P1 say|How does the airway change over time?|Thick basement membrane;More smooth muscle;More mucous glands|
 P1 say|How do you show the block is reversible?|FEV1 rises by 12 percent and 200 ml after salbutamol|
 
 @coughd|T|Pharmacology|Cough drugs and antihistamines|U|
 ~cough drugs|mucolytics|antihistamines
 >Choose the right drug.
-R3 match|Match the drug with its class.|Dextromethorphan=Stops cough;Guaifenesin=Expectorant;Acetylcysteine=Thins mucus;Pseudoephedrine=Decongestant|Antibiotic|
+P3 match|Match the drug with its class.|Dextromethorphan=Stops cough;Guaifenesin=Expectorant;Acetylcysteine=Thins mucus;Pseudoephedrine=Decongestant|Antibiotic|
 R1 pick|Which antihistamine suits a pilot with hay fever?|*Fexofenadine;Diphenhydramine;Chlorpheniramine;Promethazine|It does not enter the brain.
-R1 fill|Which bond in mucus does acetylcysteine break?|Disulphide / disulfide / disulphide bond / disulfide bonds|
+P1 fill|Which bond in mucus does acetylcysteine break?|Disulphide / disulfide / disulphide bond / disulfide bonds|
 P1 fill|For which overdose is acetylcysteine the antidote?|Paracetamol / acetaminophen|
 
 @emphy|T|Pathology|Emphysema and chronic bronchitis|O|emph
 ~emphysema|chronic bronchitis|COPD
 >The chest X-ray of a smoker is shown.
-R1 say|What do you see?|Large, dark lungs;Flat diaphragm;Long, narrow heart|
-R1 say|What would a section of this lung show?|Large air spaces;Broken alveolar walls;No fibrosis|
-R1 say|Name the types.|Centriacinar: smokers, upper lobes;Panacinar: alpha 1 antitrypsin lack, lower lobes;Paraseptal: pneumothorax;Irregular: scars|
-R1 say|How do you define chronic bronchitis?|Cough with sputum for 3 months in 2 years in a row|
+P1 say|What do you see?|Large, dark lungs;Flat diaphragm;Long, narrow heart|
+P1 say|What would a section of this lung show?|Large air spaces;Broken alveolar walls;No fibrosis|
+P1 say|Name the types.|Centriacinar: smokers, upper lobes;Panacinar: alpha 1 antitrypsin lack, lower lobes;Paraseptal: pneumothorax;Irregular: scars|
+P1 say|How do you define chronic bronchitis?|Cough with sputum for 3 months in 2 years in a row|
 R1 say|What is the Reid index and when is it raised?|Mucous gland thickness to wall thickness;More than 0.4|
 P1 say|Compare the two patients.|Pink puffer: emphysema;Blue bloater: chronic bronchitis|
 
 @bronchi|T|Pathology|Bronchiectasis|O|y5/bronchiectasis
 ~bronchiectasis
 >A man brings up cups of foul sputum each day.
-R1 say|What is bronchiectasis?|Permanent widening of bronchi;Muscle and elastic tissue destroyed|
+P1 say|What is bronchiectasis?|Permanent widening of bronchi;Muscle and elastic tissue destroyed|
 R1 say|Name causes.|Cystic fibrosis;Kartagener syndrome;Tuberculosis or severe infection;Blocked bronchus|
 R1 say|What is Kartagener syndrome?|Bronchiectasis, sinusitis and situs inversus;Dynein arm defect, infertile men|
 P1 say|Name complications.|Coughing blood;Brain abscess;Amyloidosis;Cor pulmonale|
@@ -73,11 +73,11 @@ P1 say|Name complications.|Coughing blood;Brain abscess;Amyloidosis;Cor pulmonal
 @silico|T|Pathology|Silicosis and asbestosis|O|silic
 ~silicosis|asbestosis
 >A sandblaster is short of breath. A section of the lung is shown.
-R1 say|What is the lesion?|Silicotic nodule;Whorls of collagen|
-R1 say|Which lobes are affected, and which infection becomes more common?|Upper lobes;Tuberculosis|
-R1 say|What does the X-ray show in the lymph nodes?|Eggshell calcification|
-R1 say|Which lobes does asbestos affect and what is seen?|Lower lobes;Pleural plaques;Asbestos (ferruginous) bodies|
-R1 say|Which cancers follow asbestos?|Lung cancer is the most common;Mesothelioma|
+P1 say|What is the lesion?|Silicotic nodule;Whorls of collagen|
+P1 say|Which lobes are affected, and which infection becomes more common?|Upper lobes;Tuberculosis|
+P1 say|What does the X-ray show in the lymph nodes?|Eggshell calcification|
+P1 say|Which lobes does asbestos affect and what is seen?|Lower lobes;Pleural plaques;Asbestos (ferruginous) bodies|
+P1 say|Which cancers follow asbestos?|Lung cancer is the most common;Mesothelioma|
 P1 say|How can it be prevented at work?|Wet drilling;Masks and ventilation;Regular check-ups|
 
 @pneum|T|Microbiology|Pneumonia: match the germ|U|pneumogram
@@ -91,8 +91,8 @@ R4 match|Match the germ with its clue.|Klebsiella=Red jelly sputum, alcohol;Legi
 @legio|T|Microbiology|Legionella|O|legion
 ~legionella
 >Several guests of one hotel have pneumonia with diarrhoea.
-R1 say|How is Legionella caught?|From water mist: air conditioners, showers;Not from person to person|
-R1 say|How is it found?|Urine antigen test;Buffered charcoal yeast extract agar;Silver stain|
+P1 say|How is Legionella caught?|From water mist: air conditioners, showers;Not from person to person|
+P1 say|How is it found?|Urine antigen test;Buffered charcoal yeast extract agar;Silver stain|
 P1 say|What is Pontiac fever?|Mild flu-like form without pneumonia|
 P1 say|Which drugs work?|Macrolide or fluoroquinolone;Beta-lactams do not work|
 
@@ -100,29 +100,29 @@ P1 say|Which drugs work?|Macrolide or fluoroquinolone;Beta-lactams do not work|
 ~influenza|SARS
 >A diagram of a respiratory virus is shown.
 P3 drag|Label the virus.|Reverse transcriptase;Flagellum|
-R2 match|Match the part with its job.|Haemagglutinin=Binds sialic acid and enters;Neuraminidase=Frees new viruses;M2 channel=Helps uncoating|Makes ATP|
-R2 match|Match the change with its result.|Antigenic drift=Small mutations, seasonal epidemics;Antigenic shift=Swapped segments, pandemic|No change|
-R1 fill|To which receptor does SARS-CoV-2 bind?|ACE2 / ace 2 / ace-2|
+P2 match|Match the part with its job.|Haemagglutinin=Binds sialic acid and enters;Neuraminidase=Frees new viruses;M2 channel=Helps uncoating|Makes ATP|
+P2 match|Match the change with its result.|Antigenic drift=Small mutations, seasonal epidemics;Antigenic shift=Swapped segments, pandemic|No change|
+P1 fill|To which receptor does SARS-CoV-2 bind?|ACE2 / ace 2 / ace-2|
 R1 fill|Which common virus causes bronchiolitis in babies?|RSV / respiratory syncytial virus|
 P1 fill|Which drug blocks neuraminidase?|Oseltamivir / zanamivir|
 
 @pertus|T|Microbiology|Whooping cough and diphtheria|UO|diphth
 ~pertussis|diphtheria
 >The throat of an unvaccinated child is shown.
-R1 fill|What is the grey layer in diphtheria called?|Pseudomembrane / false membrane|
-R1 fill|Which protein step does diphtheria toxin block: name the factor.|EF-2 / ef2 / elongation factor 2 / ef 2|
-R1 fill|On which medium does Bordetella pertussis grow?|Bordet-Gengou / regan-lowe / bordet gengou / regan lowe|
-R2 order|Put the stages of whooping cough in order.|Catarrhal;Paroxysmal;Convalescent|
+P1 fill|What is the grey layer in diphtheria called?|Pseudomembrane / false membrane|
+P1 fill|Which protein step does diphtheria toxin block: name the factor.|EF-2 / ef2 / elongation factor 2 / ef 2|
+P1 fill|On which medium does Bordetella pertussis grow?|Bordet-Gengou / regan-lowe / bordet gengou / regan lowe|
+P2 order|Put the stages of whooping cough in order.|Catarrhal;Paroxysmal;Convalescent|
 P1 fill|Which test shows that the diphtheria germ makes toxin?|Elek / elek test|
 P1 fill|Which organ outside the throat is most at risk in diphtheria?|Heart / myocardium|
 
 @lungca|T|Pathology|Lung cancer|O|
 ~lung carcinoma|lung SCC|Azzopardi
 >A smoker has weight loss and a mass near the hilum.
-R1 say|Name the main types.|Adenocarcinoma;Squamous cell;Small cell;Large cell|
-R1 say|Which type makes PTHrP, and what follows?|Squamous cell;High calcium|
+P1 say|Name the main types.|Adenocarcinoma;Squamous cell;Small cell;Large cell|
+P1 say|Which type makes PTHrP, and what follows?|Squamous cell;High calcium|
 R1 say|Which hormones does small cell cancer make?|ACTH;ADH|
-R1 say|What is the Azzopardi effect?|DNA from broken cells stains vessel walls blue|
+P1 say|What is the Azzopardi effect?|DNA from broken cells stains vessel walls blue|
 R1 say|Which marker shows adenocarcinoma of the lung?|TTF-1|
 P1 say|What is Pancoast syndrome?|Tumour at the apex;Horner syndrome and arm pain|
 
@@ -130,46 +130,46 @@ P1 say|What is Pancoast syndrome?|Tumour at the apex;Horner syndrome and arm pai
 ~antihypertensives|losartan
 >A 55-year-old with diabetes has a pressure of 160/100.
 R2 say|Name the first-line groups with an example.|ACE inhibitor: enalapril;ARB: losartan;Calcium channel blocker: amlodipine;Thiazide: indapamide|
-R1 say|Why does enalapril cause cough and losartan does not?|Bradykinin builds up with ACE inhibitors|
-R1 say|Which patients must not take ACE inhibitors?|Pregnancy;Narrowing of both renal arteries|
-R1 say|Which drugs are safe in pregnancy?|Methyldopa;Labetalol;Nifedipine|
+P1 say|Why does enalapril cause cough and losartan does not?|Bradykinin builds up with ACE inhibitors|
+P1 say|Which patients must not take ACE inhibitors?|Pregnancy;Narrowing of both renal arteries|
+P1 say|Which drugs are safe in pregnancy?|Methyldopa;Labetalol;Nifedipine|
 P1 say|What are the adverse effects of amlodipine and thiazides?|Amlodipine: ankle swelling;Thiazide: low potassium, high uric acid and sugar|
 
 @antiar|V|Pharmacology|Antiarrhythmic drugs|UO|
 ~antiarrhythmics|arrhythmia classes
 >Match the drugs with their classes.
-R4 match|Match the class with its drug.|Class I=Lidocaine, blocks sodium channels;Class II=Metoprolol, blocks beta receptors;Class III=Amiodarone, blocks potassium channels;Class IV=Verapamil, blocks calcium channels|Heparin|
-R1 fill|Which drug damages thyroid, lung and cornea?|Amiodarone|
-R1 fill|Which drug by quick injection stops supraventricular tachycardia?|Adenosine|
+P4 match|Match the class with its drug.|Class I=Lidocaine, blocks sodium channels;Class II=Metoprolol, blocks beta receptors;Class III=Amiodarone, blocks potassium channels;Class IV=Verapamil, blocks calcium channels|Heparin|
+P1 fill|Which drug damages thyroid, lung and cornea?|Amiodarone|
+P1 fill|Which drug by quick injection stops supraventricular tachycardia?|Adenosine|
 P1 fill|Which mineral is given for torsades de pointes?|Magnesium / magnesium sulphate / magnesium sulfate|
 
 @antian|V|Pharmacology|Antianginal drugs|UO|
 ~antianginals|nitrates|nitroglycerin|ACS drugs
 >A man has chest pain on climbing stairs.
-R1 fill|Which gas do nitrates release in the vessel wall?|Nitric oxide / no|
-R1 fill|By which route does nitroglycerin work fastest at home?|Sublingual / under the tongue|
-R1 fill|Which second messenger rises in the muscle?|cGMP / c-gmp / cyclic gmp|
-R1 fill|Which drugs must not be taken with nitrates: name one.|Sildenafil / tadalafil / viagra / vardenafil|
+P1 fill|Which gas do nitrates release in the vessel wall?|Nitric oxide / no|
+P1 fill|By which route does nitroglycerin work fastest at home?|Sublingual / under the tongue|
+P1 fill|Which second messenger rises in the muscle?|cGMP / c-gmp / cyclic gmp|
+P1 fill|Which drugs must not be taken with nitrates: name one.|Sildenafil / tadalafil / viagra / vardenafil|
 R2 match|Match the drug with its effect.|Nitrates=Widen veins and lower preload;Beta blockers=Slow the heart;Amlodipine=Widens arteries|Raises oxygen need|
 P1 fill|What break is needed each day to avoid tolerance to nitrates?|Nitrate-free interval / nitrate free interval / 8 to 12 hours / 8-12 hours / 8 hours / 12 hours|
 
 @chfd|V|Pharmacology|Heart failure drugs and digoxin|O|
 ~CHF|digoxin
 >A patient with heart failure takes digoxin and sees yellow rings.
-R1 say|How does digoxin work?|Blocks Na/K ATPase;More calcium in the cell;Stronger beat|
-R1 say|What are the signs of digoxin toxicity?|Nausea;Yellow vision;Arrhythmias|
-R1 say|Which mineral level makes it worse?|Low potassium|
-R1 say|What is the antidote?|Digoxin antibodies (Fab)|
-R1 say|Which drugs lengthen life in heart failure?|ACE inhibitor or ARNI;Beta blocker;Spironolactone;SGLT2 inhibitor|
+P1 say|How does digoxin work?|Blocks Na/K ATPase;More calcium in the cell;Stronger beat|
+P1 say|What are the signs of digoxin toxicity?|Nausea;Yellow vision;Arrhythmias|
+P1 say|Which mineral level makes it worse?|Low potassium|
+P1 say|What is the antidote?|Digoxin antibodies (Fab)|
+P1 say|Which drugs lengthen life in heart failure?|ACE inhibitor or ARNI;Beta blocker;Spironolactone;SGLT2 inhibitor|
 P1 say|Which drug eases breathlessness quickly?|Furosemide|
 
 @lipid|V|Pharmacology|Lipid-lowering drugs|O|
 ~hyperlipidaemia
 >A man's LDL is 190 mg/dl after a heart attack.
-R1 say|Which drug do you choose and how does it work?|Statin;Blocks HMG-CoA reductase;More LDL receptors|
-R1 say|What are the adverse effects?|Muscle pain and rhabdomyolysis;Raised liver enzymes|
-R1 say|Which drug lowers triglycerides best?|Fibrates: activate PPAR-alpha|
-R1 say|How does ezetimibe work?|Blocks cholesterol uptake in the gut|
+P1 say|Which drug do you choose and how does it work?|Statin;Blocks HMG-CoA reductase;More LDL receptors|
+P1 say|What are the adverse effects?|Muscle pain and rhabdomyolysis;Raised liver enzymes|
+P1 say|Which drug lowers triglycerides best?|Fibrates: activate PPAR-alpha|
+P1 say|How does ezetimibe work?|Blocks cholesterol uptake in the gut|
 P1 say|What do PCSK9 inhibitors do?|Protect LDL receptors from breakdown|
 
 @rhd|V|Pathology|Rheumatic heart disease|UO|aschoff
@@ -177,36 +177,36 @@ P1 say|What do PCSK9 inhibitors do?|Protect LDL receptors from breakdown|
 >A section of heart muscle is shown.
 R1 fill|What is this lesion called?|Aschoff body / aschoff bodies / aschoff nodule|
 R1 fill|What are the large cells with caterpillar nuclei called?|Anitschkow cells / anitschkow / caterpillar cells|
-R1 fill|Which valve is most often damaged?|Mitral / mitral valve|
-R2 match|Match the feature with its Jones group.|Carditis and chorea=Major;Fever and raised ESR=Minor;ASO titre=Proof of streptococcal infection|Not used|
+P1 fill|Which valve is most often damaged?|Mitral / mitral valve|
+P2 match|Match the feature with its Jones group.|Carditis and chorea=Major;Fever and raised ESR=Minor;ASO titre=Proof of streptococcal infection|Not used|
 R1 fill|What shape does the narrowed valve take?|Fish mouth / buttonhole / fish-mouth|
 P1 fill|Which drug is given monthly to prevent return?|Benzathine penicillin / penicillin / benzathine penicillin g|
 
 @endoc|V|Microbiology|Infective endocarditis|U|y5/endocarditis
 ~endocarditis
 >A patient with an old valve lesion has fever and a new murmur.
-R3 match|Match the germ with the patient.|Staphylococcus aureus=Drug user, tricuspid valve;Viridans streptococci=After dental work on a damaged valve;Staphylococcus epidermidis=Artificial valve;Streptococcus gallolyticus=Colon cancer|Newborn with a cough|
-R1 num|How many sets of blood culture are taken before antibiotics?|3;0;|
+P3 match|Match the germ with the patient.|Staphylococcus aureus=Drug user, tricuspid valve;Viridans streptococci=After dental work on a damaged valve;Staphylococcus epidermidis=Artificial valve;Streptococcus gallolyticus=Colon cancer|Newborn with a cough|
+P1 num|How many sets of blood culture are taken before antibiotics?|3;0;|
 P1 match|Match the sign with its feature.|Osler nodes=Painful, finger tips;Janeway lesions=Painless, palms|In the hair|
 P1 fill|What are the retinal bleeds with a pale centre called?|Roth spots / roth spot|
 
 @cvdcm|V|Community Medicine|Preventing heart disease|O|
 ~CVD|CAD|rule of halves|hypertension|Framingham
 >You plan a heart health programme for a town.
-R1 say|Which risk factors can be changed, and which cannot?|Can: smoking, pressure, lipids, diabetes, inactivity, weight;Cannot: age, sex, family history|
-R1 say|What is the rule of halves?|Half of the people with high pressure know it;Half of these are treated;Half of these are controlled|
+P1 say|Which risk factors can be changed, and which cannot?|Can: smoking, pressure, lipids, diabetes, inactivity, weight;Cannot: age, sex, family history|
+P1 say|What is the rule of halves?|Half of the people with high pressure know it;Half of these are treated;Half of these are controlled|
 R1 say|How much salt per day is advised?|Less than 5 g|
 R1 say|How do the population and high-risk strategies differ?|Population: small shift for all;High-risk: find and treat those in danger|
-R1 say|What was the Framingham study?|Cohort study that found the risk factors for heart disease|
+P1 say|What was the Framingham study?|Cohort study that found the risk factors for heart disease|
 P1 say|What is the DASH diet?|Fruit, vegetables, low-fat milk, whole grains, little salt|
 
 @athero|V|Pathology|Atherosclerosis|U|
 ~atherosclerosis
 >Think of a plaque in a coronary artery.
 R3 order|Put the steps of plaque formation in order.|Damage to the endothelium;LDL enters and is oxidised;Monocytes become foam cells;Smooth muscle moves in and makes collagen;Fibrous cap over a lipid core|
-R1 fill|Which vessel is most often affected?|Abdominal aorta / aorta|
-R2 match|Match the plaque with its result.|Stable plaque=Thick cap, angina on effort;Unstable plaque=Thin cap, rupture and clot|Never narrows|
-R1 fill|What is the earliest visible lesion?|Fatty streak / fatty streaks|
+P1 fill|Which vessel is most often affected?|Abdominal aorta / aorta|
+P2 match|Match the plaque with its result.|Stable plaque=Thick cap, angina on effort;Unstable plaque=Thin cap, rupture and clot|Never narrows|
+P1 fill|What is the earliest visible lesion?|Fatty streak / fatty streaks|
 P1 fill|Which growth factor from platelets draws in smooth muscle?|PDGF / platelet-derived growth factor / platelet derived growth factor|
 
 @cardpo|V|Forensic Medicine|Poisons of the heart|U|
@@ -214,16 +214,16 @@ P1 fill|Which growth factor from platelets draws in smooth muscle?|PDGF / platel
 >Match the plant poisons.
 R4 match|Match the plant with its active part.|Oleander=Oleandrin;Aconite=Aconitine;Digitalis=Digoxin;Tobacco=Nicotine|Ricin|
 R1 fill|Which plant is called sweet poison and causes tingling of the mouth?|Aconite / aconitum / aconitum napellus|
-R1 fill|In aconite poisoning the pupils narrow and widen in turn. What is this called?|Hippus|
+P1 fill|In aconite poisoning the pupils narrow and widen in turn. What is this called?|Hippus|
 P1 fill|Which mineral in the blood rises in severe oleander or digoxin poisoning?|Potassium|
 
 @ihd|V|Pathology|Myocardial infarction|U|mi
 ~MI \(|infarct
 >A section of heart muscle after an infarct is shown.
-R1 fill|Which type of necrosis is it?|Coagulative / coagulative necrosis|
-R3 order|Put the changes in order of time.|Wavy fibres;Neutrophils;Macrophages;Granulation tissue;White scar|
+P1 fill|Which type of necrosis is it?|Coagulative / coagulative necrosis|
+P3 order|Put the changes in order of time.|Wavy fibres;Neutrophils;Macrophages;Granulation tissue;White scar|
 R1 fill|Which blood marker is the most specific?|Troponin / troponin i / troponin t|
-R1 fill|Which marker is best for a second infarct after four days?|CK-MB / ck mb / ckmb|
+P1 fill|Which marker is best for a second infarct after four days?|CK-MB / ck mb / ckmb|
 P1 fill|On about which days is rupture of the wall most likely: 3 to 7, or 20 to 30?|3 to 7 / 3-7|
 P1 fill|What is the late immune pericarditis called?|Dressler syndrome / dressler / dressler's syndrome|
 
@@ -231,27 +231,27 @@ P1 fill|What is the late immune pericarditis called?|Dressler syndrome / dressle
 ~PPI|PUD|H pylori|misoprostol
 >A man has a duodenal ulcer. The urea breath test is positive.
 R1 say|What is triple therapy?|Proton pump inhibitor;Clarithromycin;Amoxicillin or metronidazole;14 days|
-R1 say|How does omeprazole work and when is it taken?|Blocks H/K ATPase for good;30 minutes before food|
-R1 say|What are the harms of long use?|Low B12 and magnesium;Bone fractures;C. difficile diarrhoea|
-R1 say|Which H2 blocker causes breast growth in men?|Cimetidine|
-R1 say|When is misoprostol used and who must not take it?|Ulcers from NSAIDs;Pregnant women|
+P1 say|How does omeprazole work and when is it taken?|Blocks H/K ATPase for good;30 minutes before food|
+P1 say|What are the harms of long use?|Low B12 and magnesium;Bone fractures;C. difficile diarrhoea|
+P1 say|Which H2 blocker causes breast growth in men?|Cimetidine|
+P1 say|When is misoprostol used and who must not take it?|Ulcers from NSAIDs;Pregnant women|
 P1 say|What does sucralfate do?|Coats the ulcer;Needs acid to work|
 
 @antie|D|Pharmacology|Vomiting and diarrhoea drugs|O|
 ~antiemetics|antidiarrhoeals|prokinetics
 >A patient on cisplatin vomits.
-R1 say|Which drug is best and how does it work?|Ondansetron;Blocks 5-HT3 receptors|
-R1 say|What can metoclopramide do to a young patient?|Acute dystonia;Blocks D2|
-R1 say|Which drug suits motion sickness?|Hyoscine;Antihistamine such as meclizine|
-R1 say|How does loperamide work, and when must it be avoided?|Mu opioid receptors in the gut;Bloody diarrhoea with fever, small children|
+P1 say|Which drug is best and how does it work?|Ondansetron;Blocks 5-HT3 receptors|
+P1 say|What can metoclopramide do to a young patient?|Acute dystonia;Blocks D2|
+P1 say|Which drug suits motion sickness?|Hyoscine;Antihistamine such as meclizine|
+P1 say|How does loperamide work, and when must it be avoided?|Mu opioid receptors in the gut;Bloody diarrhoea with fever, small children|
 P1 say|What is the main treatment of diarrhoea in children?|ORS;Zinc for 10 to 14 days|
 
 @hepat|D|Microbiology|Viral hepatitis|U|jaundice
 ~hepatitis
 >The eyes of a patient with dark urine are shown.
-R4 match|Match the virus with its feature.|Hepatitis A=Food and water, never chronic;Hepatitis B=DNA virus;Hepatitis C=Most often becomes chronic;Hepatitis D=Needs hepatitis B;Hepatitis E=Dangerous in pregnancy|Spread by mosquito|
-R3 match|Match the marker with its meaning.|HBsAg=Infected now;Anti-HBs=Immune;Anti-HBc IgM=Recent infection, window period;HBeAg=Highly infectious|Vitamin lack|
-R1 fill|Which markers are found after vaccination alone?|Anti-HBs / anti hbs / anti-hbs only / antihbs|
+P4 match|Match the virus with its feature.|Hepatitis A=Food and water, never chronic;Hepatitis B=DNA virus;Hepatitis C=Most often becomes chronic;Hepatitis D=Needs hepatitis B;Hepatitis E=Dangerous in pregnancy|Spread by mosquito|
+P3 match|Match the marker with its meaning.|HBsAg=Infected now;Anti-HBs=Immune;Anti-HBc IgM=Recent infection, window period;HBeAg=Highly infectious|Vitamin lack|
+P1 fill|Which markers are found after vaccination alone?|Anti-HBs / anti hbs / anti-hbs only / antihbs|
 P1 fill|Which liver cells are seen in hepatitis B with pink, glassy cytoplasm?|Ground-glass hepatocytes / ground glass / ground glass hepatocytes / ground-glass|
 
 @typh|D|Microbiology|Typhoid|U|
@@ -259,7 +259,7 @@ P1 fill|Which liver cells are seen in hepatitis B with pink, glassy cytoplasm?|G
 >A student has had rising fever for eight days, with a slow pulse.
 R3 match|Match the week with the best culture.|First week=Blood;Second week=Widal or urine;Third week=Stool;Any time, also after antibiotics=Bone marrow|Hair|
 R1 fill|What are the pink spots on the trunk called?|Rose spots / rose spot|
-R1 fill|Which capsule antigen makes it more dangerous?|Vi / vi antigen|
+P1 fill|Which capsule antigen makes it more dangerous?|Vi / vi antigen|
 R1 fill|Which tissue of the ileum ulcerates?|Peyer's patches / peyers patches / peyer patches|
 R1 fill|What is the live oral vaccine called?|Ty21a / ty 21a|
 P1 fill|Where does the germ hide in a carrier?|Gall bladder / gallbladder|
@@ -267,25 +267,25 @@ P1 fill|Where does the germ hide in a carrier?|Gall bladder / gallbladder|
 @typhd|D|Pharmacology|Drugs for typhoid|O|
 ~typhoid drugs|enteric fever drugs|Salmonella drugs|chloramphenicol
 >A boy in Hyderabad has typhoid that resists ceftriaxone.
-R1 say|What is this strain called and what do you give?|XDR typhoid;Azithromycin or meropenem|
-R1 say|How does ciprofloxacin work?|Blocks DNA gyrase and topoisomerase IV|
-R1 say|What are the adverse effects of ciprofloxacin?|Tendon rupture;Cartilage damage in children;Long QT|
-R1 say|What are the adverse effects of chloramphenicol?|Aplastic anaemia;Grey baby syndrome|
+P1 say|What is this strain called and what do you give?|XDR typhoid;Azithromycin or meropenem|
+P1 say|How does ciprofloxacin work?|Blocks DNA gyrase and topoisomerase IV|
+P1 say|What are the adverse effects of ciprofloxacin?|Tendon rupture;Cartilage damage in children;Long QT|
+P1 say|What are the adverse effects of chloramphenicol?|Aplastic anaemia;Grey baby syndrome|
 P1 say|How do you prevent typhoid in the family?|Conjugate vaccine;Safe water and food;Hand washing|
 
 @foodp|D|Microbiology|Food and gut germs|U|
 ~food pathogens|Shiga
 >Several people are sick after a wedding.
-R4 match|Match the germ with its clue.|Staphylococcus aureus=Vomiting within 6 hours, cream;Bacillus cereus=Fried rice;Vibrio cholerae=Rice-water stool;Campylobacter=Chicken, Guillain-Barré;E. coli O157=Undercooked beef, kidney failure|Sore throat|
-R1 fill|What does cholera toxin raise in the gut cell?|cAMP / camp / cyclic amp / c-amp|
-R1 fill|Which ribosome part does Shiga toxin damage?|60S / 60 s / 28s|
+P4 match|Match the germ with its clue.|Staphylococcus aureus=Vomiting within 6 hours, cream;Bacillus cereus=Fried rice;Vibrio cholerae=Rice-water stool;Campylobacter=Chicken, Guillain-Barré;E. coli O157=Undercooked beef, kidney failure|Sore throat|
+P1 fill|What does cholera toxin raise in the gut cell?|cAMP / camp / cyclic amp / c-amp|
+P1 fill|Which ribosome part does Shiga toxin damage?|60S / 60 s / 28s|
 P1 fill|On which medium does Vibrio cholerae grow yellow?|TCBS / tcbs agar|
 
 @stool|D|Microbiology|Worm eggs in stool|UO|ascarisegg
 ~Ascaris|nematode|stool DR|Trichuris
 >An egg from the stool of a child is shown.
 R1 fill|Name the worm.|Ascaris lumbricoides / ascaris / roundworm|
-R1 fill|Which organ do its larvae pass through?|Lungs / lung|
+P1 fill|Which organ do its larvae pass through?|Lungs / lung|
 R3 match|Match the worm with its harm.|Ascaris=Blocks the gut;Trichuris=Prolapse of the rectum;Hookworm=Iron deficiency;Enterobius=Itching around the anus at night|Blindness|
 R1 fill|What are the two stains for wet stool slides: saline and what?|Iodine / lugol's iodine / lugols iodine|
 P1 fill|Name one drug that treats it.|Albendazole / mebendazole|
@@ -294,7 +294,7 @@ P1 fill|Name one drug that treats it.|Albendazole / mebendazole|
 ~Trichuris|nematode eggs
 >This egg has plugs at both ends.
 R1 fill|Name the worm.|Trichuris trichiura / trichuris / whipworm|
-R1 fill|What shape is the egg likened to?|Barrel / lemon / tea tray / barrel-shaped|
+P1 fill|What shape is the egg likened to?|Barrel / lemon / tea tray / barrel-shaped|
 R1 fill|What happens to the rectum in heavy infection?|Prolapse / rectal prolapse|
 P1 fill|How does a person catch it?|Swallowing eggs / soil / eggs in soil / faeco-oral / by mouth / contaminated food / ingestion of eggs|
 
@@ -302,42 +302,42 @@ P1 fill|How does a person catch it?|Swallowing eggs / soil / eggs in soil / faec
 ~Enterobius
 >A child scratches at night. The slide is from sticky tape.
 R1 say|Name the worm and the test.|Enterobius vermicularis;Scotch tape test, early morning|
-R1 say|What does the egg look like?|Oval, flat on one side, larva inside|
-R1 say|Why does it keep coming back?|Child scratches and swallows the eggs;Whole family is infected|
+P1 say|What does the egg look like?|Oval, flat on one side, larva inside|
+P1 say|Why does it keep coming back?|Child scratches and swallows the eggs;Whole family is infected|
 P1 say|How do you treat it?|Mebendazole or albendazole, repeat after 2 weeks;Treat the whole family|
 
 @amoeb|D|Microbiology|Amoebiasis|O|
 ~histolytica|amoebicides|metronidazole
 >A man has bloody stools and later pain under the right ribs.
 R1 say|Name the parasite and its infective form.|Entamoeba histolytica;Cyst with four nuclei|
-R1 say|What does the trophozoite contain?|Swallowed red cells|
-R1 say|What does the gut ulcer look like?|Flask-shaped|
-R1 say|What does pus from the liver look like?|Anchovy sauce|
+P1 say|What does the trophozoite contain?|Swallowed red cells|
+P1 say|What does the gut ulcer look like?|Flask-shaped|
+P1 say|What does pus from the liver look like?|Anchovy sauce|
 R1 say|How do you treat it?|Metronidazole for tissue;Then paromomycin or diloxanide for cysts|
 P1 say|What happens if alcohol is taken with metronidazole?|Flushing and vomiting, like disulfiram|
 
 @ibd|D|Pathology|Crohn disease and ulcerative colitis|UO|crohn
 ~Crohn
 >A view through the endoscope in a young man with diarrhoea is shown.
-R4 match|Sort the features.|Skip lesions, cobblestones=Crohn disease: gross;Whole wall and granulomas=Crohn disease: microscope;Starts at the rectum, no gaps=Ulcerative colitis: gross;Mucosa only, crypt abscesses=Ulcerative colitis: microscope|Coeliac disease|
-R1 fill|What is the narrow segment on barium study in Crohn disease called?|String sign / string sign of kantor|
+P4 match|Sort the features.|Skip lesions, cobblestones=Crohn disease: gross;Whole wall and granulomas=Crohn disease: microscope;Starts at the rectum, no gaps=Ulcerative colitis: gross;Mucosa only, crypt abscesses=Ulcerative colitis: microscope|Coeliac disease|
+P1 fill|What is the narrow segment on barium study in Crohn disease called?|String sign / string sign of kantor|
 P1 fill|Which one has the greater risk of toxic megacolon?|Ulcerative colitis / uc|
 P1 fill|Which antibody is typical of ulcerative colitis?|p-ANCA / panca / p anca|
 
 @coeli|D|Pathology|Coeliac disease|O|y5/coeliac
 ~coeliac|celiac
 >A thin child has loose stools after wheat is added to the diet.
-R1 say|What is the cause?|Immune reaction to gliadin in gluten;HLA-DQ2 or DQ8|
-R1 say|What does the biopsy show?|Flat villi;Deep crypts;Lymphocytes in the epithelium|
-R1 say|Which antibodies are tested?|Anti-tissue transglutaminase IgA;Anti-endomysial|
+P1 say|What is the cause?|Immune reaction to gliadin in gluten;HLA-DQ2 or DQ8|
+P1 say|What does the biopsy show?|Flat villi;Deep crypts;Lymphocytes in the epithelium|
+P1 say|Which antibodies are tested?|Anti-tissue transglutaminase IgA;Anti-endomysial|
 R1 say|Which skin disease goes with it?|Dermatitis herpetiformis|
 P1 say|What is the treatment, and which cancer may follow?|Gluten-free diet for life;T-cell lymphoma of the gut|
 
 @colca|D|Pathology|Colon cancer|U|y5/apple_core
 ~colon ca|colon carcinoma
 >A barium study of the large bowel is shown.
-R1 fill|What is this sign called?|Apple core / apple core sign / apple-core|
-R2 match|Match the side with its picture.|Right side=Anaemia, large growth;Left side=Blocked bowel, ring growth|Cough|
+P1 fill|What is this sign called?|Apple core / apple core sign / apple-core|
+P2 match|Match the side with its picture.|Right side=Anaemia, large growth;Left side=Blocked bowel, ring growth|Cough|
 R3 order|Put the gene changes in order.|APC lost;KRAS mutated;p53 lost;Carcinoma|
 R1 fill|Which tumour marker is used for follow-up?|CEA / carcinoembryonic antigen|
 P1 fill|Which syndrome comes from faulty mismatch repair genes?|Lynch / hnpcc / lynch syndrome / hereditary non-polyposis colorectal cancer|
@@ -345,121 +345,121 @@ P1 fill|Which syndrome comes from faulty mismatch repair genes?|Lynch / hnpcc / 
 @barr|D|Pathology|Barrett oesophagus and cancer|O|y5/ca_oesophagus
 ~Barrett|oesophageal SCC|achalasia
 >A barium swallow of a man who cannot swallow solids is shown.
-R1 say|What is Barrett oesophagus?|Squamous changes to columnar with goblet cells;After long reflux|
+P1 say|What is Barrett oesophagus?|Squamous changes to columnar with goblet cells;After long reflux|
 R1 say|Which cancer follows it, and where?|Adenocarcinoma;Lower third|
 R1 say|What are the risks for squamous carcinoma?|Smoking and alcohol;Hot drinks;Achalasia;Plummer-Vinson syndrome|
-R1 say|What is lost in achalasia, and what is seen on barium?|Ganglion cells of the myenteric plexus;Bird beak|
+P1 say|What is lost in achalasia, and what is seen on barium?|Ganglion cells of the myenteric plexus;Bird beak|
 P1 say|How is Barrett followed?|Endoscopy with biopsies;Look for dysplasia|
 
 @cirrh|D|Pathology|Cirrhosis and gallstones|O|y5/gallstones_us
 ~cirrhosis|gallstones
 >An ultrasound of the gall bladder is shown.
-R1 say|What does the scan show?|Gallstones;Bright spots with a dark shadow behind|
-R1 say|Which types of stones are there and who gets them?|Cholesterol: fat, fertile, female, forty;Black pigment: haemolysis;Brown: infection|
-R1 say|What is cirrhosis?|Whole liver;Bands of fibrosis;Nodules of new cells|
-R1 say|Which cell makes the scar tissue?|Stellate (Ito) cell|
+P1 say|What does the scan show?|Gallstones;Bright spots with a dark shadow behind|
+P1 say|Which types of stones are there and who gets them?|Cholesterol: fat, fertile, female, forty;Black pigment: haemolysis;Brown: infection|
+P1 say|What is cirrhosis?|Whole liver;Bands of fibrosis;Nodules of new cells|
+P1 say|Which cell makes the scar tissue?|Stellate (Ito) cell|
 P1 say|Name the results of portal hypertension.|Varices;Ascites;Large spleen;Caput medusae|
 
 @nutr|D|Community Medicine|Marasmus, kwashiorkor and growth|U|
 ~marasmus|growth
 >Children are weighed and measured in a village.
 R4 match|Match the term with its measure.|Stunting=Low height for age, long lack;Wasting=Low weight for height, recent lack;Underweight=Low weight for age;Overweight=High weight for height|Low head size|
-R2 match|Match the disease with its picture.|Marasmus=Skin and bones, hungry, old face;Kwashiorkor=Swelling, moon face, flag sign, fatty liver|Bow legs|
-R1 num|An arm circumference below how many cm shows severe malnutrition?|11.5;0;cm|At 6 to 59 months.
-R1 fill|A stands for anthropometry in the ABCD of assessment. What does D stand for?|Dietary / diet / dietary history / dietary assessment / dietary intake|
+P2 match|Match the disease with its picture.|Marasmus=Skin and bones, hungry, old face;Kwashiorkor=Swelling, moon face, flag sign, fatty liver|Bow legs|
+P1 num|An arm circumference below how many cm shows severe malnutrition?|11.5;0;cm|At 6 to 59 months.
+P1 fill|A stands for anthropometry in the ABCD of assessment. What does D stand for?|Dietary / diet / dietary history / dietary assessment / dietary intake|
 P1 fill|What must be treated first in a very sick malnourished child: low sugar or low iron?|Low sugar / sugar / hypoglycaemia / hypoglycemia|
 
 @waterp|D|Community Medicine|Water purification|U|
 ~water purification
 >You visit the water works of a city.
-R3 order|Put the steps in order.|Storage;Alum added (coagulation);Settling;Filtration;Chlorination|
-R2 match|Compare the filters.|Slow sand filter=Vital layer, 20 to 30 days, few staff;Rapid sand filter=Alum first, backwash, small area|No sand|
-R1 num|What free chlorine in mg/L should remain after one hour?|0.5;0;mg/L|
-R1 fill|Which test shows the chlorine demand of water?|Horrocks / horrock's / horrocks test / horrock's apparatus / horrocks apparatus|
+P3 order|Put the steps in order.|Storage;Alum added (coagulation);Settling;Filtration;Chlorination|
+P2 match|Compare the filters.|Slow sand filter=Vital layer, 20 to 30 days, few staff;Rapid sand filter=Alum first, backwash, small area|No sand|
+P1 num|What free chlorine in mg/L should remain after one hour?|0.5;0;mg/L|
+P1 fill|Which test shows the chlorine demand of water?|Horrocks / horrock's / horrocks test / horrock's apparatus / horrocks apparatus|
 P1 fill|Which germ shows fresh pollution of water by faeces?|E. coli / escherichia coli / e coli|
 
 @varic|T|Microbiology|Chickenpox, measles and shingles|O|varicella
 ~chickenpox
 >A child with an itchy rash is shown.
-R1 say|What is the disease and how does the rash look?|Chickenpox;All stages at the same time: spots, blisters, crusts|
-R1 say|How long is the child infectious?|From 1 to 2 days before the rash until all crusts are dry|
+P1 say|What is the disease and how does the rash look?|Chickenpox;All stages at the same time: spots, blisters, crusts|
+P1 say|How long is the child infectious?|From 1 to 2 days before the rash until all crusts are dry|
 R1 say|How is measles different?|Rash starts behind the ears;Cough, red eyes;Koplik spots|
-R1 say|Where does the virus hide, and what does it cause later?|Sensory ganglia;Shingles in one skin strip|
+P1 say|Where does the virus hide, and what does it cause later?|Sensory ganglia;Shingles in one skin strip|
 P1 say|Which drug must a child with chickenpox not take?|Aspirin: Reye syndrome|
 
 @ostm|M|Pathology|Osteomyelitis|U|y4/osteomyelitis
 ~osteomyelitis
 >A patient has long-lasting pain and swelling of a limb. The X-ray is shown.
-R3 match|Match the term with its meaning.|Sequestrum=Dead bone;Involucrum=New bone around it;Cloaca=Hole that drains pus;Brodie abscess=Small walled-off abscess|Joint fluid|
-R2 match|Match the germ with the patient.|Staphylococcus aureus=Most common in all;Salmonella=Sickle cell disease;Pseudomonas=Drug user, puncture through a shoe|Healthy newborn only|
-R1 fill|In children, which part of a long bone is affected first?|Metaphysis|
+P3 match|Match the term with its meaning.|Sequestrum=Dead bone;Involucrum=New bone around it;Cloaca=Hole that drains pus;Brodie abscess=Small walled-off abscess|Joint fluid|
+P2 match|Match the germ with the patient.|Staphylococcus aureus=Most common in all;Salmonella=Sickle cell disease;Pseudomonas=Drug user, puncture through a shoe|Healthy newborn only|
+P1 fill|In children, which part of a long bone is affected first?|Metaphysis|
 P1 fill|Name tuberculosis of the spine.|Pott disease / pott's disease / potts disease / pott's|
 
 @ra|M|Pathology|Rheumatoid arthritis|U|rahands
 ~RA label|arthritis match|arthritis(?! match)
 >The X-ray of a patient's hands is shown.
 R1 fill|What is the thick inflamed synovium that destroys the joint called?|Pannus|
-R3 match|Match the deformity with its description.|Swan neck=PIP straight back, DIP bent;Boutonnière=PIP bent, DIP straight back;Z deformity=Thumb|Big toe only|
+P3 match|Match the deformity with its description.|Swan neck=PIP straight back, DIP bent;Boutonnière=PIP bent, DIP straight back;Z deformity=Thumb|Big toe only|
 R1 fill|Which HLA type goes with it?|HLA-DR4 / dr4 / hla dr4|
-R1 fill|Which antibody is the most specific?|Anti-CCP / anti ccp / ccp|
-R2 match|Match the disease with its joints.|Rheumatoid arthritis=Small joints, both sides, spares DIP;Osteoarthritis=Knee, hip and DIP;Gout=Big toe|Skull|
+P1 fill|Which antibody is the most specific?|Anti-CCP / anti ccp / ccp|
+P2 match|Match the disease with its joints.|Rheumatoid arthritis=Small joints, both sides, spares DIP;Osteoarthritis=Knee, hip and DIP;Gout=Big toe|Skull|
 
 @oa2|M|Pathology|Gout: crystals and drugs|U|y4/gout
 ~gout
 >The picture comes from a patient with gout.
-R1 fill|Which crystals cause gout?|Monosodium urate / urate / msu / uric acid|
-R1 fill|What shape are they, and how do they bend polarised light: needles with positive or negative birefringence?|Negative / negatively birefringent / needles with negative birefringence|
-R4 match|Match the drug with its action.|Allopurinol=Blocks xanthine oxidase;Colchicine=Blocks microtubules;Probenecid=More urate in the urine;Rasburicase=Breaks down uric acid|Builds bone|
+P1 fill|Which crystals cause gout?|Monosodium urate / urate / msu / uric acid|
+P1 fill|What shape are they, and how do they bend polarised light: needles with positive or negative birefringence?|Negative / negatively birefringent / needles with negative birefringence|
+P4 match|Match the drug with its action.|Allopurinol=Blocks xanthine oxidase;Colchicine=Blocks microtubules;Probenecid=More urate in the urine;Rasburicase=Breaks down uric acid|Builds bone|
 P1 fill|Which drug must not be started during an acute attack?|Allopurinol / febuxostat|
 
 @dmard|M|Pharmacology|Drugs for rheumatoid arthritis|U|
 ~DMARD|antirheumatics
 >Match the drugs that change the course of rheumatoid arthritis.
-R4 match|Match the drug with its action.|Methotrexate=Blocks dihydrofolate reductase;Leflunomide=Blocks pyrimidine synthesis;Infliximab=Antibody to TNF;Rituximab=Antibody to CD20;Tofacitinib=Blocks JAK|Antibody to IgE|
-R3 match|Match the drug with its adverse effect.|Hydroxychloroquine=Retina;Methotrexate=Liver, lung and marrow;Etanercept=Wakes up tuberculosis;Sulfasalazine=Low sperm count|Deafness|
+P4 match|Match the drug with its action.|Methotrexate=Blocks dihydrofolate reductase;Leflunomide=Blocks pyrimidine synthesis;Infliximab=Antibody to TNF;Rituximab=Antibody to CD20;Tofacitinib=Blocks JAK|Antibody to IgE|
+P3 match|Match the drug with its adverse effect.|Hydroxychloroquine=Retina;Methotrexate=Liver, lung and marrow;Etanercept=Wakes up tuberculosis;Sulfasalazine=Low sperm count|Deafness|
 P1 fill|Which vitamin is given with methotrexate?|Folic acid / folate|
 
 @nsaid|M|Pharmacology|Aspirin and paracetamol|U|
 ~NSAID|paracetamol|aspirin
 >A girl took 30 tablets of paracetamol yesterday.
-R1 fill|Which toxic product harms the liver?|NAPQI|
-R1 fill|What is used up when it is made safe?|Glutathione|
-R1 fill|Name the antidote.|N-acetylcysteine / acetylcysteine / nac|
-R2 match|Match the drug with its feature.|Aspirin=Blocks COX for good;Ibuprofen=Blocks COX for a time;Celecoxib=Blocks COX-2, spares the stomach|Blocks opioid receptors|
-R1 fill|What is the first acid-base change in aspirin poisoning in adults?|Respiratory alkalosis|
+P1 fill|Which toxic product harms the liver?|NAPQI|
+P1 fill|What is used up when it is made safe?|Glutathione|
+P1 fill|Name the antidote.|N-acetylcysteine / acetylcysteine / nac|
+P2 match|Match the drug with its feature.|Aspirin=Blocks COX for good;Ibuprofen=Blocks COX for a time;Celecoxib=Blocks COX-2, spares the stomach|Blocks opioid receptors|
+P1 fill|What is the first acid-base change in aspirin poisoning in adults?|Respiratory alkalosis|
 P1 fill|In which stage, 1 to 4, of paracetamol toxicity does the liver damage peak?|3 / stage 3 / third / iii|
 
 @opio|M|Pharmacology|Opioids|U|
 ~opioid
 >A man is found with pinpoint pupils and slow breathing.
 R1 fill|Which drug group is the cause?|Opioids / opioid / opiates|
-R1 fill|Name the antidote by vein.|Naloxone|
-R4 match|Match the drug with its use or feature.|Morphine=Lung oedema and severe pain;Methadone=Weaning of addicts;Codeine=Stops cough;Pethidine=Fits from norpethidine;Buprenorphine=Partial agonist|Raises breathing rate|
-R1 fill|To which adverse effect does tolerance not develop: name one.|Constipation / miosis|
+P1 fill|Name the antidote by vein.|Naloxone|
+P4 match|Match the drug with its use or feature.|Morphine=Lung oedema and severe pain;Methadone=Weaning of addicts;Codeine=Stops cough;Pethidine=Fits from norpethidine;Buprenorphine=Partial agonist|Raises breathing rate|
+P1 fill|To which adverse effect does tolerance not develop: name one.|Constipation / miosis|
 P1 fill|In which injury is morphine avoided, as it raises pressure?|Head injury / head injuries|
 
 @bonet|M|Pathology|Bone tumours|U|gct
 ~bone tumours|osteoid osteoma
 >A section of a tumour near the knee of a 30-year-old is shown.
 R1 fill|Name the tumour.|Giant cell tumour / gct / giant cell tumor / osteoclastoma|
-R1 fill|What is its look on X-ray called?|Soap bubble / soap-bubble|
+P1 fill|What is its look on X-ray called?|Soap bubble / soap-bubble|
 R4 match|Match the tumour with its clue.|Osteosarcoma=Codman triangle, sunburst;Ewing sarcoma=Onion skin, t(11/22);Osteoid osteoma=Night pain, better with aspirin;Osteochondroma=Cartilage cap|Tooth enamel|
 P1 fill|Which age group gets osteosarcoma most: teenagers or people of 40?|Teenagers / teenager|
 
 @lepr|M|Microbiology|Leprosy: types and drugs|U|leprosy
 ~leprosy|mycobacteria
 >Look at the picture of a patient with leprosy.
-R3 match|Compare the types.|Tuberculoid=Few germs, few patches, strong cell immunity;Lepromatous=Many germs, lion face, weak cell immunity|Never affects nerves|
-R3 match|Match the drug with its adverse effect.|Dapsone=Haemolysis in G6PD lack;Clofazimine=Red-brown skin;Rifampicin=Orange urine|Loss of colour vision|
-R1 fill|Which nerve at the elbow becomes thick?|Ulnar / ulnar nerve|
+P3 match|Compare the types.|Tuberculoid=Few germs, few patches, strong cell immunity;Lepromatous=Many germs, lion face, weak cell immunity|Never affects nerves|
+P3 match|Match the drug with its adverse effect.|Dapsone=Haemolysis in G6PD lack;Clofazimine=Red-brown skin;Rifampicin=Orange urine|Loss of colour vision|
+P1 fill|Which nerve at the elbow becomes thick?|Ulnar / ulnar nerve|
 P1 num|For how many months is multibacillary leprosy usually treated?|12;0;months|
 
 @clost|M|Microbiology|Anthrax, tetanus and gas gangrene|U|tetanus
 ~anthrax|gas gangrene
 >The bent back of a patient is shown.
-R1 fill|What is this posture called?|Opisthotonus / opisthotonos|
-R1 fill|The toxin stops the release of which two transmitters? Name one.|GABA / glycine|
-R4 match|Match the germ with its toxin.|Clostridium tetani=Tetanospasmin;Clostridium perfringens=Alpha toxin, lecithinase;Bacillus anthracis=Oedema factor and lethal factor;Corynebacterium diphtheriae=Blocks EF-2|Insulin|
+P1 fill|What is this posture called?|Opisthotonus / opisthotonos|
+P1 fill|The toxin stops the release of which two transmitters? Name one.|GABA / glycine|
+P4 match|Match the germ with its toxin.|Clostridium tetani=Tetanospasmin;Clostridium perfringens=Alpha toxin, lecithinase;Bacillus anthracis=Oedema factor and lethal factor;Corynebacterium diphtheriae=Blocks EF-2|Insulin|
 P1 fill|What is the spasm of the jaw called?|Trismus / lockjaw|
 P1 fill|What is given by injection at once with the wound care?|Tetanus immunoglobulin / immunoglobulin / tig / antitoxin / tetanus immune globulin|
 
@@ -468,7 +468,7 @@ P1 fill|What is given by injection at once with the wound care?|Tetanus immunogl
 >The skin of a man with HIV is shown.
 R1 fill|What is the likely tumour?|Kaposi sarcoma / kaposi's sarcoma / kaposi|
 R1 fill|Which virus causes it?|HHV-8 / hhv8 / human herpesvirus 8 / hhv 8|
-R3 match|Match the tumour with its clue.|Capillary haemangioma=Strawberry mark, goes away;Glomus tumour=Pain under the nail;Angiosarcoma=Liver, vinyl chloride;Cavernous haemangioma=Large spaces, liver|Bone tumour|
+P3 match|Match the tumour with its clue.|Capillary haemangioma=Strawberry mark, goes away;Glomus tumour=Pain under the nail;Angiosarcoma=Liver, vinyl chloride;Cavernous haemangioma=Large spaces, liver|Bone tumour|
 P1 fill|Which marker stains vessel-lining cells?|CD31 / cd34 / factor viii|
 
 @metalp|D|Forensic Medicine|Metal poisons|U|arsen
@@ -485,14 +485,14 @@ R1 fill|Which disease of the gut does acute arsenic poisoning look like?|Cholera
 R1 say|What is this line and why does it form?|Burton line;Lead sulphide in the gum|
 R1 say|What does the blood film show?|Basophilic stippling;Small pale red cells|
 R1 say|Which nerve palsy is typical?|Wrist drop: radial nerve|
-R1 say|Which enzymes does lead block?|ALA dehydratase;Ferrochelatase|
+P1 say|Which enzymes does lead block?|ALA dehydratase;Ferrochelatase|
 P1 say|How do you treat it?|Remove from the source;Calcium EDTA, or DMSA by mouth|
 
 @organ|D|Forensic Medicine|Insecticide poisoning|O|
 ~organophosphate|OP poisoning|insecticides|phosphide
 >A farmer is brought in with small pupils, spit and sweating.
 R1 say|What is the poison and how does it act?|Organophosphate;Blocks acetylcholinesterase for good|
-R1 say|What are the signs?|Salivation, tears, urine, diarrhoea, vomiting;Small pupils;Slow heart;Twitching|
+P1 say|What are the signs?|Salivation, tears, urine, diarrhoea, vomiting;Small pupils;Slow heart;Twitching|
 R1 say|How do you treat it?|Remove clothes, wash skin, clear the airway;Atropine until the chest is dry;Pralidoxime early|
 R1 say|Which gas does aluminium phosphide (wheat pill) release?|Phosphine;Smells of garlic|
 P1 say|Is there an antidote for phosphine?|No;Support the heart, give magnesium|
@@ -501,9 +501,9 @@ P1 say|Is there an antidote for phosphine?|No;Support the heart, give magnesium|
 ~cocaine|cannabis
 >Two drugs of abuse are found on a man.
 R3 match|Match the term with its meaning.|Magnan symptom=Feels insects under the skin;Speedball=Cocaine with heroin;Body packer=Swallows packets to smuggle;Run amok=Violent state after cannabis|Loss of smell only|
-R1 fill|Which active part does cannabis hold?|THC / tetrahydrocannabinol / delta-9-thc|
-R2 match|Match the product with its part.|Bhang=Dried leaves;Ganja=Flower tops;Charas=Resin|Root|
-R1 fill|Are the pupils in cocaine poisoning large or small?|Large / dilated|
+P1 fill|Which active part does cannabis hold?|THC / tetrahydrocannabinol / delta-9-thc|
+P2 match|Match the product with its part.|Bhang=Dried leaves;Ganja=Flower tops;Charas=Resin|Root|
+P1 fill|Are the pupils in cocaine poisoning large or small?|Large / dilated|
 P1 fill|What damage to the nose follows long sniffing?|Perforated septum / septal perforation / perforation of the septum / perforation|
 
 @acids|D|Forensic Medicine|Corrosive acids|UO|
@@ -512,7 +512,7 @@ P1 fill|What damage to the nose follows long sniffing?|Perforated septum / septa
 R1 fill|What is throwing acid at a person called?|Vitriolage / vitriolism|
 R3 match|Match the acid with its colour or sign.|Sulphuric acid=Black, charred;Nitric acid=Yellow skin;Carbolic acid=Green urine, white scar;Oxalic acid=Low calcium, kidney failure|Pink teeth|
 R2 match|Match the substance with its necrosis.|Acids=Coagulative;Alkalis=Liquefactive|Caseous|
-R1 fill|What is the first aid for the skin?|Water / wash with water / plenty of water / washing with water|
+P1 fill|What is the first aid for the skin?|Water / wash with water / plenty of water / washing with water|
 P1 fill|Give the antidote for oxalic acid.|Calcium / calcium gluconate / calcium lactate|
 
 @hangi|T|Forensic Medicine|Hanging and strangulation|UO|ligat
@@ -526,19 +526,19 @@ R1 fill|What are the tiny bleeds on the lung surface called?|Tardieu spots / tar
 @drown|T|Forensic Medicine|Drowning|O|
 ~drowning
 >A body is taken out of the sea.
-R1 say|What are the outside signs?|Fine, white, lasting froth;Washerwoman hands;Weeds held in the hand|
+P1 say|What are the outside signs?|Fine, white, lasting froth;Washerwoman hands;Weeds held in the hand|
 R1 say|What are the inside signs?|Large, wet lungs;Water and mud in airways and stomach;Paltauf spots|
 R1 say|What types are there?|Wet;Dry: laryngeal spasm;Secondary: hours later;Immersion: cardiac arrest in cold water|
-R1 say|What does the diatom test show?|Diatoms in bone marrow: alive when entering the water|
+P1 say|What does the diatom test show?|Diatoms in bone marrow: alive when entering the water|
 P1 say|How do fresh and sea water differ?|Fresh: enters blood, haemolysis, high potassium;Sea: draws fluid into the lungs|
 
 @co|T|Forensic Medicine|Carbon monoxide and other gases|O|
 ~CO poisoning|CO \(|refrigerator|H2S
 >A family is found dead beside a gas heater.
-R1 say|What colour is the lividity and why?|Cherry red;Carboxyhaemoglobin|
-R1 say|How strongly does the gas bind?|200 to 300 times more than oxygen|
-R1 say|How do you treat a survivor?|100 percent oxygen;Hyperbaric oxygen in severe cases|
-R1 say|Why does a pulse oximeter mislead?|Reads carboxyhaemoglobin as full of oxygen|
+P1 say|What colour is the lividity and why?|Cherry red;Carboxyhaemoglobin|
+P1 say|How strongly does the gas bind?|200 to 300 times more than oxygen|
+P1 say|How do you treat a survivor?|100 percent oxygen;Hyperbaric oxygen in severe cases|
+P1 say|Why does a pulse oximeter mislead?|Reads carboxyhaemoglobin as full of oxygen|
 R1 say|Which gas in sewers smells of rotten eggs?|Hydrogen sulphide;Blue-green lividity|
 
 @headi|M|Forensic Medicine|Skull fractures and brain bleeds|U|y4/extradural
@@ -546,8 +546,8 @@ R1 say|Which gas in sewers smells of rotten eggs?|Hydrogen sulphide;Blue-green l
 >A CT of a man hit by a cricket ball is shown. He was awake for two hours before he collapsed.
 P1 hot|Tap the bleed.|0.17,0.47,0.13,0.24|
 R1 fill|Which bleed is this?|Extradural / epidural / extradural haematoma / epidural hematoma / edh|
-R1 fill|Which artery is torn?|Middle meningeal / middle meningeal artery|
-R1 fill|What is the time when he was awake called?|Lucid interval|
+P1 fill|Which artery is torn?|Middle meningeal / middle meningeal artery|
+P1 fill|What is the time when he was awake called?|Lucid interval|
 R4 match|Match the fracture with its feature.|Depressed (signature)=Shape of the weapon;Pond=Dent in a baby's soft skull;Ring=Around the foramen magnum, fall from a height;Hinge=Base split in two;Fissured=Thin line|Only in the jaw|
 P1 match|Match the bleed with its source.|Subdural=Bridging veins;Subarachnoid=Berry aneurysm|Jugular vein|
 
@@ -556,8 +556,8 @@ P1 match|Match the bleed with its source.|Subdural=Bridging veins;Subarachnoid=B
 >A man on foot was hit by a car.
 R1 say|Name the three groups of injury in a person on foot.|Primary: hit by the bumper;Secondary: thrown on the bonnet or windscreen;Tertiary: falls on the road|
 R1 say|What does the height of a bumper fracture show?|Low if the driver was braking|
-R1 say|What is whiplash?|Neck thrown back and forward;Seat without a head rest|
-R1 say|Which injuries does the steering wheel cause?|Chest and heart;Tear of the aorta|
+P1 say|What is whiplash?|Neck thrown back and forward;Seat without a head rest|
+P1 say|Which injuries does the steering wheel cause?|Chest and heart;Tear of the aorta|
 P1 say|What is a degloving injury?|Skin torn from the tissue below by a turning wheel|
 
 @gunsh|M|Forensic Medicine|Gunshot wounds: range and direction|UO|gswab
@@ -574,17 +574,17 @@ P1 fill|Which test compares the marks on two bullets: name the instrument.|Compa
 R1 say|What is this belief called, and how is it different from a hallucination?|Delusion: false fixed belief;Hallucination: sense without a stimulus|
 R1 say|What is the McNaughten rule?|Not responsible if disease of mind stops a person knowing the act or that it is wrong|
 R1 say|What does the Durham rule say?|The act was the product of mental disease|
-R1 say|What is an illusion?|Real object seen wrongly: a rope as a snake|
+P1 say|What is an illusion?|Real object seen wrongly: a rope as a snake|
 P1 say|Which section of the Pakistan Penal Code covers insanity?|Section 84|
 
 @agef|M|Forensic Medicine|Age from teeth and bones|U|tooth
 ~teeth|dentition|age of fusion|ossification|eruption
 >A tooth cut lengthwise is shown.
 P2 drag:1,2,4,5|Label the tooth.|Wisdom tooth|
-R1 num|How many milk teeth does a child have?|20;0;|
-R1 num|How many permanent teeth are usually present at 14 years?|28;0;|
-R3 match|Match the tooth with the age when it appears.|First permanent molar=6 years;Second permanent molar=12 years;Third molar=17 to 25 years;First milk incisor=6 months|1 day|
-R2 match|Match the joint with the age at fusion.|Elbow=About 16 years;Wrist and shoulder=About 18 to 19 years;Medial end of the clavicle=About 21 to 22 years|5 years|
+P1 num|How many milk teeth does a child have?|20;0;|
+P1 num|How many permanent teeth are usually present at 14 years?|28;0;|
+P3 match|Match the tooth with the age when it appears.|First permanent molar=6 years;Second permanent molar=12 years;Third molar=17 to 25 years;First milk incisor=6 months|1 day|
+P2 match|Match the joint with the age at fusion.|Elbow=About 16 years;Wrist and shoulder=About 18 to 19 years;Medial end of the clavicle=About 21 to 22 years|5 years|
 R1 fill|Name the method of ageing an adult by six tooth changes.|Gustafson / gustafson's method / gustafson method|
 
 @pelv|M|Forensic Medicine|Sex and height from bones|U|pelves
@@ -592,24 +592,24 @@ R1 fill|Name the method of ageing an adult by six tooth changes.|Gustafson / gus
 >Two pelves are shown side by side.
 R1 fill|Which pelvis is female: the left or the right one?|Left / the left one / left one|Wide inlet and a wide angle under the pubis.
 R3 match|Compare the bones.|Female=Wide sciatic notch, pubic angle above 90 degrees;Male=Narrow sciatic notch, heart-shaped inlet|Child only|
-R1 fill|Which bone gives the best estimate of height?|Femur|
-R2 match|Match the pattern with how common it is.|Loop=Most common, about 65 percent;Whorl=About 25 percent;Arch=Least common|Never seen|
+P1 fill|Which bone gives the best estimate of height?|Femur|
+P2 match|Match the pattern with how common it is.|Loop=Most common, about 65 percent;Whorl=About 25 percent;Arch=Least common|Never seen|
 P1 fill|Do identical twins have the same fingerprints: yes or no?|No|
 
 @sexual|D|Forensic Medicine|Sexual offences and abortion|U|
 ~rape|sexual offences|impotence
 >Match the terms used in court.
-R4 match|Match the term with its meaning.|Sodomy=Anal intercourse;Incest=Sex with a close blood relative;Bestiality=Sex with an animal;Exhibitionism=Showing the genitals in public|Lawful marriage|
+P4 match|Match the term with its meaning.|Sodomy=Anal intercourse;Incest=Sex with a close blood relative;Bestiality=Sex with an animal;Exhibitionism=Showing the genitals in public|Lawful marriage|
 R2 match|Match the term with its meaning.|Impotence=Cannot have intercourse;Sterility=Cannot have children|Both mean the same|
-R1 fill|Within how many hours is a vaginal swab for sperm most useful?|72 / 72 hours|
-R1 fill|Is written consent needed before the examination of a victim: yes or no?|Yes|
+P1 fill|Within how many hours is a vaginal swab for sperm most useful?|72 / 72 hours|
+P1 fill|Is written consent needed before the examination of a victim: yes or no?|Yes|
 P1 match|Match the term of the Pakistan Penal Code.|Isqat-i-hamal=Abortion before organs form;Isqat-i-janin=Abortion after organs form|Bone fracture|
 
 @saliv|D|Pathology|Salivary gland tumours|UO|warthin
 ~salivary|pleomorphic|Warthin
 >A section of a parotid tumour is shown.
 R1 fill|Name this tumour, with two layers of pink cells over lymphoid tissue.|Warthin tumour / warthin / warthin's tumour / warthin tumor|
-R1 fill|What is the main risk factor?|Smoking|
+P1 fill|What is the main risk factor?|Smoking|
 R3 match|Match the tumour with its feature.|Pleomorphic adenoma=Most common, epithelium and cartilage-like stroma;Mucoepidermoid carcinoma=Most common malignant;Adenoid cystic carcinoma=Spreads along nerves|Filled with hair|
 P1 fill|Which nerve may be damaged by surgery of the parotid?|Facial nerve / facial / cn vii / vii|
 
@@ -617,16 +617,16 @@ P1 fill|Which nerve may be damaged by surgery of the parotid?|Facial nerve / fac
 ~oral SCC|oral lesions|leukoplakia|papilloma
 >A section of a tongue ulcer is shown.
 R1 fill|Name the tumour.|Squamous cell carcinoma / scc / squamous carcinoma|
-R1 fill|What are the round pink whorls called?|Keratin pearls / keratin pearl|
-R2 match|Match the lesion with its feature.|Leukoplakia=White patch that cannot be scraped off;Erythroplakia=Red patch, higher risk;Hairy leukoplakia=EBV in HIV;Thrush=White, can be scraped off|Blue nail|
-R1 fill|Name one habit in Pakistan that causes it.|Gutka / betel / pan / paan / tobacco / betel nut / chalia / naswar / smoking|
+P1 fill|What are the round pink whorls called?|Keratin pearls / keratin pearl|
+P2 match|Match the lesion with its feature.|Leukoplakia=White patch that cannot be scraped off;Erythroplakia=Red patch, higher risk;Hairy leukoplakia=EBV in HIV;Thrush=White, can be scraped off|Blue nail|
+P1 fill|Name one habit in Pakistan that causes it.|Gutka / betel / pan / paan / tobacco / betel nut / chalia / naswar / smoking|
 P1 fill|Which virus causes cancer of the tonsil and base of the tongue?|HPV / hpv 16 / hpv-16 / human papillomavirus|
 
 @polyp|D|Pathology|Polyps of the bowel|UO|fap
 ~polyps|FAP
 >A colon removed at operation is shown.
 R1 fill|What is this disease called?|FAP / familial adenomatous polyposis|
-R1 fill|Which gene is faulty?|APC|
+P1 fill|Which gene is faulty?|APC|
 R4 match|Match the polyp with its feature.|Peutz-Jeghers=Dark spots on the lips, STK11;Hyperplastic=Saw-tooth, harmless;Juvenile=Child, bleeding, cystic glands;Villous adenoma=Highest cancer risk|Skin only|
 P1 fill|What is done to prevent cancer?|Colectomy / remove the colon / removal of the colon / prophylactic colectomy|
 
@@ -634,7 +634,7 @@ P1 fill|What is done to prevent cancer?|Colectomy / remove the colon / removal o
 ~saddle embolus
 >A CT of a woman who collapsed ten days after hip surgery is shown.
 R1 say|What is at the arrow and where did it come from?|Saddle embolus in the pulmonary artery;Deep veins of the leg|
-R1 say|What is Virchow's triad?|Damage to the wall;Slow or rough flow;Blood that clots easily|
+P1 say|What is Virchow's triad?|Damage to the wall;Slow or rough flow;Blood that clots easily|
 P1 say|How do you tell a clot from life from one after death?|Lines of Zahn;Stuck to the wall|
 P1 say|Name other kinds of emboli.|Fat;Air;Amniotic fluid;Septic|
 
@@ -666,8 +666,8 @@ P1 fill|Which gas, found in the blood, proves that the person was alive in the f
 @osteo2|M|Pathology|Osteoid osteoma|O|osteoid
 ~osteoid osteoma
 >A young man has thigh pain at night that goes away with aspirin.
-R1 say|What does the arrow show?|Nidus of osteoid osteoma;Small lucent centre with thick bone around it|
-R1 say|How large is it?|Less than 2 cm|
+P1 say|What does the arrow show?|Nidus of osteoid osteoma;Small lucent centre with thick bone around it|
+P1 say|How large is it?|Less than 2 cm|
 P1 say|Why does aspirin help?|The nidus makes prostaglandin E2|
 P1 say|What is the same tumour above 2 cm called?|Osteoblastoma: spine, aspirin does not help|
 
@@ -675,6 +675,6 @@ P1 say|What is the same tumour above 2 cm called?|Osteoblastoma: spine, aspirin 
 ~oral lesions
 >The mouth of a patient on inhaled steroids is shown.
 R1 fill|Name the disease.|Oral thrush / thrush / oral candidiasis / candidiasis|
-R1 fill|Name the organism.|Candida albicans / candida|
+P1 fill|Name the organism.|Candida albicans / candida|
 P1 fill|What grows from the yeast in serum at 37 °C within three hours?|Germ tube / germ tubes|
 P1 fill|Name a drug given as drops in the mouth.|Nystatin / miconazole|

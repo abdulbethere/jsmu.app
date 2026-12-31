@@ -15,7 +15,7 @@ R4 drag|Name the parts.|Round ligament;Vagina|
 R2 match|Match the part of the broad ligament.|Mesosalpinx=Carries the uterine tube;Mesovarium=Holds the ovary;Mesometrium=Beside the uterus|Joins the uterus to the sacrum|
 R1 fill|Where does fertilisation usually take place?|Ampulla / ampulla of uterine tube|
 R1 fill|Which ligament carries the ovarian vessels?|Suspensory ligament of the ovary / suspensory ligament / infundibulopelvic ligament / infundibulopelvic / suspensory|
-R1 fill|The round ligament ends in which part of the vulva?|Labium majus / labia majora / labia majus|
+P1 fill|The round ligament ends in which part of the vulva?|Labium majus / labia majora / labia majus|
 P1 fill|Which ligament gives the main support to the cervix?|Transverse cervical ligament / cardinal ligament / cardinal / mackenrodt ligament / transverse cervical|
 
 @utart|P|Anatomy|Uterine artery and the ureter|U|
@@ -41,7 +41,7 @@ R2 say|What lies in the deep perineal pouch of a man?|Membranous urethra;Externa
 >The floor of the female pelvis is shown.
 P3 drag|Name the structures.|Coccygeus;Piriformis|
 R2 say|Which muscles form the pelvic diaphragm?|Levator ani: puborectalis, pubococcygeus, iliococcygeus;Coccygeus|
-R1 fill|Name one nerve root of the levator ani.|S4 / s3|
+P1 fill|Name one nerve root of the levator ani.|S4 / s3|
 P2 say|What can weakness after childbirth cause?|Prolapse of the uterus or bladder;Stress incontinence|
 
 @pelvtype|P|Anatomy|Bony pelvis: male and female|O|
@@ -49,8 +49,8 @@ P2 say|What can weakness after childbirth cause?|Prolapse of the uterus or bladd
 >Two pelvic bones are on the table.
 R2 say|Which one is female? Give your reasons.|Wide subpubic angle, over 80 degrees;Round or oval inlet;Short, wide sacrum;Ischial spines turned outwards|
 R1 say|What separates the true from the false pelvis?|Pelvic brim (linea terminalis)|
-R1 say|Name the four types of pelvis.|Gynaecoid;Android;Anthropoid;Platypelloid|
-R1 say|Which type is best for labour?|Gynaecoid|
+P1 say|Name the four types of pelvis.|Gynaecoid;Android;Anthropoid;Platypelloid|
+P1 say|Which type is best for labour?|Gynaecoid|
 P1 say|What is the narrowest diameter that you must check?|Interspinous diameter of the midpelvis;About 10 cm|
 
 @follst|P|Histology|Ovary and follicles|UO|follicle
@@ -66,9 +66,9 @@ P1 fill|At which stage is the egg stopped at ovulation?|Metaphase II / metaphase
 ~menstrual
 >An 18 year old woman has irregular periods.
 R3 match|Match the phase with its hormone or change.|Menstrual phase=Fall in progesterone;Proliferative phase=Oestrogen;Secretory phase=Progesterone|Prolactin|
-R2 order|Put the events of one cycle in order.|Menstruation;FSH makes follicles grow;Oestradiol peaks;LH surge;Ovulation;Corpus luteum makes progesterone|
+P2 order|Put the events of one cycle in order.|Menstruation;FSH makes follicles grow;Oestradiol peaks;LH surge;Ovulation;Corpus luteum makes progesterone|
 R1 fill|Which hypothalamic hormone starts puberty when it is released in pulses?|GnRH / gonadotropin releasing hormone / gonadotrophin releasing hormone|
-R1 num|Ovulation is on which day of a regular 28 day cycle?|14;1;day|
+P1 num|Ovulation is on which day of a regular 28 day cycle?|14;1;day|
 P1 fill|Her cycle is 35 days. On which day does she ovulate?|21 / day 21|The luteal phase stays about 14 days.
 
 @menop|P|Physiology|Menopause|O|
@@ -76,7 +76,7 @@ P1 fill|Her cycle is 35 days. On which day does she ovulate?|21 / day 21|The lut
 >A 51 year old woman has had no periods for a year and has hot flushes.
 R1 say|What is this and why does it happen?|Menopause;The ovarian follicles run out|
 R1 say|What happens to the hormones?|Oestrogen and inhibin fall;FSH and LH rise, FSH more|
-R2 say|What are the symptoms and long-term effects?|Hot flushes and sweating;Vaginal dryness;Mood and sleep changes;Osteoporosis;Heart disease|
+P2 say|What are the symptoms and long-term effects?|Hot flushes and sweating;Vaginal dryness;Mood and sleep changes;Osteoporosis;Heart disease|
 P1 say|Which hormone replacement must be given to a woman who still has her uterus, and why?|Oestrogen with progesterone;Oestrogen alone can cause endometrial hyperplasia and cancer|
 
 @utehist|P|Histology|Uterus and uterine tube|O|
@@ -84,15 +84,15 @@ P1 say|Which hormone replacement must be given to a woman who still has her uter
 >Two slides of the female tract are shown to you.
 R1 say|Name the layers of the uterus.|Endometrium;Myometrium;Perimetrium|
 R1 say|Which part of the endometrium is shed?|Functional layer;The basal layer stays and rebuilds it|
-R1 say|What is the lining of the uterine tube?|Simple columnar epithelium;Ciliated cells and secretory (peg) cells|
+P1 say|What is the lining of the uterine tube?|Simple columnar epithelium;Ciliated cells and secretory (peg) cells|
 R1 say|How do you identify the uterine tube?|Highly folded mucosa, most in the ampulla;Two muscle layers;No glands|
 P1 say|Which arteries of the endometrium contract before a period?|Spiral arteries|
 
 @vagh|P|Histology|Vagina and cervix|O|
 ~vagina histo
 >The slide shows a thick epithelium with pale cells and no glands.
-R1 say|Identify the organ and its epithelium.|Vagina;Non-keratinised stratified squamous epithelium|
-R1 say|Why are the cells pale?|They hold glycogen|
+P1 say|Identify the organ and its epithelium.|Vagina;Non-keratinised stratified squamous epithelium|
+P1 say|Why are the cells pale?|They hold glycogen|
 R1 say|Where does its moisture come from if it has no glands?|Cervical glands;Fluid that passes through its wall|
 R1 say|What is the transformation zone?|Where columnar epithelium of the cervix changes to squamous|
 P1 say|Why is this zone important?|Cervical cancer starts here;It is sampled in a Pap smear|
@@ -101,7 +101,7 @@ P1 say|Why is this zone important?|Cervical cancer starts here;It is sampled in 
 ~scrotum|testis coverings|spermatic|rete testis|vas deferens
 >The testis is cut open to show its ducts.
 R4 drag|Name the parts.|Tunica vaginalis;Seminal vesicle|
-R2 match|Match the covering with its origin.|External spermatic fascia=External oblique;Cremasteric fascia=Internal oblique;Internal spermatic fascia=Transversalis fascia|Peritoneum of the colon|
+P2 match|Match the covering with its origin.|External spermatic fascia=External oblique;Cremasteric fascia=Internal oblique;Internal spermatic fascia=Transversalis fascia|Peritoneum of the colon|
 R1 fill|To which lymph nodes does the testis drain?|Para-aortic / para aortic nodes / lumbar nodes / paraaortic / lumbar / para-aortic nodes|The scrotum drains to the superficial inguinal nodes.
 P1 fill|The left testicular vein drains into which vein?|Left renal vein / left renal|
 
@@ -109,7 +109,7 @@ P1 fill|The left testicular vein drains into which vein?|Left renal vein / left 
 ~spermatogenesis|testis histo|testosterone
 >A cross section of a seminiferous tubule is shown.
 R4 drag|Name the cells and spaces.|Mast cell;Red blood cell|
-R2 order|Put the cells in order of development.|Spermatogonium;Primary spermatocyte;Secondary spermatocyte;Spermatid;Spermatozoon|
+P2 order|Put the cells in order of development.|Spermatogonium;Primary spermatocyte;Secondary spermatocyte;Spermatid;Spermatozoon|
 R2 match|Match the cell with its job.|Sertoli cell=Blood-testis barrier and inhibin;Leydig cell=Testosterone|Secretes FSH|
 R1 fill|Which hormone acts on the Leydig cell?|LH / luteinising hormone / luteinizing hormone|
 R1 fill|The change of a spermatid into a sperm is called what?|Spermiogenesis|
@@ -119,7 +119,7 @@ R1 fill|The change of a spermatid into a sperm is called what?|Spermiogenesis|
 >A single sperm is shown.
 R4 drag|Name the parts.|Zona pellucida;Corona radiata|
 R1 fill|Name one enzyme in the acrosome.|Hyaluronidase / acrosin|
-R1 fill|What do the mitochondria of the mid-piece give?|Energy / atp|
+P1 fill|What do the mitochondria of the mid-piece give?|Energy / atp|
 P2 order|Put the steps of fertilisation in order.|Capacitation;Passage through the corona radiata;Acrosome reaction at the zona pellucida;Fusion of the membranes;Cortical reaction blocks other sperm|
 
 @testo|P|Physiology|Testosterone|UO|
@@ -127,7 +127,7 @@ P2 order|Put the steps of fertilisation in order.|Capacitation;Passage through t
 >A boy of 13 has a deeper voice and new facial hair.
 R1 fill|Which cells make testosterone?|Leydig cells / leydig / interstitial cells / interstitial cells of leydig|
 R1 fill|Which enzyme turns testosterone into its more active form?|5-alpha reductase / 5 alpha reductase / 5α-reductase / alpha reductase|The product is dihydrotestosterone (DHT).
-R2 match|Match the hormone with its main action in the male fetus.|Testosterone=Forms the ductus deferens and epididymis;Dihydrotestosterone=Forms the penis, scrotum and prostate;Anti-Müllerian hormone=Removes the paramesonephric ducts|Forms the uterus|
+P2 match|Match the hormone with its main action in the male fetus.|Testosterone=Forms the ductus deferens and epididymis;Dihydrotestosterone=Forms the penis, scrotum and prostate;Anti-Müllerian hormone=Removes the paramesonephric ducts|Forms the uterus|
 R2 say|What are the functions of testosterone?|Spermatogenesis;Male body hair and voice;Muscle and bone growth;Libido;Red cell production|
 P1 fill|Which hormone from Sertoli cells switches off FSH?|Inhibin / inhibin b|
 
@@ -137,7 +137,7 @@ P1 fill|Which hormone from Sertoli cells switches off FSH?|Inhibin / inhibin b|
 P4 drag|Name the organs.|Rectum;Bulbourethral gland|
 R2 match|Match the prostate disease with its zone.|Benign prostatic hyperplasia=Transitional zone;Prostate cancer=Peripheral zone|Seminal vesicle|
 R1 fill|What are the pink bodies in the prostate glands of old men called?|Corpora amylacea / corpus amylaceum / corpora amylaceum|
-R1 fill|The prostatic utricle matches which female organ?|Uterus / uterus and vagina / vagina|
+P1 fill|The prostatic utricle matches which female organ?|Uterus / uterus and vagina / vagina|
 P1 fill|Which blood test is used to follow prostate cancer?|PSA / prostate specific antigen / prostate-specific antigen|
 
 @penisst|P|Anatomy|Penis: cross section|U|penis
@@ -145,7 +145,7 @@ P1 fill|Which blood test is used to follow prostate cancer?|PSA / prostate speci
 >A cross section and a front view are shown.
 R4 drag|Name the parts.|Dorsal nerve;Prostatic urethra|
 R3 match|Match the birth defect with its description.|Hypospadias=Urethra opens on the lower surface;Epispadias=Urethra opens on the upper surface;Cryptorchidism=Testis has not come down;Micropenis=Normal shape but very small|Two urethras|
-R1 fill|Failure of which folds to join causes hypospadias?|Urethral folds / urogenital folds / urethral / urogenital|
+P1 fill|Failure of which folds to join causes hypospadias?|Urethral folds / urogenital folds / urethral / urogenital|
 P1 fill|Through which body does the urethra run?|Corpus spongiosum / spongiosum|
 
 @crypt|P|Anatomy|Undescended testis|O|
@@ -153,15 +153,15 @@ P1 fill|Through which body does the urethra run?|Corpus spongiosum / spongiosum|
 >A baby boy has an empty scrotum on the right side.
 R1 say|What is this called?|Cryptorchidism (undescended testis)|
 R1 say|What is the difference from an ectopic testis?|Undescended: stopped on the normal path;Ectopic: lies away from the normal path, for example the thigh|
-R1 say|Where is it most often found?|Inguinal canal|
-R1 say|What are the risks?|Infertility;Testicular cancer;Torsion;Hernia|
+P1 say|Where is it most often found?|Inguinal canal|
+P1 say|What are the risks?|Infertility;Testicular cancer;Torsion;Hernia|
 P1 say|When is surgery done?|Orchidopexy at 6 to 12 months, if it has not come down by 6 months|
 
 @placst|P|Anatomy|Placenta|UO|placenta
 ~placental
 >Part of the placenta is shown.
 P4 drag|Name the parts.|Decidua basalis;Yolk sac|
-R3 match|Match the placental hormone with its job.|hCG=Keeps the corpus luteum alive;Progesterone=Keeps the uterus relaxed;Oestrogen=Growth of the uterus and breasts;Human placental lactogen=Saves glucose for the fetus|Starts milk ejection|
+P3 match|Match the placental hormone with its job.|hCG=Keeps the corpus luteum alive;Progesterone=Keeps the uterus relaxed;Oestrogen=Growth of the uterus and breasts;Human placental lactogen=Saves glucose for the fetus|Starts milk ejection|
 P1 fill|How many umbilical arteries are normal?|2 / two|
 P1 fill|Which vessel carries oxygenated blood to the fetus?|Umbilical vein|
 
@@ -179,7 +179,7 @@ R1 fill|What is fixed on the test line?|Antibodies / monoclonal antibodies / ant
 ~labour|hormone match
 >A woman at 39 weeks has regular pains.
 R4 match|Match the hormone with its action.|Oxytocin=Contracts the uterus and ejects milk;Prolactin=Makes milk;Relaxin=Loosens the pelvic ligaments;Oestrogen=Growth of the uterus|Lowers blood glucose|
-R2 match|Match the stage of labour with its end.|First stage=Full opening of the cervix, 10 cm;Second stage=Birth of the baby;Third stage=Delivery of the placenta|Start of milk flow|
+P2 match|Match the stage of labour with its end.|First stage=Full opening of the cervix, 10 cm;Second stage=Birth of the baby;Third stage=Delivery of the placenta|Start of milk flow|
 R1 fill|What are painless practice contractions called?|Braxton Hicks / braxton hicks contractions / braxton-hicks|
 P1 fill|The Ferguson reflex is which kind of feedback?|Positive / positive feedback|
 
@@ -197,21 +197,21 @@ P1 say|What are the risks?|Miscarriage;Leak of fluid;Infection|
 >Compare the development of the male and female ducts.
 R3 match|Match the duct with what it forms.|Paramesonephric duct=Uterine tubes, uterus and upper vagina;Mesonephric duct=Epididymis and ductus deferens;Urogenital sinus=Lower vagina and bladder|Ovary|
 R2 match|Match the uterus with its fault.|Bicornuate uterus=Ducts join only in part;Unicornuate uterus=One duct fails to form;Uterus didelphys=Ducts do not join at all|Urachus stays open|
-R1 fill|Which gene on the Y chromosome makes a testis form?|SRY / sry gene|
+P1 fill|Which gene on the Y chromosome makes a testis form?|SRY / sry gene|
 R1 pick|A person with both ovarian and testicular tissue has|*Ovotesticular disorder (true hermaphroditism);Turner syndrome;Klinefelter syndrome;Hypospadias|
 
 @ameno|P|Physiology|Amenorrhoea|O|
 ~amenorrhoea
 >A 17 year old girl has never had a period.
-R1 say|What is this called?|Primary amenorrhoea|
+P1 say|What is this called?|Primary amenorrhoea|
 R1 say|Name physiological causes of amenorrhoea.|Before puberty;Pregnancy;Breast feeding;After menopause|
-R1 say|Why do periods stop during breast feeding?|High prolactin lowers GnRH|
+P1 say|Why do periods stop during breast feeding?|High prolactin lowers GnRH|
 P2 say|Name some diseases that cause it.|Turner syndrome;Imperforate hymen;Polycystic ovary syndrome;Prolactinoma;Low weight and stress|
 
 @ischio|P|Anatomy|Ischioanal fossa and pudendal canal|U|
 ~ischioanal
 >A patient has a painful swelling beside the anus.
-R3 match|Match the wall with its structure.|Lateral wall=Obturator internus and its fascia;Medial wall=Levator ani and external anal sphincter;Base=Skin of the perineum|Sacrospinous ligament|
+P3 match|Match the wall with its structure.|Lateral wall=Obturator internus and its fascia;Medial wall=Levator ani and external anal sphincter;Base=Skin of the perineum|Sacrospinous ligament|
 R1 fill|Name the canal in the lateral wall.|Pudendal canal / alcock canal / alcocks canal|
-R1 say|What runs in the canal?|Pudendal nerve;Internal pudendal vessels|
+P1 say|What runs in the canal?|Pudendal nerve;Internal pudendal vessels|
 P1 fill|What mainly fills the fossa?|Fat / adipose tissue|It lets the anal canal stretch.

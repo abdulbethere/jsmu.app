@@ -3,25 +3,25 @@
 ~sarcomere
 >One unit of a skeletal muscle fibre is shown.
 R4 drag|Name the parts of the sarcomere.|Z disc|
-R2 match|What happens to each band when the muscle shortens?|A band=Stays the same;I band=Gets shorter;H zone=Disappears|Gets longer|
+P2 match|What happens to each band when the muscle shortens?|A band=Stays the same;I band=Gets shorter;H zone=Disappears|Gets longer|
 R1 fill|Which protein anchors thin filaments at the edge of the sarcomere?|Alpha-actinin / actinin / α-actinin|It sits in the Z disc.
 P1 fill|Which giant elastic protein holds the thick filament in place?|Titin|
 
 @nmj|L|Physiology|Neuromuscular junction|UO|
 ~NMJ
 >A motor nerve is stimulated and the muscle contracts.
-R3 order|Put the steps at the neuromuscular junction in order.|Action potential reaches the nerve terminal;Voltage-gated calcium channels open;Acetylcholine is released;Acetylcholine binds nicotinic receptors;Sodium enters and makes the end-plate potential;Muscle action potential spreads|
-R1 fill|Which enzyme ends the action of acetylcholine?|Acetylcholinesterase / ache / cholinesterase|
+P3 order|Put the steps at the neuromuscular junction in order.|Action potential reaches the nerve terminal;Voltage-gated calcium channels open;Acetylcholine is released;Acetylcholine binds nicotinic receptors;Sodium enters and makes the end-plate potential;Muscle action potential spreads|
+P1 fill|Which enzyme ends the action of acetylcholine?|Acetylcholinesterase / ache / cholinesterase|
 P2 match|Match the agent with its action.|Curare=Blocks nicotinic receptors;Botulinum toxin=Stops acetylcholine release;Neostigmine=Blocks acetylcholinesterase|Opens calcium channels|
-R1 fill|Antibodies against the nicotinic receptor cause which disease?|Myasthenia gravis / myasthenia|Weakness gets worse with use.
+P1 fill|Antibodies against the nicotinic receptor cause which disease?|Myasthenia gravis / myasthenia|Weakness gets worse with use.
 P2 say|Why does neostigmine help in this disease?|Blocks acetylcholinesterase;More acetylcholine stays in the cleft;More receptors are activated|
 
 @contract|L|Physiology|Skeletal muscle contraction|UO|sarcomere
 ~contraction|motor proteins
 >The examiner asks how a sarcomere shortens.
-R3 order|Put the cross-bridge steps in order, from the rise in calcium.|Calcium binds troponin C;Tropomyosin moves off the actin sites;Myosin heads bind actin;Power stroke;ATP binds and the head lets go|
-R2 match|Match the troponin with its job.|Troponin C=Binds calcium;Troponin T=Binds tropomyosin;Troponin I=Inhibits actin and myosin binding||
-R2 match|Match the motor protein with its movement.|Kinesin=Along microtubules, away from the cell body;Dynein=Along microtubules, towards the cell body;Myosin=Along actin filaments|Along collagen fibres|
+P3 order|Put the cross-bridge steps in order, from the rise in calcium.|Calcium binds troponin C;Tropomyosin moves off the actin sites;Myosin heads bind actin;Power stroke;ATP binds and the head lets go|
+P2 match|Match the troponin with its job.|Troponin C=Binds calcium;Troponin T=Binds tropomyosin;Troponin I=Inhibits actin and myosin binding||
+P2 match|Match the motor protein with its movement.|Kinesin=Along microtubules, away from the cell body;Dynein=Along microtubules, towards the cell body;Myosin=Along actin filaments|Along collagen fibres|
 P1 fill|Which structure stores calcium in the muscle fibre?|Sarcoplasmic reticulum / sr|
 P2 say|Why do muscles become stiff after death?|No ATP is made;Myosin heads cannot let go of actin;This is rigor mortis|
 
@@ -29,33 +29,33 @@ P2 say|Why do muscles become stiff after death?|No ATP is made;Myosin heads cann
 ~summation|EMG|fatigue|PowerLab
 >Two recordings from a frog muscle are shown.
 R2 match|Name each graph.|Left graph=Wave summation;Right graph=Complete tetanus|Single twitch;Treppe|
-R2 match|Match the term with its meaning.|Treppe=Each twitch is stronger although the stimulus is the same;Quantal summation=More motor units join;Fatigue=Force falls with repeated stimulation|Muscle lengthens under load|
-R1 fill|Which ion builds up in the sarcoplasm and gives treppe and tetanus?|Calcium / ca / ca2+|
+P2 match|Match the term with its meaning.|Treppe=Each twitch is stronger although the stimulus is the same;Quantal summation=More motor units join;Fatigue=Force falls with repeated stimulation|Muscle lengthens under load|
+P1 fill|Which ion builds up in the sarcoplasm and gives treppe and tetanus?|Calcium / ca / ca2+|
 R1 fill|Name the solution that keeps the frog muscle alive.|Ringer solution / ringer / frog ringer / ringers solution|
 P2 say|Why can cardiac muscle not be tetanised?|Long refractory period;It lasts almost as long as the contraction;Next beat cannot add on|
 
 @emg|L|Physiology|Recording from a muscle|U|
 ~EMG|pithing|PowerLab
 >A nerve and muscle preparation is connected to a recording system.
-R3 match|Match the part of the set-up with its job.|Stimulating electrode=Gives the shock to the nerve;Force transducer=Turns pull into an electrical signal;PowerLab unit=Amplifies and records the signal;Earth electrode=Removes electrical noise|Keeps the muscle warm|
-R1 fill|What does EMG stand for?|Electromyography / electromyogram|
-R2 say|What is pithing, and why is it done in the frog?|Destroying the brain or spinal cord with a needle;Removes pain and voluntary movement;Tissues stay alive for the experiment|
+P3 match|Match the part of the set-up with its job.|Stimulating electrode=Gives the shock to the nerve;Force transducer=Turns pull into an electrical signal;PowerLab unit=Amplifies and records the signal;Earth electrode=Removes electrical noise|Keeps the muscle warm|
+P1 fill|What does EMG stand for?|Electromyography / electromyogram|
+P2 say|What is pithing, and why is it done in the frog?|Destroying the brain or spinal cord with a needle;Removes pain and voluntary movement;Tissues stay alive for the experiment|
 P1 pick|What does an EMG record?|*Electrical activity of motor units;Force of contraction;Blood flow in the muscle;Speed of a tendon reflex|
 
 @bonecell|L|Anatomy|Cells of bone|UO|bonecells
 ~bone cells|cancellous|compact bone
 >Four cells found in bone are shown.
 R4 drag|Name each cell.|Chondrocyte|
-R2 match|Match the cell with its job.|Osteoblast=Makes osteoid;Osteocyte=Maintains the matrix;Osteoclast=Resorbs bone;Osteogenic cell=Stem cell|Makes red cells|
-R1 fill|Osteoclasts develop from which blood cell line?|Monocyte / monocytes / monocyte macrophage line|
+P2 match|Match the cell with its job.|Osteoblast=Makes osteoid;Osteocyte=Maintains the matrix;Osteoclast=Resorbs bone;Osteogenic cell=Stem cell|Makes red cells|
+P1 fill|Osteoclasts develop from which blood cell line?|Monocyte / monocytes / monocyte macrophage line|
 P1 fill|Name the hollow in which an osteoclast sits.|Howship lacuna / howships lacuna / resorption bay|
 
 @compactb|L|Anatomy|Compact bone|UO|compact
 ~compact bone|cancellous
 >A block of compact bone is shown.
 R4 drag:1,2,3,4,7,8,9|Label the bone.||
-R1 fill|What is the structural unit of compact bone called?|Osteon / haversian system / osteone|
-R1 fill|Which small channels join one lacuna to the next?|Canaliculi / canaliculus|
+P1 fill|What is the structural unit of compact bone called?|Osteon / haversian system / osteone|
+P1 fill|Which small channels join one lacuna to the next?|Canaliculi / canaliculus|
 P2 match|Compact or spongy?|Has osteons=Compact;Has trabeculae=Spongy;Forms the shaft=Compact;Holds red marrow=Spongy||
 P1 fill|Which collagen type makes up bone?|Type I / 1 / type 1 / i|
 
@@ -79,7 +79,7 @@ R1 fill|Which collagen type is found in hyaline cartilage?|Type II / 2 / type 2 
 ~epitheli|squamous|pseudostratified
 >Seven organs are listed. Decide what lines each one.
 R5 match|Match the site with its epithelium.|Alveoli=Simple squamous;Thyroid follicle=Simple cuboidal;Small intestine=Simple columnar;Trachea=Pseudostratified ciliated columnar;Urinary bladder=Transitional;Epidermis=Keratinised stratified squamous;Oesophagus=Non-keratinised stratified squamous|Stratified columnar|
-R2 match|Match the junction with its job.|Tight junction=Seals the space between cells;Desmosome=Spot-welds cells together;Gap junction=Lets ions pass between cells;Hemidesmosome=Fixes the cell to the basement membrane||
+P2 match|Match the junction with its job.|Tight junction=Seals the space between cells;Desmosome=Spot-welds cells together;Gap junction=Lets ions pass between cells;Hemidesmosome=Fixes the cell to the basement membrane||
 P1 fill|What is a change from one adult epithelium to another called?|Metaplasia|
 
 @skinl|F|Anatomy|Skin|UO|skin
@@ -87,7 +87,7 @@ P1 fill|What is a change from one adult epithelium to another called?|Metaplasia
 >A block of thick, hairy skin is shown.
 R4 drag|Label the skin.||
 P2 order|Order the layers of the epidermis, from deep to surface.|Stratum basale;Stratum spinosum;Stratum granulosum;Stratum lucidum;Stratum corneum|
-R2 match|Match the cell with its job.|Melanocyte=Makes melanin;Langerhans cell=Presents antigen;Merkel cell=Light touch;Keratinocyte=Makes keratin||
+P2 match|Match the cell with its job.|Melanocyte=Makes melanin;Langerhans cell=Presents antigen;Merkel cell=Light touch;Keratinocyte=Makes keratin||
 P1 fill|Which layer is found only in thick skin?|Stratum lucidum / lucidum|
 
 @epider|F|Anatomy|Epidermis|U|epiderm
@@ -100,16 +100,16 @@ P2 match|Match the layer with its clue.|Stratum spinosum=Desmosomes look like sp
 @glandt|F|Anatomy|Glands|UO|
 ~glands
 >The examiner asks you to classify glands.
-R3 match|How does each gland release its secretion?|Salivary gland=Merocrine;Lactating breast, fat=Apocrine;Sebaceous gland=Holocrine;Pancreas, enzymes=Merocrine||
-R2 match|Match the gland with its shape.|Goblet cell=Unicellular;Sweat gland=Simple coiled tubular;Sebaceous gland=Simple branched acinar;Pancreas=Compound acinar|Simple tubular|
-R1 fill|A gland without ducts is called what?|Endocrine / endocrine gland / ductless|
+P3 match|How does each gland release its secretion?|Salivary gland=Merocrine;Lactating breast, fat=Apocrine;Sebaceous gland=Holocrine;Pancreas, enzymes=Merocrine||
+P2 match|Match the gland with its shape.|Goblet cell=Unicellular;Sweat gland=Simple coiled tubular;Sebaceous gland=Simple branched acinar;Pancreas=Compound acinar|Simple tubular|
+P1 fill|A gland without ducts is called what?|Endocrine / endocrine gland / ductless|
 P1 fill|Which contractile cells squeeze secretion out of an acinus?|Myoepithelial cells / myoepithelial / basket cells|
 
 @cellorg|F|Biochemistry|Cell organelles|U|cell
 ~organelles|motor proteins
 >An animal cell is shown.
 R4 drag|Name the organelles.||
-R4 match|Match the organelle with its job.|Mitochondria=ATP production;Rough endoplasmic reticulum=Makes proteins for export;Golgi apparatus=Sorts and packs proteins;Lysosome=Digests waste;Peroxisome=Breaks down very long chain fatty acids;Nucleolus=Makes ribosomal RNA|Stores calcium in muscle|
+P4 match|Match the organelle with its job.|Mitochondria=ATP production;Rough endoplasmic reticulum=Makes proteins for export;Golgi apparatus=Sorts and packs proteins;Lysosome=Digests waste;Peroxisome=Breaks down very long chain fatty acids;Nucleolus=Makes ribosomal RNA|Stores calcium in muscle|
 P1 fill|Which organelle has its own DNA?|Mitochondria / mitochondrion|
 P1 fill|Failure to tag enzymes with mannose-6-phosphate causes which disease?|I-cell disease / i cell disease / inclusion cell disease / mucolipidosis ii|
 
@@ -117,44 +117,44 @@ P1 fill|Failure to tag enzymes with mannose-6-phosphate causes which disease?|I-
 ~transport|receptors
 >The fluid mosaic model is shown.
 R4 drag|Label the membrane.||
-R4 match|Match the example with the type of transport.|Oxygen into a cell=Simple diffusion;Glucose by GLUT4=Facilitated diffusion;Na⁺/K⁺ pump=Primary active transport;Glucose by SGLT=Secondary active transport;Water through aquaporin=Osmosis;LDL uptake=Receptor-mediated endocytosis||
-R1 num|How many sodium ions leave the cell in each cycle of the Na⁺/K⁺ pump?|3;0;|Three Na⁺ go out and two K⁺ come in.
+P4 match|Match the example with the type of transport.|Oxygen into a cell=Simple diffusion;Glucose by GLUT4=Facilitated diffusion;Na⁺/K⁺ pump=Primary active transport;Glucose by SGLT=Secondary active transport;Water through aquaporin=Osmosis;LDL uptake=Receptor-mediated endocytosis||
+P1 num|How many sodium ions leave the cell in each cycle of the Na⁺/K⁺ pump?|3;0;|Three Na⁺ go out and two K⁺ come in.
 P1 fill|Which drug blocks this pump in the heart?|Digoxin / digitalis / ouabain|
 
 @tonict|F|Physiology|Tonicity|U|tonic
 ~tonicity|osmotic
 >Red cells are placed in three solutions.
 R3 drag|Name each solution.||
-R2 match|Match the fluid with its tonicity.|0.9% NaCl=Isotonic;Distilled water=Hypotonic;3% NaCl=Hypertonic;0.45% NaCl=Hypotonic||
+P2 match|Match the fluid with its tonicity.|0.9% NaCl=Isotonic;Distilled water=Hypotonic;3% NaCl=Hypertonic;0.45% NaCl=Hypotonic||
 R1 fill|Shrinking of red cells in a strong salt solution is called what?|Crenation|
-R1 fill|Bursting of red cells is called what?|Haemolysis / hemolysis|
+P1 fill|Bursting of red cells is called what?|Haemolysis / hemolysis|
 P1 num|What is the normal plasma osmolality, in mOsm/kg?|290;6;mOsm/kg|The range is about 285 to 295.
 
 @fluids|F|Physiology|Body fluids and dehydration|UO|
 ~body fluid|ICF|dehydration|oedema
 >A 70 kg man has been lost in the desert for a day.
-R1 num|How much total body water does he normally have, in litres?|42;1;L|60% of body weight.
-R1 num|How much of it is intracellular, in litres?|28;1;L|Two thirds of body water.
+P1 num|How much total body water does he normally have, in litres?|42;1;L|60% of body weight.
+P1 num|How much of it is intracellular, in litres?|28;1;L|Two thirds of body water.
 R3 match|Sort each ion or protein by where it is highest.|Sodium=Extracellular fluid;Potassium=Intracellular fluid;Chloride=Extracellular fluid;Phosphate=Intracellular fluid;Albumin=Plasma||
-R2 say|What does the body do when he loses water?|ADH rises;Aldosterone rises;Thirst;Little, concentrated urine|High plasma osmolality is sensed in the hypothalamus. ADH and aldosterone save water and salt, and thirst makes him drink.
+P2 say|What does the body do when he loses water?|ADH rises;Aldosterone rises;Thirst;Little, concentrated urine|High plasma osmolality is sensed in the hypothalamus. ADH and aldosterone save water and salt, and thirst makes him drink.
 P2 match|Match the cause of oedema.|Heart failure=High capillary pressure;Nephrotic syndrome=Low plasma protein;Filariasis=Blocked lymphatics;Allergy=Leaky capillaries||
 
 @feedbk|F|Physiology|Homeostasis and feedback|O|
 ~feedback|homeostasis|signalling
 >The examiner asks about control systems of the body.
-R2 say|What is homeostasis?|Keeping the internal environment nearly constant;Internal environment is the extracellular fluid|
-R3 say|What are the parts of a feedback loop?|Receptor;Control centre;Effector|
-R2 say|Give two examples of negative feedback.|Baroreceptor control of blood pressure;Insulin and blood glucose|Thyroid hormone and TSH, or CO₂ and breathing, are also right.
-R2 say|Give two examples of positive feedback.|Oxytocin in labour;Blood clotting|Sodium entry in an action potential and the LH surge are also right.
+P2 say|What is homeostasis?|Keeping the internal environment nearly constant;Internal environment is the extracellular fluid|
+P3 say|What are the parts of a feedback loop?|Receptor;Control centre;Effector|
+P2 say|Give two examples of negative feedback.|Baroreceptor control of blood pressure;Insulin and blood glucose|Thyroid hormone and TSH, or CO₂ and breathing, are also right.
+P2 say|Give two examples of positive feedback.|Oxytocin in labour;Blood clotting|Sodium entry in an action potential and the LH surge are also right.
 P3 say|Name the ways in which cells signal to each other.|Endocrine: through blood;Paracrine: to neighbours;Autocrine: to itself;Synaptic: by a neurotransmitter|
 P2 say|What is feed-forward control? Give an example.|Acts before the change happens;Insulin release when food is in the gut|
 
 @germl|F|Embryology|Germ layers|U|
 ~germ layers|embryo
 >The three germ layers have formed by the end of week 3.
-R5 match|Match the structure with its germ layer.|Epidermis=Ectoderm;Brain and spinal cord=Ectoderm;Heart=Mesoderm;Skeletal muscle=Mesoderm;Kidney=Mesoderm;Lining of the gut=Endoderm;Liver cells=Endoderm;Thyroid follicles=Endoderm|Neural crest|
-R1 fill|What is the formation of the three layers called?|Gastrulation|
-R1 fill|Which structure appears first and starts this process?|Primitive streak|
+P5 match|Match the structure with its germ layer.|Epidermis=Ectoderm;Brain and spinal cord=Ectoderm;Heart=Mesoderm;Skeletal muscle=Mesoderm;Kidney=Mesoderm;Lining of the gut=Endoderm;Liver cells=Endoderm;Thyroid follicles=Endoderm|Neural crest|
+P1 fill|What is the formation of the three layers called?|Gastrulation|
+P1 fill|Which structure appears first and starts this process?|Primitive streak|
 P1 fill|Melanocytes come from which cells?|Neural crest / neural crest cells|
 
 @week2|F|Embryology|Second week of development|U|bilam
@@ -162,78 +162,78 @@ P1 fill|Melanocytes come from which cells?|Neural crest / neural crest cells|
 >An implanting embryo is shown.
 R4 drag|Label the embryo.||
 R1 fill|Which two-layered plate do the epiblast and hypoblast form?|Bilaminar disc / bilaminar germ disc / bilaminar embryonic disc / embryonic disc|
-R1 fill|Which trophoblast layer has no cell borders and erodes the endometrium?|Syncytiotrophoblast / syncytiotrophoblast layer|
-R1 fill|Which hormone does this layer make?|hCG / human chorionic gonadotropin / human chorionic gonadotrophin / beta hcg|
+P1 fill|Which trophoblast layer has no cell borders and erodes the endometrium?|Syncytiotrophoblast / syncytiotrophoblast layer|
+P1 fill|Which hormone does this layer make?|hCG / human chorionic gonadotropin / human chorionic gonadotrophin / beta hcg|
 P1 fill|Where does an ectopic pregnancy implant most often?|Ampulla / uterine tube / fallopian tube / ampulla of the uterine tube|
 
 @fertil|F|Embryology|Fertilisation and first week|U|
 ~fertilisation
 >Sperm meets oocyte in the uterine tube.
-R3 order|Put the steps in order.|Sperm passes the corona radiata;Sperm binds the zona pellucida;Acrosome reaction;Membranes of sperm and oocyte fuse;Oocyte finishes meiosis II;Pronuclei join|
-R2 match|Match the event with its day or time.|Zygote=Day 1;Morula=Day 3 to 4;Blastocyst=Day 5;Implantation starts=Day 6 to 7|Day 21|
-R1 fill|What stops a second sperm from entering?|Zona reaction / cortical reaction / cortical and zona reactions|
-R1 fill|The secondary oocyte waits in which stage until fertilisation?|Metaphase II / metaphase 2 / metaphase of meiosis ii|
+P3 order|Put the steps in order.|Sperm passes the corona radiata;Sperm binds the zona pellucida;Acrosome reaction;Membranes of sperm and oocyte fuse;Oocyte finishes meiosis II;Pronuclei join|
+P2 match|Match the event with its day or time.|Zygote=Day 1;Morula=Day 3 to 4;Blastocyst=Day 5;Implantation starts=Day 6 to 7|Day 21|
+P1 fill|What stops a second sperm from entering?|Zona reaction / cortical reaction / cortical and zona reactions|
+P1 fill|The secondary oocyte waits in which stage until fertilisation?|Metaphase II / metaphase 2 / metaphase of meiosis ii|
 
 @neurl|F|Embryology|Neurulation and spina bifida|UO|neurul
 ~neurulation|spina bifida
 >The formation of the neural tube is shown.
 R4 drag|Label the stages.||
-R1 fill|Which structure below the neural plate induces it to fold?|Notochord|
-R1 num|On about which day does the caudal neuropore close?|28;1;|The cranial neuropore closes on about day 25.
-R2 match|Match the defect.|Bony arch missing, tuft of hair=Spina bifida occulta;Meninges bulge out=Meningocele;Meninges and cord bulge out=Myelomeningocele;Cranial end stays open=Anencephaly||
-R1 fill|Which vitamin prevents these defects?|Folic acid / folate / vitamin b9|
+P1 fill|Which structure below the neural plate induces it to fold?|Notochord|
+P1 num|On about which day does the caudal neuropore close?|28;1;|The cranial neuropore closes on about day 25.
+P2 match|Match the defect.|Bony arch missing, tuft of hair=Spina bifida occulta;Meninges bulge out=Meningocele;Meninges and cord bulge out=Myelomeningocele;Cranial end stays open=Anencephaly||
+P1 fill|Which vitamin prevents these defects?|Folic acid / folate / vitamin b9|
 P1 fill|Which protein is raised in the mother's blood?|Alpha-fetoprotein / afp / alpha fetoprotein|
 
 @mitos|F|Anatomy|Mitosis|U|mitosis
 ~mitosis
 >Five stages of cell division are shown from left to right.
-R3 match|Name the stages from left to right.|1st=Prophase;2nd=Prometaphase;3rd=Metaphase;4th=Anaphase;5th=Telophase|Interphase|
-R1 hot|Tap the stage in which chromosomes line up at the equator.|0.5,0.5,0.09,0.42|This is metaphase.
-R2 match|Match the event with its stage.|Nuclear envelope breaks down=Prometaphase;Sister chromatids separate=Anaphase;Nuclear envelope forms again=Telophase|Metaphase|
+P3 match|Name the stages from left to right.|1st=Prophase;2nd=Prometaphase;3rd=Metaphase;4th=Anaphase;5th=Telophase|Interphase|
+P1 hot|Tap the stage in which chromosomes line up at the equator.|0.5,0.5,0.09,0.42|This is metaphase.
+P2 match|Match the event with its stage.|Nuclear envelope breaks down=Prometaphase;Sister chromatids separate=Anaphase;Nuclear envelope forms again=Telophase|Metaphase|
 P1 fill|In which phase of the cell cycle is DNA copied?|S phase / s / synthesis phase|
 P1 fill|Which plant drug stops spindle formation in metaphase?|Colchicine / vincristine|
 
 @transl|F|Biochemistry|Translation|U|
 ~translation
 >A ribosome is reading an mRNA.
-R3 order|Put the steps of elongation in order.|Charged tRNA enters the A site;Peptide bond forms;Ribosome moves one codon;Empty tRNA leaves from the E site|
-R1 fill|What is the start codon?|AUG|
-R1 fill|Which amino acid does it code for in human cells?|Methionine / met|
-R1 pick|Choose the three stop codons.|*UAA;*UAG;*UGA;AUG;UGG;UUU|
+P3 order|Put the steps of elongation in order.|Charged tRNA enters the A site;Peptide bond forms;Ribosome moves one codon;Empty tRNA leaves from the E site|
+P1 fill|What is the start codon?|AUG|
+P1 fill|Which amino acid does it code for in human cells?|Methionine / met|
+P1 pick|Choose the three stop codons.|*UAA;*UAG;*UGA;AUG;UGG;UUU|
 P2 match|Match the item.|Joins amino acid to tRNA=Aminoacyl-tRNA synthetase;Makes the peptide bond=Peptidyl transferase;Ribosome of human cytosol=80S;Ribosome of bacteria=70S|60S|
 
 @chroma|F|Biochemistry|Paper chromatography|U|
 ~chromatography
 >Amino acids are spotted on filter paper that stands in a solvent.
-R1 num|The spot moved 6 cm and the solvent front moved 10 cm. What is the Rf value?|0.6;0.01;|Rf = distance moved by the spot ÷ distance moved by the solvent.
-R1 fill|Which reagent makes amino acid spots visible?|Ninhydrin|
-R1 fill|What colour does it give with most amino acids?|Purple / violet / ruhemann purple / blue purple|
-R1 fill|Which amino acid gives a yellow colour with this reagent?|Proline / hydroxyproline|
+P1 num|The spot moved 6 cm and the solvent front moved 10 cm. What is the Rf value?|0.6;0.01;|Rf = distance moved by the spot ÷ distance moved by the solvent.
+P1 fill|Which reagent makes amino acid spots visible?|Ninhydrin|
+P1 fill|What colour does it give with most amino acids?|Purple / violet / ruhemann purple / blue purple|
+P1 fill|Which amino acid gives a yellow colour with this reagent?|Proline / hydroxyproline|
 P2 match|Match the phase.|Water held by the paper=Stationary phase;Solvent that rises=Mobile phase|Solid support|
 
 @carbt|F|Biochemistry|Tests for carbohydrates|U|
 ~benedict|iodine|carbohydrate tests
 >Bottles with unknown sugars are on the bench.
 R4 match|Match the test with what it finds.|Molisch=Any carbohydrate;Benedict=Reducing sugar;Barfoed=Monosaccharide;Seliwanoff=Ketose;Iodine=Polysaccharide|Protein|
-R3 match|Match the polysaccharide with its colour with iodine.|Starch=Blue-black;Glycogen=Red-brown;Cellulose=No colour|Green|
+P3 match|Match the polysaccharide with its colour with iodine.|Starch=Blue-black;Glycogen=Red-brown;Cellulose=No colour|Green|
 R2 order|Order the colours of Benedict's test, from no sugar to a lot of sugar.|Blue;Green;Yellow;Orange;Brick red|
-R1 pick|Which sugar gives a negative Benedict's test?|*Sucrose;Lactose;Maltose;Fructose|
+P1 pick|Which sugar gives a negative Benedict's test?|*Sucrose;Lactose;Maltose;Fructose|
 P1 fill|Which ion in Benedict's reagent is reduced?|Copper / cupric / cu2+ / cupric ion|
 
 @prott|F|Biochemistry|Tests for proteins and amino acids|U|
 ~protein test|amino acid tests
 >Test tubes with different reagents are on the bench.
-R4 match|Match the test with what it finds.|Biuret=Peptide bonds;Ninhydrin=Free amino group;Xanthoproteic=Aromatic amino acids;Millon=Tyrosine;Sakaguchi=Arginine;Lead acetate=Sulphur amino acids||
-R2 match|Match the test with its positive colour.|Biuret=Violet;Xanthoproteic=Yellow, orange with alkali;Lead acetate=Black|Green|
-R1 num|At least how many peptide bonds are needed for a positive biuret test?|2;0;|
+P4 match|Match the test with what it finds.|Biuret=Peptide bonds;Ninhydrin=Free amino group;Xanthoproteic=Aromatic amino acids;Millon=Tyrosine;Sakaguchi=Arginine;Lead acetate=Sulphur amino acids||
+P2 match|Match the test with its positive colour.|Biuret=Violet;Xanthoproteic=Yellow, orange with alkali;Lead acetate=Black|Green|
+P1 num|At least how many peptide bonds are needed for a positive biuret test?|2;0;|
 P1 fill|Which test uses heat and acetic acid to find protein in urine?|Heat coagulation test / heat coagulation / heat and acetic acid test|
 
 @vitd|F|Biochemistry|Vitamin D and bone disease|UO|
 ~vit D|osteomalacia|rickets|ALP|hypocalc
 >A 4-year-old has bowed legs. Calcium and phosphate are low and ALP is high.
 R1 fill|What is the diagnosis?|Rickets / nutritional rickets|
-R3 order|Put the steps of vitamin D activation in order.|7-dehydrocholesterol in the skin;Cholecalciferol;25-hydroxycholecalciferol in the liver;1,25-dihydroxycholecalciferol in the kidney|
-R1 fill|Which enzyme makes the active form in the kidney?|1-alpha-hydroxylase / 1 alpha hydroxylase / 1α-hydroxylase / alpha 1 hydroxylase|
+P3 order|Put the steps of vitamin D activation in order.|7-dehydrocholesterol in the skin;Cholecalciferol;25-hydroxycholecalciferol in the liver;1,25-dihydroxycholecalciferol in the kidney|
+P1 fill|Which enzyme makes the active form in the kidney?|1-alpha-hydroxylase / 1 alpha hydroxylase / 1α-hydroxylase / alpha 1 hydroxylase|
 R3 match|Match the disease with the blood results.|Osteoporosis=Calcium, phosphate and ALP normal;Osteomalacia=Calcium and phosphate low, ALP high;Primary hyperparathyroidism=Calcium high, phosphate low;Paget disease=Calcium and phosphate normal, ALP very high||
 P1 fill|What is the same deficiency called in an adult?|Osteomalacia|
 P1 fill|Which sign is tapped out over the facial nerve in low calcium?|Chvostek sign / chvosteks sign / chvostek|
@@ -241,17 +241,17 @@ P1 fill|Which sign is tapped out over the facial nerve in low calcium?|Chvostek 
 @enzy|F|Biochemistry|Enzymes in diagnosis|U|
 ~ALP|enzymes|markers
 >Lab reports from five patients are on the table.
-R4 match|Match the enzyme with the organ it points to.|ALT=Liver cells;Amylase and lipase=Pancreas;CK-MB=Heart;Acid phosphatase=Prostate;ALP with GGT=Bile ducts;ALP without GGT=Bone||
-R2 match|Match the inhibitor with its effect.|Competitive=Km rises, Vmax same;Non-competitive=Km same, Vmax falls;Uncompetitive=Km falls, Vmax falls|Km rises, Vmax rises|
-R1 fill|What are enzyme forms with different structure but the same reaction called?|Isoenzymes / isozymes|
+P4 match|Match the enzyme with the organ it points to.|ALT=Liver cells;Amylase and lipase=Pancreas;CK-MB=Heart;Acid phosphatase=Prostate;ALP with GGT=Bile ducts;ALP without GGT=Bone||
+P2 match|Match the inhibitor with its effect.|Competitive=Km rises, Vmax same;Non-competitive=Km same, Vmax falls;Uncompetitive=Km falls, Vmax falls|Km rises, Vmax rises|
+P1 fill|What are enzyme forms with different structure but the same reaction called?|Isoenzymes / isozymes|
 P1 fill|The substrate concentration that gives half of Vmax is called what?|Km / michaelis constant|
 
 @vitdef|F|Biochemistry|Vitamin deficiencies|UO|
 ~scurvy|vit A|vit C|beriberi
 >Match each patient with the missing vitamin.
-R5 match|Which vitamin is missing?|Night blindness and Bitot spots=Vitamin A;Bleeding gums, poor wound healing=Vitamin C;Polished rice diet, neuropathy, heart failure=Vitamin B₁;Dermatitis, diarrhoea, dementia=Niacin;Bleeding newborn=Vitamin K;Cracks at the corners of the mouth=Vitamin B₂|Vitamin E|
-R2 match|Match the vitamin with its coenzyme.|B₁=Thiamine pyrophosphate;B₂=FAD;Niacin=NAD⁺;B₆=Pyridoxal phosphate|Biotin|
-R1 fill|Vitamin C is needed to hydroxylate proline and which other amino acid in collagen?|Lysine|
+P5 match|Which vitamin is missing?|Night blindness and Bitot spots=Vitamin A;Bleeding gums, poor wound healing=Vitamin C;Polished rice diet, neuropathy, heart failure=Vitamin B₁;Dermatitis, diarrhoea, dementia=Niacin;Bleeding newborn=Vitamin K;Cracks at the corners of the mouth=Vitamin B₂|Vitamin E|
+P2 match|Match the vitamin with its coenzyme.|B₁=Thiamine pyrophosphate;B₂=FAD;Niacin=NAD⁺;B₆=Pyridoxal phosphate|Biotin|
+P1 fill|Vitamin C is needed to hydroxylate proline and which other amino acid in collagen?|Lysine|
 P1 fill|Which form of vitamin A works in vision?|Retinal / 11-cis-retinal / 11 cis retinal|
 
 @aadis|F|Biochemistry|Disorders of amino acid metabolism|UO|
@@ -259,73 +259,73 @@ P1 fill|Which form of vitamin A works in vision?|Retinal / 11-cis-retinal / 11 c
 >Four families bring children with inherited disorders.
 R4 match|Match the disease with the missing enzyme.|Phenylketonuria=Phenylalanine hydroxylase;Alkaptonuria=Homogentisate oxidase;Albinism=Tyrosinase;Maple syrup urine disease=Branched-chain keto acid dehydrogenase;Hyperammonaemia type 2=Ornithine transcarbamoylase|Cystathionine synthase|
 R2 match|Match the clue with the disease.|Urine turns black on standing=Alkaptonuria;Musty smell, fair skin, low IQ=Phenylketonuria;White hair, pink eyes=Albinism|Homocystinuria|
-R1 fill|Phenylalanine becomes which amino acid?|Tyrosine|
-R1 fill|What is the dark pigment in cartilage in alkaptonuria called?|Ochronosis / ochronotic pigment|
+P1 fill|Phenylalanine becomes which amino acid?|Tyrosine|
+P1 fill|What is the dark pigment in cartilage in alkaptonuria called?|Ochronosis / ochronotic pigment|
 P2 say|Why does high ammonia damage the brain?|Uses up α-ketoglutarate;TCA cycle and ATP fall;Glutamine rises and astrocytes swell|
 
 @lactint|F|Biochemistry|Lactose intolerance|O|
 ~lactose
 >A student has bloating and watery stools an hour after drinking milk.
-R2 say|What is the diagnosis, and which enzyme is low?|Lactose intolerance;Lactase|Lactase sits in the brush border of the small intestine.
-R2 say|Which sugars make lactose, and by which bond?|Galactose and glucose;β-1,4 glycosidic bond|
-R3 say|Why does the patient get diarrhoea and gas?|Lactose stays in the gut;It draws water in by osmosis;Bacteria ferment it to gas and acids|
-R1 say|Why can the patient eat yoghurt?|Its bacteria have already broken down much of the lactose|
+P2 say|What is the diagnosis, and which enzyme is low?|Lactose intolerance;Lactase|Lactase sits in the brush border of the small intestine.
+P2 say|Which sugars make lactose, and by which bond?|Galactose and glucose;β-1,4 glycosidic bond|
+P3 say|Why does the patient get diarrhoea and gas?|Lactose stays in the gut;It draws water in by osmosis;Bacteria ferment it to gas and acids|
+P1 say|Why can the patient eat yoghurt?|Its bacteria have already broken down much of the lactose|
 P1 say|Name a test for it.|Hydrogen breath test|A stool pH below 5.5 also supports it.
 P2 say|How is it different from cow's milk allergy?|Allergy is an immune reaction to milk protein;It may give a rash or wheeze|
 
 @glassw|F|Biochemistry|Laboratory glassware|U|
 ~glassware|spectrophot|glucometer
 >Common laboratory items are on the bench.
-R4 match|Match the item with its use.|Volumetric flask=Makes an exact volume of solution;Burette=Adds measured drops in a titration;Pipette=Moves a small exact volume;Measuring cylinder=Measures volume roughly;Beaker=Holds and mixes liquids;Centrifuge=Spins cells down||
-R1 num|A micropipette is set to 1000 µL. How many millilitres is that?|1;0;mL|
+P4 match|Match the item with its use.|Volumetric flask=Makes an exact volume of solution;Burette=Adds measured drops in a titration;Pipette=Moves a small exact volume;Measuring cylinder=Measures volume roughly;Beaker=Holds and mixes liquids;Centrifuge=Spins cells down||
+P1 num|A micropipette is set to 1000 µL. How many millilitres is that?|1;0;mL|
 P1 fill|In which holder does a sample sit inside a spectrophotometer?|Cuvette|
 
 @hum|L|Anatomy|Humerus|U|humerus
 ~humerus|bones
 >A humerus is shown from the front and from behind.
 R4 drag|Label the bone.||
-R4 match|Match the fracture site with the nerve at risk.|Surgical neck=Axillary nerve;Mid-shaft=Radial nerve;Supracondylar=Median nerve;Medial epicondyle=Ulnar nerve|Musculocutaneous nerve|
-R2 match|Match the muscle with its insertion.|Supraspinatus=Greater tubercle;Subscapularis=Lesser tubercle;Deltoid=Deltoid tuberosity|Coracoid process|
+P4 match|Match the fracture site with the nerve at risk.|Surgical neck=Axillary nerve;Mid-shaft=Radial nerve;Supracondylar=Median nerve;Medial epicondyle=Ulnar nerve|Musculocutaneous nerve|
+P2 match|Match the muscle with its insertion.|Supraspinatus=Greater tubercle;Subscapularis=Lesser tubercle;Deltoid=Deltoid tuberosity|Coracoid process|
 P1 fill|Which tendon runs in the intertubercular sulcus?|Long head of biceps / tendon of the long head of biceps / long head of biceps brachii / biceps long head|
 
 @scap|L|Anatomy|Scapula|UO|scapula
 ~scapula
 >A scapula is shown.
 R4 drag|Label the bone.||
-R2 match|What attaches there?|Coracoid process=Short head of biceps;Supraglenoid tubercle=Long head of biceps;Infraglenoid tubercle=Long head of triceps;Medial border=Serratus anterior|Deltoid tuberosity|
-R1 fill|Damage to which nerve gives a winged scapula?|Long thoracic nerve / long thoracic / nerve to serratus anterior|
+P2 match|What attaches there?|Coracoid process=Short head of biceps;Supraglenoid tubercle=Long head of biceps;Infraglenoid tubercle=Long head of triceps;Medial border=Serratus anterior|Deltoid tuberosity|
+P1 fill|Damage to which nerve gives a winged scapula?|Long thoracic nerve / long thoracic / nerve to serratus anterior|
 P1 fill|At which vertebral level is the inferior angle?|T7 / 7 / t 7|
 
 @rotc|L|Anatomy|Rotator cuff and shoulder joint|U|shoulder
 ~shoulder
 >A section through the shoulder joint is shown.
 R4 drag|Label the joint.||
-R2 pick|Choose the four rotator cuff muscles.|*Supraspinatus;*Infraspinatus;*Teres minor;*Subscapularis;Teres major;Deltoid;Latissimus dorsi|
-R1 fill|In which direction does the shoulder dislocate most often?|Anterior / anteriorly / anteroinferior / anterior inferior|
-R1 fill|Which nerve is injured in this dislocation?|Axillary nerve / axillary|
-R1 fill|Which muscle starts abduction for the first 15 degrees?|Supraspinatus|
+P2 pick|Choose the four rotator cuff muscles.|*Supraspinatus;*Infraspinatus;*Teres minor;*Subscapularis;Teres major;Deltoid;Latissimus dorsi|
+P1 fill|In which direction does the shoulder dislocate most often?|Anterior / anteriorly / anteroinferior / anterior inferior|
+P1 fill|Which nerve is injured in this dislocation?|Axillary nerve / axillary|
+P1 fill|Which muscle starts abduction for the first 15 degrees?|Supraspinatus|
 
 @axil|L|Anatomy|Axilla and brachial plexus|U|
 ~axilla
 >A patient is stabbed in the armpit.
-R3 match|Match the wall with what forms it.|Anterior=Pectoralis major and minor;Posterior=Subscapularis, teres major, latissimus dorsi;Medial=Serratus anterior and upper ribs;Lateral=Intertubercular sulcus|Trapezius|
-R3 match|Match the lesion with its result.|Upper trunk=Erb palsy, waiter's tip;Lower trunk=Klumpke palsy, claw hand;Posterior cord=Wrist drop and weak deltoid;Long thoracic nerve=Winged scapula||
-R1 fill|Which muscle divides the axillary artery into three parts?|Pectoralis minor / pectoralis minor muscle|
+P3 match|Match the wall with what forms it.|Anterior=Pectoralis major and minor;Posterior=Subscapularis, teres major, latissimus dorsi;Medial=Serratus anterior and upper ribs;Lateral=Intertubercular sulcus|Trapezius|
+P3 match|Match the lesion with its result.|Upper trunk=Erb palsy, waiter's tip;Lower trunk=Klumpke palsy, claw hand;Posterior cord=Wrist drop and weak deltoid;Long thoracic nerve=Winged scapula||
+P1 fill|Which muscle divides the axillary artery into three parts?|Pectoralis minor / pectoralis minor muscle|
 P1 num|Into how many groups are the axillary lymph nodes divided?|5;0;|Anterior, posterior, lateral, central and apical.
 
 @forearmb|L|Anatomy|Radius, ulna and snuffbox|UO|forearm
 ~radius|elbow|bones
 >The bones of the forearm are shown.
 R4 drag|Label the bones.||
-R2 match|Match the fall or fracture.|Dinner-fork deformity=Colles fracture;Pain in the anatomical snuffbox=Scaphoid fracture;Radius breaks and distal radioulnar joint dislocates=Galeazzi fracture;Ulna breaks and head of radius dislocates=Monteggia fracture||
-R1 fill|Which artery crosses the floor of the anatomical snuffbox?|Radial artery / radial|
-R1 fill|Which ligament holds the head of the radius?|Annular ligament / annular|
+P2 match|Match the fall or fracture.|Dinner-fork deformity=Colles fracture;Pain in the anatomical snuffbox=Scaphoid fracture;Radius breaks and distal radioulnar joint dislocates=Galeazzi fracture;Ulna breaks and head of radius dislocates=Monteggia fracture||
+P1 fill|Which artery crosses the floor of the anatomical snuffbox?|Radial artery / radial|
+P1 fill|Which ligament holds the head of the radius?|Annular ligament / annular|
 
 @flexn|L|Anatomy|Flexors of the forearm and nerve lesions|U|
 ~superficial flexors|cubital
 >A patient cannot flex some fingers after a cut at the wrist.
-R3 match|Match the muscle with its nerve.|Flexor carpi radialis=Median;Flexor carpi ulnaris=Ulnar;Flexor pollicis longus=Anterior interosseous;Medial half of flexor digitorum profundus=Ulnar;Brachioradialis=Radial||
-R3 match|Match the sign with the nerve.|Ape thumb=Median at the wrist;Partial claw hand=Ulnar at the wrist;Wrist drop=Radial in the spiral groove;Hand of benediction=Median at the elbow||
+P3 match|Match the muscle with its nerve.|Flexor carpi radialis=Median;Flexor carpi ulnaris=Ulnar;Flexor pollicis longus=Anterior interosseous;Medial half of flexor digitorum profundus=Ulnar;Brachioradialis=Radial||
+P3 match|Match the sign with the nerve.|Ape thumb=Median at the wrist;Partial claw hand=Ulnar at the wrist;Wrist drop=Radial in the spiral groove;Hand of benediction=Median at the elbow||
 R2 order|Contents of the cubital fossa, from lateral to medial.|Radial nerve;Biceps tendon;Brachial artery;Median nerve|
 P1 fill|What is Froment's sign a test for? Name the nerve.|Ulnar nerve / ulnar|
 
@@ -333,17 +333,17 @@ P1 fill|What is Froment's sign a test for? Name the nerve.|Ulnar nerve / ulnar|
 ~carpal
 >The bones of a left hand are shown from the front.
 R4 drag|Name the carpal bones.||
-R1 fill|Which carpal bone is fractured most often?|Scaphoid|
-R1 fill|Which carpal bone dislocates most often?|Lunate|
-R2 say|Why may a fractured scaphoid fail to heal?|Blood enters from the distal end;The proximal part can die: avascular necrosis|
+P1 fill|Which carpal bone is fractured most often?|Scaphoid|
+P1 fill|Which carpal bone dislocates most often?|Lunate|
+P2 say|Why may a fractured scaphoid fail to heal?|Blood enters from the distal end;The proximal part can die: avascular necrosis|
 P1 fill|Which nerve is squeezed in the carpal tunnel?|Median nerve / median|
 
 @hipb|L|Anatomy|Hip bone|U|hipbone
 ~hip bone|bones
 >A right hip bone is shown.
 R4 drag|Label the bone.||
-R3 match|What attaches there?|Anterior superior iliac spine=Sartorius;Anterior inferior iliac spine=Rectus femoris;Ischial tuberosity=Hamstrings;Iliac fossa=Iliacus;Ischial spine=Sacrospinous ligament||
-R1 fill|Name the cartilage that joins the three parts of the acetabulum in a child.|Triradiate cartilage / triradiate|
+P3 match|What attaches there?|Anterior superior iliac spine=Sartorius;Anterior inferior iliac spine=Rectus femoris;Ischial tuberosity=Hamstrings;Iliac fossa=Iliacus;Ischial spine=Sacrospinous ligament||
+P1 fill|Name the cartilage that joins the three parts of the acetabulum in a child.|Triradiate cartilage / triradiate|
 P1 fill|Which nerve leaves the pelvis below piriformis and is the thickest in the body?|Sciatic nerve / sciatic|
 
 @femr|L|Anatomy|Femur|U|femur
@@ -358,41 +358,41 @@ P1 fill|What may then happen to the head of the femur?|Avascular necrosis / avn 
 ~tibia|bones
 >The bones of the leg are shown.
 R4 drag|Label the bones.||
-R2 match|What attaches there?|Tibial tuberosity=Patellar ligament;Head of fibula=Biceps femoris;Soleal line=Soleus;Upper medial surface of tibia=Sartorius, gracilis, semitendinosus||
-R1 fill|Which nerve winds round the neck of the fibula?|Common fibular nerve / common peroneal nerve / common peroneal / common fibular|
-R1 fill|What gait deformity follows its injury?|Foot drop / footdrop|
+P2 match|What attaches there?|Tibial tuberosity=Patellar ligament;Head of fibula=Biceps femoris;Soleal line=Soleus;Upper medial surface of tibia=Sartorius, gracilis, semitendinosus||
+P1 fill|Which nerve winds round the neck of the fibula?|Common fibular nerve / common peroneal nerve / common peroneal / common fibular|
+P1 fill|What gait deformity follows its injury?|Foot drop / footdrop|
 
 @hipjn|L|Anatomy|Hip joint|UO|hip
 ~hip joint
 >A section through the hip joint is shown.
 R4 drag|Label the joint.||
-R1 fill|Which is the strongest ligament of the hip?|Iliofemoral ligament / iliofemoral / ligament of bigelow|
-R2 match|Match the movement with its main muscle.|Flexion=Iliopsoas;Extension=Gluteus maximus;Abduction=Gluteus medius;Adduction=Adductor magnus||
-R1 fill|A pelvis that drops on the lifted side is which sign?|Trendelenburg sign / trendelenburg|
+P1 fill|Which is the strongest ligament of the hip?|Iliofemoral ligament / iliofemoral / ligament of bigelow|
+P2 match|Match the movement with its main muscle.|Flexion=Iliopsoas;Extension=Gluteus maximus;Abduction=Gluteus medius;Adduction=Adductor magnus||
+P1 fill|A pelvis that drops on the lifted side is which sign?|Trendelenburg sign / trendelenburg|
 P1 fill|Which artery runs in the ligament of the head of the femur?|Obturator artery / branch of the obturator artery / obturator / acetabular branch of obturator artery|
 
 @kneej|L|Anatomy|Knee joint|UO|knee
 ~knee
 >A sagittal section through the knee is shown.
 R4 drag|Label the joint.||
-R2 match|Match the ligament with its job.|Anterior cruciate=Stops the tibia moving forward;Posterior cruciate=Stops the tibia moving back;Medial collateral=Resists a push towards the inside;Lateral collateral=Resists a push towards the outside||
-R1 fill|Which muscle unlocks the knee?|Popliteus|
-R1 pick|Which three structures form the unhappy triad?|*Anterior cruciate ligament;*Medial collateral ligament;*Medial meniscus;Posterior cruciate ligament;Patellar ligament|Recent studies find the lateral meniscus torn more often in the acute injury, but the classic triad names the medial one.
+P2 match|Match the ligament with its job.|Anterior cruciate=Stops the tibia moving forward;Posterior cruciate=Stops the tibia moving back;Medial collateral=Resists a push towards the inside;Lateral collateral=Resists a push towards the outside||
+P1 fill|Which muscle unlocks the knee?|Popliteus|
+P1 pick|Which three structures form the unhappy triad?|*Anterior cruciate ligament;*Medial collateral ligament;*Medial meniscus;Posterior cruciate ligament;Patellar ligament|Recent studies find the lateral meniscus torn more often in the acute injury, but the classic triad names the medial one.
 P1 fill|Swelling of which bursa is called housemaid's knee?|Prepatellar bursa / prepatellar|
 
 @popl|L|Anatomy|Popliteal fossa and back of the thigh|U|
 ~popliteal|posterior thigh
 >A pulsating swelling is felt behind the knee.
-R3 match|Match the border.|Superolateral=Biceps femoris;Superomedial=Semitendinosus and semimembranosus;Inferomedial=Medial head of gastrocnemius;Inferolateral=Lateral head of gastrocnemius and plantaris||
-R2 order|Contents from superficial to deep.|Tibial nerve;Popliteal vein;Popliteal artery|
-R1 pick|Which hamstring part is supplied by the common fibular nerve?|*Short head of biceps femoris;Long head of biceps femoris;Semitendinosus;Semimembranosus|
+P3 match|Match the border.|Superolateral=Biceps femoris;Superomedial=Semitendinosus and semimembranosus;Inferomedial=Medial head of gastrocnemius;Inferolateral=Lateral head of gastrocnemius and plantaris||
+P2 order|Contents from superficial to deep.|Tibial nerve;Popliteal vein;Popliteal artery|
+P1 pick|Which hamstring part is supplied by the common fibular nerve?|*Short head of biceps femoris;Long head of biceps femoris;Semitendinosus;Semimembranosus|
 R1 fill|What is the most likely diagnosis?|Popliteal aneurysm / popliteal artery aneurysm|
 
 @legc|L|Anatomy|Compartments of the leg|U|leg
 ~anterior leg
 >The muscles of the leg are shown.
 R4 drag|Name the muscles.||
-R3 match|Match the compartment with its nerve.|Anterior=Deep fibular;Lateral=Superficial fibular;Posterior=Tibial||
+P3 match|Match the compartment with its nerve.|Anterior=Deep fibular;Lateral=Superficial fibular;Posterior=Tibial||
 R1 fill|Which muscle is the main dorsiflexor and also inverts the foot?|Tibialis anterior|
 P1 fill|Severe pain, tight leg and pain on stretch after a fracture: name the emergency.|Compartment syndrome / acute compartment syndrome|
 
@@ -400,8 +400,8 @@ P1 fill|Severe pain, tight leg and pain on stretch after a fracture: name the em
 ~foot
 >The bones of the foot are shown from the medial side.
 R4 drag|Name the bones.||
-R2 match|Match the arch with its keystone.|Medial longitudinal arch=Head of talus;Lateral longitudinal arch=Cuboid|Navicular|Some books name the talus as a whole.
-R1 fill|Which ligament supports the head of the talus?|Spring ligament / plantar calcaneonavicular ligament / plantar calcaneonavicular|
+P2 match|Match the arch with its keystone.|Medial longitudinal arch=Head of talus;Lateral longitudinal arch=Cuboid|Navicular|Some books name the talus as a whole.
+P1 fill|Which ligament supports the head of the talus?|Spring ligament / plantar calcaneonavicular ligament / plantar calcaneonavicular|
 R1 fill|Collapse of the medial arch is called what?|Flat foot / pes planus / flatfoot|
 P2 say|What are the arches for?|Spread body weight;Act as a spring in walking;Protect plantar vessels and nerves|
 
@@ -416,39 +416,39 @@ P2 match|Match the movement with its joint.|Dorsiflexion=Ankle joint;Inversion=S
 ~sacral plexus|axilla
 >The nerve plexuses are shown.
 R4 drag|Name the plexuses and nerves.||
-R3 match|Match the nerve with its roots.|Sciatic=L4 to S3;Femoral=L2 to L4;Superior gluteal=L4 to S1;Pudendal=S2 to S4;Phrenic=C3 to C5|C5 to T1|
-R1 fill|An injection into the upper inner part of the buttock may injure which nerve?|Sciatic nerve / sciatic|
+P3 match|Match the nerve with its roots.|Sciatic=L4 to S3;Femoral=L2 to L4;Superior gluteal=L4 to S1;Pudendal=S2 to S4;Phrenic=C3 to C5|C5 to T1|
+P1 fill|An injection into the upper inner part of the buttock may injure which nerve?|Sciatic nerve / sciatic|
 
 @apnv|L|Physiology|Nerve action potential|U|apnerve
 ~action potential
 >An action potential in a nerve is shown.
 R4 drag|Name each part of the graph.|Plateau|
-R2 match|Match the phase with its cause.|Depolarisation=Sodium enters;Repolarisation=Potassium leaves;After-hyperpolarisation=Potassium channels close slowly|Calcium enters|
-R1 fill|A stimulus gives a full response or none. What is this law called?|All-or-none law / all or none / all or none principle|
-R1 num|What is the resting potential of a large nerve fibre in this graph, in mV?|-70;0.5;mV|Guyton gives −70 mV in newer editions and −90 mV in older ones.
+P2 match|Match the phase with its cause.|Depolarisation=Sodium enters;Repolarisation=Potassium leaves;After-hyperpolarisation=Potassium channels close slowly|Calcium enters|
+P1 fill|A stimulus gives a full response or none. What is this law called?|All-or-none law / all or none / all or none principle|
+P1 num|What is the resting potential of a large nerve fibre in this graph, in mV?|-70;0.5;mV|Guyton gives −70 mV in newer editions and −90 mV in older ones.
 P1 fill|Jumping of the impulse between nodes of Ranvier is called what?|Saltatory conduction / saltatory|
 
 @spleenu|H|Anatomy|Spleen|U|spleen
 ~spleen
 >A section of the spleen is shown.
 R4 drag|Label the organ.||
-R1 fill|Which cells surround the central arteriole?|T lymphocytes / t cells / t lymphocyte|They form the periarteriolar lymphoid sheath.
-R1 pick|Which ribs lie over the spleen?|*9 to 11;5 to 7;7 to 9;11 and 12|
+P1 fill|Which cells surround the central arteriole?|T lymphocytes / t cells / t lymphocyte|They form the periarteriolar lymphoid sheath.
+P1 pick|Which ribs lie over the spleen?|*9 to 11;5 to 7;7 to 9;11 and 12|
 P1 fill|Which bodies are seen in red cells after splenectomy?|Howell-Jolly bodies / howell jolly / howell jolly body|
 
 @nodeu|H|Anatomy|Lymph node|U|node
 ~lymph node|\bnodes
 >A section of a lymph node is shown.
 R4 drag|Label the node.||
-R2 order|Trace lymph through the node.|Afferent vessel;Subcapsular sinus;Trabecular sinus;Medullary sinus;Efferent vessel|
+P2 order|Trace lymph through the node.|Afferent vessel;Subcapsular sinus;Trabecular sinus;Medullary sinus;Efferent vessel|
 P1 fill|In which part are T cells most numerous?|Paracortex / deep cortex|
 
 @thymu|H|Anatomy|Thymus|U|thymus
 ~thymus
 >A lobule of the thymus is shown.
 R4 drag|Label the lobule.||
-R1 fill|Which bodies are found only in the thymic medulla?|Hassall corpuscles / hassalls corpuscles / hassall bodies / hassal corpuscles / thymic corpuscles|
-R1 fill|From which pharyngeal pouch does the thymus develop?|Third / 3rd / 3 / third pouch|
+P1 fill|Which bodies are found only in the thymic medulla?|Hassall corpuscles / hassalls corpuscles / hassall bodies / hassal corpuscles / thymic corpuscles|
+P1 fill|From which pharyngeal pouch does the thymus develop?|Third / 3rd / 3 / third pouch|
 P1 fill|A thymoma is linked to which muscle disease?|Myasthenia gravis / myasthenia|
 
 @fetalc|C|Embryology|Fetal circulation|U|shunts
@@ -466,8 +466,8 @@ P1 num|What is the saturation at a PO₂ of 40 mmHg, in percent?|75;3;%|
 P1 fill|Why is the curve S-shaped? Name the property.|Cooperative binding / cooperativity|
 P3 match|Which way does the curve move?|High temperature=Right;High 2,3-BPG=Right;High pH=Left;Fetal haemoglobin=Left;Exercise=Right;Carbon monoxide=Left||
 P1 fill|What is the right shift caused by CO₂ and H⁺ called?|Bohr effect / bohr|
-R3 match|How is CO₂ carried in blood?|Bicarbonate=70%;Bound to haemoglobin=23%;Dissolved=7%||
-R1 fill|Chloride enters red cells as bicarbonate leaves. Name this shift.|Chloride shift / hamburger phenomenon / hamburger shift|
+P3 match|How is CO₂ carried in blood?|Bicarbonate=70%;Bound to haemoglobin=23%;Dissolved=7%||
+P1 fill|Chloride enters red cells as bicarbonate leaves. Name this shift.|Chloride shift / hamburger phenomenon / hamburger shift|
 
 @larynx|R|Anatomy|Larynx|U|larynx
 ~trachea
@@ -480,27 +480,27 @@ P1 fill|Which nerve supplies it?|Recurrent laryngeal nerve / recurrent laryngeal
 @cardout|C|Physiology|Cardiac output and blood pressure|UO|
 ~cardiac output|\bBP\b|pulse|MAP
 >A man of 70 kg has a heart rate of 72 per minute and a stroke volume of 70 mL. His blood pressure is 120/80.
-R1 num|Calculate the cardiac output in litres per minute.|5;0.1;L/min|72 × 70 = 5040 mL per minute.
-R1 num|Calculate the pulse pressure in mmHg.|40;0;mmHg|
-R1 num|Calculate the mean arterial pressure in mmHg.|93;1;mmHg|80 + 40 ÷ 3.
-R2 match|Match the change with its effect on stroke volume.|Higher preload=Rises;Higher afterload=Falls;Stronger contraction=Rises||
+P1 num|Calculate the cardiac output in litres per minute.|5;0.1;L/min|72 × 70 = 5040 mL per minute.
+P1 num|Calculate the pulse pressure in mmHg.|40;0;mmHg|
+P1 num|Calculate the mean arterial pressure in mmHg.|93;1;mmHg|80 + 40 ÷ 3.
+P2 match|Match the change with its effect on stroke volume.|Higher preload=Rises;Higher afterload=Falls;Stronger contraction=Rises||
 P1 fill|Whose law says that a heart stretched by more blood beats harder?|Frank-Starling / starling / frank starling law / starling law|
-R1 fill|What are the sounds heard over the artery when the cuff is let down?|Korotkoff sounds / korotkoff / korotkov sounds|
+P1 fill|What are the sounds heard over the artery when the cuff is let down?|Korotkoff sounds / korotkoff / korotkov sounds|
 
 @dkaio|H|Biochemistry|Diabetic ketoacidosis|O|
 ~DKA
 >A 16-year-old is drowsy and breathing deeply. Glucose is 480 mg/dL, pH 7.12, HCO₃⁻ 9, and the urine has ketones.
-R2 say|What is the diagnosis?|Diabetic ketoacidosis;Metabolic acidosis with a high anion gap|
-R3 say|Name the ketone bodies.|Acetoacetate;β-hydroxybutyrate;Acetone|
-R3 say|Why are ketone bodies made?|No insulin, high glucagon;Fat breaks down to fatty acids;Liver turns acetyl-CoA into ketones|
-R2 say|What is this breathing called, and why does it happen?|Kussmaul breathing;Blows off CO₂ to correct the acidosis|
+P2 say|What is the diagnosis?|Diabetic ketoacidosis;Metabolic acidosis with a high anion gap|
+P3 say|Name the ketone bodies.|Acetoacetate;β-hydroxybutyrate;Acetone|
+P3 say|Why are ketone bodies made?|No insulin, high glucagon;Fat breaks down to fatty acids;Liver turns acetyl-CoA into ketones|
+P2 say|What is this breathing called, and why does it happen?|Kussmaul breathing;Blows off CO₂ to correct the acidosis|
 P3 say|How will you treat the patient?|IV fluids;Insulin;Potassium|Potassium falls when insulin is given, so it is watched and replaced.
 P1 say|Which organ cannot use ketone bodies, and why?|The liver has no thiophorase|
 
 @flamep|H|Biochemistry|Flame photometer and glucometer|U|
 ~flame|TAG kit|glucometer
 >Two instruments of the clinical laboratory are on the table.
-R3 match|Match the instrument with its use.|Flame photometer=Sodium and potassium;Glucometer=Capillary glucose;Spectrophotometer=Coloured solutions;Electrophoresis tank=Separates proteins|Blood gases|
-R1 fill|Which enzyme is in most glucose strips?|Glucose oxidase / glucose dehydrogenase|
-R1 fill|Which end product colours the triglyceride and glucose kits pink?|Quinoneimine / quinonimine|Hydrogen peroxide reacts with phenol and 4-aminophenazone, helped by peroxidase.
+P3 match|Match the instrument with its use.|Flame photometer=Sodium and potassium;Glucometer=Capillary glucose;Spectrophotometer=Coloured solutions;Electrophoresis tank=Separates proteins|Blood gases|
+P1 fill|Which enzyme is in most glucose strips?|Glucose oxidase / glucose dehydrogenase|
+P1 fill|Which end product colours the triglyceride and glucose kits pink?|Quinoneimine / quinonimine|Hydrogen peroxide reacts with phenol and 4-aminophenazone, helped by peroxidase.
 P1 num|A blood glucose is 7 mmol/L. How much is it in mg/dL?|126;2;mg/dL|Multiply by 18.
