@@ -1,0 +1,248 @@
+# Second Year, GIT and Liver: written from the recalled topics of Batches 28 and 29 and older lists
+@stomparts|G|Anatomy|Stomach: parts|U|stomach
+~~stomach parts
+>A diagram of the stomach with its muscle layers opened.
+P4 drag|Name the parts of the stomach.|Pylorus;Duodenum|
+P1 fill|Which artery runs along the upper part of the lesser curvature?|Left gastric artery / left gastric|It is a branch of the coeliac trunk.
+P2 match|Match the artery with its parent.|Left gastric=Coeliac trunk;Short gastric=Splenic artery;Right gastroepiploic=Gastroduodenal artery|Superior mesenteric artery|
+P1 fill|Which muscle layer is found only in the stomach?|Oblique / oblique layer / inner oblique|
+
+@gastgland|G|Histology|Stomach histology and gastric glands|UO|gastric
+~stomach histo
+>A diagram of the stomach wall with one gland enlarged.
+R4 drag:1,2,3,4|Name the cells and parts.|Goblet cell;Mucous neck cell|
+R3 match|Match the cell with its product.|Parietal cell=Hydrochloric acid and intrinsic factor;Chief cell=Pepsinogen;G cell=Gastrin;Surface mucous cell=Mucus and bicarbonate|Secretin|
+R1 fill|What type of epithelium lines the stomach?|Simple columnar / simple columnar epithelium|
+P2 say|How do you tell the stomach from the duodenum on a slide?|Stomach has gastric pits and glands, no villi;Duodenum has villi with goblet cells;Duodenum has Brunner glands in the submucosa|
+
+@gastsec|G|Physiology|Gastric acid secretion|U|
+~gastric secretion|gastric hormones|HCl
+>A patient has a low vitamin B12 level and a megaloblastic anaemia.
+R3 match|Match the substance with its source.|Intrinsic factor=Parietal cell;Gastrin=G cells of the antrum;Histamine=Enterochromaffin-like (ECL) cell;Pepsinogen=Chief cell|Brunner gland|
+R1 fill|Loss of intrinsic factor causes which anaemia?|Pernicious anaemia / pernicious anemia / pernicious|
+P1 fill|Which pump puts hydrogen ions into the stomach lumen?|H+/K+ ATPase / proton pump / hydrogen potassium atpase / h k atpase|Omeprazole blocks it.
+P2 match|Match the phase with its trigger.|Cephalic phase=Sight, smell and taste of food;Gastric phase=Stretch and peptides in the stomach;Intestinal phase=Acid and fat in the duodenum|Low blood sodium|
+P1 fill|Which hormone from D cells switches acid secretion off?|Somatostatin|
+
+@gihorm|G|Physiology|Hormones and enzymes of the gut|U|
+~enzymes|GI hormones
+>Match and complete the table on digestive hormones and enzymes.
+R4 match|Match each one with its action.|Secretin=Bicarbonate-rich pancreatic juice;Cholecystokinin=Gall bladder contraction;Enterokinase=Turns trypsinogen into trypsin;Lipase=Digests triglyceride;Motilin=Starts the migrating motor complex|Lowers blood calcium|
+R2 match|Match the hormone with its cell.|Secretin=S cell;Cholecystokinin=I cell;Gastrin=G cell|Kupffer cell|
+R1 fill|Which enzyme activates the other pancreatic proenzymes?|Trypsin|
+P1 pick|Which stimulus releases most cholecystokinin?|*Fat and protein in the duodenum;Acid in the stomach;Glucose in the blood;Stretch of the colon|
+
+@oeshist|G|Histology|Oesophagus|O|oes
+~oesophagus histo
+>The food pipe is shown with its two sphincters.
+R2 say|What are the layers of the oesophageal wall?|Mucosa with non-keratinised stratified squamous epithelium;Submucosa with mucous glands;Muscularis externa;Adventitia, with serosa only on the abdominal part|
+R2 say|Which muscle is found in the wall along its length?|Upper third: skeletal muscle;Middle third: mixed;Lower third: smooth muscle|
+P2 say|What changes in Barrett oesophagus and why?|Squamous lining becomes columnar with goblet cells;Long-term acid reflux;Risk of adenocarcinoma|
+P1 say|Name the constrictions of the oesophagus.|At the start (cricopharyngeus);Aortic arch and left bronchus;At the diaphragm, T10|
+
+@swallow|G|Physiology|Swallowing|UO|pharynx
+~swallowing
+>A section through the head and neck is shown.
+P4 drag|Name the parts.|Larynx;Trachea|
+R2 order|Put the stages of swallowing in order.|Tongue pushes the bolus back;Soft palate closes the nasopharynx;Larynx rises and the epiglottis covers it;Upper oesophageal sphincter relaxes;Peristalsis carries the bolus down|
+R1 fill|What happens to breathing during the pharyngeal stage?|It stops / apnoea / apnea / deglutition apnoea / stops / swallowing apnoea|
+R1 fill|Failure of the lower oesophageal sphincter to relax is called what?|Achalasia / achalasia cardia|
+
+@gutwallst|G|Histology|Wall of the gut and its nerve plexuses|U|gutwall
+~~gut wall
+>A cut segment of the small intestine is shown.
+P4 drag:1,2,3,4,6|Name the layers and plexuses.|Serosa;Lacteal|
+P2 match|Match the plexus with its job.|Myenteric (Auerbach) plexus=Movement of the gut;Submucosal (Meissner) plexus=Secretion and blood flow|Pain from the parietal peritoneum|
+P1 fill|Absence of ganglion cells in the distal colon causes which disease?|Hirschsprung disease / hirschsprung / hirschsprungs disease / congenital megacolon|
+P1 fill|Which cells are the pacemaker of the gut?|Interstitial cells of Cajal / cajal / cells of cajal / icc|
+
+@smoothm|G|Physiology|Smooth muscle of the gut|U|
+~smooth muscle
+>The slow waves of the gut and its smooth muscle are being tested.
+R3 order|Put the steps of smooth muscle contraction in order.|Calcium enters the cell;Calcium binds calmodulin;Myosin light chain kinase is activated;Myosin light chain is phosphorylated;Cross-bridges form|
+R1 fill|Which protein takes the place of troponin in smooth muscle?|Calmodulin|
+R1 pick|The resting membrane potential of gut smooth muscle is about|*-50 to -60 mV;-90 mV;-20 mV;+30 mV|
+R1 fill|Which waves set the rhythm of the gut without causing contraction by themselves?|Slow waves / slow wave / basic electrical rhythm / ber|
+P1 fill|Which ion mainly enters during a spike potential?|Calcium / ca / ca2+|
+
+@villusst|G|Histology|Small intestine: villus|UO|villus
+~ileum|intestine histo
+>A single villus with the tissue beneath it is shown.
+R4 drag|Name the parts.|Peyer patch;Parietal cell|
+R2 match|Match the feature with the part of the small intestine.|Brunner glands=Duodenum;Peyer patches=Ileum;Tall plicae, no Brunner glands or Peyer patches=Jejunum|Appendix|
+R1 fill|Which infection ulcerates the Peyer patches?|Typhoid / typhoid fever / enteric fever / salmonella typhi|
+P1 fill|What does the lacteal absorb?|Chylomicrons / fat / fats / lipids / lipid|
+P1 fill|Which cells at the base of the crypts make lysozyme?|Paneth cells / paneth|
+
+@colonst|G|Anatomy|Large intestine|UO|colon
+~large intestine
+>The large intestine is shown from the front.
+R4 drag|Name the parts.|Jejunum;Descending colon|
+R2 say|What are the external features of the large intestine?|Taeniae coli;Haustra;Appendices epiploicae|
+R2 match|Match the part with its main artery.|Caecum=Ileocolic artery;Transverse colon, right two thirds=Middle colic artery;Descending colon=Left colic artery;Upper rectum=Superior rectal artery|Splenic artery|
+P1 fill|Which flexure is the watershed area and is at risk in ischaemia?|Splenic flexure / splenic / left colic flexure|
+
+@appx|G|Histology|Appendix|O|
+~appendix
+>The slide shows a narrow tube with a ring of lymphoid follicles.
+R1 say|Identify the organ and give your points.|Appendix;Lymphoid follicles in the mucosa and submucosa all round;No villi;Complete outer longitudinal muscle, no taeniae|
+R1 say|What is the commonest position of the appendix?|Retrocaecal|
+R1 say|Where is the base marked on the surface?|McBurney point;One third of the way from the right anterior superior iliac spine to the umbilicus|
+P1 say|Why does the pain of appendicitis start at the umbilicus?|Visceral afferents enter at T10;Later the parietal peritoneum is irritated and the pain moves to the right iliac fossa|
+P1 say|What is its blood supply?|Appendicular artery from the ileocolic artery;It is an end artery|
+
+@liverhis|G|Histology|Liver lobule|UO|liver
+~liver histo
+>Part of a liver lobule with a portal triad is shown.
+R4 drag|Name the structures.|Kupffer cell;Lymph node|
+R2 match|Match the cell with its job.|Kupffer cell=Eats old red cells and bacteria;Ito (stellate) cell=Stores vitamin A;Hepatocyte=Makes albumin and bile|Makes gastrin|
+R1 fill|Name the space between the hepatocyte and the sinusoid.|Space of Disse / disse / perisinusoidal space|
+P1 fill|Which zone of the liver acinus suffers first in hypoxia?|Zone 3 / 3 / zone iii / centrilobular|
+P1 fill|Which cell makes collagen in cirrhosis?|Ito cell / stellate cell / hepatic stellate cell / ito|
+
+@liveranat|G|Anatomy|Liver: ligaments and porta hepatis|UO|
+~liver \(|liver ligaments|liver
+>A model of the liver is on the table.
+R3 match|Match the structure with what it is or holds.|Ligamentum teres=Remnant of the left umbilical vein;Ligamentum venosum=Remnant of the ductus venosus;Falciform ligament=Joins the liver to the anterior abdominal wall;Hepatoduodenal ligament=Holds the portal triad|Remnant of the urachus|
+R1 fill|What is the area of liver without peritoneum called?|Bare area / bare area of liver|
+R2 say|What passes through the porta hepatis?|Hepatic ducts;Hepatic artery branches;Portal vein branches;Nerves and lymphatics|From front to back: duct, artery, vein.
+R1 fill|Squeezing the hepatoduodenal ligament to stop liver bleeding is called what?|Pringle manoeuvre / pringle maneuver / pringle|
+
+@portalv|G|Anatomy|Portal vein and portosystemic sites|UO|portal
+~portocaval|portosystemic|liver
+>The veins that drain the gut are shown.
+P4 drag|Name the veins.|Inferior vena cava;Hepatic vein|
+R2 match|Match the portosystemic site with its sign in portal hypertension.|Lower oesophagus=Oesophageal varices;Umbilicus=Caput medusae;Lower rectum=Anorectal varices|Varicocele|
+P1 fill|Which vein joins the splenic vein to form the portal vein?|Superior mesenteric vein / smv / superior mesenteric|They join behind the neck of the pancreas.
+P1 pick|The portal vein forms at which vertebral level?|*L2;T10;L4;S1|
+
+@bile|G|Anatomy|Gall bladder and bile ducts|UO|biliary
+~gall bladder|bile duct
+>The bile passages are shown.
+R4 drag|Name the ducts and parts.|Pancreatic duct;Hepatic artery|
+R1 fill|Which artery supplies the gall bladder?|Cystic artery / cystic|It is usually a branch of the right hepatic artery.
+R1 fill|Which hormone makes the gall bladder contract?|Cholecystokinin / cck|
+P1 fill|Calot triangle is searched in surgery for which vessel?|Cystic artery / cystic|
+P2 say|What does the gall bladder do to bile?|Stores it;Concentrates it by absorbing sodium and water;Releases it after a fatty meal|
+
+@pancanat|G|Anatomy|Pancreas and duodenum|UO|pancreas
+~duodenum|pancreas parts
+>The pancreas is shown in the curve of the duodenum, with a high-power view of its cells.
+R4 drag:1,2,3,4,5|Name the structures.|Stomach;Left kidney|
+R2 match|Match the part of the pancreas with its relation.|Head=Lies in the curve of the duodenum;Neck=In front of the start of the portal vein;Tail=Reaches the hilum of the spleen|Lies behind the left kidney|
+R1 fill|A ring of pancreas around the duodenum is called what?|Annular pancreas / annular|It blocks the duodenum and gives bilious vomiting.
+P1 fill|Into which part of the duodenum does the common bile duct open?|Second part / second / 2nd / 2nd part / descending part|
+
+@epiploic|G|Anatomy|Peritoneum and epiploic foramen|U|
+~peritoneal cavity|lesser sac
+>The surgeon puts a finger into the epiploic foramen.
+R4 match|Match the boundary with the structure.|Anterior=Hepatoduodenal ligament;Posterior=Inferior vena cava;Superior=Caudate lobe of the liver;Inferior=First part of the duodenum|Tail of the pancreas|
+R1 fill|The foramen joins the greater sac to which space?|Lesser sac / omental bursa / lesser peritoneal sac|
+R1 pick|Which ligament joins the stomach to the diaphragm?|*Gastrophrenic ligament;Falciform ligament;Lienorenal ligament;Coronary ligament|
+P1 fill|What is the deepest peritoneal pouch in a man standing up?|Rectovesical pouch / rectovesical|
+
+@planes|G|Anatomy|Planes and regions of the abdomen|UO|
+~planes|quadrants
+>Mark the planes on the abdomen of the model.
+R3 match|Match the plane with its vertebral level.|Transpyloric plane=L1;Subcostal plane=L3;Intertubercular plane=L5|T8;S2|
+R2 say|Which structures lie at the transpyloric plane?|Pylorus;Neck of the pancreas;Hilum of the kidneys;Fundus of the gall bladder;Origin of the superior mesenteric artery|
+P1 pick|The umbilicus of a slim adult lies at which disc?|*L3 to L4;L1 to L2;T10 to T11;L5 to S1|
+P1 fill|Which dermatome is at the umbilicus?|T10|
+
+@abaorta|G|Anatomy|Branches of the abdominal aorta|U|aorta
+~abdominal aorta
+>The abdominal aorta and its branches are shown.
+R4 drag|Name the arteries.|Middle colic artery;Lumbar artery|
+R2 match|Match the ventral branch with its gut region.|Coeliac trunk=Foregut;Superior mesenteric artery=Midgut;Inferior mesenteric artery=Hindgut|Cloacal membrane|
+R1 fill|At which vertebral level does the aorta divide?|L4|
+R2 match|Match the branch with its level.|Coeliac trunk=T12;Superior mesenteric artery=L1;Inferior mesenteric artery=L3|S1|
+
+@inguinal|G|Anatomy|Inguinal canal and hernias|UO|
+~inguinal ring|inguinal canal
+>A man has a swelling above the inguinal ligament that appears on coughing.
+R3 match|Match the wall of the canal with its main structure.|Anterior wall=External oblique aponeurosis;Floor=Inguinal ligament;Posterior wall=Transversalis fascia and conjoint tendon;Roof=Arching fibres of internal oblique and transversus|Rectus abdominis|
+R2 match|Match the hernia with its path.|Indirect hernia=Lateral to the inferior epigastric artery;Direct hernia=Medial to the inferior epigastric artery|Below the inguinal ligament|
+R1 fill|Which triangle do direct hernias come through?|Hesselbach triangle / hesselbach / hesselbachs triangle / inguinal triangle|
+R1 fill|The cremaster muscle comes from which abdominal muscle?|Internal oblique|
+P1 fill|What passes through the canal in a woman?|Round ligament / round ligament of uterus / round ligament of the uterus|
+
+@rectus|G|Anatomy|Anterior abdominal wall|U|
+~linea alba|epigastric
+>A midline cut is planned.
+R2 order|Put the layers cut in the midline above the umbilicus in order.|Skin;Superficial fascia;Linea alba;Transversalis fascia;Extraperitoneal fat;Parietal peritoneum|
+R2 match|Match the artery with its parent.|Superior epigastric artery=Internal thoracic artery;Inferior epigastric artery=External iliac artery|Femoral artery|
+R1 fill|Which muscle do these two arteries supply as they meet?|Rectus abdominis / rectus|
+P1 fill|What is the lower edge of the posterior rectus sheath called?|Arcuate line / arcuate|
+
+@analcanal|G|Anatomy|Anal canal|UO|
+~anal canal
+>A patient has bleeding on passing stool. The doctor thinks about the pectinate line.
+R4 match|Compare the two sides of the pectinate line.|Lining above the line=Columnar epithelium;Lining below the line=Stratified squamous epithelium;Nerve supply below the line=Inferior rectal nerve, feels pain;Lymph from below the line=Superficial inguinal nodes;Lymph from above the line=Internal iliac nodes|Para-aortic nodes|
+R1 fill|Are internal haemorrhoids painful or painless?|Painless / not painful|They are above the line, with visceral nerves.
+R1 fill|The part above the line comes from which gut region?|Hindgut|The part below comes from the proctodeum (ectoderm).
+P1 fill|Which muscle sling keeps the anorectal angle?|Puborectalis|
+
+@jaund|G|Biochemistry|Jaundice: types and liver tests|U|
+~jaundice
+>Three patients with yellow eyes have liver function tests.
+R4 match|Match the patient with the finding.|Malaria=Raised unconjugated bilirubin;Viral hepatitis=Very high ALT and AST;Gallstone in the common bile duct=Raised ALP and conjugated bilirubin;Alcoholic hepatitis=AST more than twice ALT|Low bilirubin|
+R2 match|Match the urine and stool with the type.|Prehepatic jaundice=No bilirubin in urine, dark stool;Obstructive jaundice=Dark urine, pale stool|Clear urine, green stool|
+R1 fill|Which enzyme conjugates bilirubin?|UDP-glucuronyl transferase / glucuronyl transferase / udpgt / ugt1a1 / udp glucuronosyltransferase / udp glucuronyl transferase|
+P1 fill|Which substance builds up in liver failure and causes encephalopathy?|Ammonia / nh3|
+P1 fill|Which of ALT and AST is more specific for the liver?|ALT / alanine transaminase / alanine aminotransferase|
+
+@steat|G|Biochemistry|Steatorrhoea and lipid transport|O|
+~steatorrhoea
+>A 40 year old man passes pale, bulky stool that floats.
+R1 say|What is this condition?|Steatorrhoea;Excess fat in the stool|
+R2 say|Name some causes.|Chronic pancreatitis;Cystic fibrosis;Bile duct obstruction;Coeliac disease|
+R2 say|How is dietary fat digested and absorbed?|Bile salts emulsify it;Pancreatic lipase with colipase splits it;Micelles carry it to the enterocyte;Triglyceride is rebuilt and leaves in chylomicrons|
+R2 say|What does each lipoprotein carry?|Chylomicron: dietary triglyceride;VLDL: triglyceride from the liver;LDL: cholesterol to tissues;HDL: cholesterol back to the liver|
+P1 say|Which vitamins will he lack?|Fat-soluble vitamins A, D, E and K|
+
+@lactose|G|Biochemistry|Lactose intolerance|O|
+~lactose intolerance
+>A student gets bloating and loose stool after milk but not after yoghurt.
+R1 say|What is the diagnosis?|Lactose intolerance|
+R1 say|Which enzyme is missing and where is it?|Lactase;Brush border of the small intestine|
+R1 say|Which two sugars make lactose?|Glucose;Galactose|
+R2 say|Why does the stool become loose?|Lactose stays in the lumen and holds water;Bacteria ferment it to gas and acids|
+R1 say|Why can the student take yoghurt?|Its bacteria have already broken down much of the lactose|
+P1 say|How is it different from cow milk allergy?|Allergy is an immune reaction to milk protein;Intolerance is an enzyme lack|
+
+@galact|G|Biochemistry|Galactosaemia|O|
+~galactosaemia
+>A newborn has vomiting, jaundice and cloudy lenses after starting milk.
+R1 say|What is the likely diagnosis?|Classic galactosaemia|
+R1 say|Which enzyme is lacking?|Galactose-1-phosphate uridyltransferase (GALT)|
+R1 say|Why does a cataract form?|Aldose reductase turns galactose into galactitol;Galactitol pulls water into the lens|
+R1 say|Name other complications.|Liver damage;Intellectual disability;Hypoglycaemia;E. coli sepsis|
+R1 say|How is it treated?|Stop lactose and galactose: no breast milk, use a soy formula|
+P1 say|What would the Benedict and glucose oxidase urine tests show?|Benedict positive;Glucose oxidase negative|
+
+@g6pd|G|Biochemistry|G6PD deficiency and the HMP shunt|O|
+~G6PD
+>A man passes dark urine two days after taking primaquine.
+R1 say|What is the diagnosis?|G6PD deficiency with haemolysis|Not von Gierke disease, which lacks glucose-6-phosphatase.
+R1 say|Which pathway is affected?|HMP shunt (pentose phosphate pathway)|
+R2 say|Why do the red cells break?|Less NADPH is made;Glutathione cannot be kept reduced;Hydrogen peroxide damages haemoglobin and the membrane|
+R1 say|What are Heinz bodies?|Clumps of oxidised, denatured haemoglobin|
+R1 say|How is it inherited?|X-linked recessive|
+P1 say|Name other triggers.|Fava beans;Sulfa drugs;Infection|
+
+@ppb|G|Biochemistry|Benedict and other sugar tests|U|
+~Seliwanoff|Benedict
+>Test tubes with sugar solutions are on the bench.
+R3 match|Match the test with what it detects.|Benedict test=Reducing sugars;Seliwanoff test=Ketoses such as fructose;Iodine test=Starch;Barfoed test=Reducing monosaccharides|Proteins|
+R2 order|Put the Benedict colours in order from no sugar to the most sugar.|Blue;Green;Yellow;Orange;Brick red|
+R1 fill|Which common sugar does not reduce Benedict reagent?|Sucrose|
+P1 fill|Which ion in the reagent is reduced?|Copper / cupric ion / cu2+ / copper ions / cupric|
+
+@saliva|G|Physiology|Saliva and salivary glands|UO|salivary
+~saliva|salivary glands
+>The three pairs of salivary glands are shown.
+P4 drag|Name the glands and ducts.|Lacrimal gland;Lingual tonsil|
+R2 match|Match the gland with its secretion.|Parotid gland=Serous;Submandibular gland=Mixed, mostly serous;Sublingual gland=Mixed, mostly mucous|Only bile|
+R1 fill|Name the starch-splitting enzyme of saliva.|Ptyalin / salivary amylase / amylase / alpha amylase|
+R1 pick|Which antibody is found in saliva?|*IgA;IgE;IgD;IgM|
+P1 pick|At rest, which gland gives most of the saliva?|*Submandibular;Parotid;Sublingual;Minor glands|

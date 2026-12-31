@@ -1,0 +1,160 @@
+# Second Year, Renal
+@kidst|U|Anatomy|Kidney: cut surface|UO|kidney
+~kidney model|ureter/kidney
+>The cut surface of a kidney is shown.
+R4 drag|Name the parts.|Suprarenal gland;Ureter|
+R1 fill|What lies at the front of the hilum: vein, artery or pelvis?|Vein / renal vein|Front to back: vein, artery, pelvis.
+R2 order|Put the coverings of the kidney in order from inside out.|Fibrous capsule;Perirenal fat;Renal fascia;Pararenal fat|
+R1 num|How many segments does the kidney have by its arteries?|5;0;|
+P1 fill|Which kidney lies lower?|Right / right kidney|The liver pushes it down.
+
+@nephst|U|Physiology|Nephron and tubular transport|UO|nephron
+~nephron|renal tubules|PCT|renal open
+>One nephron with its blood vessels is shown.
+R4 drag|Name the parts.|Collecting duct;Interlobular vein|
+R4 match|Match the part with its transport.|Proximal tubule=Sodium with glucose;Thick ascending limb=Sodium, potassium and 2 chloride;Principal cell=Sodium in, potassium out;Intercalated cell=Hydrogen ions out|Albumin out|
+R1 fill|Which part of the nephron is not permeable to water and dilutes the urine?|Thick ascending limb / ascending limb / thick ascending limb of loop of henle / ascending loop of henle / tal|
+P1 fill|What percentage of filtered sodium is taken back in the proximal tubule: 5, 25 or 65?|65 / 65%|
+
+@nephtype|U|Physiology|Countercurrent system|O|
+~countercurrent
+>The examiner asks how the kidney makes concentrated urine.
+R1 say|What is the countercurrent multiplier?|Loop of Henle of juxtamedullary nephrons;Builds the salt gradient in the medulla|
+R1 say|What is the countercurrent exchanger?|Vasa recta;Keeps the gradient from being washed out|
+R1 say|How are the two types of nephron different?|Cortical: about 85 percent, short loop;Juxtamedullary: about 15 percent, long loop, vasa recta|
+R1 say|What is the role of ADH?|Puts aquaporin-2 in the collecting duct;Water is taken back|
+P1 say|What is the highest osmolality of human urine?|About 1200 mOsm/kg|
+
+@jgast|U|Histology|Juxtaglomerular apparatus|UO|jga
+~JGA
+>A renal corpuscle and its arterioles are shown.
+R4 drag|Name the parts.|Mesangial cell;Collecting duct|
+R2 match|Match the cell with its job.|Macula densa=Senses sodium chloride;Juxtaglomerular cell=Makes renin;Podocyte=Foot processes with filtration slits|Makes erythropoietin|
+R1 say|Name the layers of the filtration barrier.|Fenestrated endothelium;Basement membrane;Podocyte slit diaphragm|
+R2 order|Put the renin pathway in order.|Renin is released;Angiotensinogen becomes angiotensin I;ACE makes angiotensin II;Aldosterone is released;Sodium and water are kept|
+P1 fill|In which organ is most ACE found?|Lung / lungs|
+
+@gfrst|U|Physiology|Glomerular filtration rate|U|
+~GFR|autoreg
+>Glomerular pressure is 60, Bowman capsule pressure 18 and glomerular oncotic pressure 32 mmHg. Kf is 12.5 mL/min/mmHg.
+R2 num|Work out the net filtration pressure in mmHg.|10;0;mmHg|60 minus 18 minus 32.
+R1 num|Work out the GFR in mL/min.|125;0;mL/min|12.5 times 10.
+R3 match|Match the change with its effect on GFR.|Narrow afferent arteriole=GFR falls;Mild narrowing of the efferent arteriole=GFR rises;Stone in the ureter=GFR falls because capsule pressure rises|GFR becomes negative|
+R1 fill|Which substance is the best to measure GFR in the laboratory?|Inulin|
+R1 fill|Which waste product is used to estimate it in patients?|Creatinine|
+P1 num|Inulin: urine 60 mg/mL, urine flow 2 mL/min, plasma 1 mg/mL. What is the clearance in mL/min?|120;0;mL/min|Urine concentration times flow, divided by plasma concentration.
+
+@renhorm|U|Physiology|Renal hormones|U|
+~renal hormones|RAAS|kidney hormones|renal autoreg
+>Match the hormones that act on, or come from, the kidney.
+R4 match|Match the hormone with its action.|ADH=Water kept in the collecting duct;Aldosterone=Sodium kept, potassium lost;ANP=Sodium lost in the urine;Parathyroid hormone=Calcium kept, phosphate lost;Angiotensin II=Narrows the efferent arteriole|Digests protein|
+R2 match|Match the hormone made by the kidney with its job.|Erythropoietin=Red cell production;Calcitriol=Calcium absorption from the gut|Milk production|
+R1 fill|What is a low oxygen signal answered with by the kidney?|Erythropoietin / epo|
+P1 fill|Which kind of autoregulation answers to stretch of the afferent arteriole?|Myogenic / myogenic mechanism|
+
+@dehyd|U|Physiology|Dehydration and ADH|O|
+~dehydration
+>A man has worked all day in the sun without water.
+R1 say|What happens to plasma osmolality and sodium?|Both rise|
+R1 say|What is the normal plasma sodium and osmolality?|135 to 145 mmol/L;285 to 295 mOsm/kg|
+R2 say|How does ADH work?|Released from the posterior pituitary when osmoreceptors shrink;Binds V2 receptors, cAMP rises;Aquaporin-2 goes to the luminal membrane|
+R1 say|Which other hormone rises and why?|Aldosterone;Renin rises when volume falls|
+P1 say|What is his urine like?|Small volume;Dark, high specific gravity|
+
+@dinsip|U|Physiology|Diabetes insipidus|O|
+~diabetes insipidus
+>A patient passes 10 litres of pale urine a day. Blood glucose is normal.
+R1 say|What is the diagnosis?|Diabetes insipidus|
+R1 say|What are its two types?|Central: no ADH;Nephrogenic: the kidney does not answer to ADH|
+R1 say|Which receptor and channel are involved?|V2 receptor;Aquaporin-2|
+R1 say|How do you tell the types apart?|Give desmopressin after water deprivation;Urine becomes concentrated in the central type only|
+P1 say|Name a drug that causes the nephrogenic type.|Lithium|
+
+@acidb|U|Physiology|Acid-base disorders|UO|
+~metabolic alkalosis|acid base|urine acidification|acidosis
+>Read the blood gas reports.
+P4 match|Match the report with the disorder.|pH 7.25, HCO3 12, PCO2 28=Metabolic acidosis;pH 7.52, HCO3 38, PCO2 48=Metabolic alkalosis;pH 7.26, HCO3 27, PCO2 65=Respiratory acidosis;pH 7.50, HCO3 23, PCO2 28=Respiratory alkalosis|Normal|
+R1 fill|Repeated vomiting causes which disorder?|Metabolic alkalosis|
+R1 fill|How do the lungs answer to it: faster or slower breathing?|Slower / slower breathing / hypoventilation / slow|
+R1 num|Sodium 140, chloride 104, bicarbonate 12. Work out the anion gap.|24;0;mmol/L|140 minus 104 minus 12.
+R2 say|How does the kidney get rid of acid?|Takes back filtered bicarbonate;Secretes hydrogen ions;Traps them with phosphate and ammonia|
+
+@hyperk|U|Physiology|High potassium|O|
+~hyperkalaemia
+>A man with kidney failure has a potassium of 7.1 mmol/L.
+R1 say|What is the normal range?|3.5 to 5.0 mmol/L|
+R1 say|What does the ECG show?|Tall, peaked T waves;Flat P waves;Wide QRS|
+R2 say|What is the treatment?|Intravenous calcium gluconate to protect the heart;Insulin with glucose;Salbutamol;Dialysis if it does not fall|
+P1 say|Which hormone removes potassium?|Aldosterone|
+
+@urine|U|Biochemistry|Urine report|U|
+~urinalysis|urine DR|urine normal|urine none|haematuria|urine
+>A strip test and microscopy are done on four urine samples.
+R4 match|Match the finding with the condition.|Nitrite and many pus cells=Urinary tract infection;Ketones and glucose=Diabetic ketoacidosis;Protein 4+=Nephrotic syndrome;Very low specific gravity=Diabetes insipidus;Bilirubin=Obstructive jaundice|Normal urine|
+R1 pick|What is the normal specific gravity of urine?|*1.005 to 1.030;0.900 to 1.000;1.050 to 1.100;1.200 to 1.300|
+R1 fill|What is blood in the urine called?|Haematuria / hematuria|
+R2 match|Match the test with the substance.|Benedict test=Glucose;Biuret or heat test=Protein;Rothera test=Ketones|Urea|
+P1 fill|Red cell casts mean disease of which part of the kidney?|Glomerulus / glomeruli / glomerular|
+
+@goutst|U|Biochemistry|Gout and uric acid|O|
+~gout|hyperuricaemia
+>A man wakes with a red, very painful big toe after a heavy meat meal.
+R1 say|What is the diagnosis?|Gout|
+R1 say|Which substance is raised, and from what is it made?|Uric acid;Purines|
+R1 say|Which enzyme makes it, and which drug blocks this enzyme?|Xanthine oxidase;Allopurinol|
+R1 say|Which amino acids give atoms to the purine ring?|Glycine;Glutamine;Aspartate|
+R1 say|What is Lesch-Nyhan syndrome?|Lack of HGPRT;High uric acid;Self-injury|
+P1 say|What do the crystals look like?|Needle-shaped;Negatively birefringent|
+
+@idast|U|Biochemistry|Iron deficiency anaemia|O|
+~IDA
+>A pregnant woman is pale and tired. Her red cells are small and pale.
+R1 say|What is the diagnosis?|Iron deficiency anaemia|
+R1 say|What are the iron studies?|Low ferritin;Low iron;High transferrin (TIBC)|
+R1 say|Which proteins carry and store iron?|Transferrin carries;Ferritin stores|
+R1 say|How are haem and non-haem iron different?|Haem iron from meat is absorbed better;Non-haem iron must be reduced to ferrous first;Vitamin C helps|
+P1 say|Which hormone of the liver controls iron absorption?|Hepcidin|
+
+@bladst|U|Anatomy|Urinary bladder|UO|bladder
+~bladder/|internal sphincter|ureter/urethra|umbilical fold
+>The urinary bladder is shown, opened from the front.
+P4 drag|Name the parts.|Prostate;Urachus|
+R1 fill|What is the smooth triangle inside the bladder called?|Trigone|It comes from the mesonephric ducts.
+R1 fill|Which remnant lies in the median umbilical fold?|Urachus / median umbilical ligament|
+R2 match|Match the sphincter with its control.|Internal sphincter=Sympathetic, involuntary;External sphincter=Pudendal nerve, voluntary|Vagus nerve|
+P1 fill|Urine leaks from the umbilicus of a baby. Which defect is this?|Urachal fistula / patent urachus|
+
+@mictur|U|Physiology|Micturition reflex|O|
+~micturition
+>A man with a spinal cord injury cannot control his bladder.
+R2 say|Describe the micturition reflex.|Stretch receptors in the wall;Pelvic splanchnic nerves carry the signal to S2 to S4;Parasympathetic fibres contract the detrusor;Internal sphincter relaxes|
+R1 say|Which nerve controls the external sphincter?|Pudendal nerve|
+R1 say|What is an atonic bladder?|The sensory fibres are damaged;The bladder fills and overflows by drops|
+R1 say|Which centre controls it in the brain?|Pontine micturition centre;Frontal cortex holds it back|
+P1 say|What happens to the bladder after a complete cut above the sacral cord?|Automatic (reflex) bladder;It empties by itself when full|
+
+@urethst|U|Histology|Ureter and bladder: histology|O|
+~urinary bladder histo|ureter histo
+>The slide shows a tube with a star-shaped lumen and dome-shaped surface cells.
+R1 say|Identify the slide.|Ureter;Star-shaped lumen;Transitional epithelium|
+R1 say|What is the epithelium and what is special about it?|Urothelium (transitional);Umbrella cells stretch and are waterproof|
+R1 say|How are the muscle layers arranged?|Inner longitudinal, outer circular;A third outer longitudinal layer in the lower third|The reverse of the gut.
+R1 say|How does the bladder differ?|Thicker wall;Three mixed layers of detrusor muscle|
+P1 say|Which cancer comes from this lining, and what is its main risk factor?|Urothelial carcinoma;Smoking|
+
+@ureterst|U|Anatomy|Ureter: course and stones|O|
+~ureter
+>A man has severe pain from the loin to the groin.
+R1 say|What do you suspect?|Stone in the ureter (ureteric colic)|
+R2 say|Where are the three narrow points?|Pelviureteric junction;Crossing of the pelvic brim and iliac vessels;Entry into the bladder|
+R1 say|Which arteries supply the ureter?|Renal;Gonadal;Common and internal iliac, vesical|
+P1 say|Why does the pain go to the groin?|Same segments, T11 to L2, as the ilioinguinal and genitofemoral nerves|
+P1 say|What are most stones made of?|Calcium oxalate|
+
+@kiddev|U|Anatomy|Development of the kidney|UO|
+~metanephros|ureteric bud
+>A diagram shows the ureteric bud growing into the metanephric tissue.
+R4 match|Match the structure with its origin.|Collecting ducts and calyces=Ureteric bud;Ureter and renal pelvis=Ureteric bud (stalk);Glomerular capsule and tubules=Metanephric blastema;Bladder=Urogenital sinus|Yolk sac|Nephrons come from the blastema, not from the bud.
+R1 fill|The ureteric bud grows out of which duct?|Mesonephric duct / wolffian duct / mesonephric|
+P1 fill|A horseshoe kidney is stopped by which artery?|Inferior mesenteric artery / ima / inferior mesenteric|
+P1 fill|Both kidneys fail to form. What happens to the volume of amniotic fluid?|Low / oligohydramnios / decreases / falls / reduced / it falls|

@@ -20,7 +20,7 @@ A station's id is its place in tools/ospe_db/yN_order.json and is saved in stude
 import json,os,re,html,sys,glob
 from PIL import Image
 H=os.path.dirname(os.path.abspath(__file__));ROOT=os.path.dirname(H);D=os.path.join(H,'ospe_db')
-MODS={1:'FLHCR',2:'GNPSEU',3:'ABMTVD'};EXAM={'24':'2019','25':'2022','26':'2023','27':'2024','28':'2025','29':'2025','30':'2026'}
+MODS={1:'FLHCR',2:'GNPSEU',3:'ABMTVD'};EXAM={1:{'24':'2019','27':'2023','28':'2024','29':'2025','30':'2026'},2:{'28':'2024','29':'2025'},3:{'25':'2022','26':'2023','27':'2024','28':'2025'}}
 IDX=open(os.path.join(ROOT,'index.html'),encoding='utf-8').read()
 PINS=json.load(open(os.path.join(D,'pins.json')));FIGS=json.load(open(os.path.join(D,'figsrc.json')))
 e=lambda s:html.escape(s.strip(),quote=False).replace('＝','=')
@@ -116,7 +116,7 @@ def rec(y,k,s,i):  # the full database record of a station
         if q[1]:o['answer_text' if t in('say','short_answer') else 'explanation']=q[1]
         return o
     return {'id':f'Y{y}-OSPE-{i:03d}','year':y,'module':s['mod'],'subject':s['subj'],'title':s['title'],'category':{'U':'unobserved','O':'observed','UO':'both'}[s['kind']],
-      'classification':'recalled' if any(q[3]=='R' for q in s['qs']) else 'reconstructed','exams':[{'batch':b,'exam_year':EXAM.get(b[6:8]),'sittings':d} for b,d in s.get('seen',[])],'times_asked':len({b.replace(' retake','') for b,_ in s.get('seen',[])}),
+      'classification':'recalled' if any(q[3]=='R' for q in s['qs']) else 'reconstructed','exams':[{'batch':b,'exam_year':EXAM[Y].get(b[6:8]),'sittings':d} for b,d in s.get('seen',[])],'times_asked':len({b.replace(' retake','') for b,_ in s.get('seen',[])}),
       'stem':s['stem'],'image':f"img/ospe/{s['img']}.jpg" if s.get('img') else None,'reference_image':f"img/ospe/{s['ref']}.jpg" if s.get('ref') else None,
       'image_source':[{'credit':c[0],'source':c[1],'licence':c[2],'edited':bool(c[3])} for c in s.get('cr',[])],'time_limit_s':300,'total_marks':sum(q[2] for q in s['qs']),'questions':[Q(q) for q in s['qs']]}
 def slim(s): # drop empty tails so that the file the phone loads stays small

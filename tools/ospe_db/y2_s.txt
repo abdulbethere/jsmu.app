@@ -1,0 +1,298 @@
+# Second Year, Head, neck and special senses
+@tonguest|S|Anatomy|Tongue: surface|UO|tongue
+~tongue|circumvallate|gustatory
+>The upper surface of the tongue is shown.
+R4 drag|Name the parts.|Foramen caecum;Uvula|
+R3 match|Match the nerve with its supply.|Lingual nerve=Touch, front two thirds;Chorda tympani=Taste, front two thirds;Glossopharyngeal nerve=Touch and taste, back third;Hypoglossal nerve=Muscles of the tongue|Tonsil movement|
+R1 fill|Which tongue muscle is not supplied by the hypoglossal nerve?|Palatoglossus|It is supplied by the vagus through the pharyngeal plexus.
+R1 fill|From which somites do the tongue muscles come?|Occipital somites / occipital|
+P1 fill|The foramen caecum marks the start of which gland?|Thyroid / thyroid gland|
+
+@tastest|S|Physiology|Taste|U|tastebud
+~taste|gustatory|ageusia
+>The four papillae and a taste bud are shown.
+R4 drag|Name the parts.|Olfactory cell;Sulcus terminalis|
+R3 match|Match the taste with its stimulus.|Sour=Hydrogen ions;Salty=Sodium ions;Bitter=Alkaloids;Umami=Glutamate|Carbon dioxide|
+R2 match|Match the word with its meaning.|Ageusia=No taste;Anosmia=No smell;Dysgeusia=Changed taste|No hearing|
+R1 fill|Which papillae have no taste buds?|Filiform / filiform papillae|
+R1 fill|Which nucleus of the thalamus receives taste?|VPM / ventral posteromedial / ventral posteromedial nucleus|
+R1 pick|How long does a taste cell live?|*About 10 days;About 1 hour;About 1 year;For life|
+
+@tonghis|S|Histology|Tongue and papillae|O|
+~tongue histo
+>The slide shows skeletal muscle in three directions under a surface with papillae.
+R1 say|Identify the organ.|Tongue;Skeletal muscle in bundles that run in different directions;Papillae on the upper surface|
+R2 say|Describe the four papillae.|Filiform: most, keratinised, no taste buds;Fungiform: few taste buds;Circumvallate: large, in front of the sulcus terminalis;Foliate: at the side, few in adults|
+R1 say|What is the epithelium?|Stratified squamous, keratinised on the filiform papillae|
+P1 say|What do von Ebner glands do?|Serous fluid washes the groove of the circumvallate papillae|
+
+@tongmusc|S|Anatomy|Tongue muscles|U|tongmus
+~tongue muscles|muscles, foramen|tongue \(foramen
+>The tongue muscles are shown from the side.
+P3 drag|Name the parts.|Palatoglossus;Mylohyoid|
+R3 match|Match the muscle with its action.|Genioglossus=Puts the tongue out;Styloglossus=Pulls it back and up;Hyoglossus=Pulls it down;Palatoglossus=Lifts its back part|Closes the jaw|
+P1 fill|The right hypoglossal nerve is cut. To which side does the tongue turn?|Right / right side|
+
+@jawmus|S|Anatomy|Muscles of mastication|UO|jaw
+~mastication
+>The muscles that move the jaw are shown.
+R4 drag|Name the muscles.|Buccinator;Platysma|
+R3 match|Match the muscle with its action.|Lateral pterygoid=Opens the jaw and moves it forward;Masseter=Closes the jaw;Temporalis (back fibres)=Pulls the jaw back|Lifts the lip|
+R1 fill|Which nerve supplies them all?|Mandibular nerve / mandibular / v3 / trigeminal / mandibular division of trigeminal|
+R1 fill|Spasm of these muscles that locks the jaw is called what?|Trismus / lockjaw|
+
+@tmjst|S|Anatomy|Temporomandibular joint|O|tmj
+~TMJ
+>A section through the joint in front of the ear is shown.
+P4 drag|Name the parts.|Styloid process;Parotid gland|
+R1 say|What type of joint is it?|Synovial, modified hinge (condylar);Its surfaces are covered with fibrocartilage|
+R1 say|Which movements take place in the upper and lower cavities?|Upper: gliding;Lower: rotation (hinge)|
+R1 say|Name its ligaments.|Lateral (temporomandibular);Sphenomandibular;Stylomandibular|
+P1 say|How is a dislocated jaw put back?|Press the back teeth down;Then push the jaw back|
+
+@infratem|S|Anatomy|Infratemporal fossa|U|
+~infratemporal
+>Match the walls and contents of the infratemporal fossa.
+R3 match|Match the boundary with the structure.|Lateral wall=Ramus of the mandible;Medial wall=Lateral pterygoid plate;Anterior wall=Back of the maxilla;Roof=Greater wing of the sphenoid|Occipital bone|
+R2 say|Name its contents.|Lateral and medial pterygoid;Maxillary artery;Pterygoid venous plexus;Mandibular nerve;Otic ganglion;Chorda tympani|
+P1 fill|The middle meningeal artery is a branch of which artery?|Maxillary artery / maxillary|
+P1 fill|It enters the skull through which foramen?|Foramen spinosum / spinosum|
+
+@trigem|S|Anatomy|Trigeminal nerve and the face|U|
+~trigeminal
+>The skin of the face is tested with cotton wool.
+R3 match|Match the skin area with its nerve.|Forehead and upper eyelid=Ophthalmic nerve;Cheek and upper lip=Maxillary nerve;Chin and lower lip=Mandibular nerve;Angle of the jaw=Great auricular nerve (C2, C3)|Facial nerve|
+R2 match|Match the division with its foramen.|Ophthalmic (V1)=Superior orbital fissure;Maxillary (V2)=Foramen rotundum;Mandibular (V3)=Foramen ovale|Jugular foramen|
+R1 fill|Which branch of the facial nerve supplies the platysma?|Cervical branch / cervical|
+P1 fill|Short, sharp attacks of face pain in one division are called what?|Trigeminal neuralgia / tic douloureux|
+
+@basest|S|Anatomy|Base of the skull|UO|skullbase
+~norma basalis|orbit fissures
+>The base of the skull is shown from below.
+R4 drag|Name the openings and bony points.|Foramen rotundum;Incisive foramen|
+R4 match|Match the opening with its content.|Foramen ovale=Mandibular nerve;Foramen spinosum=Middle meningeal artery;Jugular foramen=Nerves IX, X and XI;Stylomastoid foramen=Facial nerve;Hypoglossal canal=Hypoglossal nerve|Optic nerve|
+P1 fill|What lies at the pterion inside the skull and may tear in a fracture?|Middle meningeal artery / middle meningeal|
+
+@lateralsk|S|Anatomy|Skull: lateral view|U|skulllat
+~~skull lateral
+>The skull is shown from the side.
+P4 drag|Name the sutures and points.|Sagittal suture;Mental foramen|
+P2 match|Match the point with its bones.|Pterion=Frontal, parietal, temporal and sphenoid;Bregma=Frontal and both parietals;Lambda=Occipital and both parietals|Mandible and maxilla|
+P1 fill|Which fontanelle closes last?|Anterior / anterior fontanelle|At about 18 months.
+
+@scalpst|S|Anatomy|Scalp|O|
+~scalp
+>A boy has a deep cut on the head that bleeds a lot.
+R2 say|Name the layers of the scalp.|Skin;Dense connective tissue;Aponeurosis;Loose areolar tissue;Pericranium|
+R1 say|Which layer is the danger area and why?|Loose areolar tissue;Emissary veins carry infection to the venous sinuses|
+R1 say|Why does the scalp bleed so much?|Rich blood supply;Vessels held open by the dense connective tissue|
+R1 say|Which arteries supply it?|Supratrochlear and supraorbital;Superficial temporal;Posterior auricular;Occipital|
+P1 say|Why can a scalp bleed give black eyes?|Blood in the loose layer moves forward to the eyelids;The frontal belly has no bony attachment|
+
+@archst|S|Anatomy|Pharyngeal arches|U|
+~pharyngeal arches
+>Match the arches and pouches with what they form.
+R4 match|Match the arch with its nerve.|First arch=Trigeminal nerve;Second arch=Facial nerve;Third arch=Glossopharyngeal nerve;Fourth and sixth arches=Vagus nerve|Hypoglossal nerve|
+R3 match|Match the pouch with what it forms.|First pouch=Auditory tube and middle ear;Second pouch=Palatine tonsil;Third pouch=Thymus and inferior parathyroids;Fourth pouch=Superior parathyroids|Thyroid follicles|
+R1 fill|Which cleft stays as the external ear canal?|First / first cleft / 1st / 1|
+P1 fill|The stapes comes from which arch?|Second / second arch / 2nd / 2|
+
+@facedev|S|Anatomy|Development of the face|U|
+~face prominences|facial processes
+>A baby is born with a cleft of the upper lip.
+R3 match|Match the prominence with what it forms.|Frontonasal=Forehead and bridge of the nose;Medial nasal=Philtrum and primary palate;Lateral nasal=Alae of the nose;Maxillary=Cheek and sides of the upper lip;Mandibular=Lower lip and chin|External ear|
+R1 fill|The maxillary process did not join which process?|Medial nasal / medial nasal prominence / medial nasal process|
+P1 fill|Failure of which shelves to join gives a cleft palate?|Palatine shelves / palatal shelves / palatine / palatal / lateral palatine|
+
+@thygloss|S|Anatomy|Thyroglossal cyst|O|
+~thyroglossal
+>A child has a swelling in the middle of the neck, just below the hyoid.
+R1 say|What is the likely diagnosis?|Thyroglossal cyst|
+R1 say|How do you test it?|It moves up when the tongue is put out and on swallowing|
+R1 say|Why does it form there?|Remnant of the thyroglossal duct, from the foramen caecum to the thyroid|
+P1 say|How is it different from a branchial cyst?|Branchial cyst lies at the side of the neck, at the front edge of sternocleidomastoid;It does not move with the tongue|
+P1 say|What is removed in surgery?|Cyst, its tract and the middle of the hyoid bone (Sistrunk operation)|
+
+@neckst|S|Anatomy|Front of the neck: muscles and triangles|UO|neckmus
+~submandibular triangle|posterior triangle|hyoid
+>The muscles above and below the hyoid bone are shown.
+R4 drag|Name the muscles.|Sternocleidomastoid;Platysma|
+R2 match|Match the triangle with its content.|Submandibular triangle=Submandibular gland and facial artery;Carotid triangle=Division of the common carotid;Posterior triangle=Spinal accessory nerve|Thymus in adults|
+R1 fill|Which nerve crosses the submandibular triangle to reach the tongue?|Hypoglossal nerve / hypoglossal / cn xii / xii|
+P1 fill|Which nerve supplies most infrahyoid muscles?|Ansa cervicalis|
+P1 fill|Weak shrugging after a neck node biopsy means damage to which nerve?|Spinal accessory nerve / accessory nerve / accessory / cn xi / spinal accessory / xi|
+
+@hyoidst|S|Anatomy|Hyoid bone|O|hyoid
+~hyoid
+>A small bone from the neck is on the table.
+P2 drag|Name its parts.|Lamina;Arytenoid|
+R1 say|At which vertebral level does it lie?|C3|
+R1 say|What is special about this bone?|It does not join any other bone directly;It hangs by the stylohyoid ligaments and muscles|
+P1 say|Why is it important in forensic medicine?|It may break in manual strangulation|
+
+@ecast|S|Anatomy|External carotid artery|UO|ecarotid
+~external carotid
+>The arteries of the neck and face are shown.
+R4 drag|Name the arteries.|Superior thyroid artery;Ascending pharyngeal artery|
+R1 fill|At which cartilage level does the common carotid divide?|Upper border of thyroid cartilage / thyroid cartilage / thyroid / c4 / c3-c4|
+R2 match|Match the vessel with its region.|Facial artery=Face;Lingual artery=Tongue;Occipital artery=Back of the scalp|Orbit|
+P1 fill|Which branches does the internal carotid give in the neck?|None / no branches / no / 0 / zero|
+
+@parotst|S|Anatomy|Parotid gland|O|
+~parotid
+>A patient has a swelling in front of the ear and a weak face.
+R1 say|Which structures pass through the gland, from outside in?|Facial nerve;Retromandibular vein;External carotid artery|
+R1 say|Where does its duct open?|Opposite the upper second molar tooth, after piercing the buccinator|
+R2 say|Trace its secretomotor supply.|Glossopharyngeal nerve;Lesser petrosal nerve;Otic ganglion;Auriculotemporal nerve|
+R1 say|Which nerve is weak in this patient?|Facial nerve;It suggests a malignant tumour|
+R1 say|What does the gland look like on a slide?|Only serous acini;Intercalated and striated ducts;Fat cells|
+P1 say|What is Frey syndrome?|Sweating of the cheek on eating;Nerve fibres grow to sweat glands after surgery|
+
+@mouthst|S|Anatomy|Mouth, soft palate and tonsil|U|mouth
+~soft palate|tonsil
+>The open mouth is shown.
+P4 drag|Name the parts.|Vallecula;Parotid duct opening|
+R1 fill|Which nerve supplies most muscles of the soft palate?|Vagus nerve / vagus / cn x / x|All but tensor veli palatini (V3).
+R1 fill|The uvula is pulled to the left. Which vagus nerve is damaged?|Right / right vagus / right vagus nerve|
+P1 fill|Which artery is the main supply of the palatine tonsil?|Facial artery / tonsillar artery / facial / tonsillar branch of facial artery|
+
+@larynxst|S|Anatomy|Larynx|UO|
+~larynx|laryngeal inlet
+>A model of the larynx is on the table.
+R3 match|Match the cartilage with its form.|Cricoid=Single, a full ring;Arytenoid=Paired, moves the vocal cord;Epiglottis=Single, elastic, leaf-shaped|A bone|
+R3 match|Match the nerve with its supply.|Recurrent laryngeal nerve=All muscles but cricothyroid;External laryngeal nerve=Cricothyroid;Internal laryngeal nerve=Feeling above the vocal cords|Tongue muscles|
+R1 fill|Which muscle is the only one that opens the vocal cords?|Posterior cricoarytenoid|
+R1 pick|The larynx of an adult lies opposite which vertebrae?|*C3 to C6;C1 to C2;T1 to T4;C7 to T2|
+P1 fill|In which membrane is an emergency airway cut made?|Cricothyroid membrane / cricothyroid|
+
+@olfst|S|Physiology|Smell and the nasal epithelium|UO|olf
+~olfactory|anosmia|smell
+>The nose and the olfactory pathway are shown.
+R3 drag|Name the parts.|Frontal sinus;Optic tract|
+R1 fill|What type of neurone is the olfactory receptor cell?|Bipolar / bipolar neuron / bipolar neurone|
+R1 fill|What is the epithelium of the respiratory part of the nose?|Pseudostratified ciliated columnar / pseudostratified ciliated columnar epithelium with goblet cells / pseudostratified ciliated columnar epithelium / respiratory epithelium / pseudostratified columnar|
+R1 fill|Which glands wash the olfactory surface?|Bowman glands / bowman / bowmans glands / olfactory glands|
+P1 fill|A fracture of which bone plate can cause loss of smell?|Cribriform plate / cribriform / ethmoid / cribriform plate of ethmoid|
+
+@earst|S|Anatomy|Ear|UO|ear
+~\bear\b|pharyngotympanic
+>The outer, middle and inner ear are shown.
+R4 drag|Name the parts.|Stapes;Auditory cortex|
+R2 match|Match the muscle with its nerve.|Tensor tympani=Mandibular nerve;Stapedius=Facial nerve|Vagus nerve|
+R1 fill|The auditory tube joins the middle ear to which space?|Nasopharynx|
+R1 fill|The stapes becomes fixed to the oval window in which disease?|Otosclerosis|
+P1 fill|Which semicircular canal bulges into the medial wall of the middle ear?|Lateral / lateral semicircular canal / horizontal|
+
+@cochst|S|Physiology|Cochlea and hearing|U|cochlea
+~auditory pathway|perilymph|hearing|cochlea
+>A section through one turn of the cochlea is shown.
+R4 drag|Name the parts.|Utricle;Oval window|
+R2 match|Match the fluid with its make-up.|Endolymph=High potassium;Perilymph=High sodium|High protein, no salt|
+R1 pick|What range of sound can a young person hear?|*20 to 20,000 Hz;2 to 200 Hz;200 to 2,000 Hz;20,000 to 200,000 Hz|
+R2 order|Put the auditory pathway in order.|Hair cell;Spiral ganglion;Cochlear nuclei;Superior olivary nucleus;Inferior colliculus;Medial geniculate body;Auditory cortex|
+P1 fill|Which end of the cochlea answers to high sounds: base or apex?|Base|
+
+@macst|S|Physiology|Balance: utricle and saccule|U|macula
+~maculae|inner ear|ear embryo
+>The receptor organs of the vestibule are shown.
+R3 drag|Name the parts.|Cupula;Tectorial membrane|
+R2 match|Match the receptor with its stimulus.|Utricle=Horizontal movement;Saccule=Vertical movement;Crista of a semicircular canal=Turning of the head|Sound|
+R1 fill|The inner ear develops from which vesicle?|Otic vesicle / otic / otocyst|It comes from the otic placode (surface ectoderm).
+P1 fill|Loose otoliths in a semicircular canal cause which disease?|BPPV / benign paroxysmal positional vertigo / positional vertigo|
+
+@tunfork|S|Physiology|Rinne and Weber tests|UO|
+~Weber|Rinne
+>You are given a 512 Hz tuning fork.
+R4 match|Match the result with the hearing.|Rinne: air better than bone, Weber central=Normal hearing;Rinne: bone better than air in the bad ear, Weber to the bad ear=Conductive loss;Rinne: air better than bone, Weber to the good ear=Sensorineural loss|Total deafness in both ears|
+R2 say|How do you do the Weber test?|Strike the fork;Place its base on the middle of the forehead or vertex;Ask where the sound is heard|
+R1 say|Name the parts of the tuning fork.|Two prongs (tines);Stem;Base (footplate)|
+P1 fill|Wax in the right ear: to which side does Weber move?|Right / right side / right ear|
+P1 fill|Name one drug that harms hearing.|Gentamicin / furosemide / streptomycin / cisplatin / amikacin / aspirin|
+
+@eyest|S|Anatomy|Eyeball|UO|eye
+~~eyeball
+>A section through the eyeball is shown.
+P4 drag|Name the parts.|Vitreous body;Ciliary body|
+P2 match|Match the coat with its parts.|Fibrous coat=Sclera and cornea;Vascular coat=Choroid, ciliary body and iris;Inner coat=Retina|Eyelid|
+R1 fill|Which part of the retina has only cones and gives the sharpest sight?|Fovea centralis / fovea|
+R1 fill|What is the blind spot?|Optic disc / optic disk|It has no rods or cones.
+
+@eyedev|S|Anatomy|Development of the eye|O|
+~eye embryology
+>A diagram of the optic cup at six weeks is shown by the examiner.
+R2 say|What does each part form?|Optic cup: retina, and epithelium of iris and ciliary body;Optic stalk: optic nerve;Lens vesicle: lens;Mesenchyme: choroid and sclera|
+R1 say|From which layer does the lens come?|Surface ectoderm|
+R1 say|What happens to the hyaloid artery?|Its near part becomes the central artery of the retina;Its far part disappears|
+P1 say|What causes a coloboma?|The choroid fissure does not close|
+
+@retinast|S|Physiology|Retina and phototransduction|U|retina
+~phototransduction|photoreceptors|rods.cones
+>The layers of the retina are shown.
+R4 drag|Name the layers.|Sclera;Lens|
+R3 order|Put the steps in order when light falls on a rod.|Rhodopsin changes to metarhodopsin II;Transducin is activated;Phosphodiesterase breaks down cGMP;Sodium channels close;The rod hyperpolarises;Less glutamate is released|
+R1 fill|In the dark, which transmitter do the photoreceptors release?|Glutamate|
+R1 fill|Which pigment absorbs stray light in the retina?|Melanin|
+R1 fill|Which vitamin is needed to make retinal?|Vitamin A / a / retinol|
+
+@vita|S|Biochemistry|Vitamin A deficiency|O|
+~night blindness|vit A
+>A child of 4 bumps into things in the evening and has foamy patches on the white of the eye.
+R1 say|What is the diagnosis?|Vitamin A deficiency|
+R1 say|What are the foamy patches called?|Bitot spots|
+R1 say|Why is sight poor at night?|Less rhodopsin is made in the rods|
+R1 say|What can happen later?|Dry conjunctiva and cornea (xerophthalmia);Keratomalacia;Blindness|
+R1 say|Name some food sources.|Liver, eggs, milk;Carrots and green leaves|
+P1 say|What happens with too much vitamin A?|Raised intracranial pressure;Liver damage;Birth defects in pregnancy|
+
+@visst|S|Physiology|Visual pathway and field defects|U|visual
+~visual field
+>The visual pathway is shown from below.
+R4 drag|Name the parts.|Calcarine sulcus;Oculomotor nerve|
+R4 match|Match the lesion with the field loss.|Left optic nerve=Blindness of the left eye;Middle of the optic chiasm=Bitemporal hemianopia;Left optic tract=Right homonymous hemianopia;Left occipital cortex=Right homonymous hemianopia with macular sparing|Double vision|
+R1 fill|Which instrument measures the field of vision?|Perimeter / perimetry|
+R1 fill|Which nucleus sends fibres that make the pupil smaller?|Edinger-Westphal nucleus / edinger westphal / edinger-westphal|
+P1 fill|A tumour of which gland often presses on the chiasm?|Pituitary / pituitary gland|
+
+@snellen|S|Physiology|Snellen chart and errors of refraction|UO|
+~Snellen|refractive
+>You are asked to test the sight of a student.
+R4 match|Match the fault with its lens.|Myopia=Concave lens;Hypermetropia=Convex lens;Astigmatism=Cylindrical lens;Presbyopia=Convex lens for reading|Prism only|
+R2 say|How do you test visual acuity?|Patient sits 6 metres from the chart;Cover one eye;Read from the top line down;Record the last line read and repeat for the other eye|
+R1 say|What does 6/12 mean?|The patient reads at 6 metres what a normal eye reads at 12 metres|
+R1 fill|Which chart tests near vision?|Jaeger chart / jaeger|
+R1 fill|In myopia the image falls where: in front of or behind the retina?|In front / in front of the retina / front|
+
+@eyemov|S|Anatomy|Muscles of the eye and eye movements|U|eyemus
+~eye movements
+>The muscles of the right orbit are shown.
+P4 drag|Name the muscles.|Levator palpebrae superioris;Orbicularis oculi|
+P3 match|Match the muscle with its nerve.|Superior oblique=Trochlear nerve;Lateral rectus=Abducens nerve;Medial rectus=Oculomotor nerve|Optic nerve|
+R2 match|Match the movement with its meaning.|Saccade=Quick jump from point to point;Smooth pursuit=Following a moving object;Nystagmus=Repeated to-and-fro movement|Closing of the eyelid|
+R1 fill|Which bundle links the nuclei of the eye muscles?|Medial longitudinal fasciculus / mlf|
+P1 fill|A patient sees double on going downstairs. Which nerve is weak?|Trochlear nerve / trochlear / cn iv / iv / fourth nerve|
+
+@glauc|S|Physiology|Aqueous humour and glaucoma|U|
+~aqueous
+>A tonometer reads 32 mmHg in a man with slow loss of side vision.
+R2 order|Put the path of aqueous humour in order.|Ciliary processes;Posterior chamber;Pupil;Anterior chamber;Trabecular meshwork;Canal of Schlemm;Episcleral veins|
+R1 pick|What is the normal pressure in the eye?|*About 12 to 20 mmHg;30 to 40 mmHg;1 to 5 mmHg;80 to 120 mmHg|
+R1 fill|What is the diagnosis?|Glaucoma / open angle glaucoma / open-angle glaucoma|
+R1 fill|Which instrument measures this pressure?|Tonometer|
+P1 fill|Which enzyme does acetazolamide block to lower the pressure?|Carbonic anhydrase|
+
+@eyelid|S|Anatomy|Eyelid|U|
+~eyelid
+>A painless lump has grown in the upper eyelid for a month.
+R1 fill|What is the diagnosis?|Chalazion|
+R1 fill|Which glands are blocked?|Meibomian glands / tarsal glands / meibomian / tarsal|
+R2 order|Put the layers of the eyelid in order from the front.|Skin;Loose connective tissue;Orbicularis oculi;Tarsal plate;Palpebral conjunctiva|
+R2 match|Match the muscle with its nerve.|Orbicularis oculi=Facial nerve;Levator palpebrae superioris=Oculomotor nerve;Superior tarsal muscle=Sympathetic fibres|Trigeminal motor root|
+P1 fill|A painful red infected eyelash gland is called what?|Stye / external hordeolum / hordeolum|
+
+@orbst|S|Anatomy|Orbit|O|orbit
+~orbit
+>The bones of the right orbit are shown.
+P4 drag|Name the openings and bones.|Sphenoid sinus;Mandible|
+R1 say|What passes through the optic canal?|Optic nerve;Ophthalmic artery|
+R2 say|What passes through the superior orbital fissure?|Oculomotor, trochlear and abducens nerves;Branches of the ophthalmic nerve;Ophthalmic veins|
+P1 say|Which wall breaks in a blow-out fracture and what happens?|Floor;Inferior rectus is trapped, so the patient sees double on looking up;Numb cheek|

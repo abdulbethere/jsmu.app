@@ -1,0 +1,151 @@
+# Second Year, Endocrine and Metabolism
+@pitst|E|Anatomy|Pituitary gland|UO|pit
+~pituitary|hypothalamus hormones
+>The hypothalamus and the pituitary are shown.
+R4 drag|Name the parts.|Pineal gland;Optic chiasm|
+R3 match|Match the part with its origin or content.|Anterior pituitary=Rathke pouch (oral ectoderm);Posterior pituitary=Neuroectoderm of the diencephalon;Herring bodies=Stored ADH and oxytocin;Pituicytes=Glial cells of the posterior lobe|Thyroid follicles|
+R1 fill|Name one hormone released by the posterior pituitary.|ADH / oxytocin / vasopressin / antidiuretic hormone|
+R1 fill|Which anterior lobe hormone is under constant inhibition by dopamine?|Prolactin|
+
+@acrom|E|Physiology|Growth hormone and acromegaly|O|
+~acromegaly|GH
+>A man of 45 finds that his ring and shoes no longer fit.
+R1 say|What is the diagnosis and its usual cause?|Acromegaly;Growth hormone adenoma of the pituitary|
+R1 say|Which hormone carries out most of its growth effects?|IGF-1 from the liver|
+R1 say|How does growth hormone change metabolism?|Raises blood glucose;Breaks down fat;Builds protein|
+R1 say|Which test confirms it?|High IGF-1;Growth hormone does not fall after 75 g oral glucose|
+R1 say|What if the excess starts before the growth plates close?|Gigantism|
+R1 say|What is the main cause of death?|Heart disease|
+P1 say|What happens to his vision and why?|Bitemporal hemianopia;The tumour presses on the optic chiasm|
+
+@thyanat|E|Anatomy|Thyroid gland|UO|thyroid
+~thyroid.parathyroid development|sup thyroid|goitre
+>The front of the neck is shown with the thyroid.
+P4 drag|Name the structures.|Cricoid cartilage;Internal jugular vein|
+R2 match|Match the artery with its parent.|Superior thyroid artery=External carotid artery;Inferior thyroid artery=Thyrocervical trunk|Vertebral artery|
+R1 fill|The thyroid starts at which point of the tongue?|Foramen caecum / foramen cecum|
+R2 match|Match the parathyroid with its pouch.|Superior parathyroid=Fourth pouch;Inferior parathyroid=Third pouch|First pouch|
+P1 fill|Which nerve is in danger near the inferior thyroid artery?|Recurrent laryngeal nerve / recurrent laryngeal|
+
+@thyhst|E|Histology|Thyroid and parathyroid histology|UO|thyhist
+~thyroid.*histo
+>A slide of the thyroid is shown.
+R3 drag|Name the parts.|Chief cell;Oxyphil cell|
+R3 match|Match the cell with its hormone.|Follicular cell=T3 and T4;Parafollicular (C) cell=Calcitonin;Chief cell of the parathyroid=Parathyroid hormone|Insulin|The parathyroid makes PTH, not calcitonin.
+R1 fill|What protein is stored in the colloid?|Thyroglobulin|
+P1 fill|What do follicular cells look like when they are very active?|Tall / columnar / tall columnar|
+
+@parast|E|Physiology|Parathyroid gland and calcium|UO|parathy
+~parathyroid
+>A slide of the parathyroid gland is shown.
+P3 drag|Name the parts.|Follicular cell;Colloid|
+P3 match|Match the hormone with its effect on calcium.|Parathyroid hormone=Raises blood calcium;Calcitonin=Lowers blood calcium;Vitamin D=More calcium absorbed from the gut|No effect at all|
+P1 fill|Tapping the facial nerve makes the face twitch in low calcium. Name the sign.|Chvostek sign / chvostek / chvosteks sign|
+P1 fill|What happens to blood phosphate in excess parathyroid hormone?|Falls / decreases / low / it falls / reduced / decreased|
+
+@goitst|E|Physiology|Thyroid disease|UO|
+~goitre|Graves|Hashimoto|thyroid profile|thyroid \(
+>Four patients have thyroid blood tests.
+R4 match|Match the blood test with the disease.|High T4, low TSH=Graves disease;Low T4, high TSH, anti-TPO antibodies=Hashimoto thyroiditis;Low T4, low TSH=Pituitary failure;Normal T4, high TSH=Subclinical hypothyroidism|Healthy person|
+R1 fill|Lack of which mineral is the commonest cause of goitre in the world?|Iodine|
+R2 order|Put the steps of thyroid hormone synthesis in order.|Iodide is trapped by the cell;Thyroid peroxidase oxidises it;Tyrosine on thyroglobulin is iodinated;MIT and DIT are coupled;T3 and T4 are released into blood|
+R1 fill|Lack of thyroid hormone in a baby causes which condition?|Cretinism / congenital hypothyroidism|
+R1 say|What are the signs of Graves disease?|Weight loss, sweating and tremor;Fast pulse;Staring, bulging eyes;Smooth goitre with a bruit|
+P1 fill|Which antibody causes Graves disease?|TSH receptor antibody / tsi / anti-tsh receptor / thyroid stimulating immunoglobulin / trab / thyroid-stimulating immunoglobulin / tsh receptor antibodies|
+
+@adrenst|E|Histology|Adrenal gland|UO|adrenal
+~adrenal
+>A section of the adrenal gland is shown.
+R4 drag|Name the layers.|Islet;Periadrenal nerve|
+R3 match|Match the layer with its hormone.|Zona glomerulosa=Aldosterone;Zona fasciculata=Cortisol;Zona reticularis=Androgens;Medulla=Adrenaline|Insulin|
+R2 match|Match the part with its origin.|Cortex=Mesoderm;Medulla=Neural crest|Endoderm|
+R1 fill|Which vein receives the left adrenal vein?|Left renal vein / left renal / renal vein|The right one joins the inferior vena cava.
+R1 fill|Name the cells of the medulla.|Chromaffin cells / chromaffin|
+
+@islet|E|Physiology|Pancreas: islet hormones|UO|pancreas
+~pancreas hormones|pancreas islet|islet match|pancreatic hormones|pancreas label
+>The pancreas is shown with its islets.
+R3 drag:6,7,8|Name the cells.|Delta cells;Intercalated duct|
+R3 match|Match the cell with its hormone.|Alpha cell=Glucagon;Beta cell=Insulin;Delta cell=Somatostatin;F (PP) cell=Pancreatic polypeptide|Gastrin|
+R1 fill|What does insulin do to blood potassium?|Lowers it / lowers / falls / decreases / it falls / decreases it / reduces it|It moves potassium into cells.
+R1 fill|Which hormone rises in fasting and makes the liver release glucose?|Glucagon|
+P1 fill|Which peptide in blood shows that insulin was made by the body?|C-peptide / c peptide|
+
+@gluctest|E|Biochemistry|Glucose tests|U|
+~glucometer|OGTT|glucose test|FBG|glucose kit|HbA1c
+>Read the blood results and answer.
+R4 match|Match the result with its meaning.|Fasting glucose 85 mg/dL=Normal;Fasting glucose 112 mg/dL=Impaired fasting glucose;Two-hour OGTT 165 mg/dL=Impaired glucose tolerance;Fasting glucose 140 mg/dL on two days=Diabetes|Hypoglycaemia|
+R1 num|From which fasting glucose, in mg/dL, is diabetes diagnosed?|126;0;mg/dL|
+R1 fill|Which enzyme is used in a glucometer strip?|Glucose oxidase / glucose dehydrogenase|
+R1 pick|HbA1c shows the average glucose of the last|*2 to 3 months;2 to 3 days;1 week;1 year|
+R1 num|Above which blood glucose, in mg/dL, does glucose appear in the urine?|180;5;mg/dL|
+P1 num|From which HbA1c, in percent, is diabetes diagnosed?|6.5;0;%|
+
+@ogttcase|E|Biochemistry|Oral glucose tolerance test|U|
+~OGTT
+>A woman drinks 75 g of glucose. Her plasma glucose is 98 mg/dL fasting and 172 mg/dL at two hours.
+R1 fill|What is the diagnosis?|Impaired glucose tolerance / igt / prediabetes|
+R1 pick|The two-hour value for diabetes is|*200 mg/dL or more;140 mg/dL or more;120 mg/dL or more;300 mg/dL or more|
+R1 num|What is the upper normal two-hour value, in mg/dL?|140;0;mg/dL|
+P2 say|How is she prepared for the test?|Normal diet with enough carbohydrate for three days;Fast for 8 to 12 hours;No smoking or exercise during the test|
+
+@gindex|E|Biochemistry|Glycaemic index|U|
+~glycaemic index|GI values
+>The blood glucose curve of a test food is compared with that of glucose.
+R2 match|Match the glycaemic index with its class.|55 or less=Low;56 to 69=Medium;70 or more=High|Negative|
+R1 num|The area under the curve is 120 for a food and 240 for glucose. What is its glycaemic index?|50;0;|120 divided by 240, times 100.
+R2 match|Match the food with its usual index.|Lentils=Low;White bread=High;Basmati rice=Medium|Zero|
+R1 fill|Which sugar in fruit has a low glycaemic index?|Fructose|
+P1 fill|Name one thing in food that lowers its index.|Fibre / fiber / fat / protein|
+
+@bmist|E|Biochemistry|Obesity and BMI|UO|
+~BMI|obesity
+>A man weighs 96 kg and is 1.60 m tall.
+R2 num|Work out his BMI.|37.5;0.5;kg/m2|Weight in kg divided by height in metres squared.
+R2 match|Match the BMI with its class (WHO).|Below 18.5=Underweight;18.5 to 24.9=Normal;25 to 29.9=Overweight;30 or more=Obese|Not possible|
+R1 fill|Which hormone from fat cells lowers appetite?|Leptin|
+R1 fill|Which hormone from the stomach raises appetite?|Ghrelin|
+R1 say|Which diseases are more common in obesity?|Type 2 diabetes;High blood pressure and heart disease;Sleep apnoea;Osteoarthritis;Fatty liver|
+
+@metsyn|E|Biochemistry|Metabolic syndrome|O|
+~metabolic syndrome
+>A man of 48 has a large waist, blood pressure 145/92 and fasting glucose of 118 mg/dL.
+R1 say|What is the diagnosis?|Metabolic syndrome|
+R2 say|What are the five criteria?|Large waist;Triglycerides 150 mg/dL or more;Low HDL;Blood pressure 130/85 or more;Fasting glucose 100 mg/dL or more|Three of five are needed.
+R1 say|What is the basic fault?|Insulin resistance|
+R1 say|Which lipid pattern do you expect?|High triglycerides;Low HDL;Small dense LDL|
+P1 say|What is the first treatment?|Weight loss;Diet and exercise|
+
+@dka|E|Biochemistry|Diabetes and ketoacidosis|O|
+~DKA|diabetes mellitus
+>A girl of 15 is drowsy, breathes deeply and her breath smells of fruit.
+R1 say|What is the diagnosis?|Diabetic ketoacidosis|
+R2 say|Why are ketones made?|No insulin, so fat is broken down;Fatty acids become acetyl-CoA in the liver;Excess acetyl-CoA becomes ketone bodies|
+R1 say|Name the ketone bodies.|Acetone;Acetoacetate;Beta-hydroxybutyrate|
+R1 say|What type of acidosis is it?|Metabolic acidosis with a high anion gap|
+R1 say|Why does she breathe deeply?|Kussmaul breathing;Blows off carbon dioxide to raise the pH|
+P1 say|What is the treatment?|Intravenous fluids;Insulin;Potassium|
+
+@pem|E|Biochemistry|Marasmus and kwashiorkor|O|
+~marasmus
+>Two children with severe malnutrition are shown to the student.
+R2 say|How do they differ?|Marasmus: lack of all calories, severe wasting, no oedema;Kwashiorkor: lack of protein, oedema, fatty liver, skin and hair changes|
+R1 say|Why does the child with kwashiorkor have oedema?|Low albumin;Low plasma oncotic pressure|
+R1 say|Why is the liver fatty?|Not enough apolipoprotein to send out VLDL|
+P1 say|What is the danger of feeding too fast?|Refeeding syndrome;Low phosphate|
+
+@feedback|E|Physiology|Hormone feedback|O|
+~feedback
+>The examiner draws the hypothalamus, pituitary and thyroid.
+R1 say|Explain negative feedback with this axis.|TRH releases TSH, TSH releases T3 and T4;T3 and T4 switch off TRH and TSH|
+R1 say|Give an example of positive feedback.|Oxytocin in labour;LH surge before ovulation|
+R1 say|What are autocrine and paracrine signals?|Autocrine: acts on the same cell;Paracrine: acts on nearby cells|
+P1 say|What happens to TSH when a patient takes too much thyroxine?|It falls|
+
+@hypog|E|Physiology|Hypoglycaemia|O|
+~hypoglycaemia
+>A diabetic man is sweating, shaking and confused after missing his lunch.
+R1 say|What do you suspect?|Hypoglycaemia;Glucose below 70 mg/dL|
+R1 say|Which hormones raise the glucose?|Glucagon;Adrenaline;Cortisol;Growth hormone|
+R1 say|Why is he confused?|The brain depends on glucose|
+P1 say|What is the treatment?|Awake: sugar by mouth;Unconscious: intravenous dextrose or glucagon by injection|
