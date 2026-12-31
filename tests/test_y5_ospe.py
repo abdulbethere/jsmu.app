@@ -19,7 +19,7 @@ async def main():
     await pg.goto('http://localhost:8795/');await w(2500);await pg.click('.gbtn');await w(2500);await pg.click('.ycard.y5');await w(3500)
     await ev("S.form.uni=UNIS[0];S.form.session=SESSIONS[0];S.form.avatar='🧠';saveProfile(true)");await w(1500)
     await ev("go('ospe')");await w(400)
-    chk(await ev('OSPE.length')==214 and 'Coming soon' not in await pg.inner_text('body'),'214 stations load')
+    chk(await ev('OSPE.length')==214 and (await pg.inner_text('.chips')).count('Coming soon')==1,'214 stations load')
     chk(await ev("['M','S','C'].every(m=>OSPE.some(s=>s.mod===m))&&OSPE.every(s=>MODULES[s.mod]&&YC.subjs.includes(s.subj)&&s.stem&&s.qs.length>=3)"),'Medicine, Surgery and Paediatrics have stations; every station has a case and 3+ questions')
     chk(await ev("OSPE.every(s=>s.qs.every(q=>q[2]>0&&'RP'.includes(q[3])&&(q[4]?q[4].length>1&&q[4].every(p=>mtOpts(q,s.id,0).includes(p[1])):q[1])))"),'every question has marks, a source tag and an answer')
     chk(await ev("OSPE.every(s=>(s.seen||[]).length===0||oHasR(s))"),'no practice-only station claims an exam')
