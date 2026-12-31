@@ -1,0 +1,40 @@
+@coeliac_counsel|Communication Skills|Counselling: coeliac disease|O|
+>Station: a 5-year-old has just been diagnosed with coeliac disease. Counsel the parents.
+P1|How do you explain the disease?|The bowel reacts to gluten, a protein in wheat, barley and rye, and cannot absorb food well
+P2|What must the child avoid, and what is safe?|Avoid wheat (roti, bread, biscuits, noodles), barley and rye; safe: rice, maize, potato, gram flour, meat, fish, eggs, milk, fruit and vegetables
+P1|How long does the diet last?|For life, even when the child feels well
+P1|What improvement can they expect?|Diarrhoea and mood improve in weeks; weight and height catch up over months
+P2|What practical advice helps?|Separate utensils and flour, read labels, tell the school, see a dietitian, iron and vitamin supplements
+P1|Who else should be tested?|Parents, brothers and sisters
+@thal_counsel|Communication Skills|Counselling: thalassaemia|O|
+>Station: the parents of a child with thalassaemia major want to know about treatment and the next pregnancy.
+P1|How do you explain the disease?|An inherited disease in which the body cannot make normal haemoglobin, so the child needs regular blood
+P2|How do you explain the risk in the next pregnancy?|If both parents are carriers, each pregnancy has a 25% chance of disease, 50% carrier, 25% normal
+P2|What treatment will the child need?|Transfusion every 3 to 4 weeks with screened blood, iron-removing medicine, hepatitis B vaccine, regular follow-up; bone marrow transplant can cure
+P1|How can it be detected in pregnancy?|Chorionic villus sampling at 10 to 12 weeks
+P1|How can it be prevented in the family?|Carrier testing of relatives before marriage, especially in cousin marriages
+P1|What support do you offer?|Thalassaemia centre, patient groups, and time to talk about guilt and worry
+@malnutrition_counsel|Communication Skills|Counselling: malnutrition|O|
+>Station: a mother brings a thin 14-month-old who eats little. Counsel her on feeding.
+P1|How do you start?|Praise what she does well and ask about breastfeeding, foods, amounts, illness and family income without blame
+P2|What feeding advice do you give at this age?|Continue breastfeeding to 2 years, 3 or 4 meals and 2 snacks a day, thick khichri with added oil, egg, dal, yoghurt, mashed fruit
+P1|How should food be prepared?|Washed hands, clean water, fresh food, own bowl, patient feeding
+P1|What else does the child need?|Vaccines, deworming, vitamin A, iron and zinc, treatment of infection
+P2|Which signs need admission?|Mid-arm below 11.5 cm with no appetite, swelling of both feet, vomiting everything, drowsiness, fever or low temperature
+P1|What is used for treatment at home?|Ready-to-use therapeutic food with weekly review
+@chd_counsel|Communication Skills|Counselling: congenital heart disease|O|
+>Station: a baby has a hole between the lower chambers of the heart. Counsel the parents.
+P1|How do you explain it?|A small opening is present since birth, so extra blood goes to the lungs; it is not caused by anything the parents did
+P2|What may happen?|Many small holes close by themselves in the first years; large ones cause poor feeding, fast breathing and chest infections
+P2|How do they care for the baby?|Small frequent feeds, all vaccines, weight checks, medicines on time, dental care later
+P1|When should they come at once?|Fast breathing, blue colour, sweating on feeding, poor feeding, fever
+P1|What if it does not close?|Closure by catheter or surgery, best before lung pressure damage
+P1|What is the late danger of an untreated large hole?|Eisenmenger syndrome
+@pyloric_stenosis|Paediatrics|Vomiting at five weeks|U|
+>A 5-week-old boy vomits forcefully after every feed and is hungry again at once. The vomit has no bile. {The ultrasound is shown.|}
+P1|What is the diagnosis?|Infantile hypertrophic pyloric stenosis
+P1|What is felt on examination?|Olive-shaped mass in the right upper abdomen, with visible peristalsis during a feed
+P2|What does ultrasound show?|Pyloric muscle 3 to 4 mm or thicker and canal 15 to 17 mm or longer
+P2|What is the typical blood gas?|Hypochloraemic hypokalaemic metabolic alkalosis
+P2|What is the treatment?|Correct fluid and electrolytes first (saline with dextrose and potassium), then Ramstedt pyloromyotomy
+P1|Why is surgery not an emergency?|Alkalosis raises the risk of apnoea after anaesthesia, so it is corrected first

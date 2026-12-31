@@ -1,0 +1,840 @@
+@edh|Trauma|CT head 1|U|
+>A 25-year-old man was hit on the side of the head, was briefly unconscious, then talked normally, and is now drowsy. {His CT is shown.|The plain CT has a dense lens-shaped (biconvex) collection.}
+R1|Identify the imaging.|Non-contrast axial CT scan of the head
+R2|What are the positive findings?|Hyperdense biconvex collection that does not cross sutures, with midline shift
+R1|What is the diagnosis?|Acute extradural (epidural) haematoma
+R1|Which artery is involved?|Middle meningeal artery (fracture at the pterion)
+R2|How does the patient present?|Lucid interval, then headache, vomiting, falling GCS, dilated pupil on the same side and weakness on the opposite side
+R2|What is the management?|ABCDE, urgent craniotomy and evacuation; small ones in alert patients can be watched
+P1|What is the Cushing response?|High blood pressure, slow pulse and irregular breathing: raised intracranial pressure
+P1|Why does the pupil dilate?|Uncal herniation presses on the third nerve
+@sdh|Trauma|CT head 2|U|
+>A 72-year-old man on warfarin has been confused since a fall. {His CT is shown.|The CT has a crescent-shaped collection over one hemisphere.}
+R2|Describe the image.|Crescent-shaped (concavo-convex) collection along the brain surface that crosses sutures but not the midline; dense if acute, dark if chronic
+R1|What is the diagnosis?|Subdural haematoma
+P1|Which vessels are torn?|Bridging veins
+R2|How does the patient present?|Acute: impaired consciousness from the time of injury. Chronic: slow confusion, headache and weakness in the elderly
+R2|What is the treatment?|ABCDE, reverse anticoagulation; evacuate if thick, with midline shift or worsening (craniotomy if acute, burr hole if chronic); small ones: observe
+P2|Name three risk factors.|Old age, alcoholism, anticoagulants, brain atrophy, shaken infants
+@tension_trauma|Trauma|Chest X-ray 1|U|
+>A man in a road accident is breathless with a fast pulse and distended neck veins. {His chest X-ray is shown.|One side of the chest is black without lung markings and the mediastinum is pushed to the other side.}
+R1|What is the diagnosis?|Tension pneumothorax
+R2|What are the X-ray findings?|Dark hemithorax without lung markings, collapsed lung, flat diaphragm, mediastinal shift away
+R2|What is the emergency treatment?|High-flow oxygen and immediate needle decompression (2nd space midclavicular, or 4th/5th space anterior to the midaxillary line)
+R1|What is the definitive treatment?|Chest tube with underwater seal in the 5th intercostal space
+R2|What are the boundaries of the safety triangle?|Lateral border of pectoralis major, lateral border of latissimus dorsi, line at the nipple level (5th space), base of the axilla
+R2|Name three complications of a chest tube.|Bleeding, infection, lung or liver injury, wrong position, surgical emphysema, re-expansion pulmonary oedema
+P1|What happens if it is left untreated?|Obstructive shock and cardiac arrest
+P1|How do you know that the tube is working?|Bubbling and swinging of the water level with breathing, then a repeat X-ray
+@haemothorax|Trauma|Chest X-ray 2|U|
+>A man has blunt chest trauma. The left side is dull to percussion and BP is 85/50 mmHg. {His chest X-ray is shown.|The left side of the chest X-ray is white.}
+R1|What is the diagnosis?|Haemothorax
+R2|What are the X-ray findings?|Opaque hemithorax or lost costophrenic angle; a supine film shows general haziness with no fluid level
+R2|What is the early management?|ABCDE, oxygen, two wide cannulas, blood, 28 to 32 F chest tube in the safety triangle
+R2|What are the indications for thoracotomy?|1,500 mL at once, or 200 mL/hour for 2 to 4 hours, continued need for blood, cardiac injury
+R2|What else can happen in blunt chest trauma?|Rib fractures, flail chest, pneumothorax, lung contusion, cardiac tamponade, aortic rupture, diaphragm rupture
+P1|Which signs separate it from tension pneumothorax?|Dull percussion and flat neck veins
+@diaphragm|Trauma|Chest X-ray 3|U|
+>A driver has left chest and abdominal pain after a crash. {His chest X-ray is shown.|The left diaphragm is high and there is a gas bubble with the nasogastric tube in the chest.}
+R1|What is the diagnosis?|Traumatic rupture of the left diaphragm with herniation of the stomach
+R2|What are the X-ray findings?|Raised left hemidiaphragm, stomach or bowel gas in the chest, nasogastric tube coiled in the chest
+R2|Which investigations confirm it?|CT scan, contrast study, laparoscopy or thoracoscopy (most accurate)
+R1|What is the treatment?|Surgical repair, usually through the abdomen in the acute stage
+P1|Why is the left side affected more often?|The liver protects the right side
+P1|What is the danger if it is missed?|Strangulation of the herniated bowel or stomach
+@pneumoperitoneum|Abdominal Surgery|Chest X-ray 4|U|
+>A 45-year-old man who takes painkillers has sudden severe upper abdominal pain. The abdomen is rigid. {His erect chest X-ray is shown.|His erect chest X-ray has a dark crescent below the right diaphragm.}
+R1|Identify the imaging.|Erect chest X-ray, PA view
+R1|What is the positive finding?|Free air under the diaphragm (pneumoperitoneum)
+R1|What is the likely diagnosis?|Perforated peptic ulcer
+R2|Name three other causes.|Perforated typhoid ulcer, diverticulitis, appendix or tumour, trauma, recent laparotomy or laparoscopy
+R3|What is the management?|Nil by mouth, nasogastric tube, IV fluids, analgesia, antibiotics, IV proton pump inhibitor; laparotomy or laparoscopy with peritoneal wash and omental (Graham) patch repair
+R2|Name three complications.|Peritonitis, sepsis, shock, subphrenic or pelvic abscess, paralytic ileus, death
+P1|What if the X-ray is normal but suspicion is high?|CT abdomen
+P1|What is given after recovery?|Helicobacter pylori eradication and no more NSAIDs
+@achalasia|Abdominal Surgery|Barium swallow 1|U|
+>A 35-year-old woman has difficulty swallowing both solids and liquids, brings up undigested food and has lost a little weight. {Her barium swallow is shown.|The barium swallow has a wide oesophagus that tapers smoothly at the lower end.}
+R1|What is the positive finding?|Dilated oesophagus with smooth tapering (bird's beak or rat tail)
+R1|What is the diagnosis?|Achalasia cardia
+R2|What are the differentials?|Oesophageal cancer (pseudoachalasia), stricture, scleroderma, diffuse spasm, Chagas disease
+R2|What is the medical treatment?|Nitrates or calcium channel blockers, endoscopic botulinum toxin
+R2|Which procedures are used?|Pneumatic dilatation, Heller myotomy with partial fundoplication, peroral endoscopic myotomy (POEM)
+P2|Which points favour achalasia over cancer?|Young, long history, liquids affected as well as solids, little weight loss, no bleeding, smooth narrowing
+P1|What is the best confirmatory test?|Oesophageal manometry: the lower sphincter does not relax and there is no peristalsis
+P1|What is the pathology?|Loss of ganglion cells in the myenteric (Auerbach) plexus
+@ca_oesophagus|Abdominal Surgery|Barium swallow 2|U|
+>A 64-year-old man has worsening difficulty with solids and now liquids, with marked weight loss. {His barium swallow is shown.|The barium swallow has an irregular narrowing with shoulders.}
+R1|What are the findings?|Irregular stricture with shouldering (apple-core or rat-tail)
+R1|What is the diagnosis?|Carcinoma of the oesophagus
+R2|Which investigations do you do?|Endoscopy with biopsy, CT chest and abdomen, PET-CT, endoscopic ultrasound for T and N stage, bronchoscopy if upper or middle third
+R2|What is the treatment?|Early: endoscopic resection or oesophagectomy with chemo(radio)therapy. Advanced: stent, brachytherapy, palliative chemotherapy
+R1|Define dysphagia.|Difficulty in swallowing
+P1|What are the two main types, with one risk factor each?|Squamous (smoking, alcohol, betel nut) and adenocarcinoma (Barrett oesophagus)
+P1|Hoarseness suggests what?|Recurrent laryngeal nerve involvement
+@corkscrew|Abdominal Surgery|Barium swallow 3|U|
+>A 50-year-old woman has episodes of chest pain with difficulty swallowing. Cardiac tests are normal. {Her barium swallow is shown.|The barium swallow has many spiral indentations.}
+R1|What is the finding?|Corkscrew (rosary bead) oesophagus
+R1|What is the diagnosis?|Diffuse (distal) oesophageal spasm
+R1|What is the gold standard test?|Oesophageal manometry
+R2|What is the treatment?|Calcium channel blockers, nitrates, botulinum toxin, dilatation, long myotomy in severe cases
+P1|Which disease must be excluded first in chest pain?|Ischaemic heart disease
+@sbo|Abdominal Surgery|Abdominal X-ray 1|U|
+>A 48-year-old woman with a previous laparotomy has colicky pain, vomiting and distension. {Her abdominal X-ray is shown.|The X-ray has dilated central loops with lines crossing the full width.}
+R1|Name the investigation.|Plain X-ray of the abdomen (supine shows loops, erect shows fluid levels)
+R2|What are the findings?|Central dilated loops above 3 cm, valvulae conniventes crossing the full width, step-ladder pattern, air-fluid levels, no colonic gas
+R1|What is the diagnosis?|Small bowel obstruction
+R2|Name four symptoms and signs.|Colicky pain, vomiting, distension, absolute constipation, dehydration, loud bowel sounds
+R3|What is the management?|"Drip and suck": nil by mouth, nasogastric tube, IV fluids, electrolytes, catheter; surgery for strangulation, hernia or failure to settle
+P1|What is the commonest cause?|Adhesions after surgery (then hernia)
+P2|Name three signs of strangulation.|Constant pain, fever, fast pulse, tenderness with guarding, raised lactate and white cells
+@volvulus|Abdominal Surgery|Abdominal X-ray 2|U|
+>A 74-year-old man with long-standing constipation has a very distended abdomen. {His abdominal X-ray is shown.|The X-ray has a huge bent loop rising from the pelvis.}
+R1|What is the X-ray sign?|Coffee bean (bent inner tube) sign
+R1|What is the diagnosis?|Sigmoid volvulus
+R2|What are the clinical features?|Early marked distension, absolute constipation, pain, late vomiting
+R3|What is the management?|Resuscitate, sigmoidoscopic decompression with a flatus tube, then planned sigmoid resection; urgent laparotomy if gangrene or perforation
+R1|What is done if the bowel is not viable?|Resection with end colostomy (Hartmann) or double-barrelled colostomy (Paul-Mikulicz)
+P2|Name three risk factors.|Constipation, long mesentery with narrow base, high-fibre diet, old age, neuropsychiatric drugs, Chagas disease
+P1|To which quadrant does a caecal volvulus point?|Left upper quadrant
+@uc_xray|Abdominal Surgery|Abdominal imaging 3|U|
+>A 28-year-old man has had bloody diarrhoea with mucus and weight loss for a year. {His imaging is shown.|The colon looks like a smooth narrow tube without haustra.}
+R1|What is the finding?|Lead pipe colon: loss of haustra
+R1|What is the diagnosis?|Chronic ulcerative colitis
+R2|What are the surgical indications?|Toxic megacolon, perforation, severe bleeding, failed medical treatment, dysplasia or cancer
+R2|What is the medical management?|Mesalazine (5-ASA), steroids for flares, azathioprine, biologics such as infliximab
+R2|Which operations are done?|Proctocolectomy with ileostomy, or restorative proctocolectomy with ileal pouch-anal anastomosis
+R2|Name four complications.|Toxic megacolon, perforation, bleeding, colorectal cancer, primary sclerosing cholangitis, arthritis, uveitis
+P1|Which test confirms it?|Colonoscopy with biopsies: continuous inflammation from the rectum, crypt abscesses
+@megacolon|Abdominal Surgery|Abdominal X-ray 4|U|
+>A patient with severe bloody diarrhoea now has fever, pulse of 128/min and a distended tender abdomen. {The supine abdominal X-ray is shown.|The supine X-ray has a transverse colon 8 cm wide.}
+R1|Name the investigation.|Plain supine X-ray of the abdomen
+R1|What are the features?|Transverse colon wider than 6 cm, lost haustra, thumbprinting
+R1|What is the diagnosis?|Toxic megacolon
+R2|What are the differentials?|Large bowel obstruction, sigmoid volvulus, pseudo-obstruction (Ogilvie)
+R3|What is the treatment?|ICU, nil by mouth, nasogastric tube, fluids and electrolytes, IV hydrocortisone, antibiotics, daily X-ray; subtotal colectomy with ileostomy if no response in 48 to 72 hours or perforation
+P1|Which drugs must be avoided?|Opioids, loperamide and anticholinergics
+P1|Which test is dangerous now?|Barium enema and full colonoscopy
+@apple_core|Abdominal Surgery|Barium enema|U|
+>A 66-year-old man has weight loss, bleeding and altered bowel habit. {His barium enema is shown.|The barium enema has a short irregular narrowing with shoulders.}
+R1|Identify the investigation.|Barium enema
+R1|What is the sign?|Apple core sign
+R1|What is the diagnosis?|Carcinoma of the colon
+R2|Which other tests confirm and stage it?|Colonoscopy with biopsy, CT chest, abdomen and pelvis, CEA
+R2|How do left- and right-sided tumours present?|Right: anaemia, mass in the right iliac fossa. Left: altered bowel habit, narrow stool, bleeding, obstruction
+R2|What is the management?|Resection (right or left hemicolectomy) with lymph nodes; chemotherapy for node-positive disease
+P1|What is a CT colonography also called?|Virtual colonoscopy
+P1|What is the use of CEA?|Follow-up for recurrence, not diagnosis
+@ercp|Abdominal Surgery|Bile duct imaging 1|U|
+>A 50-year-old woman has right upper quadrant pain, fever and jaundice. {The image is from an endoscopic procedure.|An endoscopic contrast study has round filling defects in a wide common bile duct.}
+R1|Name the investigation.|Endoscopic retrograde cholangiopancreatography (ERCP)
+R1|What are the findings?|Dilated common bile duct with filling defects
+R1|What is the diagnosis?|Choledocholithiasis (common bile duct stones)
+R2|How does the patient present?|Biliary pain, obstructive jaundice; Charcot triad if infected: pain, fever, jaundice
+R2|What is the treatment?|ERCP with sphincterotomy and stone extraction, then laparoscopic cholecystectomy; surgical duct exploration if it fails
+P1|What is Reynolds pentad?|Charcot triad with low blood pressure and confusion
+P2|Name three complications of ERCP.|Pancreatitis (commonest), bleeding, perforation, cholangitis
+P1|Which test shows the duct without treatment?|MRCP
+@ptc|Abdominal Surgery|Bile duct imaging 2|U|
+>A 63-year-old man has painless deep jaundice with weight loss. {The cholangiogram is shown.|Contrast given through the liver fills wide intrahepatic ducts that stop at the hilum.}
+R1|Name the investigation.|Percutaneous transhepatic cholangiography (PTC)
+R1|What are the findings?|Dilated intrahepatic ducts with a stricture at the hilum
+R2|What are the causes?|Cholangiocarcinoma (Klatskin tumour), injury at surgery, sclerosing cholangitis, nodes at the porta
+P1|State Courvoisier's law.|In painless jaundice with a palpable gallbladder the cause is unlikely to be stones
+R2|What is the management?|Resect if possible: hilar resection with liver for proximal tumours, Whipple for distal; otherwise stent or drain
+P2|What must be done before PTC?|Correct clotting with vitamin K, give antibiotics, consent
+P1|What classifies hilar tumours?|Bismuth-Corlette classification
+@gallstones_us|Abdominal Surgery|Ultrasound 1|U|
+>A 42-year-old woman has upper abdominal pain after fatty meals. {Her ultrasound is shown.|Ultrasound has a bright mobile object in the gallbladder with a dark shadow behind it.}
+R1|Name the investigation.|B-mode ultrasound of the gallbladder
+R1|What are the findings?|Bright (hyperechoic) focus with posterior acoustic shadow
+R1|What is the diagnosis?|Cholelithiasis (gallstones)
+R2|What are the differentials, and how do you tell them apart?|Polyp or carcinoma: they do not move with position and cast no shadow
+R2|What is the treatment?|Symptomatic: laparoscopic cholecystectomy. No symptoms: usually observe
+P2|Name four complications of gallstones.|Biliary colic, cholecystitis, empyema, mucocele, Mirizzi syndrome, pancreatitis, cholangitis, gallstone ileus
+P1|Name four risk factors.|Female, over 40, obesity, pregnancy, haemolysis, rapid weight loss
+@cholecystitis|Abdominal Surgery|Pain in the right upper abdomen|UO|
+>A 45-year-old woman has had constant right upper quadrant pain, vomiting and fever for one day. She catches her breath when pressed below the right costal margin. {Her ultrasound is shown.|}
+R1|What is the diagnosis?|Acute cholecystitis
+P1|What is the sign?|Murphy sign
+R2|What does ultrasound show?|Stones, wall thicker than 3 mm, fluid around the gallbladder, sonographic Murphy sign
+R2|What are the differentials?|Perforated ulcer, pancreatitis, hepatitis, cholangitis, right lower lobe pneumonia, high appendicitis, MI
+R3|What is the treatment?|Nil by mouth, IV fluids, analgesia, antibiotics, early laparoscopic cholecystectomy (within 72 hours to 1 week); percutaneous cholecystostomy if unfit
+R2|Name three complications.|Empyema, gangrene, perforation, abscess, cholecysto-enteric fistula, Mirizzi syndrome
+P1|What are the walls of Calot's triangle?|Cystic duct, common hepatic duct and lower surface of the liver
+@cholangitis|Abdominal Surgery|Fever, pain and jaundice|U|
+>A 60-year-old man has rigors, right upper quadrant pain and jaundice. BP is 88/54 mmHg and he is confused.
+R1|What is the diagnosis?|Acute (ascending) cholangitis
+P1|What are the triad and the pentad called?|Charcot triad; Reynolds pentad (adding shock and confusion)
+P1|What is the commonest cause?|Common bile duct stone
+R3|What is the management?|Resuscitate (sepsis care), cultures, IV broad-spectrum antibiotics, correct clotting, urgent biliary drainage by ERCP (PTC or surgery if it fails)
+P1|Which organisms are usual?|E. coli, Klebsiella, Enterococcus, anaerobes
+P1|When is the gallbladder removed?|After recovery, preferably in the same admission
+@intussusception|Abdominal Surgery|Ultrasound 2|U|
+>A 9-month-old cries in attacks, draws up the legs and passes red jelly-like stool. {The ultrasound is shown.|Ultrasound has concentric bright and dark rings.}
+R1|What is the sign?|Target (doughnut) sign
+R1|What is the diagnosis?|Intussusception
+R2|What are the clinical features?|Colicky pain, vomiting, red currant jelly stool, sausage-shaped mass, empty right iliac fossa (sign of Dance)
+R2|What are the differentials?|Gastroenteritis, Henoch-Schönlein purpura, rectal prolapse, Meckel diverticulum, volvulus
+R2|What is the treatment?|Fluids, then air or contrast enema reduction; surgery if peritonitis, perforation or failed reduction
+P1|What is the commonest site?|Ileocolic
+P1|What is the usual lead point in adults?|A tumour or polyp
+@hydatid|Abdominal Surgery|Cyst in a farmer: imaging|U|
+>A farmer who keeps dogs and sheep has upper abdominal discomfort. {His imaging is shown.|Imaging has a large liver cyst with floating membranes and daughter cysts.}
+R1|What is the diagnosis?|Hydatid cyst (Echinococcus granulosus)
+R2|What are the signs on CT or ultrasound?|Water lily sign (floating membrane, CE3), honeycomb or cartwheel (daughter cysts, CE2), wall calcification
+R1|What are the three commonest sites?|Liver, lung, then spleen, kidney, brain or bone
+R2|What are the management options?|Albendazole 400 mg twice daily, PAIR, surgery (partial cystectomy, pericystectomy), watch inactive calcified cysts
+R2|What does PAIR stand for?|Puncture, Aspiration, Injection of scolicidal agent (hypertonic saline), Re-aspiration
+P1|What is the danger if it ruptures?|Anaphylactic shock and spread of cysts
+P1|Which blood test helps?|Echinococcus serology (ELISA)
+P1|Name two complications of a liver cyst.|Rupture into the bile duct with jaundice, infection, pressure effects
+@hydatid_lung|Cardiothoracic Surgery|Farmer who coughs up flakes|U|
+>A farmer has a cough with flaky, salty sputum. {His CT is shown.|CT has a fluid-filled lung cyst with a folded membrane floating in it.}
+R1|What is the diagnosis?|Hydatid cyst of the lung
+R1|What is the sign on CT and X-ray?|Water lily sign (floating membrane); air crescent (meniscus) sign
+R1|Which organs are commonly involved?|Liver, lung, spleen, kidney, brain
+R2|What is the management?|Surgical removal of the cyst with lung preservation (enucleation, capitonnage), with albendazole
+P1|Is needle aspiration advised in the lung?|No, because of rupture, spread and anaphylaxis
+P1|How do people catch it?|Swallowing eggs from dog faeces on food, water or hands
+P1|How is it prevented?|Deworm dogs, do not feed them raw offal, wash hands and vegetables
+@pseudocyst|Abdominal Surgery|CT after pancreatitis|U|
+>A man who drinks alcohol had acute pancreatitis six weeks ago and now has a full upper abdomen and early satiety. {His CT is shown.|CT has a round fluid collection with a thin wall next to the pancreas.}
+R1|What is the diagnosis?|Pancreatic pseudocyst
+P1|Why is it called "pseudo"?|The wall is fibrous tissue without an epithelial lining
+R2|What are the differentials?|Walled-off necrosis, cystic tumour of the pancreas, abscess, splenic artery aneurysm, mesenteric cyst
+R2|Which other investigations help?|Serum amylase, ultrasound, endoscopic ultrasound with fluid amylase (high) and CEA (low), MRCP
+R2|What is the management?|Watch if small and symptom-free; drain if symptoms, infection or growth: endoscopic cystogastrostomy, or surgical or percutaneous drainage
+P2|Name three complications.|Infection, rupture, bleeding from a pseudoaneurysm, gastric or biliary obstruction
+P1|How long does the wall take to mature?|At least 4 weeks
+@liver_abscess|Abdominal Surgery|Liver abscess: viva|UO|
+>A 40-year-old farmer has right upper quadrant pain and low-grade fever. The liver is tender. {His CT is shown.|}
+R1|What are the types of liver abscess?|Pyogenic, amoebic, fungal (and infected hydatid)
+R1|Which organisms cause a pyogenic abscess?|E. coli, Klebsiella, streptococci, anaerobes
+R2|What are the symptoms?|Fever with rigors, right upper quadrant pain, shoulder pain, weight loss, sometimes jaundice
+R2|What is the treatment?|Pyogenic: antibiotics with ultrasound-guided drainage. Amoebic: metronidazole, then diloxanide or paromomycin; aspirate if large or not improving
+P1|What does amoebic pus look like?|Anchovy sauce
+P1|Where is the amoebic abscess usually found?|Single, right lobe
+P1|Where can it rupture?|Pleura, peritoneum or pericardium
+@staghorn|Genitourinary Surgery|X-ray KUB 1|U|
+>A 39-year-old woman has recurrent urine infections and dull loin pain. {Her X-ray is shown.|The X-ray has a large branched dense shadow over the left kidney.}
+R1|Identify the investigation.|Plain X-ray KUB
+R1|What is the finding and diagnosis?|Branched dense shadow filling the renal pelvis and calyces: staghorn calculus
+R2|Which other investigations do you do?|Urine analysis and culture, creatinine, non-contrast CT KUB, ultrasound, DMSA for function
+R2|What is the definitive management?|Percutaneous nephrolithotomy (PCNL), with antibiotics; nephrectomy if the kidney does not work
+P2|How does size guide treatment of kidney stones?|Below 5 mm: wait. Up to 2 cm: shock wave or ureteroscopy. Above 2 cm: PCNL
+R2|Name three complications.|Pyonephrosis, sepsis, loss of kidney function, perinephric abscess, xanthogranulomatous pyelonephritis
+P1|What is it made of, and which organism causes it?|Struvite (magnesium ammonium phosphate); Proteus
+@bladder_stone|Genitourinary Surgery|X-ray KUB 2|U|
+>A 60-year-old man has pain at the end of passing urine and his stream suddenly stops. {His X-ray is shown.|The X-ray has a large round dense shadow in the pelvis.}
+R1|Name the investigation.|Plain X-ray KUB (pelvis)
+R1|What is the finding and diagnosis?|Round dense opacity in the bladder area: bladder stone
+R2|What are the symptoms?|Frequency, pain at the end of urination felt at the tip of the penis, blood at the end, interrupted stream
+R2|What are the causes?|Outflow obstruction (enlarged prostate), infection, neurogenic bladder, foreign body or catheter, poor diet in children
+R2|What is the treatment?|Cystolitholapaxy by laser or lithotripsy; open or percutaneous cystolithotomy for large stones; treat the cause
+R2|Name two complications.|Infection, retention, haematuria, squamous cell carcinoma in the long term
+P1|Which stones are not seen on X-ray?|Uric acid (and xanthine) stones
+@puj|Genitourinary Surgery|Contrast study of the urinary tract|U|
+>A 20-year-old has loin pain after drinking a lot of fluid. {The study is shown.|The urogram has a dilated renal pelvis with a narrow junction and a normal ureter.}
+R1|Name the investigation.|Intravenous urogram (IVU)
+R1|What is the diagnosis?|Pelviureteric junction obstruction with hydronephrosis
+R2|What are the causes?|Congenital aperistaltic segment, crossing lower pole vessel, stone, stricture, tumour
+R2|How does it present?|Loin pain after fluids (Dietl crisis), flank mass, infection, stones, or no symptoms
+P1|Which scan shows function and obstruction?|MAG3 or DTPA diuretic renogram
+P1|What is the operation?|Anderson-Hynes (dismembered) pyeloplasty
+P1|What must be checked before giving contrast?|Creatinine, allergy, metformin, pregnancy
+@fibroadenoma|Breast & Endocrine Surgery|Breast ultrasound 1|U|
+>A 22-year-old woman has a firm mobile painless lump in the breast. {Her ultrasound is shown.|Ultrasound has an oval, smooth, wider-than-tall hypoechoic mass.}
+R1|What are the ultrasound findings?|Oval, well-defined, hypoechoic mass, wider than tall, smooth edges
+R1|What is the diagnosis?|Fibroadenoma
+R2|What are the differentials?|Cyst, phyllodes tumour, carcinoma, fat necrosis, abscess
+P1|What is triple assessment?|Clinical examination, imaging (ultrasound or mammogram) and biopsy
+R2|What are the treatment options?|Reassure and follow if small and proven; excise if above 3 to 4 cm, growing, painful or the patient wishes
+P1|Why is mammography less useful at this age?|Dense breast tissue
+P1|What is a giant fibroadenoma?|One larger than 5 cm
+@breast_cyst|Breast & Endocrine Surgery|Breast ultrasound 2|U|
+>A 44-year-old woman has a smooth painful breast lump before her periods. {Her ultrasound is shown.|Ultrasound has a round black area with a thin wall and bright echoes behind.}
+R1|Name the study.|B-mode ultrasound of the breast
+R1|What are the findings?|Anechoic, thin-walled lesion with posterior acoustic enhancement
+R1|What is the diagnosis?|Simple breast cyst
+R2|What are the differentials?|Fibroadenoma, abscess, galactocele, carcinoma, fibrocystic change
+R2|What is the treatment?|None if symptom-free; aspirate if painful. Biopsy or excise if solid parts, blood-stained fluid, residual lump or repeated refilling
+P1|What separates a complex cyst?|Solid part, thick wall or septa
+@breast_ca|Breast & Endocrine Surgery|Lump with nipple change|U|
+>A 55-year-old woman has a hard lump in the upper outer quadrant with nipple inversion and bloody discharge. {A photograph is shown.|}
+R1|What is the diagnosis?|Carcinoma of the breast
+R2|How do you evaluate her?|Triple assessment: examination, mammogram with ultrasound, core biopsy with ER, PR and HER2; then staging CT and bone scan if advanced
+R3|What are the treatment options?|Wide local excision with radiotherapy or mastectomy, sentinel node biopsy or axillary clearance, chemotherapy, tamoxifen or aromatase inhibitor, trastuzumab for HER2
+R2|How is the breast reconstructed?|Implant or tissue expander, or flaps: latissimus dorsi, TRAM, DIEP
+R1|Which drugs treat chronic pain after surgery?|Gabapentin or pregabalin, amitriptyline, duloxetine
+P1|What causes peau d'orange?|Blocked skin lymphatics with oedema between tethered sweat ducts
+P2|Name four risk factors.|Age, family history, BRCA1 or BRCA2, early menarche, late menopause, no children, HRT, obesity
+@mammogram|Breast & Endocrine Surgery|Breast X-ray|U|
+>A 58-year-old woman attends the breast clinic. {Her imaging is shown.|The X-ray has a dense spiculated mass with fine calcifications.}
+R1|Name the investigation.|Mammography
+R1|What are the two standard views?|Craniocaudal (CC) and mediolateral oblique (MLO); the pectoral muscle is seen on MLO
+R2|What are the findings?|Dense mass with irregular spiculated margins, microcalcifications, distortion
+R1|What is the diagnosis?|Carcinoma of the breast
+R2|What are the differentials?|Fat necrosis, radial scar, abscess, postoperative scar, fibrocystic change
+R1|Which other investigations are needed?|Ultrasound of breast and axilla, core biopsy, MRI in selected patients
+P1|Which BI-RADS category is highly suspicious?|BI-RADS 5
+P1|At what age is screening usually offered?|From 40 to 50 years, every 1 to 2 years (3 years in the UK)
+@mandible_facial|Trauma|Facial injury|U|
+>A motorcyclist has a flat mid-face, swollen eyes and bleeding from the nose and mouth. {His CT is shown.|}
+R2|What is the initial management?|ATLS: airway with cervical spine control first, breathing, circulation, disability, exposure
+R2|How do you maintain the airway?|Suction, jaw thrust, pull the maxilla or tongue forward, oropharyngeal airway, intubation; cricothyroidotomy if it fails
+R1|Name the classification of mid-face fractures.|Le Fort I, II and III
+RM3|Match the fracture.|Le Fort I=Horizontal, above the teeth (floating palate);Le Fort II=Pyramid through the nasal bridge and orbital rim;Le Fort III=Craniofacial separation above the zygoma
+R1|Which facial bone breaks most often?|Nasal bone
+P1|Which investigation confirms it?|CT of the face with 3D reconstruction
+P1|Why is a nasogastric or nasal airway avoided?|It may enter the brain through a skull base fracture
+@pressure_sore|Skin, Burns & Plastic Surgery|Ulcer in a bedridden patient|U|
+>A bedridden man has had this wound for three weeks. {It is shown here.|There is a deep ulcer over the sacrum with dead tissue.}
+R1|Identify the lesion.|Pressure sore (pressure ulcer, bed sore)
+R2|Name four risk factors.|Immobility, spinal injury, old age, poor nutrition, incontinence, diabetes, loss of sensation
+R2|What is the pathophysiology?|Pressure above capillary pressure (about 30 mmHg) over a bony point stops blood flow, causing ischaemia and necrosis; friction, shear and moisture add to it
+R1|Name four common sites.|Sacrum, ischium, heel, greater trochanter, occiput
+R2|What is the treatment?|Turn every 2 hours, air mattress, nutrition, debridement, dressings, treat infection
+R1|What is the surgical treatment?|Debridement and flap cover (gluteal or tensor fascia lata myocutaneous flap)
+PM4|Match the stage.|Stage 1=Redness that does not blanch;Stage 2=Partial skin loss or blister;Stage 3=Full skin loss to fat;Stage 4=Bone, tendon or muscle exposed
+@keloid|Skin, Burns & Plastic Surgery|Raised scar|U|
+>A 23-year-old has an itchy raised scar that has grown beyond the original wound. {It is shown here.|}
+R1|Identify it.|Keloid
+R2|What are the risk factors?|Dark skin, family history, age 10 to 30, sites such as ear lobe, sternum, shoulder, wound tension or infection, piercing, burns
+R2|How does it differ from a hypertrophic scar?|A keloid grows beyond the wound edge, does not regress and often recurs; a hypertrophic scar stays within the wound and may improve
+R1|Which type of collagen is found?|Disorganised thick type I and III collagen (hypertrophic scar: mainly parallel type III)
+R2|What is the treatment?|Intralesional triamcinolone, silicone gel, pressure, cryotherapy, intralesional excision with steroid or radiotherapy
+P1|What happens after simple excision alone?|It usually recurs, often larger
+@dry_gangrene|Vascular Surgery|Black toe in a diabetic|U|
+>A 62-year-old diabetic smoker has a black, dry, shrunken toe. {It is shown here.|There is a clear line between dead and living tissue.}
+R1|What is the diagnosis?|Dry gangrene
+R2|What is the pathophysiology?|Slow arterial blockage by atherosclerosis causes necrosis without infection; the tissue dries with a line of demarcation
+R2|Which tests are done?|Ankle-brachial index, Doppler or duplex, CT angiography, glucose and HbA1c, X-ray for osteomyelitis
+R2|What is the treatment?|Control glucose and stop smoking, revascularise (angioplasty or bypass), allow demarcation, then amputate or let it separate
+P2|How does wet gangrene differ?|Infected, swollen, foul smelling, spreading, no clear line; needs urgent debridement or amputation
+P1|Why can the ABI be falsely high in diabetics?|Calcified arteries cannot be compressed (use the toe pressure)
+P1|What does crepitus suggest?|Gas gangrene (Clostridium perfringens)
+@diabetic_foot|Vascular Surgery|Diabetic foot|UO|
+>A diabetic man whose little toe was amputated before now has an ulcer under the foot. {The foot is shown.|}
+R1|What is the diagnosis?|Diabetic foot ulcer
+R2|What are the causes?|Neuropathy, ischaemia, infection and raised pressure points
+P2|How do you examine it?|Look at the ulcer and between toes, probe to bone, test sensation with a 10 g monofilament, pulses and ABI
+R2|What is the treatment?|Glucose control, off-loading (total contact cast), debridement, antibiotics if infected, revascularisation, amputation as a last resort
+P1|Which grading is used?|Wagner (0 to 5) or University of Texas
+P1|What suggests osteomyelitis?|Bone felt on probing, X-ray change, raised ESR; MRI confirms
+P1|What foot advice prevents this?|Daily inspection, proper shoes, never barefoot, no hot water bottles, trimmed nails
+@burn_child|Skin, Burns & Plastic Surgery|Child with a scald|U|
+>A 2-year-old child (12 kg) has burns of the back, abdomen and perineum from hot water. The child is awake. {The burn is shown.|There are blisters over the burned area.}
+R2|What are the pre-hospital steps?|Stop the burning, remove clothes and jewellery, cool with running tap water for 20 minutes, cover with clean film, keep warm, pain relief; no ice, toothpaste or oil
+R3|What is the hospital management?|ABCDE, IV or intraosseous access, fluids, analgesia, urinary catheter, tetanus cover, dressings, nasogastric tube if above 15 to 20%
+R2|When should a child be admitted?|Burn of 10% or more (15% in adults), face, hands, feet, perineum or joints, full thickness, circumferential, inhalation, electrical or chemical, suspected abuse
+R1|Which method measures the area in a child?|Lund and Browder chart (the palm with fingers is 1%)
+R2|State the Parkland formula.|4 mL x weight in kg x % burn of Ringer's lactate in 24 hours, half in the first 8 hours from the time of the burn; children also need maintenance fluid with dextrose
+PM4|Match the depth.|Superficial=Red, painful, no blister;Superficial partial=Blisters, moist, very painful;Deep partial=Pale or mottled, reduced sensation;Full thickness=Leathery, white or charred, painless
+P1|What urine output do you aim for?|1 mL/kg/hour in a child (0.5 in an adult)
+@burn_airway|Skin, Burns & Plastic Surgery|Burns in a closed room|U|
+>A man is rescued from a fire in a closed room with burns of the face and a hoarse voice.
+R1|What is the immediate airway treatment?|Early endotracheal intubation before swelling closes the airway, with 100% oxygen
+R2|Name four signs of inhalation injury.|Singed nasal hair, soot in the mouth or sputum, hoarseness, stridor, face or neck burns, history of a closed space
+R1|Which gases cause metabolic poisoning?|Carbon monoxide and hydrogen cyanide
+R1|What is the life-threatening complication of upper airway burns?|Airway obstruction by laryngeal oedema
+R2|What is the initial management?|ABCDE, 100% oxygen, IV fluids by burn area, analgesia, bronchoscopy, carboxyhaemoglobin level
+P1|Why is pulse oximetry misleading?|It reads carboxyhaemoglobin as oxyhaemoglobin
+P1|What is done for a circumferential chest burn?|Escharotomy
+@strangulated_hernia|Abdominal Surgery|Painful groin swelling|U|
+>A man has a painful irreducible groin and scrotal swelling with vomiting. It has no cough impulse and the skin is red.
+R1|What is the diagnosis?|Strangulated indirect inguinal hernia
+R1|What can the contents be?|Small bowel (enterocele), omentum (omentocele), part of the bowel wall (Richter)
+R3|What are the steps of emergency treatment?|Resuscitate: fluids, nasogastric tube, analgesia, antibiotics; urgent surgery: open the sac, check bowel viability, resect if dead, then repair (herniorrhaphy, avoid mesh in a dirty field)
+R1|How is an elective repair done?|Lichtenstein tension-free mesh or laparoscopic (TEP, TAPP) repair
+R2|Which structures can be damaged at operation?|Ilioinguinal nerve, vas deferens, testicular vessels, bowel, bladder, inferior epigastric vessels
+R2|Name four complications after surgery.|Haematoma, seroma, infection, urinary retention, chronic pain, testicular atrophy, recurrence
+R1|How is postoperative pain controlled?|Paracetamol and NSAID, local infiltration or ilioinguinal block, opioid if needed
+P1|How do you judge bowel viability?|Colour, sheen, peristalsis and mesenteric pulsation after warm packs
+@hernia_viva|Abdominal Surgery|Hernia examination and viva|UO|
+>A 60-year-old man has a groin swelling that reaches the scrotum and expands on coughing. {A photograph is shown.|}
+R2|What are the differentials?|Inguinal or femoral hernia, hydrocele, varicocele, lymph node, saphena varix, undescended testis
+R2|How do you expose and position the patient?|From the xiphisternum to the mid-thigh, standing first, then lying down
+R1|How do you show that it is a hernia?|Cough impulse, reducible, and you cannot get above it
+R2|How do direct and indirect inguinal hernias differ?|Indirect: through the deep ring, lateral to the inferior epigastric vessels, controlled at the deep ring, may reach the scrotum. Direct: through Hesselbach's triangle, medial to the vessels, not controlled
+R1|What is the deep ring occlusion test?|Reduce the hernia, press 1.25 cm above the mid-inguinal point (midpoint of the ligament), ask to cough: an indirect hernia stays in
+R1|How does percussion show the contents?|Resonant in bowel, dull in omentum
+P2|Name four risk factors.|Chronic cough, straining, heavy lifting, obesity, enlarged prostate, smoking, connective tissue disease, previous appendicectomy
+P1|How does a femoral hernia lie?|Below and lateral to the pubic tubercle
+P1|Which hernia strangulates most often?|Femoral
+@appendicitis|Abdominal Surgery|Appendicitis: history and viva|O|
+>Station: a 20-year-old has pain in the right lower abdomen, anorexia and low-grade fever. Take the history, then answer the examiner.
+R2|What do you ask?|Start near the navel and shift to the right iliac fossa, nausea and vomiting after the pain, anorexia, fever, bowel and urinary symptoms, last period and pregnancy, past episodes
+R2|Name four differentials.|Ectopic pregnancy, ovarian torsion, mesenteric adenitis, ureteric stone, Crohn disease, Meckel diverticulitis, pelvic inflammatory disease
+RM4|Match the sign.|McBurney point=Tenderness one third from the iliac spine to the navel;Rovsing=Right pain on pressing the left side;Psoas=Pain on extending the right hip;Obturator=Pain on internal rotation of the flexed hip
+R2|What is the Alvarado score?|MANTRELS: migration, anorexia, nausea 1 each; tenderness 2; rebound 1; temperature 1; leucocytosis 2; shift to left 1. Seven or more suggests appendicitis
+R2|What are the stages?|Catarrhal (simple), suppurative, gangrenous, perforated
+R2|What is the management?|Nil by mouth, fluids, analgesia, antibiotics, appendicectomy (laparoscopic or open)
+R2|What are the complications of appendicectomy?|Wound infection (commonest), pelvic abscess, ileus, bleeding, stump leak, adhesions
+P1|How is an appendix mass managed?|Ochsner-Sherren conservative regimen, then review for interval appendicectomy
+@flank_pain|Genitourinary Surgery|Pain in the flank|U|
+>A 35-year-old man has pain in the flank that moves to the groin.
+R1|Which area is the flank?|The side of the body between the lowest rib and the iliac crest
+R2|What are the symptoms of kidney pain?|Dull constant ache in the renal angle, or severe colic from loin to groin with vomiting, haematuria, fever if infected
+R2|Name four causes.|Stone, pyelonephritis, hydronephrosis, tumour, trauma, renal infarct, leaking aortic aneurysm
+R2|Which investigations do you do?|Urine analysis and culture, creatinine, CBC, ultrasound, non-contrast CT KUB (best for stones)
+P1|What is the first-line pain relief for renal colic?|NSAID such as diclofenac
+P1|When is urgent drainage needed?|Obstruction with fever or sepsis, a single kidney, or rising creatinine
+P1|Which size of ureteric stone usually passes?|Less than 5 mm (tamsulosin helps up to 10 mm)
+@haematuria_hx|Genitourinary Surgery|Blood and gravel in urine: history|O|
+>Station: take a history from a man who passed a small stone with blood in the urine, then answer the examiner.
+R3|What do you ask?|Painful or painless, beginning, throughout or end of the stream, clots, colic, fever, frequency, previous stones, diet and fluids, smoking, dyes, drugs, family history
+R2|What are the differentials?|Stone, infection, bladder or kidney cancer, enlarged prostate, trauma, glomerulonephritis, schistosomiasis
+R2|What are the investigations?|Urine analysis and culture, creatinine, calcium and uric acid, stone analysis, ultrasound, CT KUB, cystoscopy
+R2|What are the complications of stones?|Hydronephrosis, pyelonephritis, pyonephrosis, renal failure
+R2|What are the treatment options?|Fluids, analgesia, tamsulosin, shock wave lithotripsy, ureteroscopy, PCNL
+P1|Painless haematuria over 40 is what until proved otherwise?|Urinary tract cancer
+P1|What is the commonest stone type?|Calcium oxalate
+@pr_bleed_viva|Abdominal Surgery|Rectal bleeding: history and viva|O|
+>Station: take a history of bleeding per rectum, then answer the examiner.
+R2|What do you ask?|Colour, amount, mixed with stool or on the paper, pain, lump, mucus, altered habit, tenesmus, weight loss, blood thinners, family history
+R3|Name six differentials.|Haemorrhoids, fissure, fistula, colorectal cancer, polyp, diverticulosis, IBD, angiodysplasia, infective colitis, rectal prolapse, ischaemic colitis
+R2|What are the symptoms of left-sided colorectal cancer?|Altered bowel habit, narrow stool, fresh blood, tenesmus, obstruction
+R2|Which investigations do you do for painless bleeding?|Rectal examination, proctoscopy, sigmoidoscopy or colonoscopy with biopsy, CBC, CT if cancer
+R1|Name two positions for a rectal examination.|Left lateral (Sims), knee-elbow, lithotomy
+P1|What is the first step in a massive bleed?|Resuscitation (ABC and blood), then find the source; exclude upper GI bleeding
+@haemorrhoids|Abdominal Surgery|Painless bleeding on defecation|UO|
+>A 30-year-old man has painless bright red bleeding on defecation and a lump that comes out and goes back by itself. {A photograph is shown.|}
+R1|What is the diagnosis?|Second-degree internal haemorrhoids
+R2|What are the degrees?|1: bleed only. 2: prolapse and return by themselves. 3: pushed back by hand. 4: always out
+R1|At which positions are they found?|3, 7 and 11 o'clock (lithotomy position)
+R2|What are the treatment options?|Fibre, fluids and stool softener; injection sclerotherapy (1st degree), rubber band ligation (2nd), haemorrhoidectomy, stapled haemorrhoidopexy or artery ligation (3rd and 4th)
+R2|Name three complications of haemorrhoids.|Thrombosis, strangulation, gangrene, ulceration, anaemia, portal pyaemia
+R2|Name three complications of haemorrhoidectomy.|Pain, urinary retention, bleeding, anal stricture, incontinence, fissure
+P1|Which haemorrhoids are painful?|Those below the dentate line, or thrombosed ones
+@fissure|Abdominal Surgery|Painful defecation|U|
+>A 25-year-old man with constipation has severe pain on defecation that lasts an hour, with a streak of blood on the paper.
+R1|What is the diagnosis?|Anal fissure
+R1|Where is it usually found?|Posterior midline (6 o'clock); anterior in some women
+R2|What is the medical treatment?|Fibre and fluids, stool softener, warm sitz bath, lidocaine gel, GTN or diltiazem ointment, botulinum toxin
+R2|What is the surgical treatment?|Lateral internal sphincterotomy, anal advancement flap
+P1|What is the main risk of sphincterotomy?|Incontinence of flatus or stool
+P1|What does a lateral or multiple fissure suggest?|Crohn disease, TB, HIV, syphilis or cancer
+P1|What are the signs of a chronic fissure?|Sentinel tag, hypertrophied papilla, exposed sphincter fibres
+@ca_rectum|Abdominal Surgery|Early morning diarrhoea|U|
+>A 60-year-old man has early morning diarrhoea, bleeding, a feeling of incomplete emptying and weight loss.
+R1|What is the likely diagnosis?|Carcinoma of the rectum
+R2|How do you investigate?|Rectal examination, colonoscopy with biopsy, MRI pelvis for local stage, CT chest and abdomen, CEA
+R3|What are the treatment options?|Local excision (early), anterior resection, abdominoperineal excision (very low), Hartmann operation; neoadjuvant chemoradiotherapy for advanced local disease
+P1|Which operation leaves a permanent colostomy?|Abdominoperineal excision
+P1|What is total mesorectal excision?|Removal of the rectum with its whole fatty envelope, to lower local recurrence
+P1|Where do rectal cancers spread by blood?|Liver first (lower rectum also to the lungs)
+@bph_viva|Genitourinary Surgery|Poor urinary stream: viva|O|
+>A 72-year-old man has a poor stream, hesitancy and gets up four times at night. Answer the examiner.
+R1|What is benign prostatic hyperplasia?|Non-malignant growth of the stroma and glands of the transition zone
+R2|What are the differentials?|Prostate cancer, urethral stricture, bladder neck obstruction, neurogenic bladder, bladder stone, infection
+R2|What is the medical treatment?|Alpha blocker (tamsulosin), 5-alpha reductase inhibitor (finasteride)
+R1|What is the standard operation?|Transurethral resection of the prostate (TURP)
+R2|What are the complications of TURP?|Retrograde ejaculation, bleeding, infection, TURP syndrome (low sodium), stricture, incontinence, impotence
+P1|What is felt on rectal examination?|Smooth, firm, enlarged prostate with a preserved median groove
+P1|What suggests cancer?|Hard, nodular gland with a lost groove; raised PSA
+@dysphagia_hx|Abdominal Surgery|Difficulty swallowing: history and viva|O|
+>Station: take a history from a patient with difficulty swallowing, then answer the examiner.
+R2|What do you ask?|Solids or liquids first, progressive or on and off, level, pain, regurgitation, cough at night, heartburn, weight loss, smoking, corrosives, neck swelling
+R1|Define dysphagia.|Difficulty in swallowing, or a feeling that food sticks
+R2|Name four differentials.|Carcinoma, achalasia, reflux stricture, diffuse spasm, web, pharyngeal pouch, stroke, myasthenia, goitre
+R2|How is oesophageal cancer investigated?|Endoscopy with biopsy, CT, PET-CT, endoscopic ultrasound
+R2|What are the treatments of achalasia?|Botulinum toxin, pneumatic dilatation, Heller myotomy, POEM
+P1|What does solids first, then liquids, suggest?|Mechanical obstruction such as cancer; both from the start suggests a motility disorder
+@ruq_viva|Abdominal Surgery|Obstructive jaundice: history and viva|O|
+>Station: take a history from a patient with right upper quadrant pain and yellow eyes, then answer the examiner.
+R2|What do you ask?|Pain and radiation, fever with rigors, itching, dark urine, pale stool, weight loss, previous stones or surgery, drugs, transfusion, alcohol
+R2|What are the causes of obstructive jaundice?|Common bile duct stone, carcinoma of the pancreatic head, cholangiocarcinoma, periampullary cancer, stricture, sclerosing cholangitis, worms
+R2|Which diagnostic tests do you order?|LFTs, PT/INR, ultrasound, MRCP, CT, ERCP
+R1|What is Charcot triad?|Pain, fever with rigors, and jaundice
+R1|How do you correct a prolonged PT?|Vitamin K 10 mg IV or IM for 3 days; fresh frozen plasma if bleeding or urgent surgery
+R2|What are the complications?|Cholangitis, bleeding, hepatorenal syndrome, biliary cirrhosis, malabsorption
+P1|How do you protect the kidneys before surgery?|Good hydration, avoid nephrotoxic drugs, monitor urine output
+@thyroglossal|Head & Neck|Midline neck swelling|U|
+>A 10-year-old has a smooth midline neck swelling. {It is shown here.|It moves up on swallowing and on putting out the tongue.}
+R1|What is the diagnosis?|Thyroglossal cyst
+P1|Which clinical test is typical?|It moves up when the tongue is put out (attached to the hyoid)
+R1|What is the treatment?|Sistrunk operation: remove the cyst, tract and middle part of the hyoid bone
+P2|What are the differentials?|Dermoid cyst, thyroid nodule, lymph node, lipoma, ectopic thyroid
+P1|What must be checked before surgery?|Ultrasound for a normal thyroid gland, because the cyst may contain the only thyroid tissue
+P2|Name two complications.|Infection, fistula, papillary carcinoma (rare)
+@parotid|Head & Neck|Swelling in front of the ear|U|
+>A 45-year-old man has a slow-growing painless firm swelling in front of and below the ear. {It is shown here.|It lifts the ear lobe.}
+R1|What is the likely diagnosis?|Pleomorphic adenoma of the parotid
+P1|What do you test on examination?|Facial nerve function, the mouth (deep lobe, duct opening) and neck nodes
+P2|Which investigations do you do?|Ultrasound with fine needle aspiration, MRI or CT; no open biopsy
+R1|What is the treatment?|Superficial parotidectomy with facial nerve preservation
+P2|Name three signs of cancer.|Facial palsy, rapid growth, pain, fixed to skin, neck nodes
+P1|What is Frey syndrome?|Sweating and flushing of the cheek while eating, after parotidectomy
+P1|Which nerve is cut to give a numb ear lobe?|Great auricular nerve
+@open_femur|Trauma|Open thigh injury|U|
+>A young man has an open wound with a deformed thigh after a road accident. Pulse is 130/min, BP 80/50 mmHg and the skin is cold.
+R1|What type of shock do you expect?|Hypovolaemic (haemorrhagic) shock
+R2|What are its features?|Fast weak pulse, low BP, cold clammy skin, slow capillary refill, low urine output, confusion
+R3|What is the initial management?|ABCDE, press on the bleeding, two wide cannulas, cross-match, splint, check pulses, photograph and cover the wound, antibiotics within an hour, tetanus cover
+R1|Which fluids do you give?|1 L of warm crystalloid, then blood in a 1:1:1 ratio with plasma and platelets, with tranexamic acid within 3 hours
+R1|What is the definitive treatment?|Debridement and stabilisation with an external fixator or intramedullary nail
+P1|Which classification grades open fractures?|Gustilo-Anderson
+P1|How much blood can be lost from a closed femoral fracture?|1 to 1.5 L
+P1|From which class of shock does the systolic BP fall?|Class III (30 to 40% loss)
+@hypovolaemic_shock|Trauma|Cold, sweaty and pale|U|
+>A man with a stab wound is pale and sweaty. Pulse is 125/min, BP 85/60 mmHg and respiratory rate 32/min.
+R1|What is the diagnosis?|Hypovolaemic (haemorrhagic) shock
+R2|What is the management?|ABCDE, stop the bleeding, wide IV access, warm fluid then blood, tranexamic acid, urgent surgery, catheter to follow urine output
+PM4|Match the class with the blood loss.|Class I=Less than 15%;Class II=15 to 30%;Class III=30 to 40%;Class IV=More than 40%
+P2|What is the lethal triad?|Hypothermia, acidosis and coagulopathy
+P1|What is permissive hypotension?|Keeping systolic BP about 80 to 90 mmHg until bleeding is controlled; not in head injury
+P1|Which bedside scan finds free fluid?|FAST ultrasound
+@humerus|Elective Orthopaedics|Arm X-ray|U|
+>A 30-year-old man fell on his arm and now cannot lift his wrist. {His X-ray is shown.|The X-ray has a break in the middle of the humerus.}
+R1|What is the diagnosis?|Fracture of the shaft of the humerus
+P1|Which nerve is injured?|Radial nerve (in the spiral groove), causing wrist drop
+R2|What is the treatment?|Most heal with a U-slab, then a functional brace; plate or nail for open, multiple, unstable fractures or vascular injury
+R2|Name three complications.|Radial nerve palsy, non-union, malunion, brachial artery injury, stiffness, infection
+P1|Where is sensation lost?|First dorsal web space
+P1|How is a closed radial nerve palsy managed at first?|Observe with a wrist splint: most recover in 3 to 4 months
+@foley|Genitourinary Surgery|Urinary catheterisation|UO|
+>Station: insert a urinary catheter in a male patient and answer the examiner. {The catheter is shown.|}
+R2|What equipment do you need?|Consent and chaperone, sterile gloves and drape, antiseptic, lidocaine gel, 14 to 16 F catheter, 10 mL sterile water, drainage bag
+R3|What are the steps?|Expose and drape, clean, hold the penis upright, gel and wait, insert up to the Y junction until urine flows, inflate the balloon, pull back gently, connect the bag, replace the foreskin, record the volume
+RM4|Match the colour with the size.|White=12 F;Green=14 F;Orange=16 F;Red=18 F
+R2|What are the indications?|Acute retention, monitoring urine output, surgery, bladder irrigation, neurogenic bladder
+R1|What is the main contraindication?|Suspected urethral injury (blood at the meatus, high-riding prostate)
+R2|What are the complications?|Infection, false passage, bleeding, stricture, paraphimosis, blocked catheter
+P1|What do you do if you cannot pass it?|Do not force: call a senior, suprapubic catheter
+P1|Why is water used in the balloon, and not saline?|Saline can crystallise and block the balloon channel
+@female_catheter|Genitourinary Surgery|Female catheterisation|O|
+>Station: catheterise a female patient on the model and answer the viva.
+R2|How do you prepare?|Consent, chaperone, privacy, on the back with knees bent and apart, sterile field, 12 to 14 F catheter
+R3|What are the steps?|Part the labia with one hand, clean front to back, find the urethral opening below the clitoris and above the vagina, insert 5 to 8 cm until urine flows, 2 to 3 cm more, inflate the balloon, connect the bag
+P1|How long is the female urethra?|About 4 cm
+P1|What if the catheter enters the vagina?|Leave it there as a marker and use a new sterile catheter
+P1|What is the commonest complication?|Urinary tract infection
+P1|How is catheter infection prevented?|Sterile technique, closed drainage, bag below the bladder, remove as early as possible
+@ng_tube|Perioperative Care|Nasogastric tube|UO|
+>Station: insert a nasogastric tube on the model and answer the examiner. {The tube is shown.|}
+R3|What are the steps?|Consent, sit upright, measure from nose to ear lobe to xiphisternum, lubricate, pass along the floor of the nose, chin down and swallow with sips, fix and confirm
+P2|How do you confirm the position?|pH of aspirate 5.5 or less; chest X-ray if in doubt. Air injection alone is not reliable
+R2|What are the indications?|Bowel obstruction, feeding, stomach emptying before surgery, pancreatitis with vomiting, some poisonings
+R2|What are the contraindications?|Skull base or severe facial fracture, oesophageal stricture or recent surgery, caustic injury
+R2|What are the complications?|Nosebleed, aspiration, placement in the lung, ulceration, sinusitis, electrolyte loss
+PM3|Match the tube.|Ryle or Levin=Single lumen;Salem sump=Double lumen with air vent;Dobhoff=Thin feeding tube with a weighted tip
+P1|Why is a tracheal placement dangerous?|Feed goes into the lung
+@ett|Perioperative Care|Airway device 1|U|
+>This device secures the airway. {It is shown here.|It is a curved tube with a cuff, a pilot balloon and a side hole at the tip.}
+R1|Identify it.|Cuffed endotracheal tube
+R1|What size is used in an adult woman and man?|Woman 7.0 to 7.5 mm, man 8.0 to 8.5 mm (internal diameter)
+R2|Name the parts.|Connector, tube with depth marks, inflation line and pilot balloon with valve, cuff, bevel, Murphy eye
+R2|What are the indications?|GCS 8 or less, respiratory failure, general anaesthesia, cardiac arrest, burns of the airway
+R1|What are the contraindications?|Complete upper airway obstruction or severe laryngeal trauma; care with cervical spine injury
+R2|What are the complications?|Oesophageal intubation, right main bronchus placement, tooth and lip injury, aspiration, laryngospasm, tracheal stenosis
+P1|How is the position best confirmed?|Capnography (end-tidal CO₂), chest rise and sounds on both sides
+P1|How do you work out the size for a child?|Age/4 + 4 uncuffed (+ 3.5 cuffed)
+P1|What is the Murphy eye for?|Lets air pass if the tip is blocked
+@airway_devices|Perioperative Care|Airway devices: matching|U|
+>Several devices keep an airway open in an emergency. {One of them is shown.|}
+RM5|Match the device with its use.|Oropharyngeal airway=Unconscious patient without a gag reflex;Nasopharyngeal airway=Semi-conscious patient or trismus;Laryngeal mask=Quick airway above the cords;Endotracheal tube=Protects the lungs from aspiration;Tracheostomy tube=Long-term ventilation or upper airway block
+R1|What is the contraindication to a nasopharyngeal airway?|Skull base fracture
+R1|How do you size an oropharyngeal airway?|From the incisors to the angle of the jaw
+R1|How is it inserted in adults and in children?|Adults: upside down, then rotate 180 degrees. Children: right way up with a tongue depressor
+R2|Name three complications of an oropharyngeal airway.|Vomiting, aspiration, laryngospasm, injury to teeth or palate, pushing the tongue back
+P1|Which one does not protect against aspiration fully?|Laryngeal mask airway
+@ambu|Perioperative Care|Breathing bag|U|
+>This device is used in resuscitation. {It is shown here.|It is a self-filling bag with a valve, a face mask and a reservoir.}
+R1|Identify it.|Bag valve mask (Ambu bag), a self-inflating resuscitator
+R1|When is it used?|To ventilate a patient who is not breathing, or not breathing enough
+R2|Name the parts.|Face mask, one-way (expiratory) valve, pressure relief valve, self-inflating bag, oxygen inlet, reservoir bag, PEEP valve
+R1|What volume and rate are given to an adult?|About 500 to 600 mL, one breath every 5 to 6 seconds
+R2|What are the complications?|Air in the stomach with vomiting and aspiration, barotrauma, pneumothorax, poor seal
+P1|What oxygen level is reached with a reservoir?|About 85 to 100% at 15 L/min
+P1|Which grip holds the mask?|The C-E grip
+@laryngoscope|Perioperative Care|Instrument for the throat|U|
+>This instrument is used before a tube is passed. {It is shown here.|It has a handle with batteries and a curved blade with a light.}
+R1|Identify it.|Direct laryngoscope
+R2|What are the uses?|Endotracheal intubation, viewing the larynx, removing a foreign body, passing a nasogastric tube
+R1|Name the parts.|Handle with batteries, blade (tongue, flange, tip), light source
+P1|How do the Macintosh and Miller blades differ?|Macintosh: curved, tip in the vallecula, for adults. Miller: straight, lifts the epiglottis, for infants
+P1|In which hand is it held?|Left hand
+P1|Which grading describes the view of the cords?|Cormack-Lehane grade 1 to 4
+P1|Name two complications.|Broken teeth, lip injury, laryngospasm, slow pulse
+@tracheostomy|Head & Neck|Tube in the neck|U|
+>A patient on a ventilator for three weeks has this tube. {It is shown here.|It is a short curved tube with a flange, an outer and an inner tube.}
+R1|Identify it.|Tracheostomy tube
+P2|What are the indications?|Upper airway obstruction, long-term ventilation, clearing secretions, head and neck surgery, bulbar palsy
+P1|Between which rings is it placed?|2nd to 4th tracheal rings
+R2|What are the complications?|Early: bleeding, pneumothorax, wrong passage, blocked tube. Late: stenosis, fistula, infection
+P1|What is the use of the inner tube?|It can be removed and cleaned if blocked
+P1|What is the first step if the tube blocks?|Remove the inner tube and suction; if it fails, deflate the cuff and change the tube
+@rampley|Basic Principles of Surgery|Instrument 1|U|
+>{This instrument is shown.|This long ratcheted instrument has oval ring-shaped ends with grooves and a hole in each.}
+R1|Identify the instrument.|Rampley sponge-holding forceps
+R2|What are the identifying features?|Long shafts, finger rings, ratchet, oval fenestrated ends with transverse serrations
+R2|Give two uses.|Hold a sponge to clean the skin before surgery, swab deep cavities, hold the gallbladder or cervix, ovum removal
+P1|Why must swabs on it be counted?|To avoid leaving one in the body (gossypiboma)
+P1|Which antiseptics are used with it?|Chlorhexidine in alcohol or povidone-iodine
+@kocher|Basic Principles of Surgery|Instrument 2|U|
+>{This instrument is shown.|This ratcheted forceps has cross serrations along the blades and a tooth at the tip.}
+R1|Identify the instrument.|Kocher (toothed) artery forceps
+R2|Give two points of identification.|Transverse serrations along the blade, 1 into 2 teeth at the tip, ratchet and finger rings
+R2|Give two uses.|Hold tough tissue such as fascia or rectus sheath, control vessels in tough tissue, hold the pedicle in hysterectomy, rupture membranes
+P1|Why is it not used on bowel?|The teeth crush and puncture it
+P1|How does a Spencer Wells forceps differ?|No teeth at the tip
+@toothed|Basic Principles of Surgery|Instrument 3|U|
+>{This instrument is shown.|This tweezer-like instrument has small teeth at the tip.}
+R1|Identify the instrument.|Toothed dissecting (tissue) forceps
+R2|What are the identifying features?|Two spring arms joined at one end, grooved grip, 1 into 2 teeth at the tip, no ratchet
+R1|What is it used for?|Holding skin, fascia and tough tissue while suturing
+R1|Which tissues should it not be used on?|Bowel, vessels, nerves and other delicate tissue
+R1|How is it held?|Like a pen, in the non-dominant hand
+P1|What is used for delicate tissue?|Non-toothed (plain, DeBakey) forceps
+@towel_clip|Basic Principles of Surgery|Instrument 4|U|
+>{This instrument is shown.|This small ratcheted instrument has two sharp curved pointed jaws.}
+R1|Identify the instrument.|Backhaus towel clip
+R2|Give three points of identification.|Curved sharp pointed jaws, finger rings, ratchet, short length
+R2|Give two uses.|Fix drapes, hold suction tube or cables to drapes, pull on ribs in flail chest, hold the tongue
+P1|What is the danger?|It can puncture the skin or gloves
+P1|How many are usually needed to fix four drapes?|Four
+@langenbeck|Basic Principles of Surgery|Instrument 5|U|
+>{This instrument is shown.|This hand-held instrument has a handle and a narrow L-shaped blade with a lip.}
+R1|Identify the instrument.|Langenbeck retractor
+R2|How did you identify it?|Hand-held, long handle, single narrow right-angled solid blade with a small lip
+R2|What are its uses?|Retract skin, fat and muscle in small wounds: hernia repair, appendicectomy, thyroid surgery
+R1|How is it used?|Placed in the wound edge and pulled gently by the assistant, usually in pairs
+P1|Name one injury caused by strong retraction.|Nerve or vessel injury, tissue necrosis
+@morris|Basic Principles of Surgery|Instrument 6|U|
+>{This instrument is shown.|This hand-held instrument has a wide L-shaped curved blade with a lip.}
+R1|Identify the instrument.|Morris retractor
+R2|What are the points of identification?|Hand-held, wide right-angled blade with an inward lip
+R1|What are its uses?|Retract the abdominal wall in laparotomy, open cholecystectomy and kidney surgery
+P1|How does it differ from a Langenbeck retractor?|The blade is much wider
+P1|What protects the wound edge under it?|A moist abdominal pack
+@deaver|Basic Principles of Surgery|Instrument 7|U|
+>{This instrument is shown.|This is a flat strip of metal bent like a question mark.}
+R1|Identify the instrument.|Deaver retractor
+R2|What are the points of identification?|Long, flat, broad, thin blade curved like a question mark, no separate handle
+R2|What are its uses?|Deep retraction in the abdomen: liver, bowel, bladder, in cholecystectomy or gastrectomy
+P1|Which organs can be injured by it?|Liver, spleen and bowel
+P1|Name one self-retaining abdominal retractor.|Balfour or Bookwalter
+@allis|Basic Principles of Surgery|Instrument 8|U|
+>{This instrument is shown.|This ratcheted forceps has short teeth that meet at the tip.}
+R1|Identify the instrument.|Allis tissue forceps
+R2|What are the features?|Finger rings, ratchet, blades that bend in with 4 to 6 interlocking teeth
+R2|What are the uses?|Hold fascia, skin flaps, breast or thyroid tissue, tonsil, vaginal edges
+P1|Is it traumatic or atraumatic?|Traumatic: not used on bowel that will stay
+P1|Which similar instrument is used on bowel?|Babcock forceps
+@babcock|Basic Principles of Surgery|Instrument 9|U|
+>{This instrument is shown.|This ratcheted forceps has rounded, open triangular ends without teeth.}
+R1|Identify the instrument.|Babcock forceps
+R2|What are the features?|Ratchet, wide rounded fenestrated triangular ends, no teeth, atraumatic
+R2|What are the uses?|Hold bowel, appendix, fallopian tube, ureter, thyroid
+P1|In which gynaecological operation is it used?|Tubal ligation
+P1|Why is it less damaging than Allis forceps?|Smooth rounded jaws grip around the tissue without teeth
+@proctoscope|Abdominal Surgery|Instrument 10|U|
+>{This instrument is shown.|This is a short hollow metal tube with a handle and a removable rounded inner part.}
+R1|Identify the instrument.|Proctoscope
+R1|Name the parts.|Outer tube with handle, obturator, light source
+R2|What are the uses?|See haemorrhoids, fissure and low rectal tumours, injection sclerotherapy, band ligation, biopsy
+P1|In which position is it used?|Left lateral (Sims)
+P1|What must always be done first?|Digital rectal examination
+P1|When is it not used?|Acute painful fissure, anal stricture, recent anal surgery
+@iv_set|Perioperative Care|Infusion set|U|
+>This disposable set is used on every ward. {It is shown here.|It has a spike, a drip chamber, tubing and a roller clamp.}
+R1|Identify it.|IV infusion (drip) set
+R1|What is the use?|To give fluids, electrolytes and drugs into a vein
+R1|What is the drip chamber for?|To count drops and trap air
+R1|How many drops make 1 mL?|20 in a standard set (15 in a blood set, 60 in a microdrip set)
+P1|How many drops a minute give 1 L in 8 hours with a 20-drop set?|About 42 drops/min
+P2|Name three complications of an infusion.|Thrombophlebitis, leak into tissue, fluid overload, infection, air embolism
+P1|How does a blood transfusion set differ?|It has a filter of about 170 to 200 micrometres
+@vicryl|Basic Principles of Surgery|Suture packet|U|
+>A packet of violet braided suture (polyglactin 910) with a curved needle is given to you. {It is shown here.|}
+R1|Identify it.|Vicryl (polyglactin 910)
+R2|Is it natural or synthetic, monofilament or multifilament, absorbable or not?|Synthetic, multifilament (braided), absorbable
+R2|What are its uses?|Bowel anastomosis, muscle and fat closure, tying vessels, subcuticular stitch, episiotomy (rapide)
+P1|How long does it keep its strength, and when is it absorbed?|Holds about 3 weeks; absorbed in 56 to 70 days by hydrolysis
+PM4|Match the suture.|Silk=Natural, braided, non-absorbable;Prolene=Synthetic, monofilament, non-absorbable;Chromic catgut=Natural, absorbable;PDS=Synthetic, monofilament, slowly absorbable
+P1|Which suture is used for vessels?|Prolene (polypropylene)
+P1|What does 3-0 mean compared with 1-0?|3-0 is thinner
+@suturing|Basic Principles of Surgery|Suturing skills|O|
+>Station: close the wound on the model with simple interrupted stitches, then with a continuous stitch.
+R3|What are the steps of a simple interrupted stitch?|Hold the needle two thirds from the tip with a needle holder, enter at 90 degrees, equal bites and depth on both sides, turn the wrist, instrument tie to one side, cut the ends
+P1|How far apart are the stitches?|Bite 0.5 to 1 cm from the edge, 1 cm apart (closer on the face)
+P1|What is a continuous stitch good for?|It is quick and spreads tension; one break loosens the whole wound
+P1|Name two other techniques.|Vertical mattress, horizontal mattress, subcuticular
+PM4|Match the site with the day of removal.|Face=5;Scalp=7;Abdomen=10;Limb over a joint=14
+P1|What suture length rule is used to close the abdomen?|At least 4 times the wound length (Jenkins rule)
+@knotting|Basic Principles of Surgery|Surgical knots|O|
+>Station: tie a reef knot with one hand and with two hands.
+R2|What makes a reef (square) knot?|Two opposite half-knots, so the second throw is the mirror image of the first
+R2|What does the examiner look for?|Crossed hands or strands, flat knot, even tension, at least three throws, no loose loop
+P1|What is a surgeon's knot?|Two turns in the first throw, then a single throw: it holds better under tension
+P1|What happens if both throws are in the same direction?|A granny knot, which slips
+P1|How many throws does a monofilament need?|More, usually 5 or 6, because it slips
+@gowning|Basic Principles of Surgery|Scrubbing, gowning and gloving|O|
+>Station: scrub, gown and glove for an operation.
+R2|How do you prepare?|Theatre clothes, cap and mask, remove rings and watch, open the gown and gloves on a clean table
+R3|What are the steps of scrubbing?|Wet hands and forearms, clean the nails, wash hands to elbows for 3 to 5 minutes (first scrub), rinse with hands higher than elbows, dry from fingers to elbow with a sterile towel
+R2|How do you put on the gown and gloves?|Hold the inside of the gown, arms in, an assistant ties the back; closed technique with hands inside the cuffs, or open technique touching only the inside of the first glove
+P1|Which part of the gown is sterile?|Front, from chest to table level, and the sleeves to 5 cm above the elbow
+P1|What do you do if a glove is torn?|Change it at once
+P1|Which solutions are used?|Chlorhexidine 4% or povidone-iodine 7.5%
+@who_checklist|Perioperative Care|Patient safety in theatre|UO|
+>You are preparing a patient for an elective operation.
+R2|What is checked before the patient goes to theatre?|Identity, consent, marked site, allergies, fasting, results and images, blood available, medicines, jewellery removed
+RM3|Match the step of the WHO checklist with its time.|Sign in=Before anaesthesia;Time out=Before skin incision;Sign out=Before the patient leaves theatre
+R1|What is confirmed at the time out?|Team names, patient, site, procedure, antibiotics within 60 minutes, expected problems
+R1|What is confirmed at the sign out?|Swab, needle and instrument counts, specimen labels, recovery plan
+P1|How long is an adult fasted?|6 hours for solids, 2 hours for clear fluids
+P1|What makes consent valid?|Capacity, enough information, given freely
+@thyroid_exam|Breast & Endocrine Surgery|Thyroid examination|O|
+>Station: examine a patient with a swelling in the front of the neck.
+R2|What do you inspect?|From the front: size, scars, veins, movement on swallowing and on putting out the tongue
+R2|How do you palpate it?|From behind, neck slightly bent: each lobe, isthmus, nodules, lower border, lymph nodes; check the trachea and carotid
+P1|How do you look for retrosternal extension?|Cannot feel the lower edge, dull sternum, Pemberton sign
+P2|How do you test thyroid status?|Hands: tremor, sweat, pulse; eyes: lid lag, proptosis; ankle reflexes; shins
+P1|What does a bruit mean?|Increased flow in Graves disease
+P1|Which nerve is checked before surgery, and how?|Recurrent laryngeal nerve, by looking at the cords
+P1|What is Berry sign?|Absent carotid pulse because of a malignant goitre
+@breast_exam|Breast & Endocrine Surgery|Breast examination|O|
+>Station: examine the breasts of a patient on the model.
+R1|How do you begin?|Introduce, consent, chaperone, privacy, expose to the waist, sit at 45 degrees
+R2|What do you inspect, and in which positions?|Symmetry, skin, nipple; arms by the side, raised above the head, hands on the hips and pressing
+R2|How do you palpate?|Normal side first, flat of the fingers, all four quadrants, areola and axillary tail
+R2|Which lymph nodes are examined?|Axillary (anterior, posterior, medial, lateral, apical) and supraclavicular
+R1|How do you describe a lump?|Site, size, shape, surface, edge, consistency, tenderness, fixation to skin and muscle
+P1|How do you test for fixation to muscle?|Move the lump with the hands relaxed, then with the hands pressed on the hips
+@lump_back|Skin, Burns & Plastic Surgery|Swelling on the back|UO|
+>A patient has had a swelling on the back for years; it became painful a week ago. {It is shown here.|It is round, fixed to the skin and has a black point.}
+R3|How do you examine a lump?|Site, size, shape, surface, edge, temperature, tenderness, consistency, fluctuation, transillumination, mobility, skin attachment, regional nodes
+R1|What is the likely diagnosis?|Infected epidermoid (sebaceous) cyst
+R1|How does a lipoma differ?|Soft, lobulated, skin moves freely over it, slips under the finger (slip sign), no punctum
+R1|How is it treated?|Infected: incision and drainage with antibiotics. Later: excise the whole cyst with its wall
+P1|Why does it recur?|Part of the wall is left behind
+P1|Which syndrome has many such cysts with bowel polyps?|Gardner syndrome
+@liver_spleen_exam|Abdominal Surgery|Liver, spleen and kidney examination|O|
+>Station: examine the abdomen for enlarged organs, then answer the examiner.
+R2|How do you palpate the liver?|Start in the right iliac fossa, move up with each breath in, feel the edge; percuss the upper border (5th space); normal span 6 to 12 cm
+R2|How do you palpate the spleen?|Start in the right iliac fossa and move to the left costal margin; roll the patient to the right if not felt; percuss Traube's space
+R1|How do you feel the kidney?|Bimanually (ballotable), and tap the renal angle for tenderness
+R2|How do shifting dullness and fluid thrill differ?|Shifting dullness finds moderate ascites (over 500 mL to 1 L); fluid thrill needs a large tense ascites
+P1|Name three causes of a tender liver.|Hepatitis, heart failure, abscess
+P1|How do you grade splenomegaly simply?|Mild below 4 cm, moderate 4 to 8 cm, massive above 8 cm below the costal margin
+@varicose|Vascular Surgery|Leg veins examination|UO|
+>A 45-year-old shopkeeper has dilated twisted veins and brown skin above the ankle. {The leg is shown.|}
+R1|What is the diagnosis?|Varicose veins with chronic venous insufficiency
+P2|What do you look for on inspection?|Standing: distribution (long or short saphenous), swelling, eczema, brown pigment, lipodermatosclerosis, ulcer above the medial malleolus
+P2|Which bedside tests are done?|Cough impulse at the saphenofemoral junction, tap test, Trendelenburg (tourniquet) test, Perthes test, hand-held Doppler
+P1|Which investigation is best?|Duplex ultrasound
+P2|What is the treatment?|Compression (after ABI), endovenous laser or radiofrequency ablation, foam sclerotherapy, surgery
+P1|Where is the saphenofemoral junction?|About 4 cm below and lateral to the pubic tubercle
+@pvd_exam|Vascular Surgery|Calf pain on walking|O|
+>Station: examine the legs of a smoker with calf pain on walking.
+R2|What do you inspect?|Pale or red foot, hair loss, thin skin, nail changes, ulcers between toes or on the heel, gangrene
+P2|What do you feel?|Temperature, capillary refill, femoral, popliteal, posterior tibial and dorsalis pedis pulses
+P1|What is Buerger's test?|Raise the leg until it turns pale (angle below 20 degrees is severe), then hang it down and it turns red
+P1|How is the ABI measured, and what does it mean?|Ankle systolic divided by arm systolic: below 0.9 disease, below 0.4 critical
+P2|Name the six P's of acute limb ischaemia.|Pain, pallor, pulseless, paraesthesia, paralysis, perishing cold
+P1|Which drugs are given?|Antiplatelet (clopidogrel) and statin, with exercise and no smoking
+@ulcer_exam|Skin, Burns & Plastic Surgery|Leg ulcer examination|UO|
+>Station: examine an ulcer of the leg. {It is shown here.|It lies above the medial malleolus and has a sloping edge.}
+R2|What do you describe?|Site, size, shape, edge, floor, base, depth, discharge, surrounding skin, nodes, pulses, sensation
+PM4|Match the edge with the cause.|Sloping=Healing or venous;Punched out=Arterial, neuropathic or syphilitic;Undermined=Tuberculous;Everted=Squamous cell carcinoma
+P1|What type is this?|Venous ulcer
+P1|What is the treatment of a venous ulcer?|Four-layer compression bandage after the ABI is checked
+P1|What is a Marjolin ulcer?|Squamous cell carcinoma in a long-standing ulcer or scar
+@axilla_exam|Breast & Endocrine Surgery|Axillary lymph nodes|O|
+>Station: examine the axillary lymph nodes.
+R2|How do you position the patient?|Sitting, with the patient's arm resting on your forearm to relax the muscle; use the right hand for the left axilla
+P2|Name the five groups.|Anterior (pectoral), posterior (subscapular), lateral (humeral), central, apical
+P1|What else do you examine?|The breast, arm, chest wall, back, neck nodes, liver and spleen
+P1|How are the surgical levels defined?|By pectoralis minor: level I lateral, II behind, III medial
+P1|Which nerves can be injured in axillary clearance?|Long thoracic (winged scapula), thoracodorsal, intercostobrachial
+@dre|Genitourinary Surgery|Rectal examination|O|
+>Station: do a digital rectal examination on the model and tell the examiner what you find.
+R2|How do you prepare?|Explain, consent, chaperone, left lateral position with knees up, gloves and gel
+P2|What do you look for before the finger goes in?|Tags, haemorrhoids, fissure, fistula, warts, soiling, prolapse on straining
+P2|What do you feel?|Anal tone and squeeze, walls all round, masses, tenderness, prostate size, surface, groove; stool or blood on the glove
+P1|How does cancer of the prostate feel?|Hard, irregular, with a lost median groove
+P1|When should you not do it?|If the patient refuses, or has a very painful fissure or severe neutropenia
+P1|What does a lax tone with saddle numbness suggest?|Cauda equina syndrome
+@colostomy_counsel|Communication Skills|Counselling: colostomy|O|
+>Station: a patient needs a colostomy. Counsel the patient.
+R1|How do you begin?|Greet, privacy, ask what the patient knows, offer to have a relative present
+R2|How do you explain it?|A part of the bowel is brought out through the abdominal wall and stool passes into a bag; it may be temporary or permanent
+R1|On which side is it, and how does an ileostomy differ?|Usually left lower abdomen with formed stool; an ileostomy is on the right, has a spout and liquid stool
+R2|How is it cared for?|Empty when one third full, change the bag every few days, clean with water, protect the skin; a stoma nurse will teach
+R2|What are the complications?|Skin irritation, bleeding, narrowing, retraction, prolapse, blockage, dead stoma, hernia beside it
+R1|What about lifting weights?|Avoid heavy lifting for 6 to 8 weeks and later with care: it can cause a parastomal hernia
+R1|What about food and daily life?|Normal diet in small meals, plenty of water; work, travel, prayer, bathing and sex are possible
+P1|When should the patient come back at once?|Black or blue stoma, no output with vomiting, heavy bleeding
+@chole_counsel|Communication Skills|Counselling: laparoscopic cholecystectomy|O|
+>Station: a woman with gallstones is booked for laparoscopic cholecystectomy. Take her consent.
+R2|How do you explain the operation?|Under general anaesthesia, 3 or 4 small cuts, a camera, the gallbladder is removed with the stones; about 1 hour
+R1|Why is surgery advised?|To stop pain and prevent infection, jaundice and pancreatitis; stones come back if only they are removed
+R2|What are the risks?|Bleeding, infection, bile leak, bile duct injury (about 0.3 to 0.5%), change to open surgery (about 5%), clots
+R1|How long is the stay, and will there be scars?|Usually home in 1 day, back to work in 1 to 2 weeks; small scars that fade
+R1|What about diet after it?|Low fat at first, then normal; some loose stools for a few weeks
+R1|When should she return early?|Fever, worsening pain, jaundice, vomiting, discharge from the wound
+P1|What makes the consent valid?|She has capacity, understands benefits, risks and options, and agrees freely
+@appendix_counsel|Communication Skills|Counselling: appendicectomy|O|
+>Station: a young patient with acute appendicitis needs surgery. Counsel the patient.
+R1|How do you explain the illness?|The appendix is a small tube on the large bowel; it is blocked and infected and can burst
+R2|How do you explain the operation?|Under general anaesthesia the appendix is removed by keyhole (three small cuts) or a 5 cm cut at the right side; it takes about 1 hour
+R1|What if it is not done?|It may burst, causing an abscess, spreading infection and danger to life
+R2|What are the risks?|Bleeding, infection, abscess, slow bowel, injury to nearby organs, a normal appendix found
+R1|What about food and activity after it?|Sips, then food when bowel sounds return, usually next day; home in 1 to 3 days, no heavy lifting for 4 to 6 weeks
+P1|Is there another treatment?|Antibiotics alone can work in uncomplicated cases, but about one third need surgery within a year or more
+@toe_counsel|Communication Skills|Counselling: toe amputation|O|
+>Station: a diabetic man with a gangrenous little toe needs an amputation. Counsel him.
+R2|How do you break the news?|Quiet room, ask what he knows, warning shot, say clearly that the toe is dead and cannot be saved, pause, respond to feelings
+R1|Why is it needed?|To stop infection spreading to the foot and blood and to save the rest of the leg
+R2|What will happen?|Under a block or anaesthetic only the dead part is removed; dressings for weeks; he will still be able to walk
+R1|What are the risks?|Bleeding, infection, slow healing, need for a higher amputation, phantom sensation
+R2|How does he protect the other foot?|Sugar control, no smoking, daily foot check, soft fitted shoes, never barefoot, early review of any wound
+P1|What if he refuses?|Respect his decision if he has capacity, explain the risks again, offer other care and record it
+@mastectomy_counsel|Communication Skills|Counselling: mastectomy|O|
+>Station: a woman with breast cancer has been advised to have a mastectomy. Counsel her.
+R2|How do you start?|Private room, relative if she wishes, ask what she knows, show empathy and allow silence
+R2|How do you explain the operation?|The breast and some armpit glands are removed under general anaesthesia; the stay is 1 to 5 days with a drain
+P1|What are the choices for appearance?|External prosthesis, or reconstruction with an implant or own tissue, now or later
+R2|What are the risks?|Bleeding, infection, fluid under the skin, arm swelling, numb or stiff shoulder, chronic pain
+P1|What does she do after it?|Arm exercises, avoid heavy lifting for some weeks, care of the arm, follow-up visits and yearly mammogram of the other breast
+P1|Which further treatments may follow?|Chemotherapy, radiotherapy, hormone tablets, trastuzumab
+@chemo_counsel|Communication Skills|Counselling: chemotherapy|O|
+>Station: a patient is starting chemotherapy. Counsel the patient.
+R1|What is chemotherapy?|Medicines that kill cancer cells all over the body, usually by drip every 2 to 3 weeks
+R2|What are the common side effects?|Tiredness, nausea, hair loss (grows back), mouth ulcers, low blood counts, risk of infection
+P2|What precautions are advised?|Avoid crowds and sick people, wash hands, cooked food and clean fruit, plenty of water, soft toothbrush, ask before any vaccine
+P1|When is it an emergency?|Fever of 38 °C or more, bleeding or breathlessness: come at once (neutropenic sepsis)
+P1|What about fertility and pregnancy?|Use contraception; sperm or egg storage should be discussed before starting
+P1|Which blood test is done before each cycle?|CBC, with kidney and liver function
+@ercp_counsel|Communication Skills|Counselling: ERCP|O|
+>Station: a patient with a blocked bile duct needs ERCP. Take consent.
+R2|How do you explain the test?|A thin flexible camera goes through the mouth to the bowel; dye is put in the bile duct and X-rays are taken; stones can be removed or a stent placed
+P1|How does the patient prepare?|Nothing to eat for 6 to 8 hours, clotting checked, blood thinners reviewed, allergies and pregnancy asked
+P1|What will the patient feel?|Throat spray and sedation; it takes 30 to 90 minutes
+R2|What are the risks?|Pancreatitis (about 5%), bleeding, perforation, infection
+P1|What advice is given after it?|No driving for 24 hours; return for severe pain, fever, vomiting or black stool
+P1|What is the alternative if it is only for diagnosis?|MRCP
+@parotid_counsel|Communication Skills|Counselling: parotidectomy|O|
+>Station: a patient with a parotid tumour is booked for surgery. Counsel the patient.
+R1|How do you explain the operation?|Part or all of the saliva gland in front of the ear is removed under general anaesthesia
+R2|What is the main risk?|Facial nerve injury: temporary weakness is fairly common, permanent weakness is uncommon (about 1 to 4%)
+P2|What other effects may follow?|Numb ear lobe, sweating of the cheek while eating (Frey syndrome), bleeding, infection, saliva leak, recurrence
+P1|How long is the recovery?|Drain for 1 to 2 days, home in 1 to 3 days, work after about 2 weeks
+P1|Will the mouth be dry?|No, the other salivary glands are enough
+@bad_news|Communication Skills|Breaking bad news: cancer|O|
+>Station: tests show cancer of the bile duct. Tell the patient the result.
+RM5|Match the SPIKES step.|Setting=Private room, sit down, no interruptions;Perception=Ask what the patient already knows;Invitation=Ask how much the patient wants to know;Knowledge=Warning shot, then simple words;Empathy=Name and accept the feelings
+R1|What is the last S of SPIKES?|Strategy and summary: next steps, support and follow-up
+R1|How do you answer "How long do I have?"|Honestly, with ranges and uncertainty, and ask what the patient wants to know
+P1|What should you do if the family asks you to hide the diagnosis?|Explore why, explain the patient's right to know, ask the patient what they wish to be told
+P1|What do you avoid?|Medical terms, false hope, hurry, and phrases such as "nothing can be done"
+@local_anaesthetic|Perioperative Care|Local anaesthetic: dose and safety|U|
+>A 60 kg man needs a lipoma removed under lidocaine.
+R1|What is the maximum dose of plain lidocaine?|3 mg/kg: 180 mg
+R1|And with adrenaline?|7 mg/kg: 420 mg
+R2|How many mL of 1% plain lidocaine is that?|1% has 10 mg/mL, so 18 mL
+P2|Name four signs of toxicity.|Tingling round the mouth, ringing ears, light-headedness, twitching, seizures, arrhythmia, cardiac arrest
+P1|What is the antidote?|IV lipid emulsion 20%, with ABC and benzodiazepine for seizures
+P1|Where is adrenaline avoided?|End-artery areas such as fingers, toes and penis
+P1|What is the maximum dose of bupivacaine?|2 mg/kg

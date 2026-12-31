@@ -1,0 +1,127 @@
+cn5|Batch 24: 12 Jan, Shift 1|2020
+general_exam|Batch 24: 12 Jan, Shift 1|2020
+resp_exam|Batch 24: 12 Jan, Shift 1; 12 Jan, Shift 2; 13 Jan, Shift 1|2020
+lower_abdomen|Batch 24: 12 Jan, Shift 1|2020
+cough_hx|Batch 24: 12 Jan, Shift 1|2020
+hepc_counsel|Batch 24: 12 Jan, Shift 1|2020
+aplastic|Batch 24: 12 Jan, Shift 1|2020
+myasthenia|Batch 24: 12 Jan, Shift 1
+heat_stroke|Batch 24: 12 Jan, Shift 1|2020
+tension_ptx|Batch 24: 12 Jan, Shift 1
+svt|Batch 24: 12 Jan, Shift 1
+cn1112|Batch 24: 12 Jan, Shift 2|2020
+cvs_exam|Batch 24: 12 Jan, Shift 2; 13 Jan, Shift 2|2020
+dengue_counsel|Batch 24: 12 Jan, Shift 2
+gout|Batch 24: 12 Jan, Shift 2
+pleural_eff|Batch 24: 12 Jan, Shift 2|2020
+stemi|Batch 24: 12 Jan, Shift 2|2020
+ra_hands|Batch 24: 12 Jan, Shift 2|2020
+gcs|Batch 24: 12 Jan, Shift 2
+lft_obstructive|Batch 24: 12 Jan, Shift 2
+jaundice_hx|Batch 24: 13 Jan, Shift 1
+motor_exam|Batch 24: 13 Jan, Shift 1|2020
+dm_counsel|Batch 24: 13 Jan, Shift 1|2020
+pulses|Batch 24: 13 Jan, Shift 1
+bells|Batch 24: 13 Jan, Shift 1
+pulm_tb|Batch 24: 13 Jan, Shift 1; 13 Jan, Shift 2|2020
+av1|Batch 24: 13 Jan, Shift 1|2020
+uti_report|Batch 24: 13 Jan, Shift 1|2020
+gtcs|Batch 24: 13 Jan, Shift 1
+abdomen_exam|Batch 24: 13 Jan, Shift 2|2020
+costochondritis|Batch 24: 13 Jan, Shift 2|2020
+afib|Batch 24: 13 Jan, Shift 2
+jaundice_inr|Batch 24: 13 Jan, Shift 2
+stroke_mca|Batch 24: 13 Jan, Shift 2|2020
+gbs|Batch 24: 13 Jan, Shift 2|2020
+foley|Batch 24: 4 Jan, Shift 1
+hernia_viva|Batch 24: 4 Jan, Shift 1; 6 Jan, Shift 2|Batch 23: Day 1, Shift 2
+appendix_counsel|Batch 24: 4 Jan, Shift 1; 6 Jan, Shift 2|Batch 23: Day 1, Shift 2
+appendicitis|Batch 24: 4 Jan, Shift 1|Batch 23: Day 2, Shift 2|Batch 22
+rampley|Batch 24: 4 Jan, Shift 1|Batch 23: Day 2, Shift 2|Batch 22
+kocher|Batch 24: 4 Jan, Shift 1|Batch 22
+hydatid|Batch 24: 4 Jan, Shift 1; 6 Jan, Shift 1
+burn_child|Batch 24: 4 Jan, Shift 1|Batch 23: Day 1, Shift 2; Day 2, Shift 2
+fibroadenoma|Batch 24: 4 Jan, Shift 1
+haemothorax|Batch 24: 4 Jan, Shift 1
+knotting|Batch 24: 4 Jan, Shift 2|Batch 22
+chole_counsel|Batch 24: 4 Jan, Shift 2|Batch 23: Day 1, Shift 1|Batch 22
+lump_back|Batch 24: 4 Jan, Shift 2
+haematuria_hx|Batch 24: 4 Jan, Shift 2
+keloid|Batch 24: 4 Jan, Shift 2|Batch 22
+flank_pain|Batch 24: 4 Jan, Shift 2
+pneumoperitoneum|Batch 24: 4 Jan, Shift 2|Batch 22
+edh|Batch 24: 4 Jan, Shift 2
+deaver|Batch 24: 4 Jan, Shift 2
+toothed|Batch 24: 4 Jan, Shift 2|Batch 22
+ng_tube|Batch 24: 6 Jan, Shift 1|Batch 23: Day 1, Shift 1
+colostomy_counsel|Batch 24: 6 Jan, Shift 1|Batch 23: Day 2, Shift 2
+thyroid_exam|Batch 24: 6 Jan, Shift 1|Batch 23: Day 2, Shift 1
+ruq_viva|Batch 24: 6 Jan, Shift 1|Batch 23: Day 2, Shift 1|Batch 22
+towel_clip|Batch 24: 6 Jan, Shift 1
+apple_core|Batch 24: 6 Jan, Shift 1|Batch 22
+pseudocyst|Batch 24: 6 Jan, Shift 1|Batch 22
+uc_xray|Batch 24: 6 Jan, Shift 1
+megacolon|Batch 23: Day 2, Shift 2
+breast_exam|Batch 24: 6 Jan, Shift 2
+suturing|Batch 24: 6 Jan, Shift 2|Batch 23: Day 1, Shift 2; Day 2, Shift 2|Batch 22
+dysphagia_hx|Batch 24: 6 Jan, Shift 2
+sdh|Batch 24: 6 Jan, Shift 2
+open_femur|Batch 24: 6 Jan, Shift 2
+humerus|Batch 24: 6 Jan, Shift 2
+langenbeck|Batch 24: 6 Jan, Shift 2|Batch 23: Day 1, Shift 2|Batch 22
+liver_spleen_exam|Batch 23: Day 1, Shift 1; Day 1, Shift 2; Day 2, Shift 2
+pr_bleed_viva|Batch 23: Day 1, Shift 1|Batch 22
+tension_trauma|Batch 23: Day 1, Shift 1|Batch 22
+vicryl|Batch 23: Day 1, Shift 1|Batch 22
+ercp|Batch 23: Day 1, Shift 1
+breast_ca|Batch 23: Day 1, Shift 1
+strangulated_hernia|Batch 23: Day 1, Shift 1|Batch 22
+liver_abscess|Batch 23: Day 1, Shift 2
+breast_cyst|Batch 23: Day 1, Shift 2|Batch 22
+morris|Batch 23: Day 1, Shift 2|Batch 22
+bladder_stone|Batch 23: Day 1, Shift 2|Batch 22
+toe_counsel|Batch 23: Day 2, Shift 1|Batch 22
+female_catheter|Batch 23: Day 2, Shift 1
+ett|Batch 23: Day 2, Shift 1
+gallstones_us|Batch 23: Day 2, Shift 1|Batch 22
+pressure_sore|Batch 23: Day 2, Shift 1|Batch 22
+mandible_facial|Batch 23: Day 2, Shift 1|Batch 22
+hydatid_lung|Batch 23: Day 2, Shift 1
+achalasia|Batch 23: Day 2, Shift 2|Batch 22
+mammogram|Batch 23: Day 2, Shift 2
+gowning|Batch 22
+cholecystitis|Batch 22
+dry_gangrene|Batch 22
+burn_airway|Batch 22
+volvulus|Batch 22
+cholangitis|Batch 22
+thyroglossal|Batch 22
+parotid|Batch 22
+hypovolaemic_shock|Batch 22
+puo|2020
+bronchiectasis|2020
+sinus_tachy|2020
+dyspnoea_hx|2020
+cn346|2020
+hypothyroid|2020
+iga_gn|2020
+asthma_acute|2020
+hepatitis_a|2020
+sle|2020
+chest_pain_hx|2020
+cld_counsel|2020
+megaloblastic|2020
+dka|2020
+pneumothorax_simple|2020
+diarrhoea_hx|2020
+hiv_counsel|2020
+sickle|2020
+meningitis|2020
+thalassaemia|2020
+cn7|2020
+parkinson|2020
+diabetic_nephropathy|2020
+aflutter|2020
+cannonball|2020
+cml|2020
+inferior_mi|2020

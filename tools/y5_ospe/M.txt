@@ -1,0 +1,955 @@
+@aplastic|Haematology|Bruises and breathlessness in a factory worker|U|
+>A 34-year-old man who works in a petrochemical factory has breathlessness, bruises on the arms and petechiae. CBC: Hb 6.5 g/dL, MCV 85 fL, WBC 2.0 x10⁹/L, platelets 15 x10⁹/L, reticulocytes 0.2%. The spleen is not palpable.
+R2|What abnormalities do you see in this CBC?|Pancytopenia: normocytic anaemia, leukopenia and thrombocytopenia, with a low reticulocyte count
+R1|What is the diagnosis?|Aplastic anaemia
+R2|Which investigations confirm it?|Peripheral smear, then bone marrow aspirate and trephine biopsy (gold standard): hypocellular, fatty marrow
+R2|What is the treatment?|Young with a matched sibling donor: bone marrow transplant. Others: antithymocyte globulin with ciclosporin (and eltrombopag), plus transfusion and infection control
+P2|Name four causes.|Idiopathic, benzene, drugs (chloramphenicol, carbamazepine, cytotoxics), radiation, viral hepatitis, parvovirus B19, HIV, Fanconi anaemia
+P1|Why should transfusions from family members be avoided?|They can sensitise the patient and increase the risk of graft rejection
+@myasthenia|Neurology|Drooping eyelids by the evening|U|
+>A 28-year-old woman has double vision, drooping eyelids and difficulty chewing that get worse by the evening and improve with rest. {Her eyes on looking up are shown.|Reflexes, sensation and pupils are normal.}
+R1|What is the diagnosis?|Myasthenia gravis
+R2|Which investigations will you do?|Acetylcholine receptor antibodies (then anti-MuSK), repetitive nerve stimulation or single fibre EMG, edrophonium (Tensilon) or ice pack test, CT chest
+R1|Name the drug used for symptoms.|Pyridostigmine
+R1|Which surgery helps, and why?|Thymectomy: most patients have thymic hyperplasia and 10 to 15% have a thymoma
+R2|How do you treat an acute exacerbation (myasthenic crisis)?|ICU with airway support and FVC monitoring, IV immunoglobulin or plasma exchange, steroids, treat the trigger
+P1|Name two drugs that make it worse.|Aminoglycosides, beta blockers, quinolones, macrolides, magnesium, neuromuscular blockers
+P1|How does Lambert-Eaton syndrome differ?|Power improves with repeated use, reflexes are reduced, linked with small cell lung cancer
+@heat_stroke|Environmental Medicine|Labourer collapses in July|U|
+>A labourer from Gilgit working outdoors in Karachi in July suddenly loses consciousness. His skin is hot and dry and his core temperature is 41.5 °C.
+R1|What is the diagnosis?|Heat stroke
+R2|Name four signs you would look for.|Confusion or delirium, convulsions, coma, dizziness and weakness, fast pulse, low blood pressure, fast breathing
+R3|Outline the management.|Airway, breathing, circulation. Move to a cool place, strip, cool fast (cold water immersion or evaporative cooling with fans and ice packs) to below 39 °C, IV fluids, monitor vitals and urine output, treat complications
+R2|Name four life-threatening complications.|Shock, ARDS, liver failure, rhabdomyolysis with acute kidney injury, DIC, cerebral oedema
+P1|How does it differ from heat exhaustion?|Heat stroke has a core temperature above 40 °C with CNS dysfunction
+P1|Why are paracetamol and aspirin not used?|The hypothalamic set point is normal, so antipyretics do not work and may harm the liver or clotting
+@tension_ptx|Pulmonology|Sudden breathlessness 1|U|
+>A 30-year-old man arrives in the emergency room with sudden severe breathlessness and low blood pressure. {His chest X-ray is shown.|The chest X-ray has a black right lung field without lung markings, a flat right diaphragm and a trachea pushed to the left.}
+R1|What is the diagnosis?|Tension pneumothorax
+R2|List three abnormal findings on the X-ray.|Dark lung field without markings, collapsed lung edge, mediastinum and trachea pushed to the opposite side, depressed hemidiaphragm
+R1|What do you hear on auscultation of the affected side?|Absent or greatly reduced breath sounds
+R2|What is the treatment?|Immediate needle decompression (2nd space midclavicular line, or 4th to 5th space just in front of the midaxillary line in adults), high-flow oxygen, then a chest tube with underwater seal
+R1|How is a recurrent pneumothorax prevented?|Pleurodesis (or VATS pleurectomy and bullectomy)
+P1|Should you wait for the X-ray in a shocked patient?|No. It is a clinical diagnosis: decompress first
+P1|Why does blood pressure fall?|High pleural pressure blocks venous return to the heart
+@svt|Cardiology|ECG 1: sudden palpitations|U|
+>A 26-year-old woman has sudden regular palpitations. BP is 118/74 mmHg. {Her ECG is shown.|The ECG has a regular narrow-complex rhythm at 180/min with no visible P waves.}
+R1|What is the diagnosis?|Supraventricular tachycardia
+R2|List the abnormal ECG findings.|Regular narrow QRS complexes, rate 140 to 220/min, P waves absent or hidden just after the QRS
+R2|Name three causes.|AV nodal re-entry, accessory pathway (WPW), caffeine, alcohol, stress, thyrotoxicosis, sympathomimetic drugs
+R3|What is the treatment?|Stable: vagal manoeuvres, then IV adenosine 6 mg, then 12 mg, then verapamil or beta blocker. Unstable: synchronised DC cardioversion
+R1|Name two life-threatening complications.|Shock or heart failure, cardiac arrest (rapid atrial fibrillation in WPW)
+P1|In which patients is adenosine avoided?|Asthma or severe bronchospasm
+P1|What is the cure for recurrent attacks?|Radiofrequency catheter ablation
+@pleural_eff|Pulmonology|Chest X-ray 1|U|
+>A 22-year-old man has fever, weight loss and left-sided chest pain for one month. Breath sounds and vocal resonance are reduced and the percussion note is stony dull. {His chest X-ray is shown.|The chest X-ray has a uniform white opacity at the left base with a curved upper edge.}
+R1|What is the diagnosis?|Pleural effusion
+R2|Describe the X-ray findings.|Homogeneous opacity at the lower zone, lost costophrenic angle, meniscus sign; trachea pushed away if large
+R2|Give two transudative and two exudative causes.|Transudate: heart failure, cirrhosis, nephrotic syndrome, hypothyroidism. Exudate: TB, pneumonia, malignancy, pulmonary embolism
+R2|Which tests find the cause?|Ultrasound-guided pleural tap: protein, LDH, glucose, pH, cytology, Gram stain, AFB, ADA; CT chest or pleural biopsy
+R2|What is the management?|Treat the cause, drain if symptomatic or infected, pleurodesis for recurrent malignant effusion
+P2|State Light's criteria for an exudate.|Any one: pleural to serum protein above 0.5, pleural to serum LDH above 0.6, pleural LDH above two thirds of the upper normal serum value
+P1|What is the likely cause in this patient in Pakistan?|Tuberculosis (lymphocytic exudate, high ADA)
+@stemi|Cardiology|ECG 2: crushing chest pain|U|
+>A 55-year-old smoker has crushing central chest pain for one hour that is not relieved by nitrates. {His ECG is shown.|The ECG has ST elevation in leads V1 to V4.}
+R1|What is the diagnosis?|ST elevation myocardial infarction (STEMI)
+R2|Which ECG changes define it?|ST elevation of 1 mm or more in two neighbouring limb leads, or 2 mm or more in two neighbouring chest leads, or new left bundle branch block
+R1|What is the definitive management in a tertiary care unit?|Primary percutaneous coronary intervention (PCI), within 120 minutes of diagnosis
+R2|What do you give at once?|Aspirin 300 mg with a second antiplatelet, nitrate if BP allows, IV morphine for pain, oxygen only if saturation is low, anticoagulant; ECG monitoring
+R1|What is the alternative when PCI is not available?|Thrombolysis within 12 hours (streptokinase, alteplase, tenecteplase)
+R2|Name four risk factors.|Smoking, hypertension, diabetes, high cholesterol, male sex, age, obesity, family history
+R1|Which blood tests confirm heart muscle damage?|Troponin I or T, CK-MB
+PM4|Match the wall with its leads.|Anterior=V1 to V4;Lateral=I, aVL, V5 and V6;Inferior=II, III and aVF;Posterior=ST depression in V1 to V3 with tall R
+P1|Name two absolute contraindications to thrombolysis.|Previous intracranial bleed, recent ischaemic stroke, active bleeding, aortic dissection
+@inferior_mi|Cardiology|ECG 3: chest pain with a slow pulse|U|
+>A 60-year-old man has chest pain, sweating and vomiting. Pulse is 48/min. {His ECG is shown.|The ECG has ST elevation in leads II, III and aVF.}
+R1|What is the diagnosis?|Inferior wall myocardial infarction
+R1|Which leads show it?|II, III and aVF
+P1|Which artery is usually blocked?|Right coronary artery
+P1|Why is the pulse slow?|The right coronary artery supplies the AV node, and vagal tone is raised
+P2|Which extra leads do you record, and why?|Right-sided leads (V4R), to find right ventricular infarction
+P1|Which drug is avoided in right ventricular infarction?|Nitrates (they drop the preload and blood pressure)
+P2|Name four complications of MI.|Arrhythmias, heart failure, cardiogenic shock, papillary muscle rupture, septal or free wall rupture, pericarditis, aneurysm
+@ra_hands|Rheumatology|Painful stiff hands|U|
+>A 45-year-old woman has painful swollen small joints of both hands for one year, stiff for more than an hour each morning. {Her hands are shown.|She has ulnar deviation of the fingers and swelling of the MCP joints.}
+R1|What is the most likely diagnosis?|Rheumatoid arthritis
+R2|Which tests support it?|Rheumatoid factor, anti-CCP (most specific), ESR and CRP, X-rays of hands and feet
+R2|Name three hand deformities.|Ulnar deviation at the MCP joints, swan neck, boutonnière, Z thumb
+R3|Name six extra-articular manifestations.|Rheumatoid nodules, episcleritis or scleritis, pleural effusion, lung fibrosis, pericarditis, vasculitis, peripheral neuropathy, Felty syndrome, amyloidosis
+R2|What is the treatment?|Early DMARD: methotrexate (with folic acid), short-term steroid and NSAID for symptoms, then biologics such as anti-TNF
+P1|Which joints of the hand are usually spared?|Distal interphalangeal joints
+P1|What must be checked before methotrexate?|CBC, liver and kidney function, chest X-ray, and pregnancy excluded
+@gcs|Neurology|Unconscious man at the roadside|U|
+>A man is found unconscious at the roadside after a traffic accident and is brought in by ambulance.
+R1|What are the components of the Glasgow Coma Scale?|Eye opening (4), verbal response (5), motor response (6)
+R2|What is the first management?|ATLS primary survey: airway with cervical spine control, breathing, circulation, disability, exposure; intubate if GCS is 8 or less; IV access
+R1|What comes next?|Secondary survey, CT head, blood tests including glucose, then treatment of what is found
+R1|Which brainstem reflexes do you check?|Pupillary light reflex (direct and consensual), corneal, oculocephalic, gag
+R2|What does conjugate gaze deviation mean?|A lesion in the frontal lobe on the side the eyes look towards, or in the pons on the opposite side
+PM4|Match the response with its motor score.|Localises to pain=5;Withdraws from pain=4;Abnormal flexion=3;Extension=2
+P1|What are the lowest and highest scores?|3 and 15
+@lft_obstructive|Hepatology|Liver function report 1|U|
+>A 58-year-old man has jaundice, dark urine and itching. Report: total bilirubin 9.8 mg/dL (direct 7.9), ALP 720 U/L, GGT 410 U/L, ALT 88 U/L, AST 76 U/L, INR 1.7, albumin and total protein normal.
+R2|What are the findings?|Raised mainly direct bilirubin with very high ALP and GGT, ALT and AST only mildly raised, prolonged INR
+R1|What type of jaundice is this?|Obstructive (cholestatic) jaundice
+R2|Give four causes.|Common bile duct stone, carcinoma of the head of pancreas, cholangiocarcinoma, stricture, primary biliary or sclerosing cholangitis, drugs
+R2|Which investigations come next?|Ultrasound first, then MRCP or CT; ERCP when treatment is needed
+R2|What is the management?|Fluids and nutrition, vitamin K for the raised INR, pain relief, cholestyramine for itching, antibiotics if cholangitis, relieve the obstruction
+P1|Why is the INR raised with a normal albumin?|Bile is not reaching the gut, so vitamin K is not absorbed
+P1|How is this proved at the bedside?|INR corrects after parenteral vitamin K
+@bells|Neurology|One-sided facial weakness|U|
+>A 32-year-old man woke up unable to close his right eye, with the mouth pulled to the left. {His face is shown.|He cannot wrinkle the right side of his forehead.}
+R1|What is the diagnosis?|Bell palsy (idiopathic lower motor neuron facial palsy)
+R2|How does an upper motor neuron lesion differ from a lower one?|Upper: forehead is spared because it has supply from both cortices, opposite side of the face. Lower: the whole half of the face is weak, same side as the lesion
+R1|Where is the facial nerve nucleus?|Lower pons
+R2|What is the treatment?|Prednisolone within 72 hours (with aciclovir if severe), artificial tears, tape the eye shut at night
+R2|Name three complications.|Corneal ulcer from exposure, incomplete recovery, synkinesis, crocodile tears, contracture
+R2|Name three other causes of facial palsy.|Ramsay Hunt syndrome, stroke, parotid tumour, acoustic neuroma, otitis media, sarcoidosis, Lyme disease
+P1|What suggests Ramsay Hunt syndrome?|Vesicles in the ear canal with ear pain
+@pulm_tb|Pulmonology|Chest X-ray 2|U|
+>A 28-year-old man has low-grade fever, night sweats, productive cough and one episode of haemoptysis. {His chest X-ray is shown.|The chest X-ray has upper lobe infiltrates with a cavity.}
+R1|What is the diagnosis?|Pulmonary tuberculosis
+R2|What are the X-ray findings?|Upper lobe infiltrates with cavitation; there may be fibrosis, calcification, hilar nodes or an effusion
+R2|Name three differential diagnoses.|Bacterial pneumonia or lung abscess, lung cancer, aspergillosis, sarcoidosis
+R2|Which investigations confirm it?|Sputum GeneXpert MTB/RIF, sputum smear for AFB, sputum culture (gold standard)
+R2|What is the treatment regimen?|2 months of rifampicin, isoniazid, pyrazinamide and ethambutol, then 4 months of rifampicin and isoniazid
+R2|Name three complications.|Massive haemoptysis, aspergilloma, bronchiectasis, cor pulmonale, empyema, spread to other organs
+PM4|Match the drug with its side effect.|Isoniazid=Peripheral neuropathy;Rifampicin=Orange urine;Pyrazinamide=High uric acid;Ethambutol=Optic neuritis
+P1|What is given with isoniazid?|Pyridoxine (vitamin B6)
+@av1|Cardiology|ECG 4: routine check|U|
+>A 50-year-old man on a beta blocker feels well. {His ECG is shown.|On the ECG the PR interval is constant at 0.28 seconds and every P wave is followed by a QRS.}
+R1|What is the diagnosis?|First-degree AV block
+R2|What are the ECG findings?|PR interval longer than 0.20 seconds, constant, with a QRS after every P wave (no dropped beat)
+R2|Name four causes.|AV nodal disease, high vagal tone (athletes), inferior MI, electrolyte disturbance, beta blockers, digoxin, rheumatic carditis
+R2|What are the types of AV block?|First degree; second degree Mobitz I (Wenckebach) and Mobitz II; third degree (complete)
+R1|What is the management?|None if there are no symptoms: review the drugs and correct the cause
+PM3|Match the block with its ECG.|Mobitz I=PR lengthens until a beat is dropped;Mobitz II=Constant PR with sudden dropped beats;Third degree=P waves and QRS unrelated
+P1|Which types need a pacemaker even without symptoms?|Mobitz II and third-degree block
+@uti_report|Nephrology|Urine report|U|
+>A 26-year-old woman has burning urine, frequency and lower abdominal pain. Urine: cloudy, leucocyte esterase positive, nitrite positive, pus cells 40 to 50/hpf, red cells 5 to 8/hpf, bacteria many, no casts.
+R2|What are the abnormal findings?|Pyuria, bacteriuria, positive nitrite and leucocyte esterase, microscopic haematuria
+R1|What is the diagnosis?|Lower urinary tract infection (acute cystitis)
+R1|What is the commonest organism?|Escherichia coli
+R2|Name three complications.|Pyelonephritis, renal abscess, urosepsis, recurrent infection, preterm labour in pregnancy
+R2|Which further investigations are needed?|Urine culture and sensitivity, blood glucose, creatinine, ultrasound if recurrent, male or complicated
+P1|What is the treatment?|Nitrofurantoin 5 days or fosfomycin single dose, with fluids; adjust to culture
+P1|Which finding would suggest pyelonephritis?|Fever with loin tenderness, and white cell casts
+P1|What does a positive nitrite test show?|Gram-negative bacteria that change nitrate to nitrite
+@gtcs|Neurology|Convulsing patient|U|
+>A 22-year-old man has had a generalised tonic-clonic seizure for six minutes and is unconscious.
+R3|What is your immediate management?|Airway in the recovery position, oxygen, IV access, check glucose, IV lorazepam 4 mg (or diazepam 10 mg), repeat once after 5 to 10 minutes
+R1|Name a short-acting drug that stops the seizure.|Lorazepam, midazolam or diazepam
+R2|Name four side effects of sodium valproate.|Weight gain, hair loss, tremor, liver failure, pancreatitis, low platelets, birth defects
+R2|Name four factors that trigger seizures.|Missed drugs, lack of sleep, alcohol withdrawal, fever or infection, low glucose or sodium, flashing lights
+P1|What is this called once it passes 5 minutes?|Status epilepticus
+P2|Which drugs come next if benzodiazepines fail?|IV levetiracetam, valproate or phenytoin (fosphenytoin), then anaesthesia in ICU
+P1|Name one safer antiepileptic for a woman planning pregnancy.|Lamotrigine or levetiracetam
+@afib|Cardiology|ECG 5: irregular pulse|U|
+>A 48-year-old woman with mitral stenosis has palpitations and an irregularly irregular pulse. {Her ECG is shown.|The ECG has no P waves and uneven RR intervals.}
+R1|What is the diagnosis?|Atrial fibrillation
+R2|Give two abnormal findings on the ECG.|Absent P waves (fibrillating baseline) and irregularly irregular RR intervals
+R3|What is the treatment?|Unstable: immediate synchronised cardioversion. Stable: rate control with beta blocker, diltiazem or digoxin, rhythm control in selected patients, and anticoagulation
+R2|Name three complications.|Stroke and systemic embolism, heart failure, tachycardia-induced cardiomyopathy
+R2|Name four causes.|Mitral valve disease, ischaemic heart disease, hypertension, thyrotoxicosis, alcohol, sepsis, pulmonary embolism
+P1|Which anticoagulant is used in moderate to severe mitral stenosis?|Warfarin (INR 2 to 3)
+P1|Which score guides anticoagulation in non-valvular AF?|CHA₂DS₂-VASc (or CHA₂DS₂-VA)
+@jaundice_inr|Hepatology|Yellow sclera and itching|U|
+>An elderly man has yellow sclera and itching for three weeks. INR is 3.2. {His eyes are shown.|}
+R1|What is the clinical sign?|Jaundice (icterus)
+R1|At what bilirubin does it become visible?|About 2.5 to 3 mg/dL
+R2|Which investigations do you order?|LFTs with fractionated bilirubin, PT/INR, CBC with film and reticulocytes, viral markers, ultrasound abdomen, then CT or MRCP
+R2|Name four causes.|Haemolytic anaemia, viral hepatitis, cirrhosis, bile duct stone, cholangitis, pancreatic cancer
+R1|Why is the INR raised?|The damaged liver makes less clotting factor, or vitamin K is not absorbed in cholestasis
+P1|Which sign on examination suggests a malignant obstruction?|Palpable non-tender gallbladder (Courvoisier sign)
+PM3|Match the jaundice with its urine.|Haemolytic=Urobilinogen high, no bilirubin;Hepatocellular=Bilirubin and urobilinogen present;Obstructive=Bilirubin present, no urobilinogen
+@stroke_mca|Neurology|Sudden right-sided weakness|U|
+>A 65-year-old hypertensive man suddenly has weakness of the right arm and leg with a deviated mouth and loss of speech. {His CT brain is shown.|CT shows a low-density area in the left frontal, temporal and parietal lobes.}
+R1|What is the diagnosis?|Acute ischaemic stroke
+R1|Which artery is involved?|Left middle cerebral artery
+R2|What other features may he have?|Sensory loss of the face and arm, homonymous hemianopia, aphasia (dominant side) or neglect (non-dominant side)
+R2|Which other investigations are needed?|Glucose, non-contrast CT first, diffusion MRI (most sensitive early), carotid Doppler or CT angiography, ECG, echo, lipids
+R3|What is the management in the first 4 hours?|ABC, glucose, CT to exclude a bleed, IV alteplase within 4.5 hours if no contraindication, thrombectomy for a large vessel block, aspirin once a bleed is excluded (24 hours after alteplase), nil by mouth until swallowing is tested
+R2|Name three short-term complications.|Cerebral oedema, haemorrhagic change, aspiration pneumonia, seizures, DVT, pressure sores
+P1|Up to what blood pressure is left alone without thrombolysis?|220/120 mmHg
+P1|Which operation prevents another stroke in severe carotid stenosis?|Carotid endarterectomy
+@gbs|Neurology|Weak legs after diarrhoea|U|
+>A 30-year-old man had diarrhoea ten days ago. He now has weakness of all four limbs that started in the legs. Power is 2/5 in the legs and 3/5 in the arms, with absent reflexes and no sensory level.
+R1|What is the diagnosis?|Guillain-Barré syndrome
+R2|Which investigations support it?|CSF: high protein with normal cells; nerve conduction studies: demyelination; stool culture for Campylobacter
+R2|Name two other diagnoses.|Hypokalaemic paralysis, transverse myelitis, myasthenia gravis, botulism, poliomyelitis
+R2|What is the treatment?|IV immunoglobulin or plasma exchange, DVT prevention, monitoring; steroids do not help
+R1|What is the most dreaded complication?|Respiratory failure from respiratory muscle weakness
+P1|Which bedside test must be repeated?|Forced vital capacity (intubate if below 15 to 20 mL/kg)
+P1|What is the Miller Fisher variant?|Ophthalmoplegia, ataxia and areflexia, with anti-GQ1b antibodies
+@bronchiectasis|Pulmonology|Chest imaging 3|U|
+>A 35-year-old man was treated for TB. He now coughs up about a cup of foul sputum every day. {His imaging is shown.|The chest X-ray has tram-track lines and ring shadows.}
+R1|What is the diagnosis?|Bronchiectasis
+R2|What are the imaging findings?|Tram-track lines and ring shadows; on CT, dilated bronchi wider than the vessel beside them (signet ring sign) with thick walls
+R1|What is the best confirmatory test?|High-resolution CT of the chest
+R1|Name two other investigations.|Sputum culture, spirometry; in the young, sweat chloride and immunoglobulins
+R2|What is the treatment?|Chest physiotherapy and postural drainage, antibiotics for infections, bronchodilators, vaccines, surgery for localised disease
+R2|Name three complications.|Recurrent pneumonia, haemoptysis, empyema, brain abscess, amyloidosis, cor pulmonale
+P2|Name four causes.|TB, measles or pertussis in childhood, cystic fibrosis, Kartagener syndrome, ABPA, foreign body, low immunoglobulins
+@sinus_tachy|Cardiology|ECG 6: weight loss and heat intolerance|U|
+>A 34-year-old woman has weight loss, heat intolerance, tremor and palpitations. {Her ECG is shown.|The ECG has a regular rhythm at 130/min with a normal P wave before each QRS.}
+R1|What is the ECG diagnosis?|Sinus tachycardia
+R1|What are the ECG findings?|Rate above 100/min, regular, with a normal P wave before every QRS
+R1|What is the cause here?|Thyrotoxicosis (hyperthyroidism)
+R2|How do you manage it?|Beta blocker (propranolol) for symptoms, carbimazole or propylthiouracil, then radioiodine or surgery if needed
+R2|Name four other causes of this ECG.|Fever, anaemia, anxiety, pain, hypovolaemia, heart failure, pulmonary embolism, beta agonists
+P1|Which blood tests confirm the cause?|Low TSH with high free T4 and T3; TSH receptor antibodies
+@hypothyroid|Endocrinology|Tired woman with dry skin|U|
+>A 45-year-old woman has tiredness, weight gain, constipation, cold intolerance and dry skin for 12 months. Pulse is 54/min.
+R1|What is the diagnosis?|Hypothyroidism
+R2|Which investigations confirm it, and what do they show?|High TSH and low free T4; anti-TPO antibodies; cholesterol and CK may be high
+R1|What is the treatment?|Levothyroxine for life, 1.6 micrograms/kg/day
+P1|How does the starting dose change in the elderly or in heart disease?|Start low, 25 micrograms daily, and increase slowly
+P1|What is the commonest cause where iodine is adequate?|Hashimoto thyroiditis
+P1|What is the reflex sign?|Delayed relaxation of the ankle jerk
+R2|What is the emergency, and how is it treated?|Myxoedema coma: IV levothyroxine or liothyronine, IV hydrocortisone first, slow warming, treat the trigger
+P1|How is treatment monitored?|TSH 6 to 8 weeks after each dose change
+@iga_gn|Nephrology|Dark urine two days after a sore throat|U|
+>A 20-year-old man passes cola-coloured urine two days after a sore throat. He had a similar episode last year. BP is 145/92 mmHg. {The immunofluorescence of his renal biopsy is shown.|}
+R1|What is the diagnosis?|IgA nephropathy (Berger disease)
+R2|Which investigations do you order?|Urine for red cell casts and protein, creatinine, serum IgA, complement C3 and C4 (normal), renal biopsy
+R1|What does the biopsy show?|Mesangial proliferation with IgA deposits in the mesangium
+R2|What is the treatment?|ACE inhibitor or ARB for blood pressure and protein loss; steroids in selected high-risk patients
+P2|How does it differ from post-streptococcal glomerulonephritis?|IgA: 1 to 3 days after infection, normal C3. Post-streptococcal: 1 to 3 weeks after, low C3
+P1|Which systemic disease has the same deposits?|Henoch-Schönlein purpura (IgA vasculitis)
+@asthma_acute|Pulmonology|Wheeze at night|UO|
+>A 19-year-old woman has cough, wheeze and chest tightness at night and in cold weather. Today she cannot complete a sentence; pulse is 124/min and SpO₂ is 91%.
+R1|What is the diagnosis?|Acute severe asthma
+R2|How is asthma confirmed when she is stable?|Spirometry with reversibility: FEV1 rises by 12% and 200 mL after a bronchodilator; peak flow variation; methacholine challenge
+R3|How do you treat the attack?|Oxygen to 94 to 98%, nebulised salbutamol with ipratropium, prednisolone or IV hydrocortisone, IV magnesium sulphate if poor response, ICU if tiring
+R2|Name four features of a severe attack.|Cannot complete a sentence, respiratory rate 25 or more, pulse 110 or more, peak flow 33 to 50% of best
+R2|Name four triggers.|Viral infection, dust mite, pollen, cold air, exercise, smoke, aspirin or NSAIDs, beta blockers
+P2|Name three life-threatening signs.|Silent chest, cyanosis, SpO₂ below 92%, peak flow below 33%, confusion, exhaustion, normal or high PaCO₂
+R1|What is the first-line long-term treatment?|Inhaled corticosteroid (with formoterol as needed)
+R1|Name two complications.|Pneumothorax, respiratory failure
+@hepatitis_a|Hepatology|Jaundice in a hostel student|U|
+>A 19-year-old hostel resident has fever, nausea, mild jaundice and a tender enlarged liver. Report: bilirubin 5.2 mg/dL, ALT 1,850 U/L, AST 1,420 U/L, ALP 160 U/L, INR 1.1.
+R1|What is the definitive diagnosis?|Acute viral hepatitis, most likely hepatitis A
+R1|How is it transmitted?|Faeco-oral, by contaminated food and water
+R1|Which test confirms it?|Anti-HAV IgM
+R1|What does anti-HAV IgG show?|Past infection or vaccination, with lifelong immunity
+R2|What is the vaccination schedule?|Two IM doses 6 to 12 months apart, from 1 year of age (0.5 mL for children, 1 mL for adults)
+P2|What is the management?|Supportive: rest, fluids, no alcohol, avoid paracetamol excess, hand washing; it does not become chronic
+P1|Which blood test best warns of liver failure?|Rising PT/INR
+P1|Which hepatitis is dangerous in pregnancy?|Hepatitis E
+@sle|Rheumatology|Facial rash with joint pain|U|
+>A 24-year-old woman has joint pain, mouth ulcers, hair loss and a rash that worsens in the sun. {Her face is shown.|The rash is red, over both cheeks and the bridge of the nose, and spares the nasolabial folds.}
+R1|What is the rash called?|Malar (butterfly) rash
+R1|What is the diagnosis?|Systemic lupus erythematosus
+R3|Name five investigations and what they show.|CBC (low cells), ESR raised with normal CRP, urine protein and casts, ANA (sensitive), anti-dsDNA and anti-Smith (specific), low C3 and C4
+R3|What is the treatment?|Sun protection, NSAIDs, hydroxychloroquine for all, steroids for flares, mycophenolate or cyclophosphamide for lupus nephritis, belimumab
+P1|Which antibody follows disease activity?|Anti-dsDNA
+P1|What must be checked yearly on hydroxychloroquine?|The eyes, for retinal toxicity (yearly after 5 years)
+P1|Which antibodies cause drug-induced lupus?|Anti-histone
+@sle_aps|Rheumatology|Swollen leg after two miscarriages|U|
+>A 21-year-old woman has a swollen painful left leg for seven days and two previous miscarriages. She has painless mouth ulcers and a scarring rash on the cheek. ANA is positive and platelets are 90 x10⁹/L.
+R1|What is the diagnosis?|SLE with antiphospholipid syndrome (and a deep vein thrombosis)
+R2|Which investigations confirm it?|Anticardiolipin, anti-beta-2 glycoprotein I and lupus anticoagulant, positive twice 12 weeks apart; Doppler ultrasound of the leg
+R1|What is the effect on the APTT?|Prolonged, and not corrected by mixing with normal plasma
+R1|Which net-like skin rash is linked with it?|Livedo reticularis
+P1|How is the thrombosis treated?|Heparin, then lifelong warfarin (INR 2 to 3)
+P1|How is the next pregnancy managed?|Low-dose aspirin with low molecular weight heparin
+@pneumonia|Pulmonology|Chest X-ray 4|U|
+>A 30-year-old man has high fever with chills for three days, rusty sputum and chest pain on breathing in. Bronchial breathing and increased vocal resonance are present. {His chest X-ray is shown.|The chest X-ray has a lobar opacity with an air bronchogram.}
+R1|What is the radiological finding?|Consolidation (opacity with air bronchogram)
+R1|What is the diagnosis?|Community-acquired pneumonia
+R2|Name four causative organisms.|Streptococcus pneumoniae (commonest), Haemophilus influenzae, Staphylococcus aureus, Klebsiella, Mycoplasma, Legionella, Chlamydophila, influenza virus
+R2|Which investigations do you order?|Chest X-ray, CBC, CRP, urea and electrolytes, sputum and blood cultures, pulse oximetry or ABG
+R2|How is severity scored?|CURB-65: Confusion, Urea above 7 mmol/L, Respiratory rate 30 or more, BP below 90 systolic or 60 or below diastolic, age 65 or more
+R2|What is the treatment?|Oxygen, fluids, amoxicillin (mild) or ceftriaxone with a macrolide (severe)
+R2|Name three complications.|Parapneumonic effusion, empyema, lung abscess, sepsis, respiratory failure, DVT
+P1|What CURB-65 score needs admission?|2 or more (3 or more is severe)
+@megaloblastic|Haematology|Pallor with a lemon tinge|U|
+>A 55-year-old strict vegetarian has tiredness and tingling feet. Hb is 7.8 g/dL, WBC 3.6 x10⁹/L, platelets 120 x10⁹/L, MCV 120 fL. {The blood film is shown.|}
+R1|What is the diagnosis?|Megaloblastic anaemia (vitamin B12 deficiency)
+R1|What is typical on the blood film?|Hypersegmented neutrophils (6 or more lobes) with oval macrocytes
+R2|Which tests confirm the cause?|Serum B12 and folate, raised methylmalonic acid (B12 only) and homocysteine, intrinsic factor antibodies
+R2|Name three causes.|Vegan diet, pernicious anaemia, gastrectomy, ileal disease or resection, metformin, methotrexate or pregnancy (folate)
+R1|Which parasite causes it?|Fish tapeworm (Diphyllobothrium latum)
+R2|What is the treatment?|Hydroxocobalamin 1 mg IM, several doses and then every 3 months; oral folic acid 5 mg for folate deficiency
+P1|Why must B12 be given before folic acid?|Folic acid alone can bring on or worsen subacute combined degeneration of the cord
+P1|What must be watched in the first days of treatment?|Potassium (it can fall)
+@dka|Endocrinology|Vomiting student with deep breathing|U|
+>A 17-year-old student has breathlessness, abdominal pain and vomiting for one day. The chest is clear. Blood glucose is 445 mg/dL and pH is 7.12.
+R1|What is the diagnosis?|Diabetic ketoacidosis
+R2|Name three other investigations needed.|Blood or urine ketones, ABG or venous gas, electrolytes and creatinine, CBC, cultures, ECG
+R3|What are the steps of management?|IV 0.9% saline, IV insulin 0.1 units/kg/hour, potassium replacement, treat the cause, add dextrose when glucose is about 250 mg/dL
+R2|Name three triggers.|Missed insulin, infection, new type 1 diabetes, MI, pancreatitis, steroids
+P1|What is the breathing pattern?|Kussmaul breathing (deep and fast)
+P1|What must be checked before insulin is started?|Potassium: replace first if below 3.3 to 3.5 mmol/L
+P1|When has DKA resolved?|pH above 7.3, bicarbonate 15 or more and ketones below 0.6 mmol/L
+P1|What is the main danger in children?|Cerebral oedema
+@pneumothorax_simple|Pulmonology|Sudden breathlessness 2|U|
+>A tall 24-year-old man has sudden left chest pain and mild breathlessness. BP is 122/78 mmHg. {His chest X-ray is shown.|The chest X-ray has a visible lung edge on the left with no lung markings beyond it; the trachea is central.}
+R1|What is the diagnosis?|Spontaneous pneumothorax
+R2|Which findings support it?|Visible visceral pleural line, no lung markings beyond it, dark area at the periphery, collapsed lung
+R2|Name four causes.|Ruptured subpleural bleb, COPD, TB, asthma, Marfan syndrome, trauma, mechanical ventilation
+R2|What are the treatment options?|Observation with oxygen if small and well, needle aspiration, chest tube with underwater seal, surgery or pleurodesis if recurrent
+P1|What is the percussion note?|Hyper-resonant
+P2|What advice do you give at discharge?|Stop smoking, no flying until the X-ray is clear, no scuba diving, return if breathless
+@sickle|Haematology|Bone pain in a young man|U|
+>A 19-year-old man has severe bone pain, jaundice and leg ulcers. His parents are cousins. {His blood film is shown.|The film has crescent-shaped red cells.}
+R1|What is the diagnosis?|Sickle cell disease
+R1|What is the genetic defect?|Valine replaces glutamic acid at position 6 of the beta-globin chain (autosomal recessive)
+R2|Which tests confirm it?|Blood film, sickling (solubility) test, haemoglobin electrophoresis or HPLC showing HbS
+R2|How do you treat a painful crisis?|Strong analgesia, IV fluids, oxygen if hypoxic, warmth, antibiotics if infected, transfusion for severe anaemia or chest syndrome
+P1|Which drug reduces crises, and how?|Hydroxyurea (hydroxycarbamide), by raising HbF
+P2|Name four complications.|Acute chest syndrome, stroke, avascular necrosis, splenic infarction, Salmonella osteomyelitis, priapism, gallstones
+P1|Which vaccines matter most?|Pneumococcal, meningococcal and Haemophilus influenzae b
+@meningitis|Infectious Diseases|Fever, headache and a stiff neck|U|
+>A 21-year-old student has a short history of severe headache, high fever, photophobia and drowsiness. The neck is stiff and there is a petechial rash on the trunk.
+R1|What is the diagnosis?|Acute bacterial (pyogenic) meningitis
+R2|Name three signs of meningeal irritation.|Neck stiffness, Kernig sign, Brudzinski sign
+R2|Which two investigations prove it?|Blood culture and lumbar puncture (CT head first if there is reduced consciousness, focal signs, seizures or papilloedema)
+R3|What is the treatment?|Do not delay: IV ceftriaxone 2 g 12-hourly with vancomycin, dexamethasone before or with the first dose; add ampicillin over 50 years or if immunosuppressed
+R2|Name four complications.|Deafness, cerebral oedema, hydrocephalus, seizures, low sodium, septic shock
+PM3|Match the CSF.|Bacterial=High neutrophils, very low glucose, high protein;Viral=High lymphocytes, normal glucose;Tuberculous=High lymphocytes, low glucose, very high protein
+P1|What does the rash suggest?|Neisseria meningitidis
+P1|What is given to close contacts?|Ciprofloxacin single dose or rifampicin
+@thalassaemia|Haematology|Pale child with a large spleen|UO|
+>A 6-year-old needs a blood transfusion every month. The face has prominent cheek bones and the spleen is large. {The skull X-ray is shown.|}
+R1|What is the diagnosis?|Beta-thalassaemia major
+R2|Which investigations support it?|CBC (low MCV), film with target cells, Hb electrophoresis (raised HbF, little or no HbA), high ferritin
+R1|What is the skull X-ray sign?|Hair-on-end appearance
+R2|What is the treatment?|Regular transfusion, iron chelation, folic acid, splenectomy if needed, stem cell transplant (the only established cure)
+P1|Name two iron chelators.|Desferrioxamine, deferasirox, deferiprone
+R2|What do you tell the parents about the next pregnancy?|Each child has a 25% chance if both are carriers; offer carrier testing and chorionic villus sampling at 10 to 12 weeks
+P2|Name three effects of iron overload.|Cardiomyopathy, cirrhosis, diabetes, hypothyroidism, delayed puberty
+@parkinson|Neurology|Slow walk with a tremor|U|
+>A 68-year-old man has a tremor of the right hand at rest, slow movement, small handwriting and a face with little expression.
+R1|What is the diagnosis?|Parkinson disease
+R2|What are the main signs?|Bradykinesia, resting (pill-rolling) tremor, rigidity (lead pipe or cogwheel), postural instability
+R1|What is the pathology?|Loss of dopamine neurons in the substantia nigra, with Lewy bodies
+R2|Which drugs are used?|Levodopa with carbidopa, dopamine agonists, MAO-B inhibitors, COMT inhibitors
+P1|Why is carbidopa added?|It blocks breakdown of levodopa outside the brain, so more reaches the brain with less nausea
+P1|Name two drugs that cause parkinsonism.|Haloperidol, metoclopramide, prochlorperazine
+P1|Describe the gait.|Short shuffling steps, stooped, reduced arm swing, difficulty starting and turning
+@diabetic_nephropathy|Nephrology|Swollen feet in a diabetic|U|
+>A 52-year-old man with diabetes for 15 years has swollen feet and frothy urine. BP is 160/95 mmHg, albumin 2.2 g/dL, 24-hour urine protein 5.4 g and cholesterol 310 mg/dL.
+R1|What is the diagnosis?|Nephrotic syndrome due to diabetic nephropathy
+R2|What defines nephrotic syndrome?|Urine protein above 3.5 g/day, low albumin, oedema, with high lipids
+R1|What is the earliest sign of diabetic nephropathy?|Albuminuria (ACR 30 to 300 mg/g)
+R2|What is the treatment?|Good glucose and BP control, ACE inhibitor or ARB, SGLT2 inhibitor, statin, low salt, diuretic
+P1|What is the typical biopsy finding?|Nodular glomerulosclerosis (Kimmelstiel-Wilson lesion)
+P2|Name three complications of nephrotic syndrome.|Venous thrombosis, infection, acute kidney injury, high cholesterol
+P1|Which other organ should be checked?|The eyes, for retinopathy
+@aflutter|Cardiology|ECG 7: regular fast pulse|U|
+>A 62-year-old man with COPD has palpitations with a pulse of 150/min. {His ECG is shown.|The ECG has saw-tooth waves at 300/min in the inferior leads with 2:1 conduction.}
+R1|What is the diagnosis?|Atrial flutter
+R1|What is the characteristic ECG finding?|Saw-tooth flutter waves, best seen in II, III and aVF
+R1|What is the mechanism?|A re-entry circuit in the right atrium, around the tricuspid valve
+R2|What is the treatment?|Unstable: synchronised cardioversion. Stable: rate control with beta blocker, diltiazem or verapamil, and anticoagulation
+P1|What is the usual atrial rate?|About 300/min
+P1|What is the definitive cure?|Catheter ablation of the cavotricuspid isthmus
+@cannonball|Medical Oncology|Chest X-ray 5|U|
+>A 70-year-old smoker has severe chest pain, weight loss and heavy haemoptysis. {His chest X-ray is shown.|The chest X-ray has many large round opacities in both lungs.}
+R1|What is the X-ray finding?|Cannonball (multiple round) opacities in both lungs
+R1|What is the diagnosis?|Pulmonary metastases
+P2|Name four primary tumours that cause it.|Renal cell carcinoma, choriocarcinoma, testicular, colorectal, breast, thyroid, sarcoma
+P2|Which investigations do you order?|CT chest, abdomen and pelvis, tissue biopsy, tumour markers, search for the primary
+P1|What are three other causes of multiple round opacities?|Hydatid cysts, lung abscesses (septic emboli), rheumatoid nodules, granulomatosis with polyangiitis
+P1|How is the patient managed?|By an oncology team: systemic treatment according to the primary, with palliative care
+@cml|Haematology|High white cell count|U|
+>A 45-year-old woman has tiredness, night sweats and a massive spleen. WBC is 145 x10⁹/L with all stages of granulocytes, basophils raised, blasts 2%, Hb 8.5 g/dL. {Her blood film is shown.|}
+R1|What is the diagnosis?|Chronic myeloid leukaemia
+R2|Name three abnormalities in the report.|Very high WBC with a full range of granulocytes, basophilia, anaemia, few blasts
+R2|Which genetic change causes it?|Philadelphia chromosome t(9;22), BCR-ABL1 fusion
+R1|Which test confirms it?|BCR-ABL1 by PCR or FISH (with bone marrow and cytogenetics)
+R2|What are the treatment options?|Tyrosine kinase inhibitor (imatinib, dasatinib, nilotinib); stem cell transplant if resistant or in blast phase
+P1|What are the phases?|Chronic, accelerated and blast phase
+P1|How is the leucocyte alkaline phosphatase score helpful?|It is low in CML and high in a leukaemoid reaction
+@bradycardia|Cardiology|ECG 8: slow pulse|U|
+>A 58-year-old man on atenolol feels faint. {His ECG is shown.|The ECG has a normal P wave before each QRS at a regular rate of 38/min.}
+R1|What is the rhythm?|Sinus bradycardia (regular, normal P waves, rate below 60/min)
+R1|How do you calculate the rate?|300 divided by the number of large squares between two R waves
+R2|Name four causes.|Athletes, beta blockers, verapamil or diltiazem, amiodarone, hypothyroidism, hypothermia, raised intracranial pressure, inferior MI
+R2|What is the management?|No symptoms: none. Symptoms: stop the drug, IV atropine 500 micrograms to 1 mg, repeat; then pacing
+P1|What is given in beta blocker overdose?|Glucagon
+@vfib|Cardiology|ECG 9: collapse on the ward|U|
+>A 57-year-old man collapses on the ward two hours after an MI. There is no pulse. {The monitor strip is shown.|The monitor has a chaotic wavy line with no QRS complexes.}
+R1|What is the rhythm?|Ventricular fibrillation
+R1|What is the rate?|Cannot be measured: there are no organised complexes
+R2|What do you do first?|Call for help, start CPR 30:2, and give an unsynchronised shock as soon as possible
+R1|What is the commonest cause?|Ischaemic heart disease
+P2|Which drugs are given after the third shock?|Adrenaline 1 mg (then every 3 to 5 minutes) and amiodarone 300 mg
+P2|List the reversible causes (4 H and 4 T).|Hypoxia, hypovolaemia, hypo/hyperkalaemia, hypothermia; thrombosis, tamponade, tension pneumothorax, toxins
+P1|Which rhythms are not shockable?|Asystole and pulseless electrical activity
+@vtach|Cardiology|ECG 10: broad complexes|U|
+>A 60-year-old man with an old MI has palpitations. He has a pulse. {His ECG is shown.|The ECG has regular broad QRS complexes at 170/min.}
+R1|What is the diagnosis?|Ventricular tachycardia
+R1|What are the ECG findings?|Regular broad complexes (QRS above 0.12 s), rate above 100/min, AV dissociation, capture or fusion beats
+R2|Name three causes.|Coronary disease with old MI, cardiomyopathy, long QT, low potassium or magnesium, drugs
+R3|What is the treatment?|Pulseless: CPR and unsynchronised shock. Unstable with a pulse: synchronised cardioversion. Stable: IV amiodarone or procainamide
+P1|What is given for torsades de pointes?|IV magnesium sulphate
+P1|Which device prevents sudden death?|Implantable cardioverter-defibrillator
+@mobitz|Cardiology|ECG 11: dropped beats|U|
+>A 66-year-old man has dizzy spells. {His ECG is shown.|On the ECG the PR interval gets longer and longer until a P wave has no QRS.}
+R1|What is the diagnosis?|Second-degree AV block, Mobitz type I (Wenckebach)
+R1|What is the ECG finding?|The PR interval lengthens with each beat until one P wave is not followed by a QRS
+R2|Name three causes.|Inferior MI, high vagal tone, myocarditis, beta blockers, digoxin, mitral valve surgery
+R1|What is the management?|None if well; atropine if symptomatic, then pacing
+R1|How does Mobitz type II differ?|The PR interval is constant and beats drop suddenly; it needs a permanent pacemaker
+P1|Which type is more likely to progress to complete block?|Mobitz type II
+@chb|Cardiology|ECG 12: fainting attacks|U|
+>A 72-year-old woman has sudden fainting attacks. Pulse is 34/min. {Her ECG is shown.|On the ECG the P waves and the QRS complexes are both regular but have no relation to each other.}
+R1|What is the diagnosis?|Third-degree (complete) heart block
+R1|What are the ECG findings?|P waves and QRS complexes are independent (AV dissociation), with a slow regular escape rhythm
+R2|Name three causes.|Fibrosis of the conducting system, MI, high potassium, digoxin or beta blocker toxicity, congenital (mother with anti-Ro)
+R1|What is the definitive treatment?|Permanent pacemaker
+P1|What are the fainting attacks called?|Stokes-Adams attacks
+P1|What is seen in the neck veins?|Cannon a waves
+P1|What is used while waiting for the pacemaker?|Atropine, transcutaneous pacing, or an isoprenaline or adrenaline infusion
+@rbbb|Cardiology|ECG 13: wide QRS|U|
+>A 63-year-old man is seen before surgery. {His ECG is shown.|The ECG has QRS 0.14 s with an RSR pattern in V1 and a wide S wave in V6.}
+R1|What is the diagnosis?|Right bundle branch block
+R1|What are the ECG findings?|QRS 0.12 s or more, RSR ("M" shape) in V1, wide slurred S in I and V6
+P2|Name three causes.|Normal variant, pulmonary embolism, cor pulmonale, atrial septal defect, ischaemic heart disease
+R1|What does left bundle branch block look like?|QRS 0.12 s or more, deep S ("W") in V1 and broad notched R ("M") in V6
+P1|Why does new left bundle branch block with chest pain matter?|It is treated as a possible acute MI
+@cardiomegaly|Cardiology|Chest X-ray 6|U|
+>A 56-year-old man has breathlessness on lying flat and swollen ankles. {His chest X-ray is shown.|The cardiothoracic ratio on the PA chest X-ray is 0.65.}
+R1|What is the finding?|Cardiomegaly
+R2|How is the cardiothoracic ratio measured, and what is normal?|Widest heart diameter divided by the widest inner chest diameter on a PA film; normal is 0.5 or less
+R2|Name four causes.|Hypertension, ischaemic heart disease, valve disease, dilated cardiomyopathy, pericardial effusion, anaemia, thyroid disease
+R1|Which investigation is most useful next?|Echocardiography (with ECG and BNP)
+R2|Name four drugs used if the ejection fraction is low.|ACE inhibitor or ARNI, beta blocker, spironolactone, SGLT2 inhibitor; loop diuretic for fluid
+R1|Which devices may help?|Implantable defibrillator, cardiac resynchronisation pacemaker, ventricular assist device
+P2|Name four other X-ray signs of heart failure.|Upper lobe diversion, Kerley B lines, bat-wing oedema, pleural effusions
+@ich_ct|Neurology|CT brain 1|U|
+>A 60-year-old man with untreated hypertension has sudden headache, vomiting and left-sided weakness. BP is 210/120 mmHg. {His CT brain is shown.|The plain CT has a white (dense) area in the right basal ganglia.}
+R1|What is the finding?|Hyperdense area: acute intracerebral (intraparenchymal) haemorrhage
+R2|Name four causes.|Hypertension, arteriovenous malformation, anticoagulants, tumour, amyloid angiopathy, cocaine
+R3|What is the initial management?|Airway (intubate if GCS is 8 or less), head up 30 degrees, lower systolic BP to about 140, reverse anticoagulation (vitamin K with PCC, protamine), treat seizures, ICU
+R1|What is the surgical option?|Craniotomy and evacuation or decompressive craniectomy (cerebellar bleed above 3 cm, or worsening)
+P1|What is the commonest site of a hypertensive bleed?|Putamen (basal ganglia)
+P1|Why is contrast not given first?|Contrast is also white and can hide or mimic blood
+@sah|Neurology|CT brain 2|U|
+>A 45-year-old woman has the worst headache of her life, of sudden onset, with vomiting and neck stiffness. {Her CT brain is shown.|The plain CT has white blood in the basal cisterns and Sylvian fissures.}
+R1|What is the diagnosis?|Subarachnoid haemorrhage
+R1|What is the commonest non-traumatic cause?|Ruptured berry (saccular) aneurysm
+R1|What do you do if the CT is normal?|Lumbar puncture after 12 hours for xanthochromia (or CT angiography)
+R2|What is the treatment?|ABC, BP control, nimodipine, coiling or clipping of the aneurysm
+R2|Name three complications.|Rebleeding, vasospasm with delayed ischaemia, hydrocephalus, low sodium, seizures
+P1|Why is nimodipine given?|To prevent delayed cerebral ischaemia from vasospasm
+P1|Which kidney disease is linked with it?|Autosomal dominant polycystic kidney disease
+@pe|Pulmonology|Breathless after surgery|U|
+>A 50-year-old woman has sudden breathlessness, pleuritic chest pain and haemoptysis one week after hip surgery. {Her CT pulmonary angiogram is shown.|The chest X-ray is normal.}
+R1|What is the diagnosis?|Pulmonary embolism
+R1|What is the usual source?|Deep vein thrombosis of the leg or pelvis
+R2|What are the ECG findings?|Sinus tachycardia (commonest); right heart strain, right bundle branch block, S1Q3T3, T inversion in V1 to V4
+R1|Which test confirms it?|CT pulmonary angiography (V/Q scan in pregnancy or renal failure)
+R2|What is the management?|Oxygen, LMWH or a direct oral anticoagulant for at least 3 months; thrombolysis if shocked
+R2|Name two signs on chest X-ray.|Usually normal; Westermark sign (area without vessels), Hampton hump (wedge opacity), small effusion
+P1|What is the role of D-dimer?|A normal value excludes embolism when the clinical probability is low
+P2|Name four risk factors.|Surgery, immobility, cancer, pregnancy, oestrogen pills, previous DVT, thrombophilia
+@mitral_stenosis|Cardiology|Murmur 1|U|
+>A 32-year-old woman has breathlessness on exertion and a flushed face over the cheeks. S1 is loud and there is an opening snap and a low rumbling mid-diastolic murmur at the apex.
+R1|What is the diagnosis?|Mitral stenosis
+R1|What is the commonest cause?|Rheumatic heart disease
+R2|Name three important investigations.|Echocardiography (best), ECG (bifid P wave or atrial fibrillation), chest X-ray (large left atrium)
+R3|What is the treatment plan?|Diuretics, rate control, warfarin for atrial fibrillation, balloon valvuloplasty if the valve is suitable, otherwise valve surgery
+P1|How do you hear the murmur best?|With the bell at the apex, patient turned to the left, in expiration
+P2|Name three complications.|Atrial fibrillation, embolic stroke, pulmonary hypertension, right heart failure, haemoptysis
+@aortic_regurg|Cardiology|Murmur 2|U|
+>A 48-year-old man has breathlessness. The pulse is collapsing, BP is 170/50 mmHg, and there is a high-pitched early diastolic murmur at the left sternal edge.
+R1|What is the diagnosis?|Aortic regurgitation
+R2|Name four causes.|Rheumatic disease, infective endocarditis, aortic dissection, bicuspid valve, Marfan syndrome, syphilis, ankylosing spondylitis
+R2|Name three signs of a wide pulse pressure.|Collapsing pulse, Corrigan sign, De Musset head nodding, Quincke sign, pistol-shot femorals
+R1|Which investigation confirms it?|Echocardiography
+R2|What is the treatment?|ACE inhibitor or vasodilator for BP, follow-up echo; valve replacement if symptoms or falling ejection fraction
+P1|What is the Austin Flint murmur?|A mid-diastolic rumble at the apex caused by the regurgitant jet
+P1|How do you position the patient to hear it?|Sitting forward, breath held in expiration
+@endocarditis|Cardiology|Fever with a murmur|U|
+>A 29-year-old man who injects drugs has fever for three weeks, a new murmur and splinter haemorrhages. {His hand is shown.|}
+P1|What is the diagnosis?|Infective endocarditis
+R2|Name six clinical features.|Fever, Roth spots, Osler nodes, murmur, Janeway lesions, anaemia, nail (splinter) haemorrhages, emboli
+R2|What are the common organisms?|Staphylococcus aureus and viridans streptococci
+R2|Which investigations do you order?|Three sets of blood cultures before antibiotics, echocardiography (transoesophageal is best), CBC, ESR, urine
+R1|Which criteria are used?|Modified Duke criteria
+P1|Which valve is usually affected in people who inject drugs?|Tricuspid valve
+P2|What is the treatment?|IV antibiotics for 4 to 6 weeks; surgery for heart failure, abscess, large vegetation or fungal infection
+P1|How do Janeway lesions and Osler nodes differ?|Janeway lesions are painless on the palms and soles; Osler nodes are painful on the finger pulps
+@ccf|Cardiology|Breathless and swollen|UO|
+>A 60-year-old man has breathlessness on lying flat, wakes breathless at night, and has ankle swelling. JVP is raised and there is a third heart sound.
+R1|What is the diagnosis?|Congestive cardiac failure
+R2|How do left and right failure differ?|Left: breathlessness, orthopnoea, basal crackles, S3. Right: raised JVP, tender liver, ascites, ankle oedema
+R2|Name four causes.|Ischaemic heart disease, hypertension, valve disease, cardiomyopathy, myocarditis, constrictive pericarditis
+R1|Which investigations confirm it?|BNP or NT-proBNP and echocardiography
+R3|What is the treatment?|Salt restriction, loop diuretic, ACE inhibitor or ARNI, beta blocker, spironolactone, SGLT2 inhibitor; device therapy or transplant in selected patients
+P1|Which of these drugs do not improve survival?|Loop diuretics and digoxin
+P2|How is acute pulmonary oedema treated?|Sit up, oxygen or CPAP, IV furosemide, IV nitrate if BP allows
+@copd|Pulmonology|Smoker with chronic cough|UO|
+>A 58-year-old heavy smoker has had cough, sputum and breathlessness for years. The chest is barrel shaped and hyper-resonant with a long expiration and wheeze.
+R1|What is the diagnosis?|Chronic obstructive pulmonary disease
+R1|Which test confirms it?|Spirometry: FEV1/FVC below 0.7 after a bronchodilator
+R1|What type of respiratory failure occurs?|Type 2 (low PaO₂ with high PaCO₂)
+R3|What is the long-term management?|Stop smoking, influenza and pneumococcal vaccines, long-acting bronchodilators (LAMA, LABA), inhaled steroid in selected patients, rehabilitation, long-term oxygen
+R2|How do you treat an exacerbation?|Controlled oxygen to 88 to 92%, nebulised bronchodilators, prednisolone 5 days, antibiotics if purulent sputum, non-invasive ventilation if pH is below 7.35
+P1|When is long-term oxygen given?|PaO₂ 7.3 kPa (55 mmHg) or less when stable, or up to 8 kPa with cor pulmonale; at least 15 hours a day
+P1|Which inherited cause should be checked in the young?|Alpha-1 antitrypsin deficiency
+@abg_type2|Pulmonology|Blood gas report|U|
+>A 50-year-old man with COPD is drowsy and breathless. ABG on air: pH 7.24, PaO₂ 50 mmHg, PaCO₂ 74 mmHg, HCO₃ 31 mmol/L.
+R2|What is the acid-base abnormality?|Respiratory acidosis with partial metabolic compensation (acute on chronic)
+R1|What type of respiratory failure is this?|Type 2
+R3|How do you treat him?|Clear the airway, controlled oxygen (24 to 28% Venturi) to 88 to 92%, nebulised bronchodilators, steroids, antibiotics if infected, non-invasive ventilation
+P1|Why is high-flow oxygen dangerous here?|It worsens CO₂ retention
+P1|Name two causes of type 1 failure.|Pneumonia, pulmonary oedema, pulmonary embolism, ARDS
+P1|When do you intubate?|Falling consciousness, exhaustion, or worsening pH despite non-invasive ventilation
+@addison|Endocrinology|Dizzy on standing with dark patches|U|
+>A 48-year-old woman has tiredness and dizziness. BP is 120/80 mmHg lying and 80/60 mmHg standing, and the mouth and palm creases are dark. Sodium is 123 mmol/L, potassium 5.9 mmol/L. {Her mouth is shown.|}
+R1|What is the diagnosis?|Addison disease (primary adrenal insufficiency)
+R2|Which investigations confirm it?|Low 9 am cortisol with high ACTH; short Synacthen (ACTH stimulation) test
+R2|What is the treatment?|Hydrocortisone and fludrocortisone for life
+P1|What is the commonest cause worldwide and in the developed world?|Tuberculosis worldwide; autoimmune adrenalitis in developed countries
+P2|How is an adrenal crisis treated?|IV hydrocortisone 100 mg at once, IV saline, glucose, treat the trigger
+P1|What are the sick-day rules?|Double or triple the steroid dose in illness, never stop it, inject if vomiting
+P1|Why is the skin dark?|High ACTH and its precursor stimulate melanocytes
+@acromegaly|Endocrinology|Rings and shoes no longer fit|U|
+>A 48-year-old man with diabetes has sweating, poor vision and large thick hands. {His hands are shown.|}
+R1|What is the diagnosis?|Acromegaly
+R1|What is the usual cause?|Growth hormone-secreting pituitary adenoma
+P2|Which tests confirm it?|Raised IGF-1, growth hormone not suppressed by a glucose tolerance test, MRI pituitary
+R2|What is the treatment?|Trans-sphenoidal surgery first; octreotide or lanreotide, cabergoline, pegvisomant, radiotherapy
+R1|What does the skull X-ray show?|Enlarged sella, frontal bossing, large jaw, thick skull
+P1|What is the typical visual field defect?|Bitemporal hemianopia
+P2|Name four complications.|Hypertension, diabetes, cardiomyopathy (commonest cause of death), sleep apnoea, colon cancer, carpal tunnel syndrome
+@cushing|Endocrinology|Weight gain in a patient with lupus|U|
+>A 24-year-old woman treated for SLE for three years has weight gain, irregular periods, a hump at the back of the neck and purple marks on the abdomen. {Her abdomen is shown.|}
+R1|What is the diagnosis?|Cushing syndrome due to steroid treatment
+R2|Name five signs.|Moon face, buffalo hump, central obesity, purple striae, thin skin with bruising, hirsutism, proximal weakness, high BP and glucose
+R2|How do you investigate a patient who takes no steroids?|One of: 24-hour urine free cortisol (twice), overnight or low-dose dexamethasone suppression, late-night salivary cortisol; then ACTH
+R1|Name two false positives.|Depression, alcoholism, obesity, pregnancy
+P1|Why must steroids not be stopped suddenly?|The adrenals are suppressed, so an adrenal crisis can follow
+P1|What is Cushing disease?|Excess cortisol from an ACTH-secreting pituitary adenoma
+@graves_eye|Endocrinology|Palpitations and staring eyes|U|
+>A 32-year-old woman has palpitations, weight loss and tremor. Her sister has thyroid disease. {Her eyes are shown.|She has a smooth goitre and prominent eyes.}
+R1|What is the diagnosis?|Graves disease
+R1|What is the eye sign?|Exophthalmos (proptosis) with lid retraction
+R2|Which investigations do you order?|Low TSH with high T4 and T3, TSH receptor antibodies, radioiodine uptake (diffuse increase)
+R2|What are the treatment options?|Beta blocker, carbimazole (propylthiouracil in the first trimester), radioiodine, thyroidectomy
+R1|Name two other causes of hyperthyroidism.|Toxic multinodular goitre, toxic adenoma, thyroiditis
+P1|Which treatment can worsen the eye disease?|Radioactive iodine
+P1|What warning is given with carbimazole?|Stop it and have a blood count if there is fever or sore throat (agranulocytosis)
+@hypoglycaemia|Endocrinology|Confused diabetic|U|
+>An elderly woman on glibenclamide is brought to the emergency room with sweating and impaired consciousness for two hours.
+R1|What is the likely diagnosis?|Hypoglycaemia caused by a sulphonylurea
+R1|What single investigation do you do?|Blood glucose at the bedside
+R2|How do you treat her?|IV dextrose (75 to 100 mL of 20%, or 50 mL of 50%), then a 10% dextrose infusion; IM glucagon if there is no IV access
+P1|Why must she be admitted?|Sulphonylureas act for long, so low glucose comes back, especially in the elderly or in renal failure
+P1|State Whipple's triad.|Symptoms of hypoglycaemia, low measured glucose, relief when glucose is raised
+P1|Name two early (autonomic) symptoms.|Sweating, tremor, palpitations, hunger
+P1|What is given if she is awake?|15 to 20 g of fast-acting sugar by mouth, then a snack
+@dm_drugs|Endocrinology|New type 2 diabetes|U|
+>A 55-year-old obese smoker with hypertension passes urine three times a night. Random glucose is 312 mg/dL.
+R2|What lifestyle advice do you give?|Diet with fewer refined carbohydrates, 150 minutes of exercise a week, weight loss, stop smoking
+R1|What is the first-choice drug?|Metformin
+R3|Name five other groups of drugs.|Sulphonylureas, DPP-4 inhibitors, SGLT2 inhibitors, GLP-1 agonists, thiazolidinediones, alpha-glucosidase inhibitors, insulin
+PM4|Match the drug with its main risk.|Metformin=Lactic acidosis;Glibenclamide=Hypoglycaemia;Empagliflozin=Genital thrush and ketoacidosis;Pioglitazone=Fluid retention
+P2|What confirms diabetes?|Fasting 126 mg/dL or more, 2-hour OGTT 200 or more, HbA1c 6.5% or more, or random 200 or more with symptoms
+P1|Which drug is best if he also has heart failure?|SGLT2 inhibitor
+@ida_nails|Haematology|Nails of a schoolteacher|U|
+>A 30-year-old teacher has heavy periods and tiredness for six months. Hb is 8 g/dL, MCV 61 fL, MCH 20 pg, with pencil cells on the film. {Her nails are shown.|The nails are spoon shaped.}
+R1|What is the nail sign?|Koilonychia
+R1|What is the diagnosis?|Iron deficiency anaemia
+R2|Which three questions will you ask?|Diet, heavy periods, blood in stool or NSAID use, worm infestation, pregnancies
+R1|Which single test best confirms it?|Serum ferritin (low)
+R2|What is the treatment?|Oral iron (ferrous sulphate) until Hb is normal and for 3 months more, treat the cause; IV iron or transfusion if severe
+P2|How do iron studies help?|Iron deficiency: low ferritin and high TIBC. Chronic disease: normal or high ferritin and low TIBC
+R1|What is the triad with dysphagia called?|Plummer-Vinson syndrome (web, iron deficiency, glossitis)
+P1|What must be excluded in an older man with this anaemia?|Gastrointestinal cancer (endoscopy and colonoscopy)
+@clubbing|Pulmonology|Fingers of a patient with cough|U|
+>A 60-year-old man has a chronic cough. {His fingers are shown.|His finger ends are bulbous and the nail fold angle is lost.}
+R1|What is this sign?|Clubbing
+R2|Name four causes.|Lung cancer, bronchiectasis, lung fibrosis, empyema, cyanotic heart disease, endocarditis, IBD, cirrhosis, coeliac disease
+R2|What are the grades?|1: soft, fluctuant nail bed. 2: lost angle. 3: more curved nail. 4: drumstick. 5: hypertrophic osteoarthropathy
+P1|What is Schamroth's window test?|The diamond-shaped gap between two opposed nails is lost
+P1|Name two chest diseases that do not cause clubbing by themselves.|COPD, asthma
+@ankspond|Rheumatology|Back pain that improves with exercise|U|
+>A 26-year-old man has low back and buttock pain that is worse with rest and better with exercise. There is an early diastolic murmur. {His spine X-ray is shown.|}
+R1|What is the diagnosis?|Ankylosing spondylitis
+R2|What are the X-ray findings?|Bridging syndesmophytes, squared vertebrae, ossified ligaments (bamboo spine), sacroiliitis
+R1|Which extra-articular complication has he developed?|Aortic regurgitation
+P2|Name three other extra-articular features.|Anterior uveitis, apical lung fibrosis, AV block, amyloidosis, IgA nephropathy
+P1|Which gene is linked?|HLA-B27
+P1|Which bedside test measures spine movement?|Schober test
+P2|What is the treatment?|Exercise and physiotherapy, NSAIDs, then anti-TNF or anti-IL-17
+@wilson|Hepatology|Tremor and jaundice in the young|U|
+>A 16-year-old has difficulty swallowing, tremor and jaundice. Ultrasound shows cirrhosis. {The eye is shown.|There is a brown ring at the edge of the cornea.}
+R1|What is the diagnosis?|Wilson disease
+R1|How is it inherited?|Autosomal recessive (ATP7B gene)
+R2|Which tests help?|Low serum caeruloplasmin, high 24-hour urine copper, slit lamp for Kayser-Fleischer rings, liver copper
+R1|What is the drug of choice?|D-penicillamine (or trientine)
+P1|Which drug is used for maintenance?|Zinc, which blocks copper absorption
+P1|What are Kayser-Fleischer rings?|Copper deposits in Descemet membrane of the cornea
+P1|Who else should be tested?|Brothers and sisters
+@pbc|Hepatology|Itching in a middle-aged woman|U|
+>A 45-year-old woman has intense itching and jaundice with an enlarged liver and spleen. ALP is 985 U/L, ALT 86 U/L, bilirubin 4.5 mg/dL. HBsAg and anti-HCV are negative.
+R1|What is the most likely diagnosis?|Primary biliary cholangitis (cirrhosis)
+R2|How do you confirm it?|Antimitochondrial antibody, raised IgM, liver biopsy if in doubt
+R1|Which drug relieves the itching?|Cholestyramine (then rifampicin)
+P1|Which drug slows the disease?|Ursodeoxycholic acid
+P1|What is the final treatment?|Liver transplant
+P2|How does primary sclerosing cholangitis differ?|Mostly men, linked with ulcerative colitis, beaded ducts on MRCP, p-ANCA
+@sbp|Hepatology|Cirrhosis with a painful abdomen|U|
+>A 35-year-old man with cirrhosis has fever, abdominal pain and distension with shifting dullness and tenderness.
+R1|What complication has he developed?|Spontaneous bacterial peritonitis
+R2|How do you confirm it?|Diagnostic ascitic tap: neutrophils 250/mm³ or more, culture in blood culture bottles
+R1|Which drug treats it?|IV cefotaxime (or ceftriaxone), with IV albumin
+R1|Which drug prevents it?|Norfloxacin or ciprofloxacin (co-trimoxazole)
+P1|What is the commonest organism?|Escherichia coli
+P2|What does an SAAG of 1.1 g/dL or more mean?|Portal hypertension is the cause of the ascites (cirrhosis, heart failure, Budd-Chiari)
+P1|Which kidney complication is prevented by albumin?|Hepatorenal syndrome
+@cirrhosis|Hepatology|Signs of chronic liver disease|UO|
+>A 50-year-old man with hepatitis C has a swollen abdomen and red palms. {His abdomen is shown.|}
+R1|What is the diagnosis?|Decompensated cirrhosis with ascites and portal hypertension
+R3|Name six signs of chronic liver disease.|Palmar erythema, spider naevi, clubbing, gynaecomastia, testicular atrophy, jaundice, bruising, flapping tremor, ascites, dilated veins
+R2|Name four causes.|Hepatitis B and C, alcohol, fatty liver disease, autoimmune hepatitis, PBC, Wilson disease, haemochromatosis
+R2|How is ascites treated?|Salt restriction, spironolactone with furosemide, paracentesis with albumin, TIPS
+P1|Which score gives the prognosis?|Child-Pugh (bilirubin, albumin, INR, ascites, encephalopathy) or MELD
+P2|How do you treat bleeding varices?|Resuscitate, terlipressin, antibiotics, endoscopic band ligation
+P1|How is he screened for liver cancer?|Ultrasound with or without AFP every 6 months
+@dengue|Infectious Diseases|Fever after mosquito bites|UO|
+>An 18-year-old has continuous fever, headache, body and joint pain and a rash on the trunk for four days. Platelets are 62 x10⁹/L. {The skin is shown.|}
+R1|What is the most likely diagnosis?|Dengue fever
+R2|Which investigations confirm it?|NS1 antigen or PCR in the first 5 days, dengue IgM after day 5, serial CBC
+R2|What is the management?|Oral or IV fluids, paracetamol, rest, daily platelet count and haematocrit; no aspirin or NSAIDs
+R1|Which mosquito spreads it?|Aedes aegypti
+R2|What is dengue haemorrhagic fever?|Severe dengue: plasma leak with rising haematocrit, low platelets and bleeding, which can lead to shock
+R2|Name four warning signs.|Severe abdominal pain, repeated vomiting, bleeding gums, drowsiness, fluid build-up, enlarging liver, rising haematocrit with falling platelets
+P1|When is the dangerous phase?|When the fever falls, day 3 to 7
+@typhoid|Infectious Diseases|Step-ladder fever|U|
+>A 12-year-old has had continuous fever for ten days with abdominal pain and vomiting. Pulse is 68/min at 38.6 °C and the spleen tip is palpable.
+R1|What is the most likely diagnosis?|Typhoid (enteric) fever
+R2|Which investigation is best?|Blood culture in the first week; bone marrow culture is the most sensitive at any stage
+R2|What is the drug of choice?|Azithromycin or ceftriaxone; for XDR typhoid in Pakistan, azithromycin or meropenem
+P1|What is the pulse sign called?|Relative bradycardia (Faget sign)
+P2|Name three complications.|Intestinal bleeding and perforation (third week), encephalopathy, myocarditis, carrier state
+P1|Where do chronic carriers keep the organism?|Gallbladder
+P1|How is it prevented?|Clean water, hand washing and the typhoid conjugate vaccine
+@malaria|Infectious Diseases|Fever and coma|U|
+>A 15-year-old has had high intermittent fever for two days and is now in deep coma. He is anaemic and jaundiced with a palpable spleen. There is no neck stiffness or focal sign. {His blood film is shown.|}
+R1|What is the diagnosis?|Cerebral malaria (Plasmodium falciparum)
+R2|Which investigations confirm it?|Thick film (finds parasites) and thin film (species and count), rapid antigen test
+R3|How do you manage him?|ICU, IV artesunate 2.4 mg/kg at 0, 12 and 24 hours then daily, followed by an oral artemisinin combination; treat low glucose and seizures, careful fluids, transfuse if needed
+P2|Name four features of severe malaria.|Coma, severe anaemia, low glucose, acidosis, renal failure, pulmonary oedema, parasite count above 5 to 10%
+P1|Which drug kills the liver stage of vivax, and what is tested first?|Primaquine; check G6PD
+@hodgkin|Medical Oncology|Painless neck nodes|U|
+>A 24-year-old man has painless rubbery neck nodes, night sweats and weight loss. {The lymph node biopsy is shown.|}
+R1|What is the likely diagnosis?|Hodgkin lymphoma
+R1|Which cell is typical?|Reed-Sternberg cell (owl-eye nuclei; CD15 and CD30 positive)
+R2|How do you confirm and stage it?|Excision biopsy of a node, then PET-CT; CBC, ESR, LDH
+R2|What is the treatment?|ABVD chemotherapy, with radiotherapy for early disease
+P1|Which staging system is used?|Ann Arbor (Lugano)
+P1|What are the B symptoms?|Fever above 38 °C, drenching night sweats, loss of more than 10% weight in 6 months
+P1|Which drugs in ABVD harm the heart and the lungs?|Doxorubicin the heart, bleomycin the lungs
+@gout|Rheumatology|Hot swollen big toe|UO|
+>A 50-year-old man wakes with severe pain, redness and swelling of the big toe after a heavy meal. {His foot is shown.|}
+R1|What is the diagnosis?|Acute gout (podagra)
+R1|What is deposited in the joint?|Monosodium urate crystals
+R2|Which risk factors do you ask about in the history?|Red meat, seafood and alcohol, thiazides, low-dose aspirin, obesity, hypertension, kidney disease, family history
+P1|What is the definitive test?|Joint aspiration: needle-shaped, negatively birefringent crystals
+P2|How is the acute attack treated?|NSAID, colchicine or a short steroid course; rest and ice
+P2|When and how do you lower uric acid?|After repeated attacks, tophi, stones or kidney disease: allopurinol or febuxostat, target below 6 mg/dL, with colchicine cover
+P1|Is allopurinol stopped in an attack?|No, continue it if already taken
+@coeliac|Gastroenterology|Chronic diarrhoea and weight loss|UO|
+>A 22-year-old woman has pale bulky stools, weight loss, iron deficiency and an itchy blistering rash on the elbows. {The duodenal biopsy is shown.|}
+R1|What is the diagnosis?|Coeliac disease
+R2|Which tests confirm it?|IgA anti-tissue transglutaminase with total IgA, anti-endomysial antibody, duodenal biopsy while eating gluten
+P2|What does the biopsy show?|Villous atrophy, crypt hyperplasia and intraepithelial lymphocytes
+R2|What is the treatment and advice?|Strict gluten-free diet for life (no wheat, barley, rye); rice, maize and potato are safe; iron, folate, calcium and vitamin D
+P1|What is the rash?|Dermatitis herpetiformis
+P1|Which HLA types are linked?|HLA-DQ2 and DQ8
+P1|Name one cancer risk.|Enteropathy-associated T-cell lymphoma of the small bowel
+@puo|Infectious Diseases|Fever without a cause|O|
+>Station: a patient has had fever for four weeks. Take the history, then answer the examiner.
+R2|Define pyrexia of unknown origin.|Temperature above 38.3 °C on several occasions for 3 weeks or more, with no diagnosis after a proper work-up (classically one week in hospital)
+R3|Which questions do you ask about the fever?|Onset, pattern, highest reading, rigors, night sweats, weight loss, cough, urine and bowel symptoms, joint pain, rash, travel, animals and raw milk, TB contact, drugs, sexual history
+R2|Name four causes.|Extrapulmonary TB, abscess, endocarditis, brucellosis, lymphoma, SLE, adult Still disease, drugs
+R2|Which first investigations do you order?|CBC with film, ESR, CRP, LFTs, urine, three blood cultures, malaria film, chest X-ray, ultrasound abdomen, HIV test
+R1|How is it managed?|Find and treat the cause; avoid blind antibiotics or steroids if the patient is stable
+@headache|Neurology|Headache: diagnosis viva|O|
+>A patient has recurrent headaches. Examine the relevant system and answer the examiner.
+R2|What do you examine?|BP, temporal arteries, neck stiffness, cranial nerves, fundi for papilloedema, ears and sinuses, limbs and gait
+RM4|Match the headache with its features.|Tension=Tight band, both sides;Migraine=Throbbing, 4 to 72 hours, with nausea and photophobia;Cluster=Severe pain round one eye with tearing;Trigeminal neuralgia=Electric shocks when touching the face
+R1|What is the first-line drug for trigeminal neuralgia?|Carbamazepine
+R2|How is migraine treated?|Attack: NSAID or paracetamol, triptan. Prevention: propranolol, topiramate or amitriptyline
+P2|Name four red flags.|Sudden worst headache, fever with stiff neck, new over 50, worse on lying or coughing, focal signs, papilloedema
+P1|How is a cluster attack stopped?|100% oxygen or subcutaneous sumatriptan
+@diarrhoea_hx|Gastroenterology|Chronic diarrhoea: history|O|
+>Station: take a history from a patient with loose stools for two months, then answer the examiner.
+R3|What do you ask?|Frequency, volume, blood or mucus, greasy stools, night symptoms, pain and tenesmus, weight loss, fever, food and travel, drugs, thyroid symptoms, family history
+R1|How do you separate acute from chronic diarrhoea?|Acute is less than 14 days; chronic is more than 4 weeks (persistent in between)
+R2|Name four causes of chronic diarrhoea.|IBS, IBD, coeliac disease, intestinal TB, giardiasis, hyperthyroidism, chronic pancreatitis, drugs
+R2|Which tests do you order?|CBC, electrolytes, TSH, stool microscopy and culture, faecal calprotectin, anti-tTG, colonoscopy
+R1|What is the treatment of giardiasis?|Metronidazole (or tinidazole)
+R2|What are the signs of dehydration?|Dry mouth, sunken eyes, slow skin pinch, fast pulse, low BP, little urine
+@blood_stool_hx|Gastroenterology|Blood in the stool: history|O|
+>Station: take a history from a patient who passes blood in the stool.
+R3|What do you ask?|Fresh or black, mixed or separate, amount, pain, mucus, change in bowel habit, weight loss, lump, fever, NSAIDs or blood thinners, liver disease, family history of cancer
+R2|Name four causes.|Haemorrhoids, fissure, colorectal cancer, IBD, infective colitis, diverticular disease, polyps, angiodysplasia
+P1|What does black tarry stool mean?|Upper GI bleeding (melaena)
+P2|Which investigations do you order?|Rectal examination and proctoscopy, CBC, clotting, stool tests, colonoscopy; endoscopy if unstable or melaena
+P1|Which features need urgent colonoscopy?|Age over 50, weight loss, iron deficiency anaemia, altered bowel habit
+@chest_pain_hx|Cardiology|Chest pain: history and viva|O|
+>Station: take a history from a 50-year-old man with chest pain, then answer the examiner.
+R3|What do you ask?|Site, onset, character, radiation, link with exertion, breathing or food, duration, relief, sweating, breathlessness, palpitations, risk factors, drugs, family history
+R2|What are the types of angina?|Stable (on exertion, settles with rest), unstable (new, worsening or at rest), Prinzmetal (spasm at rest)
+R2|Name four causes outside the heart.|Reflux, oesophageal spasm, pneumonia, pulmonary embolism, pneumothorax, costochondritis, herpes zoster, anxiety
+R2|Which investigations do you order?|ECG, troponin (repeat), chest X-ray, CBC, glucose, lipids, then echo and stress test or CT coronary angiography
+R2|Which drugs treat stable angina?|GTN for attacks, beta blocker or calcium channel blocker, aspirin, statin; nitrates, nicorandil or ivabradine if needed
+P1|Which pain tears through to the back with unequal pulses?|Aortic dissection
+@cough_hx|Pulmonology|Cough: history|O|
+>Station: take a focused history from a patient with cough for two months.
+R3|What do you ask about the cough?|Duration, timing, dry or with sputum, colour and amount, blood, breathlessness, wheeze, chest pain, fever, night sweats, weight loss
+R2|What do you ask to find TB outside the lungs?|Neck lumps, headache or fits, back pain, abdominal pain and distension, urinary symptoms, joint swelling, missed periods
+R2|What else matters in the history?|Smoking in pack-years, TB contact and past treatment, occupation, asthma or allergy, reflux, ACE inhibitor use
+R2|Name four causes of chronic cough.|TB, asthma, COPD, reflux, postnasal drip, bronchiectasis, lung cancer, ACE inhibitors
+P1|How do you calculate pack-years?|Packs a day multiplied by years smoked
+P1|Which two tests come first here?|Chest X-ray and sputum GeneXpert
+@jaundice_hx|Hepatology|Jaundice: history|O|
+>Station: take a history from a patient with yellow eyes, then answer the examiner.
+R3|What do you ask?|Onset, fever, pain, itching, colour of urine and stool, appetite and weight loss, travel, food and water, transfusion, injections, sexual contact, alcohol, drugs, family history
+R2|What are the three types?|Pre-hepatic (haemolytic), hepatocellular, obstructive (post-hepatic)
+R1|Which symptoms suggest obstruction?|Pale stools, dark urine and itching
+R2|Which tests do you order?|LFTs, PT/INR, CBC with reticulocytes, viral serology, urine bilirubin, ultrasound
+P1|What does painless progressive jaundice with weight loss suggest?|Carcinoma of the head of the pancreas
+P1|Name two danger signs of liver failure.|Drowsiness with flapping tremor, bleeding or raised INR
+@dyspnoea_hx|Pulmonology|Breathlessness: history|O|
+>Station: take a history from a young patient with attacks of breathlessness.
+R3|What do you ask?|Onset and duration, exertion or rest, lying flat, night waking, wheeze, cough, triggers, seasons, chest pain, ankle swelling, allergy, occupation, pets, inhalers and technique, previous admissions
+R1|Which points suggest asthma?|Variable wheeze and cough, worse at night or early morning, triggers, family or personal atopy
+P2|Name four other causes of breathlessness.|COPD, heart failure, pneumonia, pulmonary embolism, pneumothorax, anaemia, anxiety
+P2|How is breathlessness graded?|mMRC 0 to 4 for lung disease, NYHA I to IV for heart disease
+P1|Which question shows poor control?|Use of the reliever inhaler more than twice a week, or night waking
+@hepc_counsel|Communication Skills|Counselling: chronic hepatitis C|O|
+>Station: a patient has just been told that the hepatitis C test is positive. Counsel the patient.
+R2|How do you begin?|Greet, introduce yourself, check identity and privacy, ask what the patient knows and wants to know, give the news in simple words
+R2|How do you explain the disease and its spread?|A virus that slowly damages the liver, spread by blood: used syringes, unsafe transfusion, barbers' razors, dental tools; not by eating together or hugging
+R2|How do you explain treatment?|Tablets once a day for 12 weeks (sofosbuvir with daclatasvir or velpatasvir) cure more than 95%; HCV RNA PCR before and 12 weeks after
+R2|What precautions do you advise?|Do not share razors, toothbrushes or needles, cover wounds, no blood donation, avoid alcohol, vaccinate against hepatitis A and B
+R1|What about the family?|Test the spouse and household contacts who share sharp items; the risk by sex is low
+R1|How do you close?|Check understanding, invite questions, give written information and a follow-up date
+P1|Is there a vaccine for hepatitis C?|No
+@dm_counsel|Communication Skills|Counselling: diabetes|O|
+>Station: a 48-year-old has newly diagnosed type 2 diabetes. Counsel the patient.
+R1|How do you begin?|Greet, introduce yourself, take consent, ask what the patient knows and is worried about
+R2|How do you explain the disease?|The body cannot use sugar well, so it stays high in the blood; it is lifelong but can be controlled
+R2|What advice do you give on food and exercise?|Regular small meals, less sugar, white flour and fried food, more vegetables and whole grains, 30 minutes of brisk walking 5 days a week, stop smoking
+R2|How do you explain treatment and checks?|Take medicines daily, home glucose checks, HbA1c every 3 months (target about 7%), BP and lipids
+R2|What are the complications if it is not controlled?|Heart attack, stroke, kidney failure, blindness, nerve damage and foot ulcers
+R1|What foot advice do you give?|Look at the feet daily, wash and dry between toes, well-fitting shoes, never walk barefoot, report any wound
+R1|How should he handle low sugar?|If sweaty, shaky or confused take 3 teaspoons of sugar or juice, then eat; carry sweets
+P1|Which yearly checks are needed?|Eyes, urine albumin and creatinine, feet
+@dengue_counsel|Communication Skills|Counselling: dengue|O|
+>Station: the parent of a teenager with dengue fever is worried. Counsel the parent.
+R1|How do you explain the illness?|A viral fever spread by the bite of a day-biting mosquito; most patients recover in about a week
+R2|How is it managed at home?|Plenty of fluids and ORS, paracetamol, rest, blood count as advised; no aspirin, ibuprofen or injections
+R2|What is dengue haemorrhagic fever?|A severe form with leaking blood vessels, low platelets and bleeding, which can cause shock
+R2|When should they come back at once?|Severe abdominal pain, repeated vomiting, bleeding, black stool, drowsiness, cold hands, little urine, breathlessness
+R2|How is it prevented?|Remove standing water, cover tanks, nets and repellents, full sleeves, use a net for the patient too
+P1|Do all patients need platelets?|No, only with serious bleeding or a very low count, usually below 10 x10⁹/L
+@hiv_counsel|Communication Skills|Counselling: HIV positive result|O|
+>Station: a 30-year-old has a confirmed positive HIV test. Counsel the patient.
+R2|How do you give the result?|Private room, enough time, ask what the patient expects, give a warning shot, say it clearly, pause and respond to feelings
+R1|How do you explain HIV and AIDS?|HIV is a virus that weakens immunity; AIDS is the late stage. With treatment most people never reach it
+R2|How does it spread, and how does it not?|Unprotected sex, shared needles, unsafe blood, mother to child; not by touch, food, toilets or mosquitoes
+R2|How do you explain treatment?|Daily antiretroviral tablets for life, started now for everybody; near-normal life span; undetectable means it is not passed on by sex
+R2|What do you advise about others?|Condoms, no blood donation or needle sharing, partner and children should be tested, support to tell the partner
+R1|What about confidentiality?|The result is private; it is shared only with consent or if somebody is at serious risk
+P1|Which two blood tests follow progress?|CD4 count and viral load
+P1|Which infections are screened for?|TB, hepatitis B and C, syphilis
+@cld_counsel|Communication Skills|Counselling: advanced liver disease|O|
+>Station: the family of a patient with end-stage liver disease from hepatitis C wants to know what to expect.
+R1|What do you confirm first?|The patient's consent to share, and who the family members are and what they know
+R2|How do you explain the condition?|The liver is badly scarred and cannot recover fully; treatment aims to prevent complications and keep the patient comfortable
+R2|What diet advice do you give?|Low salt, enough protein, small frequent meals and a late snack, no alcohol, no raw shellfish
+R3|Which danger signs need hospital?|Vomiting blood or black stool, confusion or day-time sleepiness, fever or abdominal pain, little urine, rapid swelling
+R1|Which medicines should be avoided?|NSAIDs, sedatives and herbal remedies; paracetamol not more than 2 g a day
+R1|What is the only cure?|Liver transplant, if the patient is suitable
+P1|Why is lactulose given?|To keep 2 to 3 soft stools a day and prevent encephalopathy
+@asthma_counsel|Communication Skills|Counselling: asthma and inhalers|O|
+>Station: a 20-year-old has new asthma. Explain the disease and how to use an inhaler.
+R1|How do you explain asthma?|The airways are sensitive and swell and narrow with triggers; it can be well controlled
+R3|What are the steps of using a metered dose inhaler?|Shake, breathe out fully, seal lips, press and breathe in slowly and deeply, hold for 10 seconds, wait 30 to 60 seconds before the next puff
+R1|How do the two inhalers differ?|The preventer (steroid) is taken every day; the reliever is for symptoms
+R1|Which triggers should be avoided?|Smoke, dust, pets, cold air, pollen, aspirin or NSAIDs if sensitive
+P1|How is oral thrush prevented?|Use a spacer, rinse and gargle after the steroid inhaler
+P2|When is it an emergency?|Cannot speak in sentences, reliever not helping, blue lips, drowsy: take 10 puffs by spacer and go to hospital
+@epilepsy_counsel|Communication Skills|Counselling: epilepsy|O|
+>Station: a 21-year-old woman has newly diagnosed epilepsy. Counsel her and her family.
+R1|How do you explain epilepsy?|A tendency to repeated fits caused by abnormal electrical activity in the brain; it is not possession or contagious
+R2|What should the family do during a fit?|Stay calm, clear the area, turn her on the side, nothing in the mouth, do not hold her down, time it; call for help if it lasts over 5 minutes
+R2|What do you tell her about the medicine?|Take it daily, never stop suddenly, seizure-free for at least 2 years before stopping is considered
+R2|What safety advice do you give?|No driving until allowed, no swimming or bathing alone, care with heights, fire and machines, enough sleep
+P2|What special advice does she need as a woman?|Avoid valproate, some drugs weaken the pill, folic acid 5 mg before pregnancy, plan pregnancy with the doctor
+@needle_counsel|Communication Skills|Counselling: needle-stick injury|O|
+>Station: a house officer has just had a needle prick from a patient. Advise the colleague.
+R2|What are the first steps?|Let it bleed, wash with soap and water, do not squeeze or scrub, report at once
+R2|What are the risks if the source is positive?|Hepatitis B about 30% (if not immune), hepatitis C about 1.8 to 3%, HIV about 0.3%
+R2|Which tests are done?|Source: HBsAg, anti-HCV, HIV with consent. Staff: the same with anti-HBs, now and at follow-up
+R2|What prophylaxis is given?|HIV: antiretrovirals within 72 hours for 28 days. Hepatitis B: immunoglobulin and vaccine if not immune. Hepatitis C: none, test and treat early
+P1|How are these injuries prevented?|Do not recap, use a sharps box, gloves, hepatitis B vaccination
+@idu_counsel|Communication Skills|Counselling: injecting drug use|O|
+>Station: a 25-year-old man who injects drugs has come for advice. Counsel him.
+R1|What attitude do you take?|Non-judgemental and confidential; ask permission to discuss drug use
+R2|Which risks do you explain?|HIV, hepatitis B and C, endocarditis, abscess, clots, overdose, effects on family and work
+R2|How can harm be reduced?|Never share needles, use a needle exchange, clean the skin, do not inject alone, naloxone, condoms
+R2|What treatment do you offer?|Detoxification, substitution with methadone or buprenorphine, rehabilitation, psychological support, family involvement
+P1|Which tests and vaccine do you offer?|HIV, hepatitis B and C tests; hepatitis B vaccine
+P1|Name the signs of opioid overdose and the antidote.|Pinpoint pupils, slow breathing, coma; naloxone
+@opioid|Poisoning|Pinpoint pupils|U|
+>A 27-year-old man is found unconscious with a respiratory rate of 5/min, pinpoint pupils and needle marks on the arm.
+R1|What is the diagnosis?|Opioid poisoning
+R1|What is the triad?|Coma, respiratory depression, pinpoint pupils
+R2|What is the management?|Airway and ventilation with oxygen, IV naloxone 0.4 mg repeated as needed, monitor
+P1|Why must he be watched after waking?|Naloxone acts for a shorter time than most opioids, so breathing can fail again
+P1|What other poisoning causes pinpoint pupils?|Organophosphates (with sweating, saliva and wheeze)
+@general_exam|Cardiology|General physical examination|O|
+>Station: perform a general physical examination.
+R2|How do you begin and finish?|Greet, introduce, consent, wash hands, right side of the bed, 45 degrees; at the end thank the patient, cover and wash hands
+R3|What do you look for from hands to head?|Hands: clubbing, koilonychia, palmar erythema, splinters, tremor. Pulse, BP. Eyes: pallor, jaundice. Mouth: cyanosis, hydration. Neck: JVP, nodes, thyroid
+R2|Which lymph node groups do you feel?|Submental, submandibular, pre- and postauricular, occipital, anterior and posterior cervical, supraclavicular, axillary, inguinal
+R1|How do you test for pitting oedema?|Press over the shin or sacrum for at least 5 to 15 seconds and look for a dent
+P1|Where is central cyanosis seen?|Tongue and lips
+P1|What does an enlarged left supraclavicular node suggest?|Abdominal malignancy such as gastric cancer (Virchow node)
+@resp_exam|Pulmonology|Respiratory examination|O|
+>Station: examine the respiratory system.
+R2|What do you look for on inspection?|Rate, shape, symmetry of movement, scars, accessory muscles, use of oxygen or sputum pot
+R2|What do you palpate?|Trachea, apex beat, chest expansion, tactile vocal fremitus
+R2|What do you do on percussion and auscultation?|Compare both sides, front and back, from the apex down; breath sounds, added sounds, vocal resonance
+RM4|Match the signs with the disease.|Consolidation=Dull, bronchial breathing, increased resonance;Effusion=Stony dull, absent breath sounds;Pneumothorax=Hyper-resonant, absent breath sounds;Fibrosis=Trachea pulled to the side, fine crackles
+P1|How much should the chest normally expand?|At least 5 cm
+P1|To which side does the trachea move in collapse and in large effusion?|Towards a collapse, away from a large effusion
+@cvs_exam|Cardiology|Cardiovascular examination|O|
+>Station: examine the cardiovascular system of this patient.
+R2|What do you examine before the chest?|Hands, pulse (rate, rhythm, character), BP, JVP, face and eyes, ankle oedema
+R2|What do you do at the precordium?|Look for scars and pulsations, feel the apex beat, heaves and thrills, listen at four areas with bell and diaphragm
+R2|Which murmur radiates to the axilla, and which to the neck?|Mitral regurgitation to the axilla; aortic stenosis to the carotids
+R1|Name three causes of a pansystolic murmur.|Mitral regurgitation, tricuspid regurgitation, ventricular septal defect
+R2|Name four risk factors for MI.|Smoking, hypertension, diabetes, high cholesterol, family history, obesity
+PM4|Match the area with its place.|Aortic=2nd right space;Pulmonary=2nd left space;Tricuspid=Lower left sternal edge;Mitral=5th left space, midclavicular line
+P1|How do left- and right-sided murmurs change with breathing?|Right-sided get louder in inspiration, left-sided in expiration
+@pulses|Vascular Surgery|Peripheral pulses examination|O|
+>Station: examine the peripheral pulses.
+R3|Name the pulses and where you feel them.|Radial (wrist), brachial (medial to biceps tendon), carotid, femoral (mid-inguinal point), popliteal (behind the flexed knee), posterior tibial (behind the medial malleolus), dorsalis pedis (lateral to the extensor hallucis longus tendon)
+R2|What do you comment on?|Rate, rhythm, volume, character, vessel wall, both sides together, radio-femoral delay
+P1|What does radio-femoral delay suggest?|Coarctation of the aorta
+P1|What does a collapsing pulse suggest?|Aortic regurgitation (also PDA, thyrotoxicosis, anaemia)
+P1|What does an ankle-brachial index below 0.9 mean?|Peripheral arterial disease
+P1|Why should both carotids not be pressed together?|It can cut brain blood flow and slow the heart
+@abdomen_exam|Gastroenterology|Abdominal examination|O|
+>Station: examine the abdomen of a patient with fever and right upper quadrant pain.
+R2|How do you position and expose the patient?|Flat with one pillow, arms by the side, exposed from the chest to the mid-thigh with the groin covered, with a chaperone
+R3|What are the steps?|Hands and eyes first, inspect, light then deep palpation starting away from the pain, liver, spleen, kidneys, percuss for ascites, listen for bowel sounds; hernial sites, genitalia and rectum to finish
+R1|How do you test for gallbladder inflammation?|Murphy sign: pain stops the breath in while the examiner presses below the right costal margin
+R2|How do you show ascites?|Shifting dullness, and fluid thrill for large ascites
+R2|How does a spleen differ from a left kidney?|Spleen: cannot get above it, notch, moves to the right iliac fossa, dull. Kidney: ballotable, can get above it, moves down
+P2|Name four causes of a big spleen in Pakistan.|Malaria, portal hypertension, thalassaemia, typhoid, leukaemia, visceral leishmaniasis
+@lower_abdomen|Nephrology|Lower abdomen and kidneys: viva|O|
+>Station: examine the lower abdomen of a woman with burning urine, then answer the examiner.
+R2|What are the causes of palpable kidneys on both sides?|Polycystic kidney disease, bilateral hydronephrosis, amyloidosis, early diabetic nephropathy
+R2|What are the risk factors for cystitis?|Female sex, intercourse, pregnancy, diabetes, catheter, stones, obstruction, menopause
+R1|Which organisms cause it?|E. coli mostly; Klebsiella, Proteus, Enterococcus, Staphylococcus saprophyticus
+R1|What is the renal punch test?|A gentle blow at the costovertebral angle; pain suggests pyelonephritis
+P1|How do you feel for a kidney?|Bimanual palpation (ballottement)
+P1|How do you detect a full bladder?|Dull suprapubic swelling that you cannot get below
+@cn5|Neurology|Cranial nerve 5 examination|O|
+>Station: examine the trigeminal nerve.
+R2|How do you test sensation?|Light touch and pinprick over the three divisions on both sides (forehead, cheek, jaw)
+R2|How do you test the motor part?|Clench the teeth and feel masseter and temporalis, open the jaw against resistance (it deviates to the weak side)
+R2|Which reflexes do you test?|Corneal reflex (in by 5, out by 7) and jaw jerk
+R2|Name three causes of a lesion.|Cerebellopontine angle tumour, herpes zoster, multiple sclerosis, cavernous sinus disease, stroke
+P1|What does a brisk jaw jerk mean?|Upper motor neuron lesion above the pons
+P1|Where do the divisions leave the skull?|V1 superior orbital fissure, V2 foramen rotundum, V3 foramen ovale
+@cn7|Neurology|Cranial nerve 7 examination|O|
+>Station: examine the facial nerve.
+R1|What do you look for at rest?|Loss of forehead lines, wide eye opening, flat nasolabial fold, drooping corner of the mouth
+R3|What do you ask the patient to do?|Raise the eyebrows, close the eyes tight against your fingers, puff the cheeks, show the teeth, whistle
+R1|How do you test taste?|Sweet, salt, sour and bitter on the front two thirds of the tongue
+P1|What is Bell phenomenon?|The eyeball rolls up when the patient tries to close the eye
+P1|What does loud hearing (hyperacusis) mean?|Lesion above the nerve to stapedius
+P1|How do you tell an upper from a lower motor neuron lesion?|The forehead moves in an upper motor neuron lesion
+@cn346|Neurology|Cranial nerves 3, 4 and 6 examination|O|
+>Station: examine the nerves that move the eyes.
+R3|What are the steps?|Look for ptosis, squint and pupil size; light reflex (direct and consensual), accommodation; follow a finger in an H pattern and ask about double vision
+R2|What are the signs of a complete third nerve palsy?|Ptosis, eye down and out, dilated pupil that does not react
+R2|Name three causes of a third nerve palsy.|Diabetes, posterior communicating artery aneurysm, midbrain stroke, cavernous sinus disease, raised pressure with uncal herniation
+P1|How does a diabetic third nerve palsy differ from an aneurysm?|The pupil is usually spared in diabetes
+PM3|Match the nerve with its muscle.|Fourth=Superior oblique;Sixth=Lateral rectus;Third=Medial, superior and inferior rectus, inferior oblique
+P1|Which nerve palsy is a false localising sign?|Sixth, in raised intracranial pressure
+@cn1112|Neurology|Cranial nerves 11 and 12 examination|O|
+>Station: examine the accessory and hypoglossal nerves.
+R2|How do you test the accessory nerve?|Shrug the shoulders against resistance (trapezius); turn the head against your hand (sternocleidomastoid)
+R1|Which muscle turns the head to the right?|Left sternocleidomastoid
+R2|How do you test the hypoglossal nerve?|Look at the tongue at rest for wasting and fasciculation, ask to put it out and move side to side, push against the cheek
+R1|To which side does the tongue deviate in a lower motor neuron lesion?|Towards the side of the lesion
+P1|Which operation can injure the accessory nerve?|Lymph node biopsy or neck dissection in the posterior triangle
+P1|What does a wasted, fasciculating tongue suggest?|Bulbar palsy, for example motor neuron disease
+@motor_exam|Neurology|Motor examination and reflexes|O|
+>Station: examine the motor system and reflexes of the limbs, then answer the examiner.
+R2|What is the order of examination?|Inspection (wasting, fasciculation), tone, power, reflexes, plantar response, coordination
+R2|How is power graded?|0 none, 1 flicker, 2 moves without gravity, 3 against gravity, 4 against some resistance, 5 normal
+R3|How do upper and lower motor neuron lesions differ?|Upper: high tone, brisk reflexes, clonus, upgoing plantar, little wasting. Lower: low tone, absent reflexes, wasting, fasciculation, downgoing plantar
+R1|Where is fasciculation seen?|Lower motor neuron lesions
+R1|How do you test ankle clonus?|Knee flexed, brisk dorsiflexion of the foot and hold; more than 3 beats is abnormal
+RM4|Match the reflex with its root.|Biceps=C5, C6;Triceps=C7;Knee=L3, L4;Ankle=S1
+P1|How do you do the plantar reflex?|Stroke the outer sole from the heel to the base of the toes; the big toe goes up in an upper motor neuron lesion
+@costochondritis|Rheumatology|Chest wall examination|O|
+>Station: examine the anterior chest wall of a young woman with sharp localised chest pain.
+R2|What do you look for?|Swelling, redness, rash of herpes zoster, scars, breathing movement, then feel each costochondral joint
+R1|Which finding suggests costochondritis?|Tenderness at the costochondral joints (2nd to 5th) that reproduces the pain
+P1|What is Tietze syndrome?|Similar pain with visible swelling, usually of one upper costochondral joint
+P1|How is it treated?|Reassurance, NSAIDs, rest and heat
+P1|Which serious causes must be excluded first?|Acute coronary syndrome, pulmonary embolism, pneumothorax
+@lp_needle|Neurology|Instrument: long thin needle|U|
+>This needle is used for a bedside test of the nervous system. {It is shown here.|It is long and thin, with a stylet.}
+R1|Identify the instrument.|Lumbar puncture (spinal) needle
+R2|Name three indications.|CSF for meningitis or subarachnoid bleed, GBS or multiple sclerosis, intrathecal chemotherapy, spinal anaesthesia
+R2|Name three contraindications.|Raised intracranial pressure with mass effect, infection at the site, bleeding tendency or low platelets
+R2|Name three complications.|Headache, bleeding, infection, brain herniation, back or root pain
+P1|At which level is it inserted in adults?|L3/L4 or L4/L5 (the line between the iliac crests crosses L4)
+P1|What is the normal opening pressure?|About 7 to 18 cm of CSF (up to 25 in some adults)
+P1|How is the post-puncture headache prevented?|Thin atraumatic needle and stylet replaced before removal
+@peak_flow|Pulmonology|Instrument: breathing meter|U|
+>A patient with wheeze is asked to blow into this device. {It is shown here.|It is a hand-held tube with a mouthpiece, a scale in L/min and a sliding marker.}
+R1|Identify the instrument.|Peak expiratory flow meter
+R1|What are the normal values?|Depends on age, sex and height: about 450 to 650 L/min in men and 350 to 450 L/min in women
+R2|Give three uses.|Diagnosis of asthma by variability, severity of an attack, home monitoring, response to a bronchodilator
+P2|How is it used?|Stand, marker at zero, deep breath in, seal the lips, one hard fast blow, best of three readings
+P1|What variation supports asthma?|More than 10% average daily variation over 2 weeks (20% in some guidelines)
+@insulin_syringe|Endocrinology|Instrument: small syringe|U|
+>This syringe is used daily by many patients. {It is shown here.|It has a fine fixed needle and an orange cap, and is marked in units up to 100.}
+R1|Identify it.|Insulin syringe (1 mL, 100 units)
+R2|Name three uses.|Subcutaneous insulin, heparin, small-dose vaccines, interferon, intradermal tests
+R2|Name three complications of insulin injections.|Hypoglycaemia, lipodystrophy, allergic reaction, weight gain, low potassium
+P1|How many units are in 0.1 mL of U-100 insulin?|10 units
+P1|Which sites are used?|Abdomen, outer thigh, buttock, upper arm; rotate the sites
+P1|Which insulin can be given IV?|Regular (soluble) insulin
+@trucut|Medical Oncology|Instrument: biopsy needle|U|
+>This needle takes a core of tissue. {It is shown here.|It has an inner notched stylet and an outer cutting sheath.}
+R1|Identify the instrument.|Tru-Cut (core) biopsy needle
+R2|Name three uses.|Biopsy of liver, kidney, breast, prostate, soft tissue mass, lymph node
+R2|Name two contraindications.|Bleeding tendency, suspected hydatid cyst or vascular lesion, infection at the site, patient who cannot cooperate
+R2|Name three complications.|Bleeding, infection, pneumothorax, injury to nearby organs, seeding of tumour
+P1|What is its advantage over fine needle aspiration?|It gives tissue architecture, so grade, invasion and receptors can be assessed
+P1|How should the patient lie after a liver biopsy?|On the right side for some hours, with pulse and BP checks
+@rx_pneumonia|Infectious Diseases|Write a prescription|U|
+>A 40-year-old man with no allergies has mild community-acquired pneumonia (CURB-65 score 0). Write his prescription.
+R2|What must every prescription contain?|Patient's name, age and weight, date, diagnosis, allergies, drug name (generic), dose, route, frequency, duration, doctor's name, signature and registration number
+R2|What do you prescribe?|Amoxicillin 1 g by mouth every 8 hours for 5 days, with paracetamol 1 g every 6 to 8 hours when needed
+P1|What if he is allergic to penicillin?|Doxycycline or clarithromycin
+P1|What advice do you add?|Fluids, rest, no smoking, return if breathless, confused or not better in 48 hours
+P1|When is a repeat chest X-ray needed?|At 6 weeks if symptoms persist, or in smokers and those over 50
+@abdominal_tb|Infectious Diseases|Abdominal pain after old TB|U|
+>A 34-year-old woman was treated for lung TB. She now has fever, weight loss, colicky pain and a mass in the right iliac fossa.
+R1|What is the likely diagnosis?|Abdominal (ileocaecal) tuberculosis
+R2|How is it managed?|Anti-tuberculous treatment for 6 months, nutrition, surgery for obstruction, perforation, abscess or bleeding
+R3|Name five side effects of the treatment.|Hepatitis, optic neuritis, peripheral neuropathy, high uric acid, orange urine, rash
+R2|What is used in multidrug-resistant TB?|All-oral bedaquiline-based regimen: bedaquiline, linezolid, levofloxacin or moxifloxacin, pretomanid
+P1|What defines multidrug resistance?|Resistance to at least isoniazid and rifampicin
+P2|How do you confirm it?|CT abdomen, colonoscopy with biopsy (caseating granuloma), GeneXpert and culture, ascitic ADA
+P1|What is the main differential?|Crohn disease
