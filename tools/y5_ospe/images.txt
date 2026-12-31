@@ -1,0 +1,110 @@
+# station | PMC id | source file | crop (x0,y0,x1,y1 as fractions, or full) | credit | licence
+achalasia | 13291866 | https://pmc-oa-opendata.s3.amazonaws.com/PMC13291866.1/cureus-0018-00000109586-i01.jpg | full | Bouarab et al., Cureus 2026 | CC BY
+acromegaly | 2459162 | https://pmc-oa-opendata.s3.amazonaws.com/PMC2459162.1/1750-1172-3-17-1.jpg | full | Chanson et al., Orphanet J Rare Dis 2008 | CC BY
+addison | 13722618 | https://pmc-oa-opendata.s3.amazonaws.com/PMC13722618.1/cureus-0018-00000117262-i01.webp | full | Anandan et al., Cureus 2026 | CC BY
+afib | 9236644 | https://pmc-oa-opendata.s3.amazonaws.com/PMC9236644.1/cureus-0014-00000025338-i02.jpg | full | Gupta et al., Cureus 2022 | CC BY
+aflutter | 1501100 | https://pmc-oa-opendata.s3.amazonaws.com/PMC1501100.1/ipej060100-01.jpg | full | O’Neill et al., Indian Pacing Electrophysiol J 2006 | CC BY
+airway_devices | 10282566 | https://pmc-oa-opendata.s3.amazonaws.com/PMC10282566.1/cureus-0015-00000039321-i01.jpg | full | V et al., Cureus 2023 | CC BY
+ambu | 8416124 | https://pmc-oa-opendata.s3.amazonaws.com/PMC8416124.1/0066-782X-abc-114-06-1078-gf01-en.jpg | full | Guimarães et al., Arq Bras Cardiol 2020 | CC BY
+ankspond | 12329618 | https://pmc-oa-opendata.s3.amazonaws.com/PMC12329618.1/cureus-0017-00000087501-i02.jpg | full | Tammana et al., Cureus 2025 | CC BY
+apple_core | 3350237 | https://pmc-oa-opendata.s3.amazonaws.com/PMC3350237.1/CRIM.SURGERY2011-685460.001.jpg | full | Rabie et al., Case Rep Surg 2011 | CC BY
+av1 | 12103211 | https://pmc-oa-opendata.s3.amazonaws.com/PMC12103211.1/cureus-0017-00000082910-i02.jpg | full | Janjua et al., Cureus 2025 | CC BY
+bells | 7091526 | https://pmc-oa-opendata.s3.amazonaws.com/PMC7091526.1/CRID2020-9867693.001.jpg | full | Tanganeli et al., Case Rep Dent 2020 | CC BY
+bladder_stone | 10485180 | https://pmc-oa-opendata.s3.amazonaws.com/PMC10485180.1/cureus-0015-00000043176-i01.jpg | full | Mohd Hashim et al., Cureus 2023 | CC BY
+bradycardia | 12640654 | https://pmc-oa-opendata.s3.amazonaws.com/PMC12640654.1/cureus-0017-00000095330-i04.jpg | full | Takeuchi et al., Cureus 2025 | CC BY
+breast_ca | 11312504 | https://pmc-oa-opendata.s3.amazonaws.com/PMC11312504.1/ijms-25-08506-g002.jpg | full | Burciu et al., Int J Mol Sci 2024 | CC BY
+breast_cyst | 10862574 | https://pmc-oa-opendata.s3.amazonaws.com/PMC10862574.1/AFHS2303-0254Fig2.jpg | 0,0,1,.85 | Olarinoye-Akorede et al., Afr Health Sci 2023 | CC BY
+bronchiectasis | 12762137 | https://pmc-oa-opendata.s3.amazonaws.com/PMC12762137.1/cureus-0017-00000098436-i02.jpg | full | Sahu et al., Cureus 2025 | CC BY
+burn_child | 13649162 | https://pmc-oa-opendata.s3.amazonaws.com/PMC13649162.1/cureus-0018-00000115956-i01.webp | 0,0,.5,1 | Rashdan et al., Cureus 2026 | CC BY
+ca_oesophagus | 7005233 | https://pmc-oa-opendata.s3.amazonaws.com/PMC7005233.1/40792_2020_801_Fig4_HTML.jpg | .405,.02,1,1 | Tabuchi et al., Surg Case Rep 2020 | CC BY
+cannonball | 6509927 | https://pmc-oa-opendata.s3.amazonaws.com/PMC6509927.1/CCR3-7-955-g001.jpg | full | Mukendi et al., Clin Case Rep 2019 | CC BY
+cardiomegaly | 11489830 | https://pmc-oa-opendata.s3.amazonaws.com/PMC11489830.1/f1000research-13-158882-g0001.jpg | full | Pai D et al., F1000Res 2024 | CC BY
+chb | 11786798 | https://pmc-oa-opendata.s3.amazonaws.com/PMC11786798.1/gr1.jpg | full | Fathallah et al., Radiol Case Rep 2025 | CC BY
+cholecystitis | 3679415 | https://pmc-oa-opendata.s3.amazonaws.com/PMC3679415.1/464_2013_2787_Fig2_HTML.jpg | full | Ćwik et al., Surg Endosc 2013 | CC BY
+clubbing | 11313092 | https://pmc-oa-opendata.s3.amazonaws.com/PMC11313092.1/jcm-13-04345-g001.jpg | full | Ritter et al., J Clin Med 2024 | CC BY
+cml | 8418323 | https://pmc-oa-opendata.s3.amazonaws.com/PMC8418323.1/cureus-0013-00000016914-i01.jpg | full | Gandhe et al., Cureus 2021 | CC BY
+coeliac | 10308144 | https://pmc-oa-opendata.s3.amazonaws.com/PMC10308144.1/cureus-0015-00000039677-i01.jpg | full | Lorentsen et al., Cureus 2023 | CC BY
+corkscrew | 8130342 | https://pmc-oa-opendata.s3.amazonaws.com/PMC8130342.1/12876_2021_1808_Fig2_HTML.jpg | full | Sirinawasatien et al., BMC Gastroenterol 2021 | CC BY
+cushing | 11799367 | https://pmc-oa-opendata.s3.amazonaws.com/PMC11799367.1/cureus-0017-00000077041-i03.jpg | full | Rathod et al., Cureus 2025 | CC BY
+deaver | 7744216 | https://pmc-oa-opendata.s3.amazonaws.com/PMC7744216.1/cureus-0012-00000011500-i01.jpg | full | Milne et al., Cureus 2020 | CC BY
+dengue | 2856380 | https://pmc-oa-opendata.s3.amazonaws.com/PMC2856380.1/IJD-55-79-g002.jpg | full | Thomas et al., Indian J Dermatol 2010 | CC BY
+diabetic_foot | 8066570 | https://pmc-oa-opendata.s3.amazonaws.com/PMC8066570.1/medicina-57-00339-g001.jpg | full | Lipsky et al., Medicina (Kaunas) 2021 | CC BY
+diaphragm | 4717597 | https://pmc-oa-opendata.s3.amazonaws.com/PMC4717597.1/13256_2015_780_Fig1_HTML.jpg | full | Siow et al., J Med Case Rep 2016 | CC BY
+dry_gangrene | 13145286 | https://pmc-oa-opendata.s3.amazonaws.com/PMC13145286.1/MJR-37-1-243-g001.jpg | full | Agarawal et al., Mediterr J Rheumatol 2026 | CC BY
+edh | 12646688 | https://pmc-oa-opendata.s3.amazonaws.com/PMC12646688.1/cureus-0017-00000097596-i03.jpg | full | Pradhan et al., Cureus 2025 | CC BY
+endocarditis | 9181776 | https://pmc-oa-opendata.s3.amazonaws.com/PMC9181776.1/jcm-11-03217-g001.jpg | full | Vicent et al., J Clin Med 2022 | CC BY
+ercp | 12303017 | https://pmc-oa-opendata.s3.amazonaws.com/PMC12303017.1/cureus-0017-00000086915-i02.jpg | full | Khokhar et al., Cureus 2025 | CC BY
+ett | 6024497 | https://pmc-oa-opendata.s3.amazonaws.com/PMC6024497.1/10.1177_2324709618781174-fig1.jpg | full | Denny et al., J Investig Med High Impact Case Rep 2018 | CC BY
+fibroadenoma | 6837800 | https://pmc-oa-opendata.s3.amazonaws.com/PMC6837800.1/SAJR-22-1315-g001.jpg | full | Olarinoye-Akorede et al., SA J Radiol 2018 | CC BY
+foley | 5715253 | https://pmc-oa-opendata.s3.amazonaws.com/PMC5715253.1/JMRS-64-310-g001.jpg | full | Paterson et al., J Med Radiat Sci 2017 | CC BY
+gallstones_us | 7002643 | https://pmc-oa-opendata.s3.amazonaws.com/PMC7002643.1/13244_2019_825_Fig1_HTML.jpg | full | Murphy et al., Insights Imaging 2020 | CC BY
+gout | 11912807 | https://pmc-oa-opendata.s3.amazonaws.com/PMC11912807.1/cureus-0017-00000079045-i03.jpg | full | Rios Santos et al., Cureus 2025 | CC BY
+graves_eye | 13539507 | https://pmc-oa-opendata.s3.amazonaws.com/PMC13539507.1/fopht-05-1679711-g020.webp | .02,0,.327,.95 | Ayres et al., Front Ophthalmol (Lausanne) 2026 | CC BY
+haemothorax | 10149323 | https://pmc-oa-opendata.s3.amazonaws.com/PMC10149323.1/gr2.jpg | full | Ekkasak et al., Int J Surg Case Rep 2023 | CC BY
+hernia_viva | 8881237 | https://pmc-oa-opendata.s3.amazonaws.com/PMC8881237.1/10029_2021_2430_Fig2_HTML.jpg | full | Hagbevor et al., Hernia 2021 | CC BY
+hodgkin | 12716875 | https://pmc-oa-opendata.s3.amazonaws.com/PMC12716875.1/cureus-0017-00000097264-i03.jpg | full | Grossmann et al., Cureus 2025 | CC BY
+humerus | 12088705 | https://pmc-oa-opendata.s3.amazonaws.com/PMC12088705.1/cureus-0017-00000082550-i08.jpg | 0,0,.5,1 | Naveen Kumar Reddy et al., Cureus 2025 | CC BY
+hydatid | 6889260 | https://pmc-oa-opendata.s3.amazonaws.com/PMC6889260.1/13244_2019_805_Fig1_HTML.jpg | full | Greco et al., Insights Imaging 2019 | CC BY
+hydatid_lung | 10323720 | https://pmc-oa-opendata.s3.amazonaws.com/PMC10323720.1/CCR3-11-e07542-g008.jpg | full | Rezaei et al., Clin Case Rep 2023 | CC BY
+ich_ct | 10256691 | https://pmc-oa-opendata.s3.amazonaws.com/PMC10256691.1/41598_2023_36042_Fig2_HTML.jpg | full | Abbasi et al., Sci Rep 2023 | CC BY
+ida_nails | 13730291 | https://pmc-oa-opendata.s3.amazonaws.com/PMC13730291.1/cureus-0018-00000117435-i01.webp | full | Rotshi et al., Cureus 2026 | CC BY
+iga_gn | 10294861 | https://pmc-oa-opendata.s3.amazonaws.com/PMC10294861.1/antibodies-12-00040-g003.jpg | full | Petrou et al., Antibodies (Basel) 2023 | CC BY
+inferior_mi | 9877510 | https://pmc-oa-opendata.s3.amazonaws.com/PMC9877510.1/fcvm-09-1017107-g0003.jpg | full | Diečkus et al., Front Cardiovasc Med 2023 | CC BY
+intussusception | 7920236 | https://pmc-oa-opendata.s3.amazonaws.com/PMC7920236.1/cureus-0013-00000012945-i01.jpg | 0,0,.46,1 | Chawla et al., Cureus 2021 | CC BY
+jaundice_inr | 9496646 | https://pmc-oa-opendata.s3.amazonaws.com/PMC9496646.1/cureus-0014-00000028302-i01.jpg | 0,0,.33,1 | Gautam et al., Cureus 2022 | CC BY
+keloid | 13314226 | https://pmc-oa-opendata.s3.amazonaws.com/PMC13314226.1/43046_2022_105_Fig1_HTML.jpg | 0,0,.45,.9 | Mohamed et al., J Egypt Natl Canc Inst 2022 | CC BY
+langenbeck | 10640540 | https://pmc-oa-opendata.s3.amazonaws.com/PMC10640540.1/41597_2023_2684_Fig3_HTML.jpg | .01,.07,.35,.52 | Luijten et al., Sci Data 2023 | CC BY
+laryngoscope | 10637480 | https://pmc-oa-opendata.s3.amazonaws.com/PMC10637480.1/medi-102-e35846-g003.jpg | full | Ratajczyk et al., Medicine (Baltimore) 2023 | CC BY
+liver_abscess | 12144673 | https://pmc-oa-opendata.s3.amazonaws.com/PMC12144673.1/cureus-0017-00000083715-i02.jpg | full | Majeed et al., Cureus 2025 | CC BY
+lp_needle | 10551161 | https://pmc-oa-opendata.s3.amazonaws.com/PMC10551161.1/fneur-14-1234442-g001.jpg | 0,0,.27,1 | Zhang et al., Front Neurol 2023 | CC BY
+lump_back | 6789127 | https://pmc-oa-opendata.s3.amazonaws.com/PMC6789127.1/41598_2019_51289_Fig2_HTML.jpg | 0,0,.5,.325 | Yoon et al., Sci Rep 2019 | CC BY
+malaria | 11595616 | https://pmc-oa-opendata.s3.amazonaws.com/PMC11595616.1/life-14-01454-g001.jpg | 0,0,.5,1 | Mihu et al., Life (Basel) 2024 | CC BY
+mammogram | 2797737 | https://pmc-oa-opendata.s3.amazonaws.com/PMC2797737.1/IJRI-19-266-g003.jpg | full | Ojeda-Fournier et al., Indian J Radiol Imaging 2009 | CC BY
+mandible_facial | 12575559 | https://pmc-oa-opendata.s3.amazonaws.com/PMC12575559.1/11604_2025_1827_Fig3_HTML.jpg | full | Hatakeyama et al., Jpn J Radiol 2025 | CC BY
+megacolon | 12596182 | https://pmc-oa-opendata.s3.amazonaws.com/PMC12596182.1/cureus-0017-00000094228-i01.jpg | full | Boldt et al., Cureus 2025 | CC BY
+megaloblastic | 7064264 | https://pmc-oa-opendata.s3.amazonaws.com/PMC7064264.1/cureus-0012-00000006921-i01.jpg | full | Hussain et al., Cureus 2020 | CC BY
+mobitz | 11238892 | https://pmc-oa-opendata.s3.amazonaws.com/PMC11238892.1/cureus-0016-00000062073-i05.jpg | full | Van Ligten et al., Cureus 2024 | CC BY
+myasthenia | 11775584 | https://pmc-oa-opendata.s3.amazonaws.com/PMC11775584.1/luaf019f3.jpg | 0,0,.5,1 | Nakano et al., JCEM Case Rep 2025 | CC BY
+ng_tube | 3444911 | https://pmc-oa-opendata.s3.amazonaws.com/PMC3444911.1/1471-230X-12-99-1.jpg | 0,0,.5,1 | Tsai et al., BMC Gastroenterol 2012 | CC BY
+parotid | 11485025 | https://pmc-oa-opendata.s3.amazonaws.com/PMC11485025.1/cureus-0016-00000069552-i01.jpg | .33,0,.62,.9 | Kumar et al., Cureus 2024 | CC BY
+pe | 7243659 | https://pmc-oa-opendata.s3.amazonaws.com/PMC7243659.1/cureus-0012-00000007771-i06.jpg | full | Au et al., Cureus 2020 | CC BY
+peak_flow | 13002765 | https://pmc-oa-opendata.s3.amazonaws.com/PMC13002765.1/405_2026_10037_Fig1_HTML.jpg | full | Gölaç et al., Eur Arch Otorhinolaryngol 2026 | CC BY
+pleural_eff | 10894673 | https://pmc-oa-opendata.s3.amazonaws.com/PMC10894673.1/cureus-0016-00000053004-i01.jpg | full | Urlapu et al., Cureus 2024 | CC BY
+pneumonia | 13257341 | https://pmc-oa-opendata.s3.amazonaws.com/PMC13257341.1/diagnostics-16-01605-g005.jpg | full | Biciusca et al., Diagnostics (Basel) 2026 | CC BY
+pneumoperitoneum | 12341856 | https://pmc-oa-opendata.s3.amazonaws.com/PMC12341856.1/rjaf594f1.jpg | full | Almarhabi, J Surg Case Rep 2025 | CC BY
+pneumothorax_simple | 8425393 | https://pmc-oa-opendata.s3.amazonaws.com/PMC8425393.1/cureus-0013-00000017025-i02.jpg | full | Poudel et al., Cureus 2021 | CC BY
+pressure_sore | 11380459 | https://pmc-oa-opendata.s3.amazonaws.com/PMC11380459.1/cureus-0016-00000068866-i02.jpg | full | Chaganlal et al., Cureus 2024 | CC BY
+proctoscope | 3786491 | https://pmc-oa-opendata.s3.amazonaws.com/PMC3786491.1/JMedLife-06-302-g001.jpg | full | Singal et al., J Med Life 2013 | CC BY
+pseudocyst | 11459591 | https://pmc-oa-opendata.s3.amazonaws.com/PMC11459591.1/cureus-0016-00000068844-i03.jpg | full | Gor et al., Cureus 2024 | CC BY
+ptc | 11961081 | https://pmc-oa-opendata.s3.amazonaws.com/PMC11961081.1/cureus-0017-00000079925-i05.jpg | full | Florou et al., Cureus 2025 | CC BY
+puj | 2579304 | https://pmc-oa-opendata.s3.amazonaws.com/PMC2579304.1/1752-1947-2-333-1.jpg | full | Stravodimos et al., J Med Case Rep 2008 | CC BY
+pulm_tb | 9788793 | https://pmc-oa-opendata.s3.amazonaws.com/PMC9788793.1/cureus-0014-00000031819-i01.jpg | full | Yadav, Cureus 2022 | CC BY
+pyloric_stenosis | 12776224 | https://pmc-oa-opendata.s3.amazonaws.com/PMC12776224.1/cureus-0017-00000098606-i02.jpg | full | Pokhrel et al., Cureus 2025 | CC BY
+ra_hands | 13305839 | https://pmc-oa-opendata.s3.amazonaws.com/PMC13305839.1/MJR-37-2-437-g001.jpg | full | Drosos et al., Mediterr J Rheumatol 2026 | CC BY
+rampley | 13199716 | https://pmc-oa-opendata.s3.amazonaws.com/PMC13199716.1/fsurg-13-1661216-g002.jpg | 0,0,1,.6 | Anson et al., Front Surg 2026 | CC BY
+rbbb | 7949675 | https://pmc-oa-opendata.s3.amazonaws.com/PMC7949675.1/cureus-0013-00000013281-i01.jpg | full | Ramjaun et al., Cureus 2021 | CC BY
+sah | 13101449 | https://pmc-oa-opendata.s3.amazonaws.com/PMC13101449.1/CRNM-2026-4136897-g001.jpg | full | Makkawi et al., Case Rep Neurol Med 2026 | CC BY
+sbo | 12744909 | https://pmc-oa-opendata.s3.amazonaws.com/PMC12744909.1/cureus-0017-00000098032-i01.jpg | full | Ciocarlan et al., Cureus 2025 | CC BY
+sdh | 9449334 | https://pmc-oa-opendata.s3.amazonaws.com/PMC9449334.1/cureus-0014-00000027772-i12.jpg | full | Shetty et al., Cureus 2022 | CC BY
+sickle | 4771139 | https://pmc-oa-opendata.s3.amazonaws.com/PMC4771139.1/mjhid-8-1-e2016015f1.jpg | full | El Ariss et al., Mediterr J Hematol Infect Dis 2016 | CC BY
+sinus_tachy | 12567326 | https://pmc-oa-opendata.s3.amazonaws.com/PMC12567326.1/cureus-0017-00000093433-i01.jpg | full | Sharma et al., Cureus 2025 | CC BY
+sle | 9270079 | https://pmc-oa-opendata.s3.amazonaws.com/PMC9270079.1/cureus-0014-00000025763-i01.jpg | full | Mathur et al., Cureus 2022 | CC BY
+staghorn | 1373662 | https://pmc-oa-opendata.s3.amazonaws.com/PMC1373662.1/1471-2490-6-1-1.jpg | 0,0,.5,1 | Shah et al., BMC Urol 2006 | CC BY
+stemi | 8860718 | https://pmc-oa-opendata.s3.amazonaws.com/PMC8860718.1/cureus-0014-00000021459-i02.jpg | full | Carvalho Gouveia et al., Cureus 2022 | CC BY
+stroke_mca | 13841198 | https://pmc-oa-opendata.s3.amazonaws.com/PMC13841198.1/cureus-0018-00000120770-i09.webp | full | Ahmad et al., Cureus 2026 | CC BY
+svt | 13107490 | https://pmc-oa-opendata.s3.amazonaws.com/PMC13107490.1/cureus-0018-00000105800-i01.jpg | full | Bharadwaj et al., Cureus 2026 | CC BY
+tension_ptx | 8861998 | https://pmc-oa-opendata.s3.amazonaws.com/PMC8861998.1/13256_2022_3313_Fig2_HTML.jpg | full | Tirimanna et al., J Med Case Rep 2022 | CC BY
+tension_trauma | 8644113 | https://pmc-oa-opendata.s3.amazonaws.com/PMC8644113.1/cureus-0013-00000019273-i01.jpg | full | Reandelar et al., Cureus 2021 | CC BY
+thalassaemia | 12996847 | https://pmc-oa-opendata.s3.amazonaws.com/PMC12996847.1/cureus-0018-00000103687-i03.jpg | .5,0,1,1 | Dutta et al., Cureus 2026 | CC BY
+thyroglossal | 13460756 | https://pmc-oa-opendata.s3.amazonaws.com/PMC13460756.1/cureus-0018-00000112530-i01.jpg | 0,0,.274,1 | Taleuan et al., Cureus 2026 | CC BY
+towel_clip | 10234602 | https://pmc-oa-opendata.s3.amazonaws.com/PMC10234602.1/rjad311f2.jpg | full | Alam et al., J Surg Case Rep 2023 | CC BY
+tracheostomy | 12594468 | https://pmc-oa-opendata.s3.amazonaws.com/PMC12594468.1/jetem-10-4-t1f1.jpg | full | Astemborski et al., J Educ Teach Emerg Med 2025 | CC BY
+trucut | 3745982 | https://pmc-oa-opendata.s3.amazonaws.com/PMC3745982.1/TSWJ2013-852462.002.jpg | 0,0,1,.39 | Nystrom et al., ScientificWorldJournal 2013 | CC BY
+uc_xray | 4124269 | https://pmc-oa-opendata.s3.amazonaws.com/PMC4124269.1/gou026f2p.jpg | full | Deepak et al., Gastroenterol Rep (Oxf) 2014 | CC BY
+ulcer_exam | 8430875 | https://pmc-oa-opendata.s3.amazonaws.com/PMC8430875.1/ijms-22-09199-g001.jpg | 0,0,.5,1 | Emmert et al., Int J Mol Sci 2021 | CC BY
+varicose | 5829735 | https://pmc-oa-opendata.s3.amazonaws.com/PMC5829735.1/jvb-15-04-334-g03-en.jpg | full | Silva et al., J Vasc Bras 2016 | CC BY
+vfib | 12171780 | https://pmc-oa-opendata.s3.amazonaws.com/PMC12171780.1/cureus-0017-00000086182-i01.jpg | 0,0,.38,1 | Eltaib et al., Cureus 2025 | CC BY
+vicryl | 12273897 | https://pmc-oa-opendata.s3.amazonaws.com/PMC12273897.1/rjaf545f2.jpg | .5,0,1,1 | Jomaa et al., J Surg Case Rep 2025 | CC BY
+volvulus | 9506677 | https://pmc-oa-opendata.s3.amazonaws.com/PMC9506677.1/cureus-0014-00000028400-i02.jpg | full | Madhavnarayan Totadri et al., Cureus 2022 | CC BY
+vtach | 12402358 | https://pmc-oa-opendata.s3.amazonaws.com/PMC12402358.1/gr1.jpg | full | Hussain et al., JACC Case Rep 2025 | CC BY
+wilson | 13926743 | https://pmc-oa-opendata.s3.amazonaws.com/PMC13926743.1/cureus-0018-00000120509-i01.webp | full | Das et al., Cureus 2026 | CC BY

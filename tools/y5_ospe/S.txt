@@ -27,7 +27,7 @@ R2|Name three complications of a chest tube.|Bleeding, infection, lung or liver 
 P1|What happens if it is left untreated?|Obstructive shock and cardiac arrest
 P1|How do you know that the tube is working?|Bubbling and swinging of the water level with breathing, then a repeat X-ray
 @haemothorax|Trauma|Chest X-ray 2|U|
->A man has blunt chest trauma. The left side is dull to percussion and BP is 85/50 mmHg. {His chest X-ray is shown.|The left side of the chest X-ray is white.}
+>A man has blunt chest trauma. The right side is dull to percussion and BP is 85/50 mmHg. {His chest X-ray is shown.|The right side of the chest X-ray is white.}
 R1|What is the diagnosis?|Haemothorax
 R2|What are the X-ray findings?|Opaque hemithorax or lost costophrenic angle; a supine film shows general haziness with no fluid level
 R2|What is the early management?|ABCDE, oxygen, two wide cannulas, blood, 28 to 32 F chest tube in the safety triangle
@@ -106,7 +106,7 @@ R2|Which operations are done?|Proctocolectomy with ileostomy, or restorative pro
 R2|Name four complications.|Toxic megacolon, perforation, bleeding, colorectal cancer, primary sclerosing cholangitis, arthritis, uveitis
 P1|Which test confirms it?|Colonoscopy with biopsies: continuous inflammation from the rectum, crypt abscesses
 @megacolon|Abdominal Surgery|Abdominal X-ray 4|U|
->A patient with severe bloody diarrhoea now has fever, pulse of 128/min and a distended tender abdomen. {The supine abdominal X-ray is shown.|The supine X-ray has a transverse colon 8 cm wide.}
+>A patient with severe bloody diarrhoea now has fever, pulse of 128/min and a distended tender abdomen. {An abdominal X-ray is shown.|The supine X-ray has a transverse colon 8 cm wide.}
 R1|Name the investigation.|Plain supine X-ray of the abdomen
 R1|What are the features?|Transverse colon wider than 6 cm, lost haustra, thumbprinting
 R1|What is the diagnosis?|Toxic megacolon
@@ -305,7 +305,7 @@ R1|Which type of collagen is found?|Disorganised thick type I and III collagen (
 R2|What is the treatment?|Intralesional triamcinolone, silicone gel, pressure, cryotherapy, intralesional excision with steroid or radiotherapy
 P1|What happens after simple excision alone?|It usually recurs, often larger
 @dry_gangrene|Vascular Surgery|Black toe in a diabetic|U|
->A 62-year-old diabetic smoker has a black, dry, shrunken toe. {It is shown here.|There is a clear line between dead and living tissue.}
+>A 62-year-old diabetic smoker has black, dry, shrunken toes. {It is shown here.|There is a clear line between dead and living tissue.}
 R1|What is the diagnosis?|Dry gangrene
 R2|What is the pathophysiology?|Slow arterial blockage by atherosclerosis causes necrosis without infection; the tissue dries with a line of demarcation
 R2|Which tests are done?|Ankle-brachial index, Doppler or duplex, CT angiography, glucose and HbA1c, X-ray for osteomyelitis
@@ -323,7 +323,7 @@ P1|Which grading is used?|Wagner (0 to 5) or University of Texas
 P1|What suggests osteomyelitis?|Bone felt on probing, X-ray change, raised ESR; MRI confirms
 P1|What foot advice prevents this?|Daily inspection, proper shoes, never barefoot, no hot water bottles, trimmed nails
 @burn_child|Skin, Burns & Plastic Surgery|Child with a scald|U|
->A 2-year-old child (12 kg) has burns of the back, abdomen and perineum from hot water. The child is awake. {The burn is shown.|There are blisters over the burned area.}
+>A 2-year-old child (12 kg) has burns of the back, abdomen and perineum from hot water. The child is awake. {A burn of this type is shown.|There are blisters over the burned area.}
 R2|What are the pre-hospital steps?|Stop the burning, remove clothes and jewellery, cool with running tap water for 20 minutes, cover with clean film, keep warm, pain relief; no ice, toothpaste or oil
 R3|What is the hospital management?|ABCDE, IV or intraosseous access, fluids, analgesia, urinary catheter, tetanus cover, dressings, nasogastric tube if above 15 to 20%
 R2|When should a child be admitted?|Burn of 10% or more (15% in adults), face, hands, feet, perineum or joints, full thickness, circumferential, inhalation, electrical or chemical, suspected abuse

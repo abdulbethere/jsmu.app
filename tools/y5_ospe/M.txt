@@ -42,7 +42,7 @@ R1|Name two life-threatening complications.|Shock or heart failure, cardiac arre
 P1|In which patients is adenosine avoided?|Asthma or severe bronchospasm
 P1|What is the cure for recurrent attacks?|Radiofrequency catheter ablation
 @pleural_eff|Pulmonology|Chest X-ray 1|U|
->A 22-year-old man has fever, weight loss and left-sided chest pain for one month. Breath sounds and vocal resonance are reduced and the percussion note is stony dull. {His chest X-ray is shown.|The chest X-ray has a uniform white opacity at the left base with a curved upper edge.}
+>A 22-year-old man has fever, weight loss and right-sided chest pain for one month. Breath sounds and vocal resonance are reduced and the percussion note is stony dull. {His chest X-ray is shown.|The chest X-ray has a uniform white opacity at the right base with a curved upper edge.}
 R1|What is the diagnosis?|Pleural effusion
 R2|Describe the X-ray findings.|Homogeneous opacity at the lower zone, lost costophrenic angle, meniscus sign; trachea pushed away if large
 R2|Give two transudative and two exudative causes.|Transudate: heart failure, cirrhosis, nephrotic syndrome, hypothyroidism. Exudate: TB, pneumonia, malignancy, pulmonary embolism
@@ -98,7 +98,7 @@ R2|What is the management?|Fluids and nutrition, vitamin K for the raised INR, p
 P1|Why is the INR raised with a normal albumin?|Bile is not reaching the gut, so vitamin K is not absorbed
 P1|How is this proved at the bedside?|INR corrects after parenteral vitamin K
 @bells|Neurology|One-sided facial weakness|U|
->A 32-year-old man woke up unable to close his right eye, with the mouth pulled to the left. {His face is shown.|He cannot wrinkle the right side of his forehead.}
+>A 32-year-old man woke up unable to close the left eye, with the mouth pulled to the right. {A similar face is shown.|He cannot wrinkle the left side of his forehead.}
 R1|What is the diagnosis?|Bell palsy (idiopathic lower motor neuron facial palsy)
 R2|How does an upper motor neuron lesion differ from a lower one?|Upper: forehead is spared because it has supply from both cortices, opposite side of the face. Lower: the whole half of the face is weak, same side as the lesion
 R1|Where is the facial nerve nucleus?|Lower pons
@@ -500,7 +500,7 @@ P1|Why is high-flow oxygen dangerous here?|It worsens CO₂ retention
 P1|Name two causes of type 1 failure.|Pneumonia, pulmonary oedema, pulmonary embolism, ARDS
 P1|When do you intubate?|Falling consciousness, exhaustion, or worsening pH despite non-invasive ventilation
 @addison|Endocrinology|Dizzy on standing with dark patches|U|
->A 48-year-old woman has tiredness and dizziness. BP is 120/80 mmHg lying and 80/60 mmHg standing, and the mouth and palm creases are dark. Sodium is 123 mmol/L, potassium 5.9 mmol/L. {Her mouth is shown.|}
+>A 48-year-old woman has tiredness and dizziness. BP is 120/80 mmHg lying and 80/60 mmHg standing, and the mouth and palm creases are dark. Sodium is 123 mmol/L, potassium 5.9 mmol/L. {Her palms are shown.|}
 R1|What is the diagnosis?|Addison disease (primary adrenal insufficiency)
 R2|Which investigations confirm it?|Low 9 am cortisol with high ACTH; short Synacthen (ACTH stimulation) test
 R2|What is the treatment?|Hydrocortisone and fludrocortisone for life
