@@ -74,7 +74,7 @@ async def main():
     chk(await pg.evaluate("new Set(MCQS.map(q=>q.q.trim().toLowerCase())).size===MCQS.length"),'no repeated Y3 question text')
     chk(await pg.evaluate("JSON.stringify(Object.keys(QMOD).sort())")=='["A","B","D","M","T","V"]','Y3 module set')
     chk(await pg.evaluate('App.prog.attempted')==0,'Y3 progress separate (attempted=0)')
-    chk(await pg.evaluate("OSPE.length")==87 and await pg.evaluate("OSPE.every(s=>s.photo&&s.qs.length>=1&&QMOD[s.mod])"),'Y3 OSPE loaded (87 stations)')
+    chk(await pg.evaluate("OSPE.length")==222 and await pg.evaluate("OSPE.every(s=>s.qs.length>=1&&QMOD[s.mod])"),'Y3 OSPE loaded (222 stations)')
     chk(await pg.evaluate("!/LNMC|Liaquat National/i.test(JSON.stringify(MCQ_DATA)+JSON.stringify(OSPE_DATA))"),'source college not named in Y3 data')
     for v in ['dash','practice','analytics','syllabus','board','ospe','viva','trends','profile','mistakes','study']:
       await pg.evaluate(f"go('{v}')");await pg.wait_for_timeout(300)

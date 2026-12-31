@@ -23,7 +23,7 @@ edit('index.html',[
   (r'<link rel="icon" type="image/png"[^>]*>\n','',1),
   (r'<link rel="preconnect" href="https://(www\.gstatic|firestore)[^>]*>\n?','',2),
   (r'<meta (property="og:|name="twitter:|name="description")[^>]*>\n','',-1),
-  (r'<title>[^<]*prof szn</title>','<title>jsmu.app Final Year preview</title>\n<meta name="claude:search" content="Playable private preview of the jsmu.app student site before launch, including Final Year MBBS. Sign in with the preview account, choose a year, practise past-paper MCQs with explanations, take mock exams and track progress. Cream and maroon exam practice app.">',1),
+  (r'<title>[^<]*prof szn</title>','<title>jsmu.app OSPE preview</title>\n<meta name="claude:search" content="Playable private preview of the jsmu.app student site before launch, including the interactive OSPE stations for First, Second and Third Year MBBS. Sign in with the preview account, choose a year, practise past-paper MCQs with explanations, take mock exams and track progress. Cream and maroon exam practice app.">',1),
   (r'<script src="js/update\.js[^>]*></script>\n','',1),
   (r'\?v=[0-9a-f]{10}"','"',-1),(r'window\.JSMU_V=\{[^}]*\}','window.JSMU_V={}',1),
   (r'window\.claude\b','window.jsmuHost',-1),(r'(?<![\w.])claude\.use\b','jsmuHost.use',-1),
