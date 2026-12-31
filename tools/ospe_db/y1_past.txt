@@ -1,0 +1,528 @@
+@vol|R|Physiology|Lung volumes on a spirogram|U|volumes
+~spirom|spirogram
+>Study the picture and answer.
+!A spirometer cannot measure residual volume, so it cannot give FRC or TLC either.
+R4 drag|Drag each name to its point.||
+R3 match|Match each one with its value in a young adult man.|Tidal volume=500 mL;Inspiratory reserve volume=3000 mL;Expiratory reserve volume=1100 mL;Residual volume=1200 mL;Vital capacity=4600 mL;Total lung capacity=5800 mL||
+R1 fill|Which volume is left in the lungs after a maximal expiration?|Residual volume / rv / residual|
+R1 fill|ERV + RV gives which capacity?|Functional residual capacity / frc|
+R1 fill|TV + IRV gives which capacity?|Inspiratory capacity / ic|
+
+@incent|R|Physiology|Incentive spirometer and lung function|U|
+~spirom
+>Answer the questions at this station.
+R1 fill|A patient after surgery sucks through a mouthpiece to raise three plastic balls in clear columns. Name this device.|Incentive spirometer / incentive spirometry / three ball spirometer|
+R2 match|Match the term with its meaning.|Air blown out in the first second of a forced expiration=FEV₁;All the air blown out forcefully after a full inspiration=FVC;Air moved in one quiet breath=Tidal volume;Air that spirometry cannot measure=Residual volume|Inspiratory capacity|
+R1 fill|Name a gas used in the dilution method for FRC.|Helium / he|
+R1 fill|It helps prevent which lung complication after surgery?|Atelectasis / lung collapse / collapse|
+
+@flow|R|Physiology|Flow–volume graph|U|
+~obstructive graph|COPD
+>Answer the questions at this station.
+R4 match|Sort each one: obstructive or restrictive?|Asthma=Obstructive;Pulmonary fibrosis=Restrictive;Emphysema=Obstructive;Kyphoscoliosis=Restrictive;FEV₁/FVC below 70%=Obstructive;FEV₁/FVC normal or high=Restrictive;TLC increased=Obstructive||
+R1 fill|Which phase of respiration is mainly affected in obstructive disease?|Expiration / expiratory / expiratory phase / exhalation|
+
+@abg|R|Biochemistry|ABG: match the condition|U|
+~ABG|acidosis|alkalosis
+>Answer the questions at this station.
+!An early asthma attack gives respiratory alkalosis. A normal or rising PaCO₂ means the patient is tiring.
+R4 match|Drop the right disorder on each condition. You can use one more than once.|Panic attack=Respiratory alkalosis;Severe vomiting=Metabolic alkalosis;Renal failure=Metabolic acidosis;Opioid overdose=Respiratory acidosis;Diabetic who stopped insulin=Metabolic acidosis;Going to high altitude=Respiratory alkalosis;COPD with CO₂ retention=Respiratory acidosis||
+R1 fill|Normal bicarbonate is 22 to what, in mEq/L?|26|
+R1 fill|Normal PaCO₂ is 35 to what, in mmHg?|45|
+R1 fill|Which organ compensates for a respiratory acidosis?|Kidney / kidneys / renal|
+
+@abg2|R|Biochemistry|Read the ABG values|U|
+>Answer the questions at this station.
+!Look at pH first, then ask which one explains it: PCO₂ (lungs) or HCO₃⁻ (metabolic).
+R3 match|Match each report with the disorder.|pH 7.30 · PCO₂ 56 · HCO₃⁻ 26=Acute respiratory acidosis;pH 7.36 · PCO₂ 55 · HCO₃⁻ 30=Compensated respiratory acidosis;pH 7.50 · PCO₂ 28 · HCO₃⁻ 21=Respiratory alkalosis;pH 7.25 · PCO₂ 38 · HCO₃⁻ 16=Metabolic acidosis;pH 7.50 · PCO₂ 47 · HCO₃⁻ 35=Metabolic alkalosis||
+R2 order|Put the CO₂ reaction in order.|CO₂ + H₂O;H₂CO₃;H⁺ + HCO₃⁻|
+R1 fill|Which enzyme speeds up CO₂ + H₂O → H₂CO₃?|Carbonic anhydrase|
+R1 fill|Deep, fast breathing in diabetic ketoacidosis is called what?|Kussmaul breathing / kussmaul / kussmaul respiration|
+
+@phm|R|Physiology|pH meter and buffers|U|
+~\bpH\b
+>Answer the questions at this station.
+R1 fill|A glass electrode is dipped in the sample and a digital display reads 7.00. Name the instrument.|pH meter / ph metre|
+R2 match|Match the buffer with where it matters most.|Extracellular fluid=Bicarbonate;Inside red cells=Haemoglobin;Renal tubular fluid=Phosphate;Plasma, after bicarbonate=Albumin and globulins|Lactate|
+R1 fill|Normal ratio of HCO₃⁻ to H₂CO₃ is what to 1?|20 : 1 / 20 / 20 1 / 20 to 1|
+R1 fill|Which equation gives pH from pK and this ratio?|Henderson–Hasselbalch / henderson hasselbach / henderson hasselbalch equation|
+R2 line|What does a buffer do?|It resists a change in pH when a small amount of acid or base is added.
+
+@lipid|C|Biochemistry|Lipid profile|U|
+~cholesterol|lipids?$
+>A 50-year-old man has a fasting lipid profile: total cholesterol 260 mg/dL, LDL 170 mg/dL, HDL 34 mg/dL, triglycerides 180 mg/dL.
+R2 match|Match each test with its desirable level, in mg/dL.|Total cholesterol=Below 200;LDL=Below 100;Triglycerides=Below 150;HDL=Above 40 (men)|Above 300|
+R1 fill|Which lipoprotein fraction is raised in this report?|LDL / ldl cholesterol / low density lipoprotein|
+R1 fill|Which receptor is faulty in familial hypercholesterolaemia?|LDL receptor / ldl / ldlr|
+R1 fill|Which lipoprotein is called good cholesterol?|HDL / hdl cholesterol / high density lipoprotein|
+R1 fill|Name the rate-limiting enzyme of cholesterol synthesis.|HMG-CoA reductase / hmg coa reductase / hmgcoa reductase / hmg coa reductase enzyme|
+R1 fill|Name the first-line drug group.|Statin / statins / atorvastatin / rosuvastatin / simvastatin|
+
+@plaque|C|Biochemistry|Atherosclerosis and xanthomas|U|
+~cholesterol|IHD
+>Answer the questions at this station.
+P3 order|How a plaque forms, first to last.|Endothelial injury;LDL enters and is oxidised;Monocytes become macrophages;Foam cells: fatty streak;Fibrous cap;Rupture and thrombosis|
+P2 match|Match the blocked artery with the result.|Coronary=Angina, heart attack;Carotid=Stroke or TIA;Leg arteries=Intermittent claudication|Varicose veins|
+P1 fill|Cholesterol deposits in tendons are called what?|Xanthoma / xanthomas / tendon xanthoma / tendon xanthomas / xanthomata|
+P1 fill|Cholesterol has how many carbons?|27 / twenty seven|
+
+@tubeder|C|Embryology|Heart tube derivatives|U|hearttube
+~heart tube
+>Study the picture and answer.
+R4 drag|Drag each name to its point.||
+R4 match|Match each part with what it becomes.|Truncus arteriosus=Ascending aorta and pulmonary trunk;Bulbus cordis=Rough right ventricle;Primitive ventricle=Rough left ventricle;Primitive atrium=Rough parts of both atria;Right horn of sinus venosus=Smooth right atrium;Left horn of sinus venosus=Coronary sinus;Primitive pulmonary vein=Smooth left atrium||
+
+@arches|C|Embryology|Aortic arches and fetal remnants|U|
+>Answer the questions at this station.
+R3 match|Match the aortic arch.|1st arch=Maxillary artery;2nd arch=Stapedial artery;3rd arch=Common carotid artery;4th arch, left=Part of arch of aorta;4th arch, right=Proximal right subclavian;6th arch=Pulmonary arteries||
+R2 match|Match the fetal structure with its remnant.|Ductus arteriosus=Ligamentum arteriosum;Ductus venosus=Ligamentum venosum;Left umbilical vein=Ligamentum teres of liver;Foramen ovale=Fossa ovalis||
+R1 fill|Name the commonest type of atrial septal defect.|Ostium secundum / secundum / ostium secundum defect|
+
+@sept|C|Embryology|Septa of the heart|U|
+~heart embryology|heart tube
+>Answer the questions at this station.
+P3 order|Steps in forming the atrial septum.|Septum primum grows down;Ostium primum;Ostium secundum;Septum secundum;Foramen ovale is left|
+P1 fill|Most ventricular septal defects are in which part?|Membranous / membranous part / membranous septum|
+P1 fill|Endocardial cushion defects are linked to which syndrome?|Down syndrome / downs / down / downs syndrome / trisomy 21|
+
+@chd|C|Embryology|Congenital heart defects|U|chd
+~heart embryology
+>Study the picture and answer.
+P4 drag|Drag each name to its point.||
+P3 match|Match the clue with the defect.|Machinery murmur=Patent ductus arteriosus;High BP in arms, weak femoral pulses=Coarctation of aorta;Boot-shaped heart=Tetralogy of Fallot;Aorta arises from the right ventricle=Transposition;Commonest congenital heart defect=VSD||
+P3 match|Cyanotic or acyanotic?|Tetralogy of Fallot=Cyanotic;VSD=Acyanotic;Transposition=Cyanotic;Patent ductus arteriosus=Acyanotic;Truncus arteriosus=Cyanotic;ASD=Acyanotic||
+
+@ecgw|C|Physiology|ECG waves and intervals|U|ecg
+~\bECG
+>Study the picture and answer.
+!Atrial repolarisation has no wave of its own. It is hidden in the QRS complex.
+R4 drag|Drag each name to its point.||
+R2 match|Match each one with what it shows.|P wave=Atrial depolarisation;QRS complex=Ventricular depolarisation;T wave=Ventricular repolarisation;PR interval=AV conduction time|Atrial repolarisation|
+R1 fill|What is the point where QRS ends and ST begins?|J point / j|
+R1 fill|A long PR interval means what kind of heart block?|First-degree / first degree / 1st degree / first / first degree heart block / first degree block|
+
+@ecgl|C|Physiology|ECG leads|U|
+~ECG leads
+>Answer the questions at this station.
+!The axis is judged from leads I and aVF.
+R3 match|Sort the leads.|Lead I=Bipolar limb;aVR=Augmented unipolar;V1=Chest;Lead III=Bipolar limb;aVF=Augmented unipolar;V6=Chest||
+R2 match|Which electrodes form each lead, negative to positive?|Lead I=Right arm → left arm;Lead II=Right arm → left leg;Lead III=Left arm → left leg|Left leg → right arm|
+R1 fill|1 mV equals how many mm?|10 / 10 mm / ten|
+R1 fill|Heart rate = what number ÷ large squares between two R waves?|300|
+R1 fill|Normal paper speed, in mm per second?|25 / 25 mm s / 25 mm|
+
+@spec|H|Biochemistry|Spectrophotometer|U|
+~spectrophot
+>Answer the questions at this station.
+R3 order|Put the parts of a spectrophotometer in the order that light meets them.|Light source;Collimator;Monochromator;Wavelength selector (slit);Sample in the cuvette;Detector;Digital display|
+R2 match|Match the flame colour.|Sodium=Yellow;Potassium=Violet;Calcium=Brick red;Lithium=Crimson|Green|
+R1 fill|What do we call reagents without the sample, used to set zero?|Blank / blank solution / reagent blank|
+R1 fill|Absorbance is proportional to concentration: whose law?|Beer / beers / beers law / beer law / beer lambert / beer lambert law|
+R1 fill|A solution of known concentration is called what?|Standard / standard solution|
+
+@tubes|H|Biochemistry|Blood collection tubes|U|
+~vacutainer
+>Answer the questions at this station.
+R3 match|Match the cap colour with what is inside the tube.|Light blue=Sodium citrate;Yellow or gold=Clot activator + gel;Green=Heparin;Lavender=EDTA;Grey=Fluoride + oxalate|Boric acid|
+R3 match|Match the test with the cap colour.|Glucose=Grey;CBC and HbA1c=Lavender;PT and aPTT=Light blue;ESR=Black;Plasma chemistry=Green||
+R1 fill|Which ion do EDTA and citrate bind?|Calcium / ca / ca2 / calcium ion / calcium ions|
+R1 fill|Heparin works by activating which protein?|Antithrombin / antithrombin iii / antithrombin 3 / at iii|
+
+@plasma|H|Biochemistry|Whole blood, plasma and serum|U|
+~serum/plasma
+>Answer the questions at this station.
+R3 match|Plasma or serum?|Contains fibrinogen=Plasma;Left after blood has clotted=Serum;Needs an anticoagulant tube=Plasma;Collected in a plain red tube=Serum;Factors II, V and VIII are low=Serum||
+R1 fill|Which protein is missing from serum?|Fibrinogen|
+R1 fill|Which additive is in a purple-top tube?|EDTA|
+
+@ausc|C|Physiology|Auscultation areas and heart sounds|U|auscult
+~heart sounds|auscultation
+>Study the picture and answer.
+R4 drag|Which valve is heard at each point?||
+R2 match|Match the sound with its cause.|S1=AV valves close;S2=Semilunar valves close;S3=Rapid ventricular filling;S4=Atrial contraction||
+R3 match|Match the murmur.|Ejection systolic, to the neck=Aortic stenosis;Pansystolic, to the axilla=Mitral regurgitation;Mid-diastolic rumble at the apex=Mitral stenosis;Early diastolic, left sternal edge=Aortic regurgitation;Continuous, machinery=Patent ductus||
+
+@mark|C|Biochemistry|Cardiac biomarkers|U|own_mark
+~marker|\bMI\b
+>A 55-year-old smoker has had crushing chest pain going to the left arm for 8 hours.
+R2 match|Match the marker.|Rises first, in 1–3 hours=Myoglobin;Back to normal in 48–72 hours=CK-MB;Stays high for 7–14 days=Troponin;Peaks at 3–4 days=LDH|ALT|
+R2 match|Match the CK isoenzyme.|Skeletal muscle=CK-MM;Heart=CK-MB;Brain=CK-BB||
+R1 fill|What is the diagnosis?|Myocardial infarction / mi / acute mi / acute myocardial infarction / heart attack / ami|
+R1 fill|Which marker is the most specific for the heart?|Troponin / troponin i / troponin t / cardiac troponin / troponins / trop i|
+
+@wbc|H|Physiology|Name the white cells|U|granulo
+~WBC|smear|neutrophil|eosinophil
+>Study the picture and answer.
+R4 drag|Drag each name to its point.||
+R3 match|Match the normal percentage.|Neutrophil=40–75%;Lymphocyte=20–40%;Monocyte=2–10%;Eosinophil=1–6%;Basophil=Under 1%||
+R1 fill|Which cell rises in allergy and worm infestation?|Eosinophil / eosinophils|
+R1 fill|Movement of white cells towards a chemical is called what?|Chemotaxis|
+R1 fill|Which stain is used for the film?|Leishman / leishman stain / leishmans stain / leishmans|
+
+@mpo|H|Physiology|How a neutrophil kills bacteria|U|
+~neutrophil
+>Answer the questions at this station.
+!Bacteria do not make myeloperoxidase. Neutrophils make it, to kill bacteria.
+P2 match|Match the step with its enzyme.|O₂ → superoxide=NADPH oxidase;Superoxide → H₂O₂=Superoxide dismutase;H₂O₂ + Cl⁻ → HOCl=Myeloperoxidase|Catalase|
+P3 order|Order of events.|Chemotaxis;Phagocytosis;Superoxide forms;H₂O₂ forms;HOCl kills the bacterium|
+P1 fill|Which pathway supplies the NADPH?|Pentose phosphate pathway / ppp / hmp shunt / hexose monophosphate shunt / hmp pathway / pentose phosphate|
+P1 fill|Name the disease when NADPH oxidase is missing.|Chronic granulomatous disease / cgd|
+P1 fill|The sudden rise in O₂ use is called the respiratory what?|Burst / respiratory burst|
+
+@lobes|R|Anatomy|Lungs, lobes and bronchi|U|lungs
+~\blungs?\b(?! (imp|zone))|lung seg
+>Study the picture and answer.
+R4 drag|Drag each name to its point.||
+R1 fill|Which main bronchus do foreign bodies usually enter?|Right / right main bronchus / right bronchus|
+R1 fill|Which fissure separates the right superior and middle lobes?|Horizontal / horizontal fissure / transverse / minor|
+R1 fill|Name the tongue-like part of the left superior lobe.|Lingula|
+R1 fill|How many segments does the right lung usually have?|10 / ten|
+
+@hil|R|Anatomy|Left lung: medial surface and hilum|U|own_hil
+~lung imp|pleura
+>Study the picture and answer.
+!VAB = Vein, Artery, Bronchus, front to back on both sides.
+R3 drag@0.172,0.848;0.823,0.283;0.125,0.4713;0.823,0.1673;0.823,0.0526|Label the medial surface of the left lung.|Diaphragmatic surface;Pulmonary artery;Cardiac impression;Groove for arch of aorta;Groove for left subclavian artery|Groove for azygos arch|
+R2 order|Structures at the hilum, from front to back.|Pulmonary vein;Pulmonary artery;Bronchus|
+R2 order|Right hilum, from above down.|Eparterial bronchus;Pulmonary artery;Hyparterial bronchus;Inferior pulmonary vein|
+R1 fill|The azygos arch grooves which lung?|Right / right lung|
+
+@ig|H|Biochemistry|Antibodies A to E|U|
+~immunity
+>Answer the questions at this station.
+R3 match|Match the class with its role.|Crosses the placenta=IgG;First to be made in an infection=IgM;Milk, tears and saliva=IgA;Allergy and worms=IgE;Receptor on naive B cells=IgD||
+R1 fill|Which cells secrete antibodies?|Plasma cells / plasma cell|
+R1 fill|Which helper T cell marker does HIV target?|CD4 / cd 4 / cd4 t cells|
+R1 fill|A small molecule, immunogenic only with a carrier, is a what?|Hapten|
+
+@esr|H|Physiology|ESR|U|
+~\bESR
+>Answer the questions at this station.
+R3 match|Does it raise or lower the ESR?|Pregnancy=ESR high;Tuberculosis=ESR high;Sickle cell disease=ESR low;Multiple myeloma=ESR high;Polycythaemia=ESR low;Old age=ESR high||
+R2 order|Stages of the test.|Rouleaux formation;Sedimentation;Packing|
+R1 fill|Name the tube used in the standard method.|Westergren / westergren tube / westergrens tube / wintrobe / wintrobe tube|
+R1 fill|Red cells stacked like coins are called what?|Rouleaux / rouleaux formation / roleaux / rouleux|
+R1 fill|Upper normal ESR in a man, in mm in the first hour?|15 / 15 mm|
+R1 fill|Upper normal ESR in a woman, in mm in the first hour?|20 / 20 mm|
+
+@bt|H|Physiology|Bleeding time and clotting time|U|own_bt
+~bleeding time|BT/CT|clotting time
+>Study the picture and answer.
+R3 match|Which test is prolonged?|Low platelets=Bleeding time;Haemophilia A=Clotting time;Aspirin=Bleeding time;Heparin=Clotting time;Severe vitamin K deficiency=Clotting time||
+R2 match|Match the method.|Duke=Bleeding time;Capillary tube (Wright)=Clotting time;Lee–White=Clotting time;Ivy=Bleeding time||
+R1 fill|In the picture, paper is touched to the wound every how many seconds?|30 / 30 seconds / thirty|
+R1 fill|Which blood element does bleeding time test?|Platelets / platelet / thrombocytes|
+R1 fill|Formation of what marks the end of clotting time?|Fibrin / fibrin thread / fibrin threads|
+
+@intr|H|Physiology|Intrinsic pathway|U|
+~extrinsic|haemostasis
+>Answer the questions at this station.
+R3 match|Extrinsic or intrinsic?|Starts with tissue factor=Extrinsic;Starts with contact with collagen=Intrinsic;Uses factor VII=Extrinsic;Tested by aPTT=Intrinsic;Tested by PT=Extrinsic||
+R1 fill|Thrombin turns fibrinogen into what?|Fibrin|
+R1 fill|Which factor is deficient in haemophilia A?|VIII / 8 / factor viii / factor 8|
+R1 fill|Which factor is deficient in haemophilia B?|IX / 9 / factor ix / factor 9|
+R1 fill|Which factor cross-links fibrin?|XIII / 13 / factor xiii / factor 13|
+
+@vitk|H|Biochemistry|Bleeding newborn|U|
+~vit K
+>A 3-day-old, exclusively breast-fed baby has oozing from the umbilical stump. No injection was given at birth.
+R1 fill|Which vitamin is deficient?|Vitamin K / k / vit k|
+R3 match|Does the factor need vitamin K?|Factor II=Needs vitamin K;Factor V=Does not;Factor VII=Needs vitamin K;Factor VIII=Does not;Factor IX=Needs vitamin K;Factor X=Needs vitamin K||
+R1 fill|Which test is prolonged first, PT or aPTT?|PT / prothrombin time|
+R1 fill|Vitamin K is needed for gamma-what of glutamate?|Carboxylation / gamma carboxylation|
+R1 fill|Which drug blocks vitamin K in adults?|Warfarin|
+
+@valves|C|Anatomy|Heart valves from above|U|valves
+~valves|heart interior|^heart$
+>Study the picture and answer.
+R4 drag|Drag each name to its point.||
+R2 match|Match the structure.|Cords that hold the leaflets=Chordae tendineae;Cone-shaped muscles they arise from=Papillary muscles;Rough ridges of the ventricle wall=Trabeculae carneae;Carries the right bundle branch=Moderator band|Pectinate muscles|
+R1 fill|How many cusps does the mitral valve have?|2 / two|
+R1 fill|What alone passes through the fibrous skeleton?|AV bundle / bundle of his / av bundle of his / atrioventricular bundle / his bundle|
+
+@heart|C|Anatomy|Inside of the heart|U|heartint
+~heart interior|^heart$
+>Study the picture and answer.
+P4 drag|Drag each name to its point.||
+P2 match|Name the valve between each pair.|Right atrium and right ventricle=Tricuspid;Left atrium and left ventricle=Mitral;Right ventricle and pulmonary trunk=Pulmonary;Left ventricle and aorta=Aortic||
+
+@lipo|C|Biochemistry|Lipoproteins and apoproteins|U|own_lipo
+~lipoprot|apoprot|lipid transport
+>Study the picture and answer.
+R3 match|Match the apoprotein.|Main apoprotein of LDL=ApoB-100;Chylomicron, made in the intestine=ApoB-48;Activates lipoprotein lipase=ApoC-II;Main one of HDL, activates LCAT=ApoA-I;Liver uptake of remnants=ApoE||
+R2 match|Match the lipoprotein with its job.|Dietary fat from the intestine=Chylomicron;Liver triglyceride to tissues=VLDL;Cholesterol to tissues=LDL;Cholesterol back to the liver=HDL|IDL|
+R1 fill|Which lipoprotein is high in blood taken after a meal?|Chylomicron / chylomicrons|
+
+@cor|C|Anatomy|Coronary arteries|U|coron
+~coronar
+>Study the picture and answer.
+R4 drag|Drag each name to its point.||
+R2 match|Match the vein with the artery beside it.|Great cardiac vein=Anterior interventricular;Middle cardiac vein=Posterior interventricular;Small cardiac vein=Right coronary / marginal||
+R1 fill|Which artery decides dominance?|Posterior interventricular / posterior interventricular artery / posterior descending / posterior descending artery / pda / piv|
+R1 fill|Most cardiac veins drain into which structure?|Coronary sinus|
+
+@surf|C|Anatomy|Surfaces and borders of the heart|U|heartext
+~^heart$
+>Study the picture and answer.
+P4 drag|Drag each name to its point.||
+P3 match|Which chamber mainly forms each one?|Anterior surface=Right ventricle;Diaphragmatic surface=Left ventricle;Base=Left atrium;Right border=Right atrium;Apex=Left ventricle;Inferior border=Right ventricle||
+
+@lung|R|Anatomy|Lung slide|U|
+~\blungs?$
+>Answer the questions at this station.
+R2 match|Match the cell with its job.|Thin flat cell for gas exchange=Type I pneumocyte;Makes surfactant and replaces the lining=Type II pneumocyte;Eats dust and bacteria=Dust cell;Dome-shaped cell of bronchioles=Club cell|Goblet cell|
+R1 fill|Which epithelium lines the alveoli?|Simple squamous / simple squamous epithelium / squamous|
+R1 fill|A slide shows many thin-walled air spaces around a bronchiole. Identify the organ.|Lung / lungs|
+
+@memb|R|Physiology|Alveolus and respiratory membrane|U|alveolus
+~alveol|resp membrane
+>Study the picture and answer.
+R4 drag|Drag each name to its point.||
+R3 order|Layers of the respiratory membrane, from air to blood.|Fluid with surfactant;Alveolar epithelium;Epithelial basement membrane;Interstitial space;Capillary basement membrane;Capillary endothelium|
+R1 fill|CO₂ diffuses about how many times faster than O₂?|20 / 20 times / twenty|
+R1 fill|Average thickness of the membrane, in micrometres?|0.6 / 0.6 micrometres / 0.6 um / 0 6|
+
+@trach|R|Anatomy|Trachea slide|U|airway
+~trachea
+>Study the picture and answer.
+R4 drag|Drag each name to its point.||
+R2 match|Match the part of the airway with its lining.|Trachea=Pseudostratified ciliated columnar;Respiratory bronchiole=Simple cuboidal;Alveolus=Simple squamous|Stratified squamous|
+R1 fill|Which organ is this wall from?|Trachea|
+R1 fill|Which cell of this epithelium makes mucus?|Goblet cell / goblet / goblet cells|
+R1 fill|Which cell is the stem cell?|Basal cell / basal / basal cells|
+
+@veins|C|Embryology|Embryonic veins|U|own_veins
+~embryonic veins
+>Study the picture and answer.
+P2 drag@0.5,0.92;0.72,0.79;0.8,0.12|Name the three pairs of veins.|Vitelline;Umbilical;Cardinal|Pulmonary|
+P3 match|Match the vein with what it becomes.|Vitelline veins=Portal vein;Left umbilical vein=Ligamentum teres of liver;Ductus venosus=Ligamentum venosum;Right common + anterior cardinal=Superior vena cava;Supracardinal veins=Azygos vein;Subcardinal veins=Renal and gonadal veins||
+P1 fill|Which umbilical vein disappears?|Right / right umbilical vein / right umbilical|
+P1 fill|All three pairs drain into which part of the heart tube?|Sinus venosus|
+
+@ctrl|R|Physiology|Control of breathing|U|respcen
+~resp cent|resp regulation
+>Study the picture and answer.
+!Guyton gives the basic rhythm to the dorsal group. Newer books give it to the pre-Bötzinger complex. Both are accepted here; write the one your teacher uses.
+R4 drag|Drag each name to its point.||
+R2 match|Match the centre with its action.|Switches off the inspiratory ramp=Pneumotaxic centre;Prolongs inspiration=Apneustic centre;Mainly drives inspiration in quiet breathing=Dorsal respiratory group;Forced expiration in heavy breathing=Ventral respiratory group||
+R2 match|Match the receptor with its nerve.|Carotid bodies=Glossopharyngeal (IX);Aortic bodies=Vagus (X)|Phrenic|
+R1 fill|Which reflex stops over-inflation of the lungs?|Hering–Breuer / hering breuer reflex / hering bruer|
+R1 fill|Name the group of cells said to generate the rhythm.|Pre-Bötzinger complex / pre botzinger / prebotzinger / prebotzinger complex / dorsal respiratory group / pre botzinger complex|
+
+@ery|H|Physiology|Erythropoiesis|U|own_ery
+>Study the picture and answer.
+P4 drag@0.06,0.215;0.39,0.215;0.72,0.215;0.06,0.575;0.39,0.575;0.72,0.575|Name the cells in order, A to F.|Proerythroblast;Basophilic erythroblast;Polychromatophilic erythroblast;Orthochromatic erythroblast;Reticulocyte;Erythrocyte||
+P2 match|Where is blood made?|First weeks of the embryo=Yolk sac;Middle of fetal life=Liver;Last months and after birth=Bone marrow|Kidney|
+P1 fill|Which hormone drives it?|Erythropoietin / epo|
+P1 fill|Which organ makes most of that hormone?|Kidney / kidneys|
+P1 fill|What is the stimulus?|Hypoxia / low oxygen / hypoxaemia / low o2|
+P1 fill|Life span of a red cell, in days?|120 / 120 days|
+
+@ida|H|Biochemistry|Anaemia|U|
+~IDA|megaloblastic|smear
+>A 24-year-old woman with heavy periods is tired and pale.
+P1 fill|What is the most likely type of anaemia?|Iron deficiency anaemia / iron deficiency / ida / microcytic hypochromic / microcytic hypochromic anaemia|
+P3 match|In this patient, is it high or low?|Serum iron=Low;Ferritin=Low;TIBC=High;Transferrin saturation=Low;MCV=Low||
+P2 match|Match the finding with the cause.|Hypersegmented neutrophils=B₁₂ or folate deficiency;Spoon-shaped nails=Iron deficiency;HbA₂ above 3.5%=β-thalassaemia trait;Basophilic stippling in a child who eats paint=Lead poisoning||
+P1 fill|Spoon-shaped nails are called what?|Koilonychia / koilonichia|
+P1 fill|Iron is absorbed mainly in which part of the gut?|Duodenum|
+
+@sick|H|Biochemistry|Sickle cell smear|U|sicklesem
+~sickle
+>Study the picture and answer.
+R1 fill|Name the long, curved cell in this picture.|Sickle cells / sickle cell / drepanocytes / drepanocyte / sickled cells / sickle shaped cells / sickled red cells|
+R1 fill|Glutamate is replaced by which amino acid?|Valine / val|
+R1 fill|At which position of the β chain?|6 / 6th / sixth / position 6|
+R1 fill|The β-globin gene is on which chromosome?|11 / chromosome 11|
+R2 match|Match the haemoglobin with its chains.|HbA=α₂β₂;HbF=α₂γ₂;HbA₂=α₂δ₂;HbH=β₄||
+R2 order|Haemoglobins at alkaline pH, fastest first.|HbA;HbF;HbS;HbA₂|
+
+@thal|H|Biochemistry|Thalassaemia|U|own_hplc
+~thal
+>A 1-year-old child is severely pale with a large spleen. The haemoglobin study is shown.
+R1 fill|What is the diagnosis?|β-thalassaemia major / beta thalassaemia major / thalassaemia major / beta thalassemia major / b thalassaemia major / cooleys anaemia / beta thalassaemia|
+R1 fill|Which haemoglobin is very high here?|HbF / fetal haemoglobin / foetal haemoglobin / hb f|
+R3 match|Match the item.|α-globin genes=Chromosome 16;β-globin genes=Chromosome 11;Skull X-ray=Hair-on-end;Danger of repeated transfusion=Iron overload;Iron chelator=Desferrioxamine||
+R1 fill|Red cell production outside the marrow is called what?|Extramedullary erythropoiesis / extramedullary haematopoiesis / extramedullary haemopoiesis / extramedullary|
+
+@mat|R|Embryology|Lung maturation|U|
+>Answer the questions at this station.
+R2 order|Put the stages of lung development in order.|Pseudoglandular;Canalicular;Terminal sac;Alveolar|
+R2 match|Match the stage with its time.|Pseudoglandular=Weeks 5–16;Canalicular=Weeks 16–26;Terminal sac=Week 26 to birth;Alveolar=8 months to childhood||
+R1 fill|The epithelium of the lung comes from which germ layer?|Endoderm / endodermal|
+R1 fill|Which structure allows gas exchange in a premature baby?|Terminal sacs / terminal sac / primitive alveoli / primitive alveolus|
+
+@rds|R|Anatomy|Respiratory distress of the newborn|U|
+>A baby born at 29 weeks has grunting, nasal flaring and cyanosis soon after birth. The X-ray shows a ground-glass appearance.
+P1 fill|What is the diagnosis?|Respiratory distress syndrome / rds / nrds / neonatal respiratory distress syndrome / hyaline membrane disease|
+P1 fill|Which substance is missing?|Surfactant|
+P1 fill|Which cell makes it?|Type II pneumocyte / type 2 pneumocyte / type ii alveolar cell / type 2 alveolar cell / type 2 / type ii / type ii pneumocytes / type 2 pneumocytes|
+P1 fill|Its main lipid is dipalmitoyl what?|Phosphatidylcholine / lecithin / dipalmitoyl phosphatidylcholine / dppc / phosphatidyl choline|
+P1 fill|An L/S ratio of at least what means mature lungs?|2 / 2 1 / 2 0|
+P1 fill|Which drug group is given to the mother?|Corticosteroid / corticosteroids / steroid / steroids / betamethasone / dexamethasone / glucocorticoid / glucocorticoids|
+
+@ics|R|Anatomy|Intercostal space|U|interc
+~intercostal
+>Study the picture and answer.
+!VAN runs under the rib, so a needle goes in just above the upper border of the rib below.
+P4 drag|Drag each name to its point.||
+P2 order|In the costal groove, from above down.|Intercostal vein;Intercostal artery;Intercostal nerve|
+P2 match|Match the muscle with its action.|External intercostal=Elevates ribs in inspiration;Internal intercostal=Depresses ribs in forced expiration;Diaphragm=Main muscle of quiet inspiration||
+
+@dia|R|Anatomy|Openings of the diaphragm|U|diaph
+>Study the picture and answer.
+P4 drag|Drag each name to its point.||
+P4 match|At which level does each one pass?|Inferior vena cava=T8;Vagal trunks=T10;Thoracic duct=T12;Right phrenic nerve=T8;Aorta=T12;Left gastric vessels=T10;Azygos vein=T12||
+P1 fill|Name the motor nerve.|Phrenic / phrenic nerve|
+P1 fill|Name the commonest congenital diaphragmatic hernia.|Bochdalek / bochdalek hernia / posterolateral hernia|
+
+@dform|R|Embryology|How the diaphragm forms|U|
+>Answer the questions at this station.
+P2 match|Match the embryonic part with what it forms.|Septum transversum=Central tendon;Body wall muscle=Muscle at the edges;Mesentery of oesophagus=Crura|Median arcuate ligament|
+P1 fill|Which membranes close the two canals beside the oesophagus?|Pleuroperitoneal membranes / pleuroperitoneal / pleuroperitoneal membrane|
+P1 fill|The phrenic nerve comes from C3, C4 and what?|C5 / 5|
+P1 fill|A Bochdalek hernia is commoner on which side?|Left / left side|
+
+@bili|H|Biochemistry|Bilirubin pathway|U|
+~jaundice
+>Answer the questions at this station.
+R2 match|Match each step with its enzyme.|Haem to biliverdin=Haem oxygenase;Biliverdin to bilirubin=Biliverdin reductase;Bilirubin to conjugated bilirubin=UDP-glucuronosyltransferase|Ferrochelatase|
+R3 match|Which type of jaundice?|Only unconjugated bilirubin is high=Pre-hepatic;Clay-coloured stool=Post-hepatic;ALT and AST very high=Hepatic;ALP and GGT very high=Post-hepatic;Urine urobilinogen absent=Post-hepatic;Sickle cell crisis=Pre-hepatic||
+R1 fill|Which pigment makes stool brown?|Stercobilin|
+R1 fill|Which enzyme is more specific for the liver, ALT or AST?|ALT / alanine aminotransferase|
+R1 fill|Bilirubin damage to the newborn brain is called what?|Kernicterus|
+
+@shock|C|Physiology|Shock, pulse and mean pressure|U|
+~\bBP\b|pulse
+>Answer the questions at this station.
+R2 match|Match the type of shock with its cause.|Hypovolaemic=Severe bleeding;Cardiogenic=Myocardial infarction;Distributive=Anaphylaxis;Obstructive=Cardiac tamponade|Hypertension|
+R2 match|Match the pulse.|Collapsing=Aortic regurgitation;Slow-rising=Aortic stenosis;Weak and thready=Low blood volume;Irregularly irregular=Atrial fibrillation||
+R1 fill|BP is 120/80. What is the mean arterial pressure, in mmHg?|93 / 93 3 / 93 mmhg|
+R1 fill|A resting heart rate above 100 is called what?|Tachycardia|
+R1 fill|Which reflex acts first after blood loss?|Baroreceptor reflex / baroreceptor / baroreflex|
+
+@ap|C|Physiology|Cardiac action potential|U|own_ap
+~ventricular AP
+>Study the picture and answer.
+P3 drag@0.149,0.4037;0.244,0.0988;0.415,0.1111;0.728,0.4481;0.864,0.6444|Which ion movement belongs to each phase?|Fast Na⁺ entry;Brief K⁺ exit;Ca²⁺ entry balances K⁺ exit;K⁺ exit alone;Resting, −90 mV|Cl⁻ entry|
+P1 fill|What is phase 2 called?|Plateau / plateau phase / the plateau|
+P1 fill|Long refractory period: the heart cannot go into what?|Tetanus / tetany / tetanic contraction / tetanisation|
+P1 fill|Name the pacemaker.|SA node / sinoatrial node / sinus node / sa / sino atrial node|
+
+@cond|C|Physiology|Conducting system|U|conduct
+~conduct|SA node
+>Study the picture and answer.
+P4 drag|Drag each name to its point.||
+P3 order|Path of the impulse.|SA node;AV node;Bundle of His;Bundle branches;Purkinje fibres|
+P2 match|Match the part with its own rate per minute.|SA node=70–80;AV node=40–60;Purkinje fibres=15–40|100–120|
+P1 fill|Where is conduction slowest?|AV node / av / atrioventricular node|
+
+@zones|R|Physiology|Lung zones and V/Q|U|
+~V/Q
+>Answer the questions at this station.
+R2 match|Match the zone with its pressures. PA is alveolar, Pa arterial, Pv venous.|Zone 1=PA > Pa > Pv;Zone 2=Pa > PA > Pv;Zone 3=Pa > Pv > PA|Pv > PA > Pa|
+R1 fill|Normal V/Q of the whole lung?|0.8 / 0 8|
+R1 fill|Is blood flow greatest at the apex or the base?|Base / the base / lung base|
+
+@elisa|H|Biochemistry|ELISA|U|
+>Study the picture and answer.
+P3 order|Steps of the test.|Coat the well with capture antibody;Add the sample;Add enzyme-labelled antibody;Add substrate;Stop and read the colour|
+P1 fill|The well is coated with a capture antibody first. Which type of ELISA is this?|Sandwich / sandwich elisa|
+P1 fill|Name an enzyme used as the label.|Horseradish peroxidase / hrp / horse radish peroxidase / alkaline phosphatase / peroxidase / alp|
+P1 fill|What is done between steps to remove unbound reagent?|Washing / wash / washed / washing the wells|
+P1 fill|Stopped TMB is read at how many nm?|450 / 450 nm|
+
+@abo|H|Physiology|Blood groups|U|abocard
+~blood group
+>Study the picture and answer.
+P3 match|Which bottles cause clumping? Match the group.|Anti-A and anti-D=A positive;Anti-B only=B negative;All three=AB positive;None=O negative;Anti-D only=O positive||
+P2 match|Match the plasma antibody.|Group A=Anti-B;Group B=Anti-A;Group AB=None;Group O=Anti-A and anti-B||
+P1 fill|The clumping is called what?|Agglutination|
+P1 fill|Name the universal red cell donor.|O negative / o / o neg / o ve / o negative blood|
+P1 fill|Which antibody class crosses the placenta in Rh disease?|IgG|
+
+@epho|H|Biochemistry|Electrophoresis|U|
+~electrophoresis
+>Answer the questions at this station.
+P3 order|Serum bands, fastest first.|Albumin;α₁;α₂;β;γ|
+P2 match|Match the pattern.|Narrow tall spike in γ=Multiple myeloma;β and γ joined=Cirrhosis;Albumin low, α₂ high=Nephrotic syndrome;α₁ band missing=α₁-antitrypsin deficiency||
+P1 fill|At pH 8.6, serum proteins move to which electrode?|Anode / positive / the anode / positive electrode|
+
+@haem|H|Biochemistry|Haem synthesis and porphyrias|U|
+~porphyria
+>A man has blisters on the backs of his hands after sun exposure, and his urine turns dark on standing.
+P3 order|Haem synthesis, first to last.|ALA;Porphobilinogen;Hydroxymethylbilane;Uroporphyrinogen III;Protoporphyrin IX;Haem|
+P2 match|Match the disease with the enzyme.|Acute intermittent porphyria=HMB synthase;Porphyria cutanea tarda=Uroporphyrinogen decarboxylase;Lead poisoning=ALA dehydratase and ferrochelatase|Haem oxygenase|
+P1 fill|Name the rate-limiting enzyme.|ALA synthase / ala synthetase / aminolevulinic acid synthase / delta ala synthase / aminolevulinate synthase|
+P1 fill|Which vitamin does it need?|Vitamin B₆ / b6 / vitamin b6 / pyridoxine / pyridoxal phosphate / plp|
+P1 fill|Which porphyria does this man have?|Porphyria cutanea tarda / pct / cutanea tarda|
+
+@co|H|Biochemistry|CO poisoning and methaemoglobin|U|
+>Answer the questions at this station.
+P3 match|Which one fits?|Rescued from a house fire=Carbon monoxide;Chocolate-brown blood=Methaemoglobinaemia;Iron is Fe³⁺=Methaemoglobinaemia;Treat with 100% oxygen=Carbon monoxide;Treat with methylene blue=Methaemoglobinaemia;Caused by nitrites or dapsone=Methaemoglobinaemia||
+P1 fill|CO shifts the oxygen curve to which side?|Left / the left / to the left|
+P1 fill|Methylene blue is dangerous in which enzyme deficiency?|G6PD / g6pd deficiency / glucose 6 phosphate dehydrogenase|
+
+@oed|H|Biochemistry|Low albumin and oedema|U|
+~oedema
+>A child with severe malnutrition has swollen legs. Pressing a thumb on the shin leaves a dent that stays.
+!Normal albumin 3.5–5 g/dL. The A/G ratio is about 1.2–2 : 1 and reverses in cirrhosis, nephrotic syndrome and myeloma.
+P1 fill|Name the sign shown.|Pitting oedema / pitting edema / oedema|
+P1 fill|Which plasma protein is low?|Albumin|
+P1 fill|Which pressure falls: hydrostatic or oncotic?|Oncotic / oncotic pressure / colloid osmotic / colloid osmotic pressure|
+P2 match|Match the cause of low plasma protein.|Not enough intake=Kwashiorkor;Not enough synthesis=Liver cirrhosis;Lost in urine=Nephrotic syndrome;Poor absorption=Coeliac disease||
+
+@folate|H|Biochemistry|Folate and B₁₂|U|
+~megaloblastic|one-carbon
+>Answer the questions at this station.
+R3 match|Folate or B₁₂ deficiency?|Neural tube defects=Folate;Numb hands and feet=B₁₂;High methylmalonic acid=B₁₂;Crohn’s disease of the terminal ileum=B₁₂;Methotrexate treatment=Folate||
+R1 fill|Which enzyme converts DHF to THF?|Dihydrofolate reductase / dhfr|
+R1 fill|Which coenzyme does it use?|NADPH|
+R1 fill|B₁₂ is absorbed bound to which factor?|Intrinsic factor / if|
+R1 fill|A positive Romberg’s sign means damage to which columns?|Dorsal columns / dorsal / dorsal column / posterior columns / posterior|
+R2 match|Neural tube defect: which neuropore stays open?|Anencephaly=Cranial neuropore;Spina bifida=Caudal neuropore||
+
+@stern|R|Anatomy|Sternum and ribs|U|sternum
+>Study the picture and answer.
+P4 drag|Drag each name to its point.||
+P2 match|Match the ribs.|Ribs 1 to 7=True;Ribs 8 to 10=False;Ribs 11 and 12=Floating|Cervical|
+P1 fill|Which costal cartilage joins at the sternal angle?|Second / 2nd / 2|
+P1 fill|The disc between which two vertebrae is at this level?|T4/T5 / t4 t5 / t4 and t5 / t4 5|
+P1 fill|Which muscle attaches to the scalene tubercle?|Scalenus anterior / scalene anterior / anterior scalene|
+
+@vert|R|Anatomy|Thoracic vertebra|U|vert
+>Study the picture and answer.
+P4 drag|Drag each name to its point.||
+P2 match|Primary or secondary curvature?|Cervical=Secondary;Thoracic=Primary;Lumbar=Secondary;Sacral=Primary||
+P1 fill|Abnormal sideways curvature of the spine is called what?|Scoliosis|
+
+@tpp|R|Physiology|Pressures in breathing|U|own_tpp
+>Study the picture and answer.
+P2 drag@0.887,0.23;0.887,0.545;0.38,0.46|Name lines A and B and the gap C.|Alveolar pressure;Pleural pressure;Transpulmonary pressure|Atmospheric pressure|
+P1 fill|Alveolar pressure is 0 and pleural is −5 cm H₂O. What is the transpulmonary pressure?|+5 cm H₂O / 5 / 5 cm h2o / 5cm h2o|
+P1 fill|Air in the pleural cavity is called what?|Pneumothorax|
+
+@cycle|C|Physiology|Cardiac cycle|U|
+>Answer the questions at this station.
+P3 order|Phases, starting from the end of filling.|Atrial contraction;Isovolumetric contraction;Ejection;Isovolumetric relaxation;Rapid filling|
+P1 fill|EDV 120 mL, ESV 50 mL. Stroke volume, in mL?|70 / 70 ml|
+P1 fill|How long is one cycle at 75 beats per minute, in seconds?|0.8 / 0 8 / 0.8 s / 0.8 seconds|
+
+@ves|C|Anatomy|Heart muscle and aorta slides|U|cardmus
+>Study the picture and answer.
+P2 match|Match the vessel or layer.|Many elastic sheets in the media=Aorta;Thick smooth muscle, clear internal elastic lamina=Muscular artery;Thin media, thickest layer is adventitia=Large vein;Endothelium only=Capillary||
+P1 fill|Which junction in the disc passes the impulse?|Gap junction / gap junctions / gap / nexus|
+P1 fill|Purkinje fibres lie in which layer?|Subendocardial / subendocardium / subendocardial layer / sub endocardial|
+
+@azy|C|Anatomy|Azygos system|U|veinsth
+>Study the picture and answer.
+P4 drag|Drag each name to its point.||
+P1 fill|The azygos vein ends in which vein?|Superior vena cava / svc|
+P1 fill|It arches over the root of which lung?|Right / right lung|
+
+@peri|C|Anatomy|Pericardium and tamponade|U|
+>Answer the questions at this station.
+P2 match|Match the relation.|In front of the transverse sinus=Aorta and pulmonary trunk;Behind the transverse sinus=Superior vena cava;In front of the oblique sinus=Left atrium|Thymus|
+P1 fill|Nerve supply of the parietal pericardium?|Phrenic / phrenic nerve|
+P1 fill|Fluid squeezing the heart is called what?|Cardiac tamponade / tamponade|
+P1 fill|Low BP, raised neck veins, muffled sounds: whose triad?|Beck / becks / becks triad / beck triad|

@@ -152,3 +152,31 @@ y3/tetanus|1253|-||
 y3/leprosy|1255|0,0,0.48,0.88||
 y3/sickle|894|0.52,0.17,1,0.88||
 y3/jaundice|1195|0.76,0.45,1,0.85|*|
+# ---- second batch
+y1/diaph|59|0,0,1,0.96|Central tendon=Central tendon;Vena cava=Caval opening;Esophagus=Oesophageal hiatus;Aorta passing=Aortic hiatus;Left psoas major;12th (floating) ribs=12th rib;Left quadratus=Left quadratus lumborum|
+y1/apnerve|101|-|At rest=Resting potential;Stimulusapplied=Stimulus applied;Voltage rises=Depolarisation;Voltagefalls=Repolarisation;Endofactionpotential=After-hyperpolarisation;Returntorest=Return to rest;Threshold|+30;-55;-70;Time;Membrane potential (mV)
+y1/summation|33|0,0,1,0.84|*|Tension;Time
+y1/sicklesem|215|-||
+y1/abocard|222|0,0.25,1,1|*|Anti-A;Anti-B;Anti-D
+y1/chd|233|-|(a) Patent foramen ovale=Patent foramen ovale;(b) Coarctation of the aorta=Coarctation of the aorta;(c) Patent ductus arteriosus=Patent ductus arteriosus;(d) Tetralogy of Fallot=Tetralogy of Fallot|
+y1/veinsth|325|0,0,1,0.62|Superior=Superior vena cava;Brachiocephalic=Brachiocephalic vein;Azygos=Azygos vein;Hemiazygos=Hemiazygos vein;Internal jugular=Internal jugular vein;Subclavian=Subclavian vein;Cephalic=Cephalic vein;Intercostal=Intercostal veins|
+y1/artvein|292|0,0.45,1,0.97|Vein;Artery|
+y1/adipose|587|0.52,0,1,1||
+y1/skin|598|-|Arrector pili=Arrector pili muscle;Sebaceous (oil)=Sebaceous gland;-Epidermis=Epidermis;- Dermis=Dermis;-Hypodermis=Hypodermis;-Eccrine sweat gland=Eccrine sweat gland;Paciniancorpuscle=Pacinian corpuscle;Hair follicle|
+y1/vert|669|0.12,0,1,1|Transverse=Transverse process;Lamina;Spinous=Spinous process;Pedicle;- Body=Body;Superior costal=Superior costal facet;Intervertebral=Intervertebral disc|
+y1/sacrum|672|0.1,0,0.53,0.93|Sacral promontory;Transverseridges=Transverse ridges;Anterior sacral=Anterior sacral foramina;Apex;Coccyx|
+y1/sternum|675|0.3,0,1,0.96|Jugularnotch=Jugular notch;Manubrium;Body=Body of sternum;Xiphoid=Xiphoid process;Clavicle;Sternal angle;Costalcartilages=Costal cartilages;Intercostalspace=Intercostal space|
+y1/foot|695|0.43,0,1,0.45|First metatarsal;Intermediate=Intermediate cuneiform;Navicular;Talus;Sustentaculum=Sustentaculum tali;Calcaneus;Calcaneal tuberosity;Medial=Medial cuneiform|
+y1/elbow|714|0,0,0.51,0.41|Fat pad;Tendon=Tendon of triceps;Bursa=Subtendinous bursa;Trochlea;Synovial=Synovial membrane;Tendon of=Tendon of brachialis|
+y1/ankle|718|0,0,1,0.41|Medialmalleolus=Medial malleolus;Deltoid ligament;Subtalar joint;Tibia;- Fibula=Fibula|
+y1/elisa|1064|0,0,1,0.62||
+y1/mitosis|570|0,0.05,0.835,0.24||
+y1/cardmus|38|-||
+y1/odc|390|-|*|Tissues;Lungs;20;40;60;80;100;10;15;Partial pressure of O, (mm Hg);O, saturation of hemoglobin (%)
+y1/plexus|129|-|Cervical plexus;Phrenic nerve;Brachial plexus;Radial nerve;Lumbarplexus=Lumbar plexus;Femoral nerve;Sacral plexus;Sciatic nerve|
+y2/adrenal|204|0,0,0.73,1|-Zonaglomerulosa=Zona glomerulosa;Zonafasciculata=Zona fasciculata;Zona reticularis;Adrenal medulla;Connectivetissue-=Capsule|
+y2/parathy|202|0.5,0,1,0.93|Oxyphil cells=Oxyphil cell;Bloodvessel=Blood vessel;Parathyroid=Chief cell|
+y2/hyoid|662|0,0.36,1,0.66|Greater horn;Lesser horn;Body|
+y3/mydri|171|-||
+y3/ribosome|881|-|*|
+y2/neckmus|55|-|Digastric;Mylohyoid;Stylohyoid;Thyrohyoid;Omohyoid;Sternohyoid;Sternothyroid;Hyoid bone;Geniohyoid|

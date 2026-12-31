@@ -1,0 +1,482 @@
+@v_spleen|H|Anatomy|Spleen|O|spleen
+~spleen
+>A diagram of a cut lymphoid organ is on the table.
+P3 say|Look at this picture. What organ is this, and how do you know?|Spleen;Sea of red pulp, islands of white pulp;No cortex, no medulla|This is the spleen. The background is a sea of red pulp, full of red cells. Scattered in it are islands of white pulp. And there is no cortex and no medulla.
+P2 say|Good. What is the white pulp made of?|PALS: T cells around the central arteriole;Follicles: B cells|It is lymphoid tissue around a central arteriole. The sleeve around the arteriole, called the PALS, holds T cells. The follicles hold B cells, and may show a germinal centre.
+P2 say|And the red pulp?|Cords of Billroth: macrophages, blood cells;Venous sinusoids: rod shaped endothelium|Two things. Splenic cords, also called the cords of Billroth, packed with macrophages and blood cells. And between them, venous sinusoids, lined by long, rod shaped endothelial cells.
+P4 say|Tell me the functions of the spleen.|Removes old red cells;Immune response to blood antigens;Stores platelets;Fetal blood formation|It filters the blood and removes old red cells. It mounts the immune response to antigens in the blood. It stores platelets. And in the fetus, it makes blood cells.
+P3 say|Where is it, and what is its size?|Left hypochondrium, ribs 9 to 11;Long axis along the 10th rib;1 × 3 × 5 inches, 7 ounces|In the left hypochondrium, under ribs 9, 10 and 11, with its long axis along the tenth rib. Remember the odd numbers. 1 by 3 by 5 inches, 7 ounces, ribs 9 to 11.
+P3 say|This patient had a splenectomy. What is the danger?|Sepsis by capsulated bacteria;Vaccinate;Film: Howell-Jolly bodies|Overwhelming infection by capsulated bacteria. Pneumococcus, meningococcus, and Haemophilus influenzae. So we vaccinate. The blood film will show Howell-Jolly bodies.
+
+@v_node|H|Anatomy|Lymph node|O|node
+~lymph node|\bnodes
+>A diagram of a sectioned lymphoid organ is on the table.
+P3 say|Identify this organ, and give me your points.|Lymph node;Capsule, dark cortex with follicles;Paler medulla|This is a lymph node. It has a capsule. Under it is a dark cortex with round follicles. And the centre, the medulla, is paler.
+P2 say|What are the parts of the cortex, and which cells live there?|Outer cortex: B cells, in follicles;Paracortex: T cells|The outer cortex has the follicles, and these are B cells. The deeper part is the paracortex, and it holds the T cells.
+P2 say|How is a primary follicle different from a secondary one?|Primary: evenly dark, resting B cells;Secondary: pale germinal centre, dividing B cells|A primary follicle is evenly dark, because its B cells are small and resting. A secondary follicle has a pale germinal centre, where active B cells are dividing.
+P2 say|What will I find in the medulla?|Cords: plasma cells, B cells, macrophages;Sinuses: carry lymph|Medullary cords, made of plasma cells, B cells and macrophages. Between the cords are the medullary sinuses, which carry the lymph.
+P4 say|Trace a drop of lymph through this node.|Afferent vessel;Subcapsular sinus;Trabecular sinus;Medullary sinus;Efferent, at the hilum|It enters by the afferent vessels, on the convex side. It runs through the subcapsular sinus, then the trabecular sinuses, then the medullary sinuses. It leaves by the efferent vessel at the hilum.
+P2 say|How do lymphocytes enter from the blood?|High endothelial venules;In the paracortex, cuboidal lining|Through high endothelial venules. They are in the paracortex, and they are lined by tall, cuboidal endothelium.
+
+@v_thymus|H|Anatomy|Thymus|O|thymus
+~thymus
+>A diagram of a sectioned lymphoid organ is on the table.
+P4 say|What is this organ? Give me the identification points.|Thymus;Incomplete lobules, by septa;Dark cortex, pale medulla;No follicles|This is the thymus. Septa from the capsule divide it into incomplete lobules. Each lobule has a dark cortex and a pale medulla. And there are no lymphoid follicles.
+P3 say|What are the whorled pink bodies in the medulla, and what are they made of?|Hassall corpuscle;Whorls of epithelial reticular cells;Only in the medulla|This is a Hassall corpuscle. It is made of flattened epithelial reticular cells, wrapped in layers like an onion, often with a keratinised centre. It is found only in the medulla.
+P3 say|What are the dark cells in the cortex?|Thymocytes: developing T cells;Positive selection: cortex;Negative selection: medulla|Thymocytes. These are developing T lymphocytes that came from the bone marrow. Positive selection happens in the cortex, and negative selection in the medulla. Most of them die by apoptosis.
+P4 say|Describe the blood thymus barrier.|Endothelium + basal lamina;Perivascular space, macrophages;Epithelial reticular cells + basal lamina;Keeps antigen off thymocytes|From the blood outwards. Capillary endothelium with its basal lamina. Then a perivascular space with macrophages. Then the epithelial reticular cells with their basal lamina. It keeps antigens away from the developing T cells.
+P2 say|What happens to it after puberty?|Involution: replaced by fat;Some tissue stays for life|It involutes. The lymphoid tissue is slowly replaced by fat, but some thymic tissue stays for life.
+P2 say|Which pouch does it come from, and what if it fails to form?|3rd pharyngeal pouch;DiGeorge: few T cells, low calcium|It comes from the third pharyngeal pouch. If it fails, as in DiGeorge syndrome, there are few T cells. The parathyroids are missing too, so calcium is low.
+
+@v_tonsil|H|Anatomy|Palatine tonsil|O|
+~tonsil
+>A slide shows deep crypts lined by stratified squamous epithelium, with lymphoid follicles around them.
+P4 say|Which organ is this slide from?|Palatine tonsil;Stratified squamous epithelium;Deep crypts;Follicles around them|This is the palatine tonsil. There is stratified squamous epithelium on the surface. It dips down as deep crypts. And around the crypts are rows of lymphoid follicles.
+P2 say|Exactly which epithelium? Is it the same in all tonsils?|Palatine, lingual: non-keratinised stratified squamous;Pharyngeal: pseudostratified ciliated|Non keratinised stratified squamous, in the palatine and lingual tonsils. But the pharyngeal tonsil has respiratory epithelium, which is pseudostratified ciliated columnar.
+P2 say|Why does the tonsil need crypts?|More surface for antigen;Trap debris, so infection|They increase the surface area, so more antigen meets the lymphoid tissue. But they also trap food and bacteria, and that is why tonsils get infected.
+P4 say|Where exactly does it lie?|Tonsillar fossa;Palatoglossal arch in front;Palatopharyngeal arch behind;Capsule on the deep side only|In the tonsillar fossa, between the palatoglossal arch in front and the palatopharyngeal arch behind. A fibrous capsule covers only its deep surface.
+P2 say|What is its arterial supply? And which vessel bleeds after tonsillectomy?|Tonsillar branch of facial artery;Bleeds: external palatine vein|The main supply is the tonsillar branch of the facial artery. The usual bleeding after surgery is venous, from the external palatine vein.
+P4 say|Name the tonsils in Waldeyer's ring.|Pharyngeal;Tubal;Palatine;Lingual|One pharyngeal at the top. Two tubal at the sides. Two palatine. And the lingual at the bottom. Together they guard the entrance to the pharynx.
+
+@v_esr|H|Physiology|ESR|O|
+~\bESR
+>A blood-filled Westergren tube stands upright in its rack.
+P2 say|What is ESR?|Fall of red cells in 1 hour;Unit: mm / 1st hour|Erythrocyte sedimentation rate. It is how far the red cells fall in one hour, when anticoagulated blood stands in an upright tube. We report it in millimetres in the first hour.
+P3 say|Which anticoagulant do you use, and in what ratio?|3.8% sodium citrate;4 : 1, blood to citrate;Vertical, read at 1 hour|In the Westergren method, 3.8 percent sodium citrate. Four parts blood to one part citrate. The tube stands vertical, and I read it after one hour.
+P3 say|Tell me the stages, with their time.|Rouleaux: 10 min;Settling: 40 min;Packing: 10 min|Three stages. First, rouleaux formation, about 10 minutes. Second, rapid settling, about 40 minutes. Third, packing, about 10 minutes.
+P2 say|What are the normal values?|Men: up to 15 mm;Women: up to 20 mm|By Westergren, up to 15 millimetres in men, and up to 20 in women. It rises slowly with age.
+P2 say|What is rouleaux, and what increases it?|Cells stacked like coins;Fibrinogen, globulins raise it|Red cells stacked like coins. Fibrinogen and globulins reduce the negative charge between the cells, so they stack, become heavy, and fall faster.
+P2 say|When is ESR raised? Physiological, then pathological.|Physiological: pregnancy, menses, age;Pathological: TB, RA, myeloma, anaemia|Physiological. Pregnancy, menstruation and old age. Pathological. Tuberculosis, rheumatoid arthritis, multiple myeloma, and anaemia.
+P2 say|And when is it low?|Polycythaemia;Sickle cells, spherocytes|In polycythaemia, because there are too many cells. And in sickle cell disease and spherocytosis, because those shapes cannot stack.
+
+@v_bleed|H|Physiology|Bleeding time|O|
+~bleeding time|platelet|BT/CT
+>A lancet, filter paper and a stopwatch are on the table.
+P4 say|How do you do the bleeding time by Duke's method?|Clean, dry, prick 3 mm;Start the stopwatch;Blot every 30 seconds;Stop when no stain|I clean the ear lobe or fingertip, and let it dry. I prick it with a lancet, about three millimetres deep, and start the stopwatch. Every 30 seconds I touch the drop with filter paper. When the stain stops, I note the time.
+P1 say|What is the normal duration?|Duke: 1 to 5 minutes|About one to five minutes by Duke's method. More than that is prolonged.
+P2 say|Why do we discard the first drop when we collect blood from a prick?|Mixed with tissue fluid;Dilutes, and starts clotting|Because it is mixed with tissue fluid. That dilutes the sample, and it contains tissue factor, which starts clotting.
+P3 say|What does this test tell you, that clotting time does not?|Bleeding time: platelets, vessels;Clotting time: factors;Haemophilia: only CT is long|Bleeding time tests the platelet plug and the small vessels. Clotting time tests the clotting factors. So in haemophilia, bleeding time is normal, but clotting time is long.
+P3 say|Explain how the platelet plug forms.|Adhesion: vWF, GP Ib;Activation: ADP, thromboxane A₂;Aggregation: fibrinogen, GP IIb/IIIa|Three steps. Adhesion. Platelets stick to collagen, through von Willebrand factor and GP Ib. Activation. They release ADP and thromboxane A₂. Aggregation. Fibrinogen joins them together, through GP IIb/IIIa.
+P2 say|Normal platelet count? And when is bleeding time prolonged?|150,000 to 400,000 /µL;Long in: low platelets, vWD, aspirin|150,000 to 400,000 per microlitre. Bleeding time is long in thrombocytopenia, von Willebrand disease, and after aspirin.
+
+@v_ida|H|Biochemistry|Iron deficiency anaemia|O|
+~IDA
+>A tired 24-year-old woman: Hb 8.2 g/dL, MCV 68 fL, ferritin 6 ng/mL, TIBC raised.
+P3 say|What is anaemia? Give me the cut offs.|Men: below 13 g/dL;Women: below 12;Pregnancy: below 11|Low haemoglobin for the patient's age and sex. Below 13 grams per decilitre in men, and below 12 in women. In pregnancy, below 11.
+P3 say|Read her report. Which anaemia is it?|Low MCV, low ferritin, high TIBC;Iron deficiency;Microcytic, hypochromic|Haemoglobin is low. MCV is low, so the cells are small. Ferritin is low, and TIBC is high. This is iron deficiency anaemia. Microcytic and hypochromic.
+P4 say|What are the causes?|Low intake;Poor absorption;High demand: pregnancy, growth;Chronic blood loss|Four groups. Low intake. Poor absorption, as in coeliac disease. High demand, in pregnancy and growing children. And chronic blood loss, from heavy periods, hookworm, or a bleeding ulcer.
+P3 say|In which form is iron in haemoglobin? And which form is insoluble?|Haemoglobin: ferrous, Fe²⁺;Transferrin, ferritin: ferric, Fe³⁺;Insoluble store: haemosiderin|Haemoglobin holds ferrous iron. Transferrin and ferritin carry ferric iron. The insoluble storage form is haemosiderin.
+P4 say|How is a reticulocyte different from a mature red cell? What are the normal counts?|Reticulocyte: has ribosomal RNA;Mature cell: no organelles;Retics: about 1% (0.5 to 2);RBC: about 5 million /µL|A reticulocyte still has ribosomal RNA, which shows with a supravital stain. A mature red cell has no nucleus and no organelles. Reticulocytes are about one percent of red cells. The red cell count is about five million per microlitre.
+P3 say|How much iron do we need daily? And where is it absorbed?|Man 8 mg, woman 18, pregnancy 27;Duodenum;Vitamin C helps, tea blocks|About eight milligrams for a man, 18 for a menstruating woman, and 27 in pregnancy. It is absorbed in the duodenum. Vitamin C helps. Tea reduces it.
+
+@v_mega|H|Biochemistry|Megaloblastic anaemia|O|
+~megaloblastic
+>Case: a pale patient with macrocytic anaemia.
+P3 say|MCV is 115. The film shows large oval cells. What else will you look for?|Hypersegmented neutrophils;Oval macrocytes;Megaloblastic anaemia|Hypersegmented neutrophils, with six or more lobes. With oval macrocytes, that means megaloblastic anaemia.
+P2 say|Why are the cells so large?|Slow DNA synthesis;Nucleus lags, cytoplasm grows|Because DNA synthesis is slow. The nucleus cannot divide on time, but the cytoplasm keeps growing.
+P3 say|Dihydrofolate becomes tetrahydrofolate. Name the enzyme and the coenzyme.|Enzyme: dihydrofolate reductase;Coenzyme: NADPH;Blocked by methotrexate|The enzyme is dihydrofolate reductase. The coenzyme is NADPH. Methotrexate blocks this enzyme.
+P2 say|What is one carbon metabolism?|THF carries 1 carbon groups;Makes purines, dTMP, methionine|Tetrahydrofolate carries single carbon groups, and passes them on. They are used to make purines, thymidylate, and methionine.
+P3 say|Why does vitamin B₁₂ deficiency look like folate deficiency?|Folate trap;Methionine synthase needs B₁₂;Folate stuck as methyl-THF|Because of the folate trap. Without B₁₂, methionine synthase stops. Folate stays stuck as methyl THF, and cannot be used for DNA.
+P2 say|Then how do you tell them apart?|B₁₂: nerve signs;Methylmalonic acid raised only in B₁₂|B₁₂ deficiency damages the nerves. Tingling, and loss of vibration and position sense. Methylmalonic acid is raised only in B₁₂ deficiency.
+
+@v_thal|H|Biochemistry|Thalassaemia|O|
+~thal
+>Case: a pale 1-year-old with a large spleen and a family history of anaemia.
+P2 say|What is thalassaemia?|Inherited, quantitative defect;Too little α or β globin|An inherited disorder, where the body makes too little of one globin chain. Too little alpha is alpha thalassaemia. Too little beta is beta thalassaemia. The chain itself is normal.
+P4 say|Describe the types of alpha thalassaemia.|1 gene: silent carrier;2: trait;3: HbH disease;4: Hb Bart's, hydrops fetalis|We have four alpha genes. One gene lost, silent carrier. Two lost, trait. Three lost, HbH disease. All four lost, Hb Bart's, and the baby has hydrops fetalis.
+P3 say|Now the beta types.|Minor: one gene, mild;Intermedia: moderate;Major: both genes, after 6 months|Minor, or trait. One gene is affected, and the anaemia is mild. Intermedia is moderate. Major, or Cooley's anaemia. Both genes are affected. It appears after six months, as HbF falls, and needs regular transfusion.
+P3 say|Which test confirms it? What do you see?|Hb electrophoresis / HPLC;Trait: HbA2 above 3.5%;Major: mostly HbF|Haemoglobin electrophoresis, or HPLC. In beta trait, HbA2 is above 3.5 percent. In beta major, most of the haemoglobin is HbF.
+P4 say|How do you treat thalassaemia major?|Transfusion;Iron chelation;Folic acid, splenectomy;Cure: marrow transplant|Regular blood transfusion. Iron chelation, with deferoxamine or deferasirox. Folic acid. Sometimes splenectomy. The cure is a bone marrow transplant.
+P3 say|Trait and iron deficiency both give small cells. How do you separate them?|Trait: normal ferritin, high RBC count;Mentzer below 13: trait;Above 13: iron deficiency|In trait, ferritin is normal, and the red cell count is normal or high. The Mentzer index, MCV divided by red cell count, is below 13. In iron deficiency it is above 13.
+
+@v_wbc|H|Physiology|White cells on a smear|O|granulo
+~WBC|smear|neutrophil|eosinophil
+>Three white cells from a stained film are shown side by side: left, middle and right.
+P3 say|Identify the middle cell. What is its normal percentage?|Neutrophil;2 to 5 lobes, fine granules;40 to 75%|This is a neutrophil. The nucleus has two to five lobes, and the granules are fine. It is 50 to 70 percent of white cells. It rises in acute bacterial infection.
+P3 say|And the cell on the left? What is eosinophilia?|Eosinophil;2 lobes, large red granules;Raised in allergy, asthma, worms|An eosinophil. The nucleus has two lobes, and the granules are large and red. It is one to four percent. Eosinophilia means a raised count, in allergy, asthma, and worm infestation.
+P3 say|And the cell on the right?|Basophil;Dark granules hide the nucleus;Histamine, heparin, below 1%|A basophil. Large dark blue granules cover the nucleus. They contain histamine and heparin. It is the rarest, less than one percent.
+P2 say|Name the agranulocytes.|Lymphocyte: round nucleus, 20 to 40%;Monocyte: largest, kidney shaped, 2 to 8%|Lymphocytes and monocytes. The lymphocyte is small, with a round dark nucleus and a thin rim of cytoplasm. The monocyte is the largest, with a kidney shaped nucleus. It becomes a macrophage.
+P3 say|What is leukaemia?|Cancer of marrow cells;Uncontrolled white cells;Anaemia, infection, bleeding|A cancer of the blood forming cells in the marrow. Abnormal white cells multiply without control, and crowd out the normal cells. So the patient gets anaemia, infection and bleeding.
+P3 say|Which stain did you use, and what fixes the smear?|Leishman stain;Methanol fixes;TLC: 4,000 to 11,000 /µL|Leishman stain. Its methanol fixes the cells, eosin colours the red granules, and methylene blue colours the nucleus. The normal total count is 4,000 to 11,000.
+
+@v_abo|H|Physiology|Blood groups|O|abocard
+~blood group
+>A blood grouping card is on the table: sample 1 with anti-A, 2 with anti-B, 3 with anti-D.
+P4 say|How do you read the blood group on this card?|Clumps with anti-A: group A;Anti-B: group B;Both: AB, none: O;Anti-D clumps: Rh positive|I look for clumping. If only anti A clumps, the group is A. If only anti B clumps, it is B. Both, AB. None, group O. Clumping with anti D means Rh positive.
+P3 say|State Landsteiner's law.|Antigen present, antibody absent;Antigen absent, antibody present;Not true for Rh|If an antigen is present on the red cell, its antibody is absent from the plasma. If the antigen is absent, the antibody is present. This holds for ABO, but not for the Rh system.
+P2 say|What kind of antibodies are they?|Anti-A, anti-B: IgM, natural;Anti-D: IgG, crosses the placenta|Anti A and anti B are natural antibodies, mostly IgM, so they do not cross the placenta. Anti D appears only after exposure. It is IgG, and it does cross.
+P3 say|An Rh negative mother has an Rh positive baby. What is the danger?|Haemolytic disease of the newborn;Second Rh positive baby;Prevent: anti-D, 28 weeks and within 72 h|The first baby is usually safe, but the mother gets sensitised at delivery. In the next Rh positive pregnancy, her IgG crosses and breaks the fetal red cells. We prevent it with anti D, at 28 weeks, and within 72 hours of delivery.
+P2 say|Who is the universal donor? And the recipient?|Donor: O negative;Recipient: AB positive|For red cells, O negative is the universal donor, and AB positive is the universal recipient.
+
+@v_borders|C|Anatomy|Borders and apex beat|O|sternum
+>A model of the thoracic cage is on the table.
+P4 say|Mark the borders of the heart on this thoracic cage.|2nd left CC, lower border;3rd right CC, upper border;6th right CC;5th left space, 9 cm from midline|I mark four points. Second left costal cartilage, lower border, half an inch from the sternum. Third right costal cartilage, upper border, half an inch from the sternum. Sixth right costal cartilage. And the apex, in the fifth left intercostal space, nine centimetres from the midline. Then I join them.
+P3 say|Which chamber forms each border?|Right: right atrium;Inferior: right ventricle;Left: left ventricle + left auricle|The right border is the right atrium. The inferior border is mainly the right ventricle. The left border is mainly the left ventricle, with the left auricle above it.
+P2 say|Define the apex beat. Where is it?|Lowest, outermost definite pulsation;5th left space, medial to MCL|It is the lowest and outermost point where I can definitely feel the heart beat. It is normally in the fifth left intercostal space, just medial to the midclavicular line.
+P3 say|Why do you start counting ribs at the sternal angle?|2nd costal cartilage joins here;Level of T4 / T5 disc;Trachea divides, arch begins and ends|Because the second costal cartilage joins the sternum there. Below it is the second space. It is also the level of the disc between T4 and T5, where the trachea divides, and the arch of the aorta begins and ends.
+P4 say|When is the apex beat shifted?|Down and out: LV dilatation;Pushed: effusion, pneumothorax;Pulled: collapse;Right side: dextrocardia|It moves down and out when the left ventricle is dilated. Fluid or air under tension on one side pushes it away. A collapsed lung pulls it towards itself. On the right side, think of dextrocardia.
+P2 say|You cannot feel it. Why? What will you do?|Obesity, emphysema, pericardial effusion;Turn to the left lateral position|The chest wall may be thick, the lungs may be over inflated, or there may be pericardial fluid. I turn the patient to the left side, or ask them to lean forward.
+
+@v_valves|C|Anatomy|Valves: surface and stethoscope|O|valves
+~valves
+>A heart is shown from above with the atria removed.
+P4 say|Mark the surface projection of the four valves.|Pulmonary: 3rd left cartilage;Aortic: 3rd space;Mitral: 4th left cartilage;Tricuspid: 4th to 5th space, right half|From above down. Pulmonary, behind the third left costal cartilage. Aortic, behind the left half of the sternum, at the third space. Mitral, behind the left half of the sternum, at the fourth cartilage. Tricuspid, behind the right half of the sternum, at the fourth and fifth spaces.
+P4 say|Now place your stethoscope. Where will you listen?|Aortic: 2nd right space;Pulmonary: 2nd left space;Tricuspid: lower left sternal border;Mitral: apex|Aortic, second right space, beside the sternum. Pulmonary, second left space. Tricuspid, lower left border of the sternum. Mitral, at the apex, in the fifth left space.
+P1 say|Why are these two sets of points different?|Sound travels with the blood flow|Because sound travels with the blood. I hear each valve best where its blood flow comes nearest to the chest wall, not over the valve itself.
+P2 say|Which valve do you hear at the right second space, and which sound?|Aortic valve;S2 is loudest|The aortic valve. The loudest sound there is the second heart sound, from closure of the semilunar valves.
+P4 say|Name the four valves here. How many cusps does each have?|Mitral: 2;Tricuspid: 3;Aortic: 3;Pulmonary: 3|Mitral has two cusps. Tricuspid has three. Aortic has three, and pulmonary has three. Only the mitral valve has two.
+
+@v_ext|C|Anatomy|Heart: external features|O|heartext
+~^heart$
+>A model of the outside of the heart is on the table.
+P4 say|Hold the model as it sits in the body. What forms each surface?|Sternocostal: right ventricle;Left: left ventricle;Diaphragmatic: LV 2/3, RV 1/3;Base: left atrium|The front, or sternocostal surface, is mainly right ventricle. The left surface is left ventricle. The diaphragmatic surface is two thirds left ventricle and one third right. The base, at the back, is mainly the left atrium.
+P3 say|What is the groove on the front between the two ventricles, and what lies in it?|Anterior interventricular groove;LAD artery;Great cardiac vein|The anterior interventricular groove. It contains the left anterior descending artery and the great cardiac vein.
+P3 say|Name the vessels at the top.|Superior vena cava;Ascending aorta;Pulmonary trunk|This is the superior vena cava. This is the ascending aorta. And this, in front on the left, is the pulmonary trunk.
+P3 say|A small band joins the pulmonary trunk to the arch of the aorta. What is it, and which nerve is close to it?|Ligamentum arteriosum;From the ductus arteriosus;Left recurrent laryngeal nerve|The ligamentum arteriosum. It is the remnant of the ductus arteriosus. The left recurrent laryngeal nerve hooks around the arch just behind it.
+P3 say|Turn the heart around. Which chamber forms the base, and what enters it?|Left atrium, forms the base;4 pulmonary veins;Oesophagus lies behind|The left atrium. It forms most of the base, and it receives four pulmonary veins. The oesophagus lies directly behind it.
+P4 say|What is in the coronary sulcus, at the back?|Coronary sinus;Circumflex artery;RCA + small cardiac vein;Separates atria from ventricles|The coronary sinus, the circumflex artery, and the right coronary artery with the small cardiac vein. The sulcus separates the atria from the ventricles.
+
+@v_ra|C|Anatomy|Inside the right atrium|O|heartint
+~heart interior
+>A heart is shown opened from the front.
+P3 say|How do you know the right atrium when it is opened?|Right atrium;Both venae cavae open into it;Musculi pectinati|The right atrium. The superior and inferior vena cava open into it. And its front wall is rough, with musculi pectinati.
+P3 say|What is the oval depression in the septum? What does it represent?|Fossa ovalis;Floor: septum primum;Limbus: septum secundum|The fossa ovalis. It is the closed foramen ovale. Its floor comes from the septum primum, and its raised margin, the limbus, from the septum secundum.
+P3 say|Name the ridge between the smooth and rough parts.|Crista terminalis;Smooth: sinus venosus;Rough: primitive atrium|The crista terminalis. Behind it is the smooth part, which comes from the sinus venosus. In front is the rough part, from the primitive atrium.
+P4 say|Name the openings in this chamber.|SVC;IVC: Eustachian valve;Coronary sinus: Thebesian valve;Tricuspid orifice;Anterior cardiac veins|Superior vena cava. Inferior vena cava, with its small Eustachian valve. The coronary sinus, with the Thebesian valve. The tricuspid opening. And small anterior cardiac veins.
+P2 say|Where are the SA node and the AV node?|SA node: top of crista terminalis;AV node: triangle of Koch, near the coronary sinus|The SA node is at the top of the crista terminalis, beside the superior vena cava. The AV node is in the triangle of Koch, just above the opening of the coronary sinus.
+
+@v_lv|C|Anatomy|Ventricles and valves|O|heartint
+~heart interior
+>A heart is shown opened from the front.
+P3 say|Give me two features that identify the right ventricle.|Trabeculae carneae;Smooth infundibulum to the pulmonary trunk|The right ventricle. The wall is thin, with thick muscular ridges called trabeculae carneae. And its smooth outflow part, the infundibulum, leads up to the pulmonary trunk.
+P3 say|What are the white strings on the valve cusps, and what do they do?|Chordae tendineae;Cusps to papillary muscles;Stop eversion in systole|Chordae tendineae. They join the valve cusps to the papillary muscles. They stop the cusps turning back into the atrium in systole.
+P2 say|What is the moderator band?|Septum to anterior papillary muscle;Carries the right bundle branch|A muscular bridge from the septum to the anterior papillary muscle. It carries the right branch of the AV bundle.
+P2 say|Compare the walls of the two ventricles.|LV wall: 3 times thicker;LV cavity round, RV crescent|The left wall is about three times thicker, because it pumps against systemic pressure. In cross section, the left cavity is circular, and the right is crescent shaped.
+P2 say|Name the cusps of the mitral and tricuspid valves.|Mitral: anterior, posterior;Tricuspid: anterior, posterior, septal|Mitral has two cusps, anterior and posterior. Tricuspid has three. Anterior, posterior and septal.
+P3 say|What is the fibrous skeleton for?|Supports the valves;Attachment for muscle;Electrical insulation|It is a ring of dense tissue around the valves. It holds the valves open, gives attachment to the muscle, and insulates the atria from the ventricles. Only the AV bundle passes through.
+
+@v_cor|C|Anatomy|Coronary arteries|O|coron
+~coronar
+>The heart is shown from the front and from behind, with its vessels.
+P3 say|Name the three main arteries you can trace on this heart.|Right coronary;LAD (anterior interventricular);Circumflex|The right coronary artery, the anterior interventricular artery, also called the left anterior descending. C is the circumflex artery.
+P2 say|Where do the coronary arteries arise?|RCA: anterior aortic sinus;LCA: left posterior aortic sinus|From the ascending aorta, just above the aortic valve. The right coronary comes from the anterior aortic sinus, and the left coronary from the left posterior aortic sinus.
+P4 say|What does the right coronary artery supply?|Right atrium, most of the RV;Posterior 1/3 of the septum;SA node in 60%;AV node in most|The right atrium. Most of the right ventricle. The diaphragmatic part of the left ventricle. The posterior third of the septum. The SA node in about 60 percent of people, and the AV node in most.
+P3 say|And the left coronary artery?|Left atrium, most of the LV;Anterior 2/3 of the septum;Bundle branches|The left atrium. Most of the left ventricle. A narrow strip of the right ventricle. And the anterior two thirds of the septum, with most of the bundle branches.
+P2 say|What is coronary dominance?|Whoever gives the posterior interventricular artery;Right dominant in most people|The dominant artery is the one that gives the posterior interventricular artery. In most people, it is the right coronary. So most hearts are right dominant.
+P2 say|Which artery is blocked most often? What happens?|LAD: anterior MI, V1 to V4;RCA: inferior MI, II, III, aVF|The left anterior descending. It causes an anterior wall infarct, seen in chest leads V1 to V4. Next is the right coronary, which gives an inferior infarct, in leads two, three and aVF.
+
+@v_veins|C|Anatomy|Veins of the heart|O|
+>Heart model seen from behind.
+P3 say|A large vein lies in the posterior coronary sulcus. What is it? Where does it open?|Coronary sinus;Posterior coronary sulcus;Opens into the right atrium|The coronary sinus. It is the largest vein of the heart. It lies in the coronary sulcus, at the back, and opens into the right atrium.
+P3 say|Name its tributaries.|Great, middle, small cardiac veins;Posterior vein of LV;Oblique vein of LA|Great cardiac vein. Middle cardiac vein. Small cardiac vein. The posterior vein of the left ventricle. And the oblique vein of the left atrium.
+P3 say|Trace the great cardiac vein. What does it drain?|Starts at the apex;With the LAD;Drains the left coronary territory|It starts at the apex. It goes up in the anterior interventricular groove, beside the LAD, and turns left to become the coronary sinus. It drains the front of both ventricles and the left atrium, the area of the left coronary artery.
+P2 say|And the middle and small cardiac veins?|Middle: with the posterior interventricular artery;Small: with the RCA and marginal|The middle cardiac vein runs in the posterior interventricular groove, with the posterior interventricular artery. It drains the back of both ventricles and the septum. The small cardiac vein runs with the right coronary and its marginal branch, and drains the right atrium and ventricle.
+P2 say|Which veins do not open into the coronary sinus?|Anterior cardiac veins: right atrium;Venae cordis minimae: all chambers|The anterior cardiac veins, which open directly into the right atrium. And the smallest veins, the venae cordis minimae, which open straight into all four chambers.
+P1 say|What is the coronary sinus derived from?|Left horn of the sinus venosus|The left horn of the sinus venosus, together with part of its body.
+
+@v_peri|C|Anatomy|Pericardium and its sinuses|O|
+>The heart has been removed and you look into the pericardial cavity.
+P3 say|A finger passes behind the aorta and pulmonary trunk. Which space is this, and why do surgeons care?|Transverse sinus;Behind aorta + pulmonary trunk;Clamp in bypass surgery|The transverse pericardial sinus. It lies behind the aorta and pulmonary trunk, and in front of the superior vena cava and left atrium. The surgeon passes a clamp through it, to stop the great arteries during bypass surgery.
+P2 say|And the blind pocket behind the left atrium?|Oblique sinus;Blind pocket behind the left atrium|The oblique pericardial sinus. It is a blind pocket behind the left atrium, between the pulmonary veins.
+P3 say|Name the layers of the pericardium.|Fibrous;Serous parietal;Serous visceral = epicardium|Outside is the tough fibrous pericardium. Inside is the serous pericardium, in two layers. Parietal, stuck to the fibrous layer. And visceral, which is the epicardium.
+P3 say|Where is the pain of pericarditis felt? Which nerve?|Phrenic nerve, C3 to C5;Shoulder and neck;Visceral layer: no pain|The phrenic nerve, C3, C4, C5, supplies the fibrous and parietal layers. So pain goes to the shoulder and neck. The visceral layer does not feel pain.
+P4 say|What is cardiac tamponade? Give me Beck's triad.|Fluid stops the heart filling;Low BP;Raised JVP;Muffled sounds|Fluid in the pericardial sac squeezes the heart, so it cannot fill. Beck's triad is low blood pressure, raised neck veins, and muffled heart sounds.
+
+@v_sounds|C|Physiology|Heart sounds and murmurs|O|
+~heart sounds|auscultation
+>A stethoscope is on the table.
+P2 say|What are the heart sounds? When do they occur?|S1: AV valves close, start of systole;S2: semilunar valves close, start of diastole|The first sound is closure of the mitral and tricuspid valves, at the start of ventricular systole. The second is closure of the aortic and pulmonary valves, at the start of diastole.
+P2 say|And the third and fourth?|S3: rapid filling, early diastole;S4: atrial kick, stiff ventricle|The third is rapid filling of the ventricle, in early diastole. It is normal in children and athletes, but in older people it suggests heart failure. The fourth is atrial contraction against a stiff ventricle, and it is usually abnormal.
+P2 say|What is a murmur?|Turbulent flow;Stenosis or regurgitation|An extra sound from turbulent blood flow. The valve may be narrow, which is stenosis, or leaking, which is regurgitation.
+P2 say|Give me the systolic and the diastolic murmurs.|Systolic: AS, PS, MR, TR, VSD;Diastolic: MS, TS, AR, PR|Systolic. Aortic and pulmonary stenosis, mitral and tricuspid regurgitation, and ventricular septal defect. Diastolic. Mitral and tricuspid stenosis, and aortic and pulmonary regurgitation.
+P2 say|Why does the second sound split in inspiration?|More venous return;P2 closes later than A2|Inspiration brings more blood to the right heart. The right ventricle takes longer to empty, so the pulmonary valve closes later than the aortic.
+
+@v_cond|C|Physiology|Conducting system|O|conduct
+~conduct|SA node
+>The conducting system is shown on a sectioned heart.
+P4 say|Trace the impulse on this heart.|SA node;AV node;Bundle of His;Bundle branches;Purkinje fibres|It starts at the SA node, in the right atrium. It crosses the atria to the AV node. Then the bundle of His. Then the right and left bundle branches, down the septum. And finally the Purkinje fibres, in the ventricles.
+P3 say|Why is the SA node the pacemaker?|SA node: 70 to 80 /min;AV node: 40 to 60;Purkinje: 15 to 40|Because it fires fastest. 70 to 80 per minute. The AV node fires at 40 to 60, and Purkinje fibres at 15 to 40. The fastest one leads the heart.
+P3 say|Why is there a delay at the AV node?|About 0.1 second;Atria empty first;Small fibres, few gap junctions|The delay is about a tenth of a second. It lets the atria empty before the ventricles contract. It happens because the fibres are small, and have few gap junctions.
+P2 say|Where is conduction fastest, and where is it slowest?|Fastest: Purkinje, up to 4 m/s;Slowest: AV node|Fastest in the Purkinje fibres, up to four metres per second. Slowest in the AV node.
+P2 say|Which nerves change the heart rate?|Sympathetic: β₁, faster, stronger;Vagus: M₂, slower|Sympathetic nerves increase the rate and the force, through beta one receptors. The vagus slows the rate, through acetylcholine at M2 receptors.
+
+@v_ecg|C|Physiology|Reading an ECG|O|ecg
+~\bECG
+>One heart beat on an ECG is shown.
+P3 say|Name the waves, and what each one means.|P: atrial depolarisation;QRS: ventricular depolarisation;T: ventricular repolarisation|P wave is atrial depolarisation. QRS complex is ventricular depolarisation. T wave is ventricular repolarisation.
+P2 say|How do you calculate the heart rate?|300 ÷ large squares;1500 ÷ small squares|If the rhythm is regular, 300 divided by the number of large squares between two R waves. Or 1500 divided by the small squares.
+P3 say|What is the PR interval? When is it prolonged?|Start of P to start of QRS;0.12 to 0.20 s;Long: 1st degree heart block|From the start of P to the start of QRS. Normally 0.12 to 0.20 seconds. It shows conduction through the AV node. More than 0.2 is first degree heart block.
+P2 say|What is the J point?|End of QRS, start of ST;Used for ST elevation|The point where the QRS ends and the ST segment begins. We measure ST elevation from here, in myocardial infarction.
+P2 say|What is the normal QRS? What if it is wide?|Below 0.12 s, 3 small squares;Wide: bundle branch block|Less than 0.12 seconds, that is, under three small squares. A wide QRS suggests a bundle branch block, or a beat that began in the ventricle.
+P3 say|How do you know that the rhythm is sinus?|P before every QRS;P upright in lead II;Regular R–R|There is a P wave before every QRS. The P is upright in lead two. And the R to R distance is regular.
+
+@v_tube|C|Embryology|Heart tube and defects|O|hearttube
+~heart tube|heart embryology
+>A model of the embryonic heart is on the table.
+P4 say|Name the parts of the heart tube, from head to tail.|Truncus arteriosus;Bulbus cordis;Primitive ventricle;Primitive atrium;Sinus venosus|Truncus arteriosus. Bulbus cordis. Primitive ventricle. Primitive atrium. And at the tail end, the sinus venosus.
+P4 say|What does each part become?|Truncus: aorta, pulmonary trunk;Bulbus: right ventricle;Ventricle: left ventricle;Atrium: rough atria;Sinus venosus: smooth RA|The truncus becomes the aorta and pulmonary trunk. The bulbus forms the right ventricle and outflow. The primitive ventricle, the left ventricle. The primitive atrium, the rough parts of both atria. And the right horn of the sinus venosus, the smooth right atrium.
+P1 say|Where does the smooth part of the left atrium come from?|Primitive pulmonary vein|From the primitive pulmonary vein. Its wall, with its four branches, is taken into the left atrium.
+P2 say|What is the fate of the ductus arteriosus?|Ligamentum arteriosum;Oxygen up, prostaglandins down|It becomes the ligamentum arteriosum. It closes after birth, when oxygen rises and prostaglandins fall.
+P4 say|What are the four features of the tetralogy of Fallot?|Pulmonary stenosis;Overriding aorta;VSD;RV hypertrophy;Conus septum displaced forwards|Pulmonary stenosis. An overriding aorta. A ventricular septal defect. And right ventricular hypertrophy. The cause is a septum placed too far forwards.
+P2 say|Which atrial septal defect is commonest?|ASD: ostium secundum;Overall: VSD|Ostium secundum defect. But the commonest heart defect overall is the ventricular septal defect.
+
+@v_lipid|C|Biochemistry|Cholesterol profile and plaque|O|
+~cholesterol|^lipids
+>Lab report: total cholesterol 260, LDL 170, HDL 34, triglycerides 210 mg/dL.
+P3 say|Read this lipid profile. Who is this patient, in one line?|High cholesterol, LDL, triglycerides;Low HDL;High risk of MI|Total cholesterol, LDL and triglycerides are high, and HDL is low. This is hyperlipidaemia, and the patient is at high risk of myocardial infarction.
+P4 say|What are the desirable values?|Cholesterol below 200;LDL below 100;Triglycerides below 150;HDL above 40 men, 50 women|Total cholesterol below 200. LDL below 100. Triglycerides below 150. HDL above 40 in men, and above 50 in women. All in milligrams per decilitre.
+P2 say|What is inside an atherosclerotic plaque?|Lipid core: cholesterol, foam cells;Fibrous cap: smooth muscle, collagen|A lipid core, with cholesterol esters, foam cells and dead cells. Over it, a fibrous cap, made of smooth muscle cells and collagen.
+P4 say|How do macrophages take part?|Eat oxidised LDL;Scavenger receptors;Become foam cells;Release cytokines, growth factors|LDL enters the damaged wall, and is oxidised. Macrophages eat it through scavenger receptors, and become foam cells. When activated, they release cytokines and growth factors, which call in smooth muscle.
+P2 say|Then why does the infarct happen suddenly?|Plaque rupture;Thrombus blocks the artery|Because the plaque ruptures. Platelets stick, and a thrombus blocks the artery.
+P2 say|Why do we call HDL good cholesterol?|Reverse cholesterol transport;LCAT, ApoA-I|Because HDL carries cholesterol from the tissues back to the liver. This is reverse cholesterol transport. LCAT, activated by ApoA-I, helps it.
+P3 say|Which enzyme do statins block? What advice will you give?|HMG-CoA reductase;Less saturated fat, more fibre;Exercise, stop smoking|HMG-CoA reductase, the rate limiting enzyme of cholesterol synthesis. I advise less ghee, fried food and red meat, more fibre, daily exercise, and no smoking.
+
+@v_lipo|C|Biochemistry|Lipid transport|O|
+~lipoprot|lipid transport
+>The examiner asks about lipoproteins.
+P4 say|Name the lipoproteins, from the lightest to the heaviest.|Chylomicrons;VLDL;IDL;LDL;HDL: smallest, densest|Chylomicrons. VLDL. IDL. LDL. And HDL, the smallest and most dense.
+P4 say|What does each one carry?|Chylomicron: dietary TG;VLDL: liver TG;LDL: cholesterol to tissues;HDL: cholesterol back|Chylomicrons carry dietary triglyceride from the intestine. VLDL carries triglyceride made in the liver. LDL carries cholesterol to the tissues. HDL brings it back.
+P2 say|Which enzyme removes the triglyceride in the capillaries? What activates it?|Lipoprotein lipase;Activated by ApoC-II|Lipoprotein lipase, on the capillary wall. ApoC-II activates it.
+P3 say|Which apoproteins identify them?|Chylomicron: B-48;VLDL, LDL: B-100;HDL: A-I|ApoB-48 is on chylomicrons. ApoB-100 is on VLDL and LDL, and binds the LDL receptor. ApoA-I is on HDL.
+P2 say|What is defective in familial hypercholesterolaemia?|LDL receptor;Tendon xanthomas, early MI|The LDL receptor. LDL stays in the blood. The patient gets tendon xanthomas, and early heart attacks.
+
+@v_mi|C|Biochemistry|Cardiac markers in MI|O|
+~\bMI\b|markers
+>A man of 55 has had chest pain for four hours.
+P3 say|A man of 55, with chest pain for four hours. Which blood test will you send?|Troponin I or T;Most specific;ECG at once|Cardiac troponin, I or T. It is the most sensitive and specific marker. I also do an ECG at once.
+P3 say|When does troponin rise, and how long does it stay?|Rises: 3 to 6 h;Peaks: about 24 h;Stays: 1 to 2 weeks|It rises in about three to six hours, peaks at about one day, and stays up for one to two weeks.
+P3 say|Name the isoenzymes of creatine kinase.|MM: skeletal muscle;MB: heart;BB: brain|CK-MM in skeletal muscle. CK-MB in heart muscle. CK-BB in the brain.
+P2 say|If troponin is better, why do we still know CK-MB?|Normal again in 2 to 3 days;Detects reinfarction|Because CK-MB comes back to normal in two to three days. So if it rises again, it means a second infarct.
+P2 say|Which marker rises first? Is it specific?|Myoglobin: 1 to 3 h;Not specific|Myoglobin, within one to three hours. But it is not specific, because skeletal muscle also has it.
+P3 say|In what other conditions does CK rise?|Muscular dystrophy;Crush injury;Heavy exercise, IM injection|Muscular dystrophy, crush injury, heavy exercise, and after an intramuscular injection. These raise mainly CK-MM.
+
+@v_pulse|C|Physiology|Pulse, BP and MAP|O|
+~\bBP\b|pulse|MAP
+>A subject sits beside a blood pressure apparatus.
+P3 say|Examine the radial pulse. What will you tell me about it?|Lateral to flexor carpi radialis;Rate, rhythm, volume, character;Vessel wall, both sides, radio-femoral delay|I use three fingers, at the wrist, lateral to the flexor carpi radialis tendon. I report rate, rhythm, volume, character, the vessel wall, and I compare both sides, with radio femoral delay.
+P2 say|What is tachycardia? Give physiological causes.|Above 100 /min;Exercise, emotion, pregnancy, infancy|A resting rate above 100 per minute. Physiological causes are exercise, emotion, pregnancy, and infancy.
+P2 say|What is mean arterial pressure? Calculate it for 120 over 80.|Diastolic + 1/3 pulse pressure;80 + 40/3 = 93 mmHg|The average pressure during one cardiac cycle. It is diastolic pressure plus one third of the pulse pressure. 80, plus one third of 40, is about 93.
+P1 say|What is the pulse like in shock?|Fast, thready, low volume|Fast and thready. The volume is low, because stroke volume has fallen.
+P4 say|Name some abnormal pulses, with one cause each.|Collapsing: AR;Slow rising: AS;Alternans: LV failure;Paradoxus: tamponade|Collapsing pulse, in aortic regurgitation. Slow rising pulse, in aortic stenosis. Pulsus alternans, in left ventricular failure. Pulsus paradoxus, in cardiac tamponade.
+P3 say|While taking the BP, which sounds give systolic and diastolic?|Phase 1, sounds appear: systolic;Phase 5, disappear: diastolic;Palpate first: auscultatory gap|The first Korotkoff sound, when tapping appears, is systolic. The fifth, when sounds disappear, is diastolic. I first take it by palpation, so that I do not miss an auscultatory gap.
+
+@v_vess|C|Anatomy|Artery, vein and cardiac muscle|O|artvein
+>A slide with two vessels cut across is on the microscope.
+P2 say|Which one is the artery, and which one is the vein?|Artery: thick wall, round lumen;Vein: thin wall, wide lumen|This is the artery. Its wall is thick, and its lumen is round. This is the vein. Its wall is thin, and its lumen is wide, and often collapsed.
+P3 say|Name the layers of the vessel wall.|Intima: endothelium;Media: smooth muscle, elastin;Adventitia: connective tissue|Tunica intima, with endothelium. Tunica media, with smooth muscle and elastic fibres. Tunica adventitia, with connective tissue.
+P2 say|Which layer is thickest in each?|Artery: media;Vein: adventitia|In an artery, the media. In a large vein, the adventitia.
+P3 say|A second slide shows branching striated fibres with central nuclei and dark cross lines. Identify the muscle and the lines.|Cardiac muscle;Branching, central nucleus;Intercalated disc|Cardiac muscle. The fibres branch, with one or two central nuclei. The dark line is an intercalated disc.
+P2 say|What junctions are in that disc?|Fascia adherens, desmosomes: strength;Gap junctions: conduction|Fascia adherens and desmosomes, which hold the cells together. And gap junctions, which pass the electrical impulse. So the heart works as one unit.
+
+@v_pleura|R|Anatomy|Surface anatomy of the pleura|O|
+~pleura
+>A subject is ready for you to mark surface anatomy.
+P4 say|Mark the pleura on the right side.|1 inch above the clavicle;Midline at the sternal angle;Down to the xiphisternal joint;8th MCL, 10th MAL, 12th at the spine|I start one inch above the medial third of the clavicle. I come down behind the sternoclavicular joint, to the midline at the sternal angle, and straight down to the xiphisternal joint. Then I turn sideways. It crosses the eighth rib in the midclavicular line, the tenth rib in the midaxillary line, and the twelfth rib beside the spine.
+P3 say|How is the left side different?|Curves out at the 4th cartilage;Down to the 6th;Bare area: pericardiocentesis|At the fourth costal cartilage, it curves away to the left margin of the sternum, and goes down to the sixth cartilage. This makes room for the heart. Here the pericardium touches the chest wall, and we can put in a needle.
+P4 say|Name the parts of the parietal pleura.|Cervical;Costal;Mediastinal;Diaphragmatic|Cervical, over the apex. Costal, inside the ribs. Mediastinal, on the mediastinum. And diaphragmatic, on the diaphragm.
+P4 say|Which nerves supply the pleura? Where is the pain felt?|Costal: intercostal nerves;Mediastinal, central diaphragm: phrenic;Shoulder tip pain;Visceral: no pain|Costal pleura, by the intercostal nerves, so pain is on the chest wall. Mediastinal and central diaphragmatic pleura, by the phrenic nerve, so pain goes to the shoulder tip. Visceral pleura does not feel pain.
+P2 say|Why is the cervical pleura in danger?|Above the clavicle;Risk: pneumothorax|It rises above the clavicle, into the neck. A stab wound, or a needle in the subclavian vein, can pierce it and cause pneumothorax.
+
+@v_lungs|R|Anatomy|Surface anatomy of the lungs|O|lungs
+~\blungs$
+>A subject is ready for you to mark surface anatomy.
+P4 say|Mark the lower border of the lung.|6th rib, MCL;8th rib, MAL;10th rib, at the spine;Two ribs above the pleura|It crosses the sixth rib in the midclavicular line, the eighth rib in the midaxillary line, and reaches the tenth rib beside the spine. That is two ribs above the pleura.
+P3 say|Mark the oblique fissure.|From T3 spine;To the 6th costal cartilage;Medial border of the raised scapula|It begins at the back, at the spine of T3. It goes down and forwards around the chest, and ends at the sixth costal cartilage. If the patient puts a hand on the head, the medial border of the scapula shows its line.
+P3 say|And the horizontal fissure?|Right lung only;4th costal cartilage;Meets oblique fissure at the MAL|It is only on the right. It runs along the fourth costal cartilage, and meets the oblique fissure in the midaxillary line.
+P3 say|How many lobes are there? Point to them.|Right: upper, middle, lower;Left: upper, lower;Left: cardiac notch, lingula|The right lung has three. Upper, middle and lower. The left lung has two, upper and lower. The left also has the cardiac notch, and below it, the lingula.
+P2 say|Where will you listen for the lower lobes, and for the middle lobe?|Lower lobes: back;Middle lobe: front, right, 4th to 6th cartilage|The lower lobes at the back, below the scapula. The middle lobe at the front, on the right, between the fourth and sixth costal cartilages.
+
+@v_recess|R|Anatomy|Pleural recesses|O|
+~pleura
+>The examiner asks about the pleural cavity.
+P3 say|What is a pleural recess? Name the types.|Space not filled in quiet breathing;Costodiaphragmatic;Costomediastinal|A space in the pleural cavity that the lung does not fill in quiet breathing. There are two types. Costodiaphragmatic, between the ribs and the diaphragm. And costomediastinal, between the ribs and the mediastinum.
+P1 say|What is the function?|Reserve space for deep inspiration|It is reserve space. In deep inspiration, the lower edge of the lung slides down into it.
+P2 say|Fluid is collecting in the pleura. Where will it go first, and how will the X-ray look?|Costodiaphragmatic recess, lowest;X-ray: blunt costophrenic angle|In an upright patient, fluid goes to the costodiaphragmatic recess, because it is the lowest part. The costophrenic angle becomes blunt, once there is about 300 millilitres.
+P3 say|Where will you put the needle to drain it?|9th space, midaxillary line;Upper border of the lower rib;Avoids vein, artery, nerve|In the midaxillary line, in the ninth intercostal space, or a little higher. I go just above the upper border of the lower rib. This avoids the vein, artery and nerve, which lie under the rib above.
+P3 say|What is the pulmonary ligament?|Pleural fold below the hilum;Space for veins to widen;Lets the root move|A double fold of pleura that hangs below the lung root. It gives space for the pulmonary veins to widen, and for the root to move down in inspiration.
+P4 say|What are pneumothorax, haemothorax, and chylothorax?|Air;Blood;Lymph;Tension: trachea pushed away|Air, blood, and lymph in the pleural cavity. In tension pneumothorax, the trachea is pushed to the other side, and I must release the air at once.
+
+@v_rib|R|Anatomy|A typical rib|O|
+~ribs
+>A typical rib is on the table.
+P4 say|Pick up this bone. What is it, and what are its parts?|Head: two facets;Neck;Tubercle;Angle;Shaft: costal groove|This is a typical rib. The head, with two facets. The neck. The tubercle. The angle. And the shaft, with the costal groove inside its lower border.
+P3 say|Which side does it belong to? How do you hold it?|Head: behind;Groove: inside, below;Convex side: outwards|The head goes to the back. The costal groove faces inside, on the lower border. The curve goes outwards. When all three fit, I know the side.
+P2 say|What does the head articulate with? And the tubercle?|Head: own vertebra + the one above;Tubercle: own transverse process|The head joins two vertebral bodies, its own and the one above, and the disc between them. The tubercle joins the transverse process of its own vertebra. So the fifth rib touches T5 and T4.
+P2 say|What runs in the costal groove?|Vein, artery, nerve;Between internal and innermost layers|Intercostal vein, artery and nerve, in that order from above down. They lie between the internal and the innermost intercostal muscles.
+P4 say|Classify the ribs.|True: 1 to 7;False: 8 to 12;Floating: 11, 12;Typical: 3 to 9|1 to 7 are true ribs, because they reach the sternum by their own cartilage. 8 to 12 are false. Of these, 11 and 12 are floating. Typical ribs are 3 to 9.
+P3 say|Where does a rib break most often?|Just in front of the angle;Upper ribs: pleura, lung;Lower ribs: liver, spleen|Just in front of its angle, the weakest point. The sharp end can injure the pleura. Lower ribs can injure the liver or the spleen.
+
+@v_rib1|R|Anatomy|First rib and breathing movements|O|
+~1st rib
+>A short, broad, flat rib is on the table.
+P3 say|Why is this rib atypical?|First rib;Shortest, broadest, most curved;One facet, no costal groove|It is the first rib. It is the shortest, broadest and most curved. It has one facet on the head. It has no angle and no costal groove. Its surfaces face up and down.
+P3 say|What is attached to the tubercle on its upper surface? What lies in front and behind?|Scalene tubercle: scalenus anterior;Front: subclavian vein;Behind: subclavian artery, lower trunk|The scalenus anterior is attached to the scalene tubercle. In front of it is the groove for the subclavian vein. Behind it is the groove for the subclavian artery and the lower trunk of the brachial plexus.
+P1 say|Name all the atypical ribs.|1, 2, 10, 11, 12|First, second, tenth, eleventh and twelfth.
+P3 say|How do the ribs move in breathing?|Upper: pump handle, front to back;Lower: bucket handle, side to side;Diaphragm: vertical|Upper ribs move like a pump handle, and increase the front to back diameter. Lower ribs move like a bucket handle, and increase the side to side diameter. The diaphragm increases the vertical diameter.
+P3 say|What is a cervical rib?|Extra rib from C7;Thoracic outlet syndrome;Inner arm numbness, weak hand|An extra rib from the C7 vertebra. It can press on the subclavian artery and the lower trunk. The patient has numbness on the inner side of the arm, and weakness of the small muscles of the hand.
+
+@v_memb|R|Physiology|Respiratory membrane|O|alveolus
+~alveol|resp membrane
+>A diagram of alveoli and their capillaries is shown.
+P2 say|Which two cells does oxygen cross to reach the blood?|Type I pneumocyte;Capillary endothelium|First a type I pneumocyte. It is flat and thin, and covers most of the alveolar surface. Then the endothelium of the lung capillary.
+P4 say|Name the layers of the respiratory membrane, starting from air.|Fluid + surfactant;Alveolar epithelium;Epithelial basement membrane;Interstitial space;Capillary basement membrane;Endothelium|Fluid, with surfactant. Alveolar epithelium. Its basement membrane. A thin interstitial space. The capillary basement membrane. And capillary endothelium.
+P2 say|How thick is it, and what is its area?|About 0.6 µm;Area: about 70 m²|Its average thickness is about 0.6 microns. In some places it is only 0.2. The total area is about 70 square metres.
+P4 say|What decides how fast gas crosses it?|Surface area;Thickness;Pressure difference;Diffusion coefficient: CO₂ 20 × O₂|The surface area. The thickness. The pressure difference. And the diffusion coefficient of the gas. Carbon dioxide crosses about 20 times faster than oxygen.
+P3 say|What are dust cells?|Alveolar macrophages;From monocytes;Heart failure cells|Alveolar macrophages. They come from blood monocytes, and eat dust and bacteria. In heart failure they eat red cells, and we call them heart failure cells.
+P4 say|Which cell makes surfactant? What does surfactant do?|Type II pneumocyte;DPPC;Lowers surface tension;Replaces type I cells|The type II pneumocyte. Surfactant is mainly dipalmitoyl phosphatidylcholine. It lowers surface tension, so small alveoli do not collapse. Type II cells also divide, and replace type I cells.
+P3 say|When does surfactant appear? What if the baby comes too early?|Starts 24 weeks, enough by 35;Respiratory distress syndrome;Maternal steroids|It starts at about 24 weeks, and is enough by about 35 weeks. A preterm baby can get respiratory distress syndrome. Steroids to the mother help the lungs mature.
+
+@v_trach|R|Anatomy|Trachea and airway epithelium|O|airway
+~trachea
+>A drawing and slide of the tracheal wall are shown.
+P4 say|Which organ is this from? Give your points.|Trachea;Ciliated epithelium, goblet cells;Seromucous glands;Hyaline cartilage|This is the trachea. There is ciliated epithelium, with goblet cells. Below it, seromucous glands in the submucosa. And then a ring of hyaline cartilage.
+P3 say|Name this epithelium. Why do we call it pseudostratified?|Pseudostratified ciliated columnar;Nuclei at different levels;All cells touch the basement membrane|Pseudostratified ciliated columnar epithelium, with goblet cells. The nuclei are at different levels, so it looks like many layers. But every cell touches the basement membrane, so it is one layer.
+P4 say|Name the cells of the respiratory epithelium.|Ciliated;Goblet;Basal: stem cells;Brush;Small granule: neuroendocrine|Ciliated cells. Goblet cells. Basal cells, which are the stem cells. Brush cells. And small granule cells, which are neuroendocrine.
+P3 say|Describe the tracheal cartilage.|16 to 20 C shaped rings;Gap at the back: trachealis;Oesophagus can expand|16 to 20 C shaped rings of hyaline cartilage. The gap is at the back, closed by the trachealis muscle. So the oesophagus can expand when we swallow.
+P2 say|On a lung slide, how do you tell a bronchiole from a bronchus?|Bronchiole: no cartilage, no glands;Bronchus: cartilage plates, glands|A bronchiole has no cartilage and no glands. A bronchus has plates of cartilage, and glands.
+P3 say|What lines the respiratory bronchiole?|Simple cuboidal;Ciliated + club cells;Gas exchange starts here|Simple cuboidal epithelium, with ciliated cells and club cells. Alveoli open from its wall, so gas exchange starts here.
+
+@v_hilum|R|Anatomy|Lung specimen: hilum and segments|O|lungs
+~lung seg|lung imp
+>Lung specimens are on the table.
+P4 say|How do you know a right lung on the table?|Two fissures, three lobes;Eparterial bronchus;Azygos groove above the hilum|This is the right lung. It has two fissures and three lobes. The bronchus divides before it enters, so there is an eparterial bronchus. And the azygos vein leaves a groove above the hilum.
+P3 say|What is the arrangement at the hilum?|Front to back: vein, artery, bronchus;Right, from above: bronchus, artery, bronchus, vein;Left, from above: artery, bronchus, vein|From front to back it is the same on both sides. Vein, artery, bronchus. From above down, on the right, it is eparterial bronchus, artery, hyparterial bronchus, and lower vein. On the left, it is artery, bronchus, vein.
+P3 say|Now a left lung. Which impressions will you see?|Deep cardiac impression;Arch above, descending aorta behind|This is the left lung. There is a deep cardiac impression. The arch of the aorta grooves it above the hilum, and the descending aorta behind the hilum.
+P4 say|What is a bronchopulmonary segment?|One tertiary bronchus;Pyramid, apex at the hilum;Own bronchus + artery;Veins between segments;Can be removed alone|It is the part of a lung supplied by one tertiary bronchus. It is shaped like a pyramid, with its apex at the hilum. It has its own bronchus and artery, but the veins run between segments. So a surgeon can remove one alone.
+P2 say|How many segments are there?|Right: 10;Left: 8 to 10|10 in the right lung. 8 to 10 in the left, because some of them join.
+P3 say|A child inhales a peanut. Which side, and why?|Right main bronchus;Wider, shorter, more vertical;Lying down: superior segment, lower lobe|The right side. The right main bronchus is wider, shorter and more vertical. If the patient is lying down, it goes to the superior segment of the lower lobe.
+
+@v_zones|R|Physiology|Zones of the lung|O|
+~V/Q
+>The examiner asks about ventilation and perfusion.
+P3 say|Describe the zones of the lung.|Zone 1: A › a › v, no flow;Zone 2: a › A › v, pulsing flow;Zone 3: a › v › A, continuous flow|Zone one. Alveolar pressure is higher than arterial and venous pressure, so there is no flow. Zone two. Arterial pressure is higher than alveolar, but alveolar is higher than venous, so flow comes in pulses. Zone three. Arterial and venous are both higher than alveolar, so flow is continuous.
+P3 say|Which zone is at the apex of a healthy standing person?|Apex: zone 2;Base: zone 3;Zone 1: only in haemorrhage, high pressure ventilation|Zone two. The base is zone three. Zone one does not exist in normal lungs. It appears when blood pressure is very low, or with high pressure ventilation.
+P3 say|What is the normal V/Q ratio?|0.8;V: 4 L/min;Q: 5 L/min|About 0.8 for the whole lung. Ventilation is about four litres per minute, and blood flow about five.
+P3 say|Compare the apex and the base.|Both V and Q higher at the base;Apex V/Q: about 3;Base V/Q: about 0.6|Both ventilation and blood flow are greater at the base. But blood flow falls more as we go up. So the ratio is high at the apex, about three, and low at the base, about 0.6.
+P3 say|What happens in exercise?|Capillaries open and widen;Whole lung becomes zone 3;V/Q more even|Cardiac output rises. Closed capillaries open, and others widen. Flow to the apex rises, so the whole lung behaves like zone three, and V/Q becomes more even.
+P2 say|V/Q is zero. V/Q is infinity. Explain both.|Zero: shunt, airway blocked;Infinity: dead space, embolism|Zero means there is blood flow but no ventilation. That is a shunt, as in airway obstruction. Infinity means there is ventilation but no blood flow. That is dead space, as in pulmonary embolism.
+
+@v_spiro|R|Physiology|Spirometry|O|volumes
+~spirom|spirogram
+>A spirogram is shown.
+P2 say|What is a spirometer for?|Measures volumes, capacities;Obstructive or restrictive?|A spirometer. It measures lung volumes and capacities, and helps to separate obstructive from restrictive disease.
+P3 say|What can it not measure? Why?|RV, FRC, TLC;Residual air cannot be breathed out;Use helium dilution|Residual volume, because that air never leaves the lungs. So it also cannot give functional residual capacity or total lung capacity. For these we use helium dilution or body plethysmography.
+P3 say|What is residual volume, and why is it important?|About 1200 mL;Keeps alveoli open;Gas exchange between breaths|The air left after a maximum expiration, about 1200 millilitres. It keeps the alveoli open, and lets gas exchange continue between breaths.
+P2 say|What is vital capacity? Give me the value.|TV + IRV + ERV;About 4600 mL|The most air I can breathe out after a full inspiration. It is tidal volume, plus inspiratory reserve, plus expiratory reserve. About 4600 millilitres in a young man.
+P3 say|What is FEV₁/FVC? How does it change in disease?|Normal: about 80%;Obstructive: below 70%;Restrictive: normal or high|The part of the forced vital capacity that comes out in the first second. Normally about 80 percent. In obstructive disease, like asthma, it falls below 70. In restrictive disease, like fibrosis, it is normal or high.
+P2 say|What is physiological shunt?|Blood not oxygenated in the lungs;About 2% of cardiac output|Blood that passes through the lungs without being fully oxygenated. It includes bronchial venous blood, and blood from areas with low V/Q. It is about two percent of cardiac output.
+
+@v_acid|R|Biochemistry|Respiratory acidosis and buffers|O|
+~resp acidosis
+>Arterial blood gas: pH 7.28, PCO₂ 60 mmHg, HCO₃⁻ 30 mEq/L.
+P3 say|Read this blood gas.|Low pH: acidosis;High PCO₂: respiratory;High bicarbonate: kidneys compensating|The pH is low, so it is acidosis. PCO₂ is high, and that explains the low pH. So it is respiratory acidosis. The bicarbonate is raised, so the kidneys are compensating.
+P3 say|Tell me the normal values.|pH 7.35 to 7.45;PCO₂ 35 to 45 mmHg;HCO₃⁻ 22 to 26 mEq/L|PH 7.35 to 7.45. PCO₂ 35 to 45. Bicarbonate 22 to 26.
+P4 say|What causes it?|Low ventilation;COPD, severe asthma;Opioids;Muscle weakness|Anything that reduces ventilation. COPD, severe asthma, opioids that depress the respiratory centre, and weak respiratory muscles.
+P3 say|How do the kidneys compensate?|Secrete H⁺;Reabsorb and make bicarbonate;Takes 3 to 5 days|They secrete more hydrogen ions, reabsorb all the bicarbonate, and make new bicarbonate, mainly with ammonium. It takes three to five days.
+P3 say|Name the buffer systems of the body.|Bicarbonate: ECF;Proteins, haemoglobin: cells;Phosphate: cells, tubules|Bicarbonate, the main one in the extracellular fluid. Proteins, including haemoglobin in red cells. And phosphate, inside cells and in the kidney tubules.
+P2 say|And which buffers work in the urine?|Phosphate;Ammonia: rises in chronic acidosis|Phosphate and ammonia. Ammonia is the one that increases in chronic acidosis.
+P2 say|Write the Henderson-Hasselbalch equation.|pH = 6.1 + log ( HCO₃⁻ ÷ 0.03 × PCO₂ );Normal ratio 20 : 1|PH is 6.1, plus the log of bicarbonate over 0.03 times PCO₂. The normal ratio is 20 to 1.
+
+@v_dia|R|Anatomy|Diaphragm and its openings|O|diaph
+>The diaphragm is shown from below.
+P3 say|Name the three main openings, with their levels.|Caval: T8;Oesophageal: T10;Aortic: T12|The caval opening, at T8, in the central tendon. The oesophageal opening, at T10, in the muscle. The aortic opening, at T12, behind the median arcuate ligament.
+P3 say|What passes through each one?|T8: IVC, right phrenic nerve;T10: oesophagus, vagal trunks, left gastric vessels;T12: aorta, thoracic duct, azygos vein|Caval. The inferior vena cava, and the right phrenic nerve. Oesophageal. The oesophagus, both vagal trunks, and branches of the left gastric vessels. Aortic. The aorta, thoracic duct, and azygos vein.
+P2 say|What is its nerve supply?|Motor: phrenic, C3, 4, 5;Sensory edges: lower intercostals|Motor supply is only the phrenic nerve, C3, C4, C5. Sensory supply is phrenic in the centre, and the lower intercostal nerves at the edges.
+P2 say|The left phrenic nerve is cut. What will you see?|Raised half on X-ray;Paradoxical movement|That half of the diaphragm is paralysed. On X-ray it is raised, and in inspiration it moves up instead of down. We call that paradoxical movement.
+P4 say|What does the diaphragm develop from?|Septum transversum;Pleuroperitoneal membranes;Oesophageal mesentery;Body wall;Defect: Bochdalek hernia, left|Four parts. Septum transversum. Pleuroperitoneal membranes. Dorsal mesentery of the oesophagus. And muscle from the body wall. If the left pleuroperitoneal membrane fails, the gut enters the chest.
+
+@v_tonicity|F|Physiology|Tonicity: isotonic, hypotonic, hypertonic|O|tonic
+~tonicity
+>Red cells in three solutions are shown: left, middle and right.
+R3 say|Which solution is each cell in?|Hypertonic: the cell shrinks and crenates;Isotonic: a normal biconcave cell;Hypotonic: the cell swells and can burst|
+R2 say|Define osmosis and name two isotonic solutions.|Net movement of water across a semipermeable membrane from low to high solute concentration;Isotonic: 0.9% NaCl (normal saline) and 5% dextrose|Net movement of water across a semipermeable membrane from low to high solute concentration. Isotonic: 0.9% NaCl (normal saline) and 5% dextrose.
+R2 say|What happens to an RBC placed in sea water? In distilled water?|Sea water is hypertonic: water leaves, the cell shrinks (crenation);Distilled water is hypotonic: water enters, the cell swells and bursts (haemolysis)|Sea water is hypertonic: water leaves, the cell shrinks (crenation). Distilled water is hypotonic: water enters, the cell swells and bursts (haemolysis).
+R1 say|At what NaCl strength does haemolysis begin and become complete?|Normal osmotic fragility: starts at about 0.45–0.50% NaCl, complete at about 0.30–0.35% NaCl|Normal osmotic fragility: starts at about 0.45–0.50% NaCl, complete at about 0.30–0.35% NaCl.
+
+@v_vitamind|F|Biochemistry|Vitamin D deficiency: osteomalacia|O|
+~osteomalacia|rickets
+>A veiled woman of 30 has bone pain and a waddling gait. Ca and phosphate are low, ALP is high.
+R2 say|What is the diagnosis?|Osteomalacia: vitamin D deficiency in an adult (low Ca, low phosphate, high ALP);In children the same deficiency causes rickets|Osteomalacia: vitamin D deficiency in an adult (low Ca, low phosphate, high ALP). In children the same deficiency causes rickets.
+R3 say|How is active vitamin D made in the body?|Skin: 7-dehydrocholesterol + UVB → cholecalciferol (D3);Liver 25-hydroxylase → 25(OH)D3 (calcidiol);Kidney 1α-hydroxylase → 1,25(OH)₂D3 (calcitriol, active)|Skin: 7-dehydrocholesterol + UVB → cholecalciferol (D3). Liver 25-hydroxylase → 25(OH)D3 (calcidiol). Kidney 1α-hydroxylase → 1,25(OH)₂D3 (calcitriol, active).
+R3 say|Which hormones control serum calcium, and where are they made?|PTH from the chief cells of the parathyroid (raises Ca);Calcitonin from the parafollicular C cells of the thyroid (lowers Ca);Calcitriol from the kidney|PTH from the chief cells of the parathyroid (raises Ca). Calcitonin from the parafollicular C cells of the thyroid (lowers Ca). Calcitriol from the kidney.
+R2 say|How does vitamin D raise calcium, and why is ALP high here?|It increases Ca and phosphate absorption in the gut (calbindin), increases renal reabsorption and helps bone mineralise;ALP rises because osteoblasts are overworking on unmineralised osteoid|It increases Ca and phosphate absorption in the gut (calbindin), increases renal reabsorption and helps bone mineralise. ALP rises because osteoblasts are overworking on unmineralised osteoid.
+
+@v_enzymes|F|Biochemistry|Enzymes and isoenzymes (liver case)|O|
+~enzymes|markers
+>A man has jaundice, pale stools and dark urine. Bilirubin and ALP are high.
+R2 say|What are isoenzymes? Give two examples.|Different molecular forms of an enzyme that catalyse the same reaction but differ in structure, charge and tissue location;LDH (LDH1–5) and CK (CK-MM, CK-MB, CK-BB)|Different molecular forms of an enzyme that catalyse the same reaction but differ in structure, charge and tissue location. LDH (LDH1–5) and CK (CK-MM, CK-MB, CK-BB).
+R3 say|What are zymogens? Give an example and where it is secreted.|Inactive precursors (proenzymes) switched on by cleavage;Pepsinogen from gastric chief cells;trypsinogen and chymotrypsinogen from pancreatic acinar cells|Inactive precursors (proenzymes) switched on by cleavage. Pepsinogen from gastric chief cells, trypsinogen and chymotrypsinogen from pancreatic acinar cells.
+R2 say|Which enzyme is the most liver-specific, and what does a high ALP tell you here?|ALT (cytoplasm of hepatocytes);A high ALP with pale stools and dark urine points to obstruction of bile flow (cholestasis)|ALT (cytoplasm of hepatocytes). A high ALP with pale stools and dark urine points to obstruction of bile flow (cholestasis).
+R1 say|Name the factors that affect enzyme activity.|Substrate concentration, enzyme concentration, temperature, pH, cofactors/coenzymes, inhibitors and product build-up|Substrate concentration, enzyme concentration, temperature, pH, cofactors/coenzymes, inhibitors and product build-up.
+
+@v_hipbone|L|Anatomy|Hip bone (os coxae)|O|hipbone
+~hip bone
+>A hip bone is on the table.
+R4 say|Name the four spines of the ilium and ischium that you can feel on this bone.|Anterior superior iliac spine;Anterior inferior iliac spine;Posterior superior iliac spine;Ischial spine|
+R2 say|What attaches to the ASIS, and which muscles arise from the ischial tuberosity?|ASIS: inguinal ligament and sartorius;Ischial tuberosity: hamstrings (semimembranosus, semitendinosus, long head of biceps femoris) and the hamstring part of adductor magnus|ASIS: inguinal ligament and sartorius. Ischial tuberosity: hamstrings (semimembranosus, semitendinosus, long head of biceps femoris) and the hamstring part of adductor magnus.
+R3 say|Which joints does the hip bone form, and with which bones?|Hip joint with the head of the femur (ball and socket);Sacroiliac joint with the sacrum;Pubic symphysis with the opposite hip bone|Hip joint with the head of the femur (ball and socket). Sacroiliac joint with the sacrum. Pubic symphysis with the opposite hip bone.
+R4 say|Name the contents of the greater sciatic foramen.|Piriformis;superior and inferior gluteal vessels and nerves;sciatic nerve;posterior femoral cutaneous nerve;pudendal nerve and internal pudendal vessels;nerves to obturator internus and quadratus femoris|Piriformis, superior and inferior gluteal vessels and nerves, sciatic nerve, posterior femoral cutaneous nerve, pudendal nerve and internal pudendal vessels, nerves to obturator internus and quadratus femoris.
+
+@v_humerus|L|Anatomy|Humerus|O|humerus
+~humerus
+>A humerus is on the table.
+R4 say|How do you tell the side of a humerus?|Head faces medially, up and back;Intertubercular groove is in front;Capitulum is on the lateral side|Hold it with the head up and facing medially, and the groove in front. The capitulum is then lateral.
+R2 say|Where is the spiral (radial) groove and what runs in it?|On the back of the shaft, running down and laterally behind the deltoid tuberosity;It carries the radial nerve and the profunda brachii vessels|On the back of the shaft, running down and laterally behind the deltoid tuberosity. It carries the radial nerve and the profunda brachii vessels.
+R2 say|Where does the ulnar nerve pass on this bone?|In the groove behind the medial epicondyle (the "funny bone");A fracture there can cause claw hand|In the groove behind the medial epicondyle (the "funny bone"). A fracture there can cause claw hand.
+R2 say|What passes through the bicipital groove? What is tennis elbow?|Tendon of the long head of biceps (in its synovial sheath) and a branch of the anterior circumflex humeral artery;Tennis elbow: inflammation of the common extensor origin (mainly extensor carpi radialis brevis) at the lateral epicondyle|Tendon of the long head of biceps (in its synovial sheath) and a branch of the anterior circumflex humeral artery. Tennis elbow: inflammation of the common extensor origin (mainly extensor carpi radialis brevis) at the lateral epicondyle.
+
+@v_adipose|F|Anatomy|White (unilocular) adipose tissue|O|adipose
+~adipo
+>A connective tissue slide is on the microscope.
+R1 say|Identify the tissue and give two identification points.|White (unilocular) adipose tissue;Large empty polygonal cells;Flat nucleus pushed to the edge|White (unilocular) adipose tissue: large empty polygonal cells (fat dissolved during processing) with a thin rim of cytoplasm and a flat nucleus pushed to the edge (signet ring look).
+R2 say|How does brown fat differ, and where is it found?|Brown (multilocular) fat: many small droplets, central round nucleus, many mitochondria with thermogenin (UCP-1) for heat;In newborns: between the scapulae, neck, around the kidneys and in the mediastinum|Brown (multilocular) fat: many small droplets, central round nucleus, many mitochondria with thermogenin (UCP-1) for heat. In newborns: between the scapulae, neck, around the kidneys and in the mediastinum.
+R1 say|Name two wandering (migrating) cells of connective tissue.|Macrophages and plasma cells (also lymphocytes, neutrophils and eosinophils)|Macrophages and plasma cells (also lymphocytes, neutrophils and eosinophils).
+R4 say|Name the main types of collagen and where each is found.|Type I: bone, skin, tendon;Type II: hyaline and elastic cartilage;Type III: reticular fibres;Type IV: basement membrane|Type I: bone, skin, tendon. Type II: hyaline and elastic cartilage. Type III: reticular fibres. Type IV: basement membrane.
+
+@v_transit|F|Anatomy|Transitional epithelium (urothelium)|O|
+~transitional
+>A slide shows several layers of cells, with large dome-shaped cells on the surface.
+R2 say|Identify the epithelium and give its identification points.|Transitional epithelium: several layers;basal cuboidal cells, polygonal middle cells and large dome-shaped "umbrella" cells on the surface, some with two nuclei|Transitional epithelium: several layers, basal cuboidal cells, polygonal middle cells and large dome-shaped "umbrella" cells on the surface, some with two nuclei.
+R1 say|Where is it found?|Renal calyces and pelvis, ureters, urinary bladder and the upper urethra|Renal calyces and pelvis, ureters, urinary bladder and the upper urethra.
+R1 say|What happens to the cells when the bladder fills?|It thins to 2–3 layers and the umbrella cells flatten, so it can look like stratified squamous epithelium|It thins to 2–3 layers and the umbrella cells flatten, so it can look like stratified squamous epithelium.
+R2 say|What are the plaques, and what makes this lining waterproof?|Uroplakin plaques: stiff thickened patches of the apical membrane that fold into vesicles when empty and unfold when stretched;With tight junctions they block urine leaking back|Uroplakin plaques: stiff thickened patches of the apical membrane that fold into vesicles when empty and unfold when stretched. With tight junctions they block urine leaking back.
+
+@v_pseudostratified|F|Anatomy|Pseudostratified ciliated columnar epithelium|O|airway
+~pseudostratified
+>An epithelium is shown as a drawing and a slide.
+R1 say|Identify the epithelium.|Pseudostratified ciliated columnar epithelium with goblet cells (respiratory epithelium)|Pseudostratified ciliated columnar epithelium with goblet cells (respiratory epithelium).
+R1 say|Why is it called "pseudo" stratified?|Every cell sits on the basement membrane but not all reach the surface, so the nuclei lie at different levels and it only looks layered|Every cell sits on the basement membrane but not all reach the surface, so the nuclei lie at different levels and it only looks layered.
+R2 say|Where is it found?|Nasal cavity, trachea and bronchi;Without cilia (with stereocilia) in the epididymis and ductus deferens|Nasal cavity, trachea and bronchi. Without cilia (with stereocilia) in the epididymis and ductus deferens.
+R2 say|What do smoking and Kartagener syndrome do to it?|Smoking: squamous metaplasia to stratified squamous, so mucus clearance fails;Kartagener: faulty dynein arms, immotile cilia, so bronchiectasis, sinusitis, infertility and situs inversus|Smoking: squamous metaplasia to stratified squamous, so mucus clearance fails. Kartagener: faulty dynein arms, immotile cilia, so bronchiectasis, sinusitis, infertility and situs inversus.
+
+@v_areolact|F|Anatomy|Loose (areolar) connective tissue|O|
+~areolar
+>A slide shows loosely arranged fibres of two kinds, with many cell types between them.
+R3 say|Identify the tissue. Which fibres does it contain?|Loose (areolar) connective tissue;Collagen fibres: thick, wavy, type I;Elastic fibres: thin, branching;Reticular fibres: type III|
+R3 say|Which cells live here?|Fibroblast, the commonest;Mast cell: heparin and histamine;Macrophage and plasma cell;Adipocytes and leucocytes|
+R1 say|What is the ground substance made of?|A gel of glycosaminoglycans (hyaluronic acid, chondroitin, dermatan, keratan, heparan sulphate), proteoglycans and glycoproteins (fibronectin, laminin) holding tissue fluid|A gel of glycosaminoglycans (hyaluronic acid, chondroitin, dermatan, keratan, heparan sulphate), proteoglycans and glycoproteins (fibronectin, laminin) holding tissue fluid.
+R2 say|Where is it found? Name the specialised connective tissues.|Lamina propria, submucosa, papillary dermis, hypodermis, around vessels and nerves;Specialised CT: cartilage, bone, blood, adipose and lymphoid/haemopoietic tissue|Lamina propria, submucosa, papillary dermis, hypodermis, around vessels and nerves. Specialised CT: cartilage, bone, blood, adipose and lymphoid/haemopoietic tissue.
+
+@v_actionpotential|L|Physiology|Nerve action potential|O|apnerve
+~action potential
+>A graph of membrane potential against time is shown.
+R4 say|Name the phases of this graph in order, and give the resting value.|Rest at −70 mV;Depolarisation;Repolarisation;After-hyperpolarisation|
+R1 say|What is the threshold value? Define overshoot.|About −55 mV. Overshoot: the part of the spike above 0 mV, up to about +30 to +35 mV|About −55 mV. Overshoot: the part of the spike above 0 mV, up to about +30 to +35 mV.
+R1 say|What causes the hyperpolarisation?|Voltage-gated K⁺ channels close slowly, so extra K⁺ leaves the cell and the membrane goes more negative than resting|Voltage-gated K⁺ channels close slowly, so extra K⁺ leaves the cell and the membrane goes more negative than resting.
+R1 say|How does Ca²⁺ influx lead to neurotransmitter release?|AP reaches the terminal → voltage-gated Ca²⁺ channels open → Ca²⁺ enters → it binds synaptotagmin → SNARE proteins fuse vesicles → ACh is released by exocytosis|AP reaches the terminal → voltage-gated Ca²⁺ channels open → Ca²⁺ enters → it binds synaptotagmin → SNARE proteins fuse vesicles → ACh is released by exocytosis.
+
+@v_vitamincases|F|Biochemistry|Beriberi (B1) and scurvy (C)|O|
+~beriberi|scurvy|vit C
+>Case 1: tingling feet, muscle weakness and ankle oedema in a man who eats only polished rice. Case 2: bleeding gums and poor wound healing.
+R3 say|Case 1: diagnosis and the missing vitamin?|Beriberi due to thiamine (vitamin B1) deficiency;Dry: neuropathy;Wet: oedema and high-output heart failure|Beriberi due to thiamine (vitamin B1) deficiency. Dry: neuropathy. Wet: oedema and high-output heart failure.
+R1 say|What is the coenzyme form of thiamine, and which enzymes need it?|Thiamine pyrophosphate (TPP): pyruvate dehydrogenase, α-ketoglutarate dehydrogenase, transketolase and branched-chain keto acid dehydrogenase|Thiamine pyrophosphate (TPP): pyruvate dehydrogenase, α-ketoglutarate dehydrogenase, transketolase and branched-chain keto acid dehydrogenase.
+R2 say|Case 2: diagnosis, and why do the gums bleed?|Scurvy (vitamin C deficiency);Vitamin C is needed by prolyl and lysyl hydroxylase to make strong collagen, so vessels are fragile and wounds heal poorly|Scurvy (vitamin C deficiency). Vitamin C is needed by prolyl and lysyl hydroxylase to make strong collagen, so vessels are fragile and wounds heal poorly.
+R1 say|Give the chemical names of vitamins A, B1, B2, B3, B6, B12, C, D, E and K.|A retinol, B1 thiamine, B2 riboflavin, B3 niacin, B6 pyridoxine, B12 cobalamin, C ascorbic acid, D cholecalciferol, E tocopherol, K phylloquinone|A retinol, B1 thiamine, B2 riboflavin, B3 niacin, B6 pyridoxine, B12 cobalamin, C ascorbic acid, D cholecalciferol, E tocopherol, K phylloquinone.
+
+@v_elbowjoint|L|Anatomy|Elbow joint|O|elbow
+~elbow
+>A sagittal section through the elbow is shown.
+R2 say|What type of joint is the elbow, and what movements happen there?|Synovial hinge joint between the trochlea and capitulum of the humerus and the ulna and radius;Movements: flexion and extension|Synovial hinge joint between the trochlea and capitulum of the humerus and the ulna and radius. Movements: flexion and extension.
+R2 say|Which muscles flex and which extend the elbow?|Flexors: brachialis (main), biceps brachii, brachioradialis;Extensors: triceps brachii and anconeus|Flexors: brachialis (main), biceps brachii, brachioradialis. Extensors: triceps brachii and anconeus.
+R2 say|What is the carrying angle?|The angle between the arm and the forearm with the elbow extended and supinated: about 5–15°, larger in females;It disappears on flexion|The angle between the arm and the forearm with the elbow extended and supinated: about 5–15°, larger in females. It disappears on flexion.
+R2 say|Nerve supply of the elbow joint? Where does the musculocutaneous nerve come from?|Musculocutaneous, radial, median and ulnar nerves (Hilton's law);Musculocutaneous: lateral cord of the brachial plexus (C5–C7)|Musculocutaneous, radial, median and ulnar nerves (Hilton's law). Musculocutaneous: lateral cord of the brachial plexus (C5–C7).
