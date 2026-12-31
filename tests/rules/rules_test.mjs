@@ -62,7 +62,7 @@ await t('fc_sub 150 ok',assertSucceeds(stu.doc('fc_sub/u1').set({items:items(150
 await t('fc_sub 151 blocked',assertFails(stu.doc('fc_sub/u1').set({items:items(151),updatedAt:1})));
 await t('fc_sub others blocked',assertFails(oth.doc('fc_sub/u1').get()));
 await t('config student cannot hide leaderboard rows',assertFails(stu.doc('config/mcq').set({hidden:[],lbHide:['u2']})));
-await t('profiles_y5 closed',assertFails(stu.doc('profiles_y5/u1').set(P)));
+await t('profiles_y6 closed',assertFails(stu.doc('profiles_y6/u1').set(P)));
 await t('admin crown ok',assertSucceeds(adm.doc('profiles/a1').set({...P,avatar:'👑'})));
 await t('config public read',assertSucceeds(anon.doc('config/syl_y3').get()));
 await t('config student write blocked',assertFails(stu.doc('config/syl_y3').set({x:1})));
