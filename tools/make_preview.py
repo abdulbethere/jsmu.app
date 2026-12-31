@@ -23,7 +23,7 @@ edit('index.html',[
   (r'<link rel="icon" type="image/png"[^>]*>\n','',1),
   (r'<link rel="preconnect" href="https://(www\.gstatic|firestore)[^>]*>\n?','',2),
   (r'<meta (property="og:|name="twitter:|name="description")[^>]*>\n','',-1),
-  (r'<title>[^<]*prof szn</title>','<title>jsmu.app Fourth Year preview</title>\n<meta name="claude:search" content="Playable private preview of the jsmu.app student site before launch, including Fourth Year MBBS. Sign in with the preview account, choose a year, practise past-paper MCQs with explanations, take mock exams and track progress. Cream and maroon exam practice app.">',1),
+  (r'<title>[^<]*prof szn</title>','<title>jsmu.app Final Year preview</title>\n<meta name="claude:search" content="Playable private preview of the jsmu.app student site before launch, including Final Year MBBS. Sign in with the preview account, choose a year, practise past-paper MCQs with explanations, take mock exams and track progress. Cream and maroon exam practice app.">',1),
   (r'<script src="js/update\.js[^>]*></script>\n','',1),
   (r'\?v=[0-9a-f]{10}"','"',-1),(r'window\.JSMU_V=\{[^}]*\}','window.JSMU_V={}',1),
   (r'window\.claude\b','window.jsmuHost',-1),(r'(?<![\w.])claude\.use\b','jsmuHost.use',-1),
@@ -55,5 +55,14 @@ for n in ['arm','leg']:
 edit('atlas/atlas.js',[(r"upper:'arm\.bin',lower:'leg\.bin'","upper:'arm.json',lower:'leg.json'",1),
   (r"(async function getBin\(limb,onp\)\{\n.*?throw new Error\('http '\+r\.status\);)",r"\1{const b=Uint8Array.from(atob((await r.json())[0]),c=>c.charCodeAt(0));onp(1);return b}",1)])
 edit('index.html',[(r'<script src="js/preview-account\.js">','<script src="js/preview-images.js"></script>\n<script src="js/preview-account.js">',1)])
+# --- Final Year question text: 10 of the site's small files in each, to stay under the Artifact's file count
+q=f'{OUT}/data/y5/q';d={}
+for f in glob.glob(q+'/*.json'): d.update(json.load(open(f)))
+shutil.rmtree(q);os.makedirs(q);pk5={}
+for i,t in d.items(): pk5.setdefault((int(i)-500001)//250,{})[i]=t
+for k,t in pk5.items(): json.dump(t,open(f'{q}/{k}.json','w'),ensure_ascii=False,indent=0)
+edit('data/y5/index.js',[(r'"size":25,','"size":250,',1)])
+edit('index.html',[(r"\+k\+'\.json\?v='\+TX\.v","+k+'.json'",1)])
+print(len(d),'Final Year questions in',len(pk5),'files')
 print(len(ix),'images in',len(pk),'packs')
 print(sum(len(f) for _,_,f in os.walk(OUT)),'files')
