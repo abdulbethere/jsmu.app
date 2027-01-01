@@ -88,8 +88,41 @@ meta=f'''<meta name="description" content="{D}">
 <meta name="twitter:image" content="https://jsmu.app/og.jpg">
 '''
 h=h.replace('<title>',meta+'<title>',1)
+# --- file count: the host's upload page takes at most 1,000 files, so small files that are used together are joined
+import hashlib,json,time,glob,base64
+# pictures that no page uses are left out
+_txt='\n'.join([h]+[open(f,encoding='utf-8').read() for f in glob.glob(OUT+'/data/*.js')+glob.glob(OUT+'/data/y*/*.js')+glob.glob(OUT+'/atlas/*.js*')])
+_use=set(re.findall(r'[A-Za-z0-9_./\-]+',_txt));_use|={re.sub(r'^(?:\./|/)?img/(?:ospe|notes)/','',u) for u in _use};_use|={u[:-4] for u in _use if u.endswith('.jpg')}
+_rel=lambda f:os.path.relpath(f,OUT)
+for f in glob.glob(OUT+'/img/ospe/**/*.jpg',recursive=True):
+    if _rel(f)[9:-4] not in _use:os.remove(f)
+# lecture slides (6 to a file) and labelled reference pictures (5 to a file): see PICTURES IN PACKS in index.html
+_lb=sorted((_rel(f) for f in glob.glob(OUT+'/img/notes/lb/*.jpg')),key=lambda f:[int(x) if x.isdigit() else x for x in re.split(r'(\d+)',f)])
+_grp={};[_grp.setdefault(re.match(r'.*/(L\d+)',f).group(1),[]).append(f) for f in _lb]
+_packs=[g[i:i+6] for g in _grp.values() for i in range(0,len(g),6)]
+_od={f:open(f,encoding='utf-8').read() for f in sorted(glob.glob(OUT+'/data/y*/ospe.js'))}
+_ref=[r for t in _od.values() for r in dict.fromkeys(re.findall(r'"ref":"([^"]+_L)"',t))]
+_ref=[r for r in dict.fromkeys(_ref) if not any(re.search(r'"(?:img|photo)":"'+re.escape(r)+'"',t) for t in _od.values()) and f"'{r}'" not in h and f'"{r}"' not in h]
+_packs+=[[f'img/ospe/{r}.jpg' for r in _ref[i:i+5]] for i in range(0,len(_ref),5)]
+os.makedirs(OUT+'/img/pk');_pk={};_ph=hashlib.md5()
+for n,g in enumerate(_packs):
+    b=json.dumps({f:'data:image/jpeg;base64,'+base64.b64encode(open(f'{OUT}/{f}','rb').read()).decode() for f in g});_ph.update(b.encode())
+    open(f'{OUT}/img/pk/{n}.json','w').write(b)
+    for f in g:_pk[f]=f'pk:{n}|{f}';os.remove(f'{OUT}/{f}')
+for f in ['data/notes.js','data/fc_clin.js']:
+    t=open(f'{OUT}/{f}',encoding='utf-8').read()
+    t=re.sub(r'src=\\"(img/notes/lb/[^"\\]+)\\"',lambda m:f'src=\\"data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==\\" data-pk=\\"{_pk[m[1]][3:]}\\"',t)
+    t=re.sub(r'"(img/notes/lb/[^"\\]+)"',lambda m:f'"{_pk[m[1]]}"',t);assert not re.search(r'(?<![|])img/notes/lb/',t),f
+    open(f'{OUT}/{f}','w',encoding='utf-8').write(t)
+for f,t in _od.items():
+    open(f,'w',encoding='utf-8').write(re.sub(r'"ref":"([^"]+)"',lambda m:f'"ref":"{_pk["img/ospe/"+m[1]+".jpg"]}"' if f'img/ospe/{m[1]}.jpg' in _pk else m[0],t))
+h=h.replace('<script id="yearboot">',f'<script>window.JSMU_PKV="{_ph.hexdigest()[:10]}"</script>\n<script id="yearboot">',1)
+# Final Year question text: 100 questions to a file
+_q={};[_q.update(json.load(open(f,encoding='utf-8'))) for f in glob.glob(OUT+'/data/y5/q/*.json')];shutil.rmtree(OUT+'/data/y5/q');os.makedirs(OUT+'/data/y5/q');_g={}
+for i,t in _q.items():_g.setdefault((int(i)-500001)//100,{})[i]=t
+for k,t in _g.items():json.dump(t,open(f'{OUT}/data/y5/q/{k}.json','w',encoding='utf-8'),ensure_ascii=False,separators=(',',':'))
+t=open(OUT+'/data/y5/index.js',encoding='utf-8').read();assert t.count('"size":25,')==1;open(OUT+'/data/y5/index.js','w',encoding='utf-8').write(re.sub(r'("size":)25(,"v":"\w+)',r'\g<1>100\2b',t,count=1))
 # --- safe updates: cache-busted file names + version check
-import hashlib,json,time
 shutil.copy(SRC+'/fb/update.js',f'{OUT}/js/update.js')
 def hv(path):return hashlib.md5(open(path,'rb').read()).hexdigest()[:10]
 for fpath in re.findall(r'<script src="((?:data|js)/[^"?]+\.js)"></script>',h):
@@ -112,3 +145,4 @@ print('index ok',len(h))
 import subprocess as _sp
 _sp.run(['node',SRC+'/battle/build_bank.js',f'{OUT}/data/battle-bank.json'],check=True,cwd=SRC+'/battle')
 print('battle bank',os.path.getsize(f'{OUT}/data/battle-bank.json'))
+_n=sum(len(f) for _,_,f in os.walk(OUT));print('files',_n,'| packs',len(_packs));assert _n<1000,'too many files for the upload page'

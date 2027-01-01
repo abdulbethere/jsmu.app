@@ -85,7 +85,7 @@ async def main():
         const a=X.t==='drag'?{...X.a}:X.t==='match'?Object.fromEntries(q[4].map((p,k)=>[k,p[1]])):X.t==='hot'?X.r[0].slice(0,2):X.t==='fill'?X.a[0]:X.t==='num'?String(X.v):X.t==='pick'?X.c:X.a.map((_,k)=>k);
         const f=XQ[X.t].score(q,a),z=XQ[X.t].score(q,X.t==='pick'?[]:X.t==='order'?XQ.order.init(q,s,i):X.t==='drag'||X.t==='match'?{}:X.t==='hot'?null:'zzzz');return f===q[2]&&z<q[2]?0:[s.id,i,X.t,f,z,q[2]]})).filter(Boolean)""")
       chk(not r,f'the right answer earns full marks and a blank one does not, in every question {r[:5]}')
-      bad=await ev("Promise.all([...new Set(OSPE.flatMap(s=>[s.img,s.ref,...s.qs.map(q=>q[5]&&q[5].img)]).filter(Boolean))].map(s=>fetch('img/ospe/'+s+'.jpg').then(r=>r.ok?0:s))).then(a=>a.filter(Boolean))");chk(not bad,f'all pictures and reference pictures exist {bad}')
+      bad=await ev("Promise.all([...new Set(OSPE.flatMap(s=>[s.img,s.ref,...s.qs.map(q=>q[5]&&q[5].img)]).filter(Boolean))].map(s=>s.startsWith('pk:')?0:fetch('img/ospe/'+s+'.jpg').then(r=>r.ok?0:s))).then(a=>a.filter(Boolean))");chk(not bad,f'all pictures and reference pictures exist {bad}')
       chk(await ev("OSPE.filter(s=>s.img&&s.qs.some(q=>q[5]&&q[5].t==='drag')&&!/own_/.test(s.img)).every(s=>s.ref)"),'every label-the-picture station has a labelled reference')
       chk(await ev("OSPE.every(s=>!(s.seen||[]).length||s.seen.every(x=>/^Batch \\d\\d/.test(x[0])&&x[1]))"),'exam references are complete')
       await pg.screenshot(path=f'{SHOT}/y{Y}_list.png')

@@ -61,7 +61,7 @@ for f in glob.glob(q+'/*.json'): d.update(json.load(open(f)))
 shutil.rmtree(q);os.makedirs(q);pk5={}
 for i,t in d.items(): pk5.setdefault((int(i)-500001)//250,{})[i]=t
 for k,t in pk5.items(): json.dump(t,open(f'{q}/{k}.json','w'),ensure_ascii=False,indent=0)
-edit('data/y5/index.js',[(r'"size":25,','"size":250,',1)])
+edit('data/y5/index.js',[(r'"size":100,','"size":250,',1)])
 edit('index.html',[(r"\+k\+'\.json\?v='\+TX\.v","+k+'.json'",1)])
 print(len(d),'Final Year questions in',len(pk5),'files')
 print(len(ix),'images in',len(pk),'packs')
