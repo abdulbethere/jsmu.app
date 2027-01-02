@@ -1393,6 +1393,10 @@ textarea.sainp{height:auto;padding:10px 12px;width:100%;resize:vertical}
 /* quiz extras */
 .qimg{margin:6px 0 16px;text-align:center}.qimg img{max-width:100%;max-height:420px;border-radius:12px;border:1px solid var(--bd)}
 .dots .dot{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;margin:0;border-radius:10px}
+.vids{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}.vid h2{font-size:18px}.vfr{position:relative;aspect-ratio:16/9;border-radius:14px;overflow:hidden;background:#1d0a10}.vfr iframe,.vfr img{position:absolute;inset:0;width:100%;height:100%;border:0;object-fit:cover}.vfr button{position:absolute;inset:0;width:100%;height:100%;padding:0;border:0;background:none;cursor:pointer}.vfr button:disabled{cursor:default}.vfr button:disabled img{opacity:.55}
+.vfr .vb{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);display:grid;place-items:center;min-width:58px;height:58px;padding:0 18px;border-radius:99px;background:rgba(20,6,10,.82);color:#fff;font-weight:700;font-size:14px}.vfr .vl{position:absolute;right:10px;bottom:10px;padding:3px 8px;border-radius:7px;background:rgba(0,0,0,.8);color:#fff;font-size:12px;font-weight:700}
+.vch{margin-top:14px;max-height:340px;overflow:auto;border-top:1px solid var(--bd)}.vch button{display:flex;gap:12px;width:100%;min-height:40px;align-items:center;padding:8px 4px;border:0;border-bottom:1px solid var(--bd);background:none;color:var(--tx);text-align:left;font-size:14px;cursor:pointer}.vch button:disabled{cursor:default}.vch span{flex:0 0 58px;color:var(--tx3);font-variant-numeric:tabular-nums}.vch b{font-weight:600}
+@media(max-width:900px){.vids{grid-template-columns:minmax(0,1fr)}}
 .grid>*{min-width:0}@media(max-width:900px){.split,.c3{grid-template-columns:minmax(0,1fr)}}@media(max-width:620px){.c2{grid-template-columns:minmax(0,1fr)}}
 .trow .tx{flex:1;min-width:0;cursor:pointer}.trow .tt{overflow-wrap:anywhere}@media(max-width:620px){.trow{flex-wrap:wrap}.trow .tx{flex-basis:calc(100% - 44px)}.trow .trsel{margin-left:40px}}.trow .trsel{position:static;order:0}
 .qbm.on{color:var(--amb)}.qrv.on{color:var(--red)}.dot.rv{box-shadow:0 0 0 2px var(--red) inset}
@@ -1412,7 +1416,7 @@ textarea.sainp{height:auto;padding:10px 12px;width:100%;resize:vertical}
 <div id="modal"></div>
 <div class="toast" id="toast"></div>
 <script id="yearboot">/* Academic year: decides which content files load. Add a year = add an entry here + its data files. */
-window.JSMU_YEARS={1:['data/y1/ospe.js','data/mcqs.js','data/mock.js','data/notes.js','data/fc_clin.js'],2:['data/y2/mcqs.js','data/y2/syllabus.js','data/y2/ospe.js'],3:['data/y3/mcqs.js','data/y3/syllabus.js','data/y3/ospe.js'],4:['data/y4/mcqs.js','data/y4/syllabus.js','data/y4/ospe.js'],5:['data/y5/index.js','data/y5/ospe.js']};
+window.JSMU_YEARS={1:['data/y1/ospe.js','data/mcqs.js','data/mock.js','data/notes.js','data/fc_clin.js'],2:['data/y2/mcqs.js','data/y2/syllabus.js','data/y2/ospe.js','data/y2/videos.js'],3:['data/y3/mcqs.js','data/y3/syllabus.js','data/y3/ospe.js'],4:['data/y4/mcqs.js','data/y4/syllabus.js','data/y4/ospe.js'],5:['data/y5/index.js','data/y5/ospe.js']};
 window.JSMU_YEAR=(function(){try{var v=JSON.parse(localStorage.getItem('pp2_year'));return JSMU_YEARS[v]?+v:1}catch(e){return 1}})();
 JSMU_YEARS[JSMU_YEAR].forEach(function(f){var v=(window.JSMU_V||{})[f];document.write('<script src="'+f+(v?'?v='+v:'')+'"><\/script>')});
 /* arriving from a year switch: the loader keeps the same caption across the reload (see chooseYear) */
@@ -1434,10 +1438,10 @@ const YEAR=window.JSMU_YEAR||1;
    Question ids: year 1 < 200000 (admin-added 190001+), year N>1 N00001-N89999 (admin-added N90001+).
    To add a year: an entry here (modules, papers, subjects, feat flags), a JSMU_YEARS entry above, its data/yN/ files
    (MCQ_DATA, MCQ_BYEAR, SYL_SEED, optional OSPE_DATA) and a profiles_yN rule in fb/firestore.rules.
-   feat: which sections the year has content for. Sections without content are hidden (flash, notes, battle) or say "Coming soon" (ospe, viva). */
+   feat: which sections the year has content for. Sections without content are hidden (flash, notes, battle, videos) or say "Coming soon" (ospe, viva). */
 const YEARS={
  1:{n:1,name:'First Year MBBS',short:'First Year',tag:'1st year',desc:'Foundation, Locomotor, Blood, CVS, Respiratory, Islamiat and Ethics, with past papers, OSPE, notes and flashcards.',papers:[['P1','Paper 1',['F','L']],['P2','Paper 2',['H','C','R']]],extra:['I','X'],qbase:190001,subjs:['Anatomy','Embryology','Physiology','Biochemistry','Islamiat','Ethics'],feat:{ospe:1,flash:1,notes:1,battle:1,viva:1}},
- 2:{n:2,name:'Second Year MBBS',short:'Second Year',tag:'2nd year',desc:'GIT, Neuro, Reproduction, Head & Neck, Endocrine, Urinary and Pakistan Studies, with past-paper MCQs, interactive OSPE and a full syllabus tracker.',papers:[['P1','Paper 1',['G','N','P']],['P2','Paper 2',['S','E','U']]],extra:'K',qbase:290001,subjs:['Anatomy','Histology','Physiology','Biochemistry','Pharmacology','Pathology','Microbiology','Community Medicine','Medicine','Pakistan Studies'],feat:{ospe:1}},
+ 2:{n:2,name:'Second Year MBBS',short:'Second Year',tag:'2nd year',desc:'GIT, Neuro, Reproduction, Head & Neck, Endocrine, Urinary and Pakistan Studies, with past-paper MCQs, interactive OSPE and a full syllabus tracker.',papers:[['P1','Paper 1',['G','N','P']],['P2','Paper 2',['S','E','U']]],extra:'K',qbase:290001,subjs:['Anatomy','Histology','Physiology','Biochemistry','Pharmacology','Pathology','Microbiology','Community Medicine','Medicine','Pakistan Studies'],feat:{ospe:1,videos:1}},
  3:{n:3,name:'Third Year MBBS',short:'Third Year',tag:'3rd year',desc:'Foundation-II, Blood-II, Locomotor-II, Respiratory-II, CVS-II and GIT-II, with past-paper MCQs, interactive OSPE and a syllabus tracker.',papers:[['P1','Paper 1',['A','B']],['P2','Paper 2',['M','T','V','D']]],extra:'',qbase:390001,subjs:['Pathology','Microbiology','Pharmacology','Forensic Medicine','Community Medicine','Biochemistry'],feat:{ospe:1}},
  /* in fourth year every module is sat as its own paper */
  4:{n:4,name:'Fourth Year MBBS',short:'Fourth Year',tag:'4th year',desc:'Derma, Rehab & Ortho, ENT, Eye, Neurosciences & Psychiatry, Endocrine & Renal and Reproductive, with past papers by exam year and OSPE stations.',papers:[['P1','Derma, Rehab & Ortho',['D']],['P2','ENT',['E']],['P3','Eye',['O']],['P4','Neuro & Psychiatry',['N']],['P5','Endocrine & Renal',['R']],['P6','Reproductive',['P']]],extra:'',qbase:490001,subjs:['Dermatology','Orthopaedics','Rheumatology','Rehabilitation','ENT','Ophthalmology','Neurology','Psychiatry','Endocrinology','Nephrology','Urology','Obstetrics','Gynaecology','Breast and Male Reproductive','Pharmacology','Community Medicine'],feat:{ospe:1},
@@ -1894,12 +1898,12 @@ function subscribeBoard(){
 }
 
 /* ===================== ROUTER ===================== */
-const NAV=[['dash','Home','home'],['practice','Practice','book'],['battle','Battle','swords'],['study','Study Rooms','clock'],['trends','Trends','trend'],['notes','High-yield notes','note'],['flash','Flashcards','cards'],['ospe','OSPE','clip'],['atlas','3D Atlas','cube'],['viva','Viva','users'],['analytics','Analytics','chart'],['syllabus','Syllabus','list'],['mistakes','Mistakes','redo'],['bookmarks','Bookmarks','starf'],['board','Leaderboard','trophy']]
- .filter(([k])=>!(['battle','notes','flash'].includes(k)&&!FEAT[k])&&!(k==='viva'&&YEAR===1));/* Y1 viva cards live in Flashcards */
+const NAV=[['dash','Home','home'],['practice','Practice','book'],['battle','Battle','swords'],['study','Study Rooms','clock'],['trends','Trends','trend'],['notes','High-yield notes','note'],['flash','Flashcards','cards'],['videos','One-shot videos','play'],['ospe','OSPE','clip'],['atlas','3D Atlas','cube'],['viva','Viva','users'],['analytics','Analytics','chart'],['syllabus','Syllabus','list'],['mistakes','Mistakes','redo'],['bookmarks','Bookmarks','starf'],['board','Leaderboard','trophy']]
+ .filter(([k])=>!(['battle','notes','flash','videos'].includes(k)&&!FEAT[k])&&!(k==='viva'&&YEAR===1));/* Y1 viva cards live in Flashcards */
 const TABS=FEAT.battle?['dash','practice','battle','ospe']:['dash','practice','study','ospe'];
 function moreSheet(){const nm=wrongIds().length;modal(`<div class="row between" style="margin-bottom:12px"><h3 style="margin:0">More</h3><button class="btn ghost icon" style="width:34px;height:34px" onclick="closeModal()">${ic('x','s')}</button></div><div class="msheet">${navItems().filter(([k])=>!TABS.includes(k)).concat([['profile','Profile','user']]).map(([k,l,i])=>`<button onclick="go('${k}')">${ic(i)}${l}${k==='mistakes'&&nm?`<span class="pill r cnt">${nm}</span>`:''}${k==='reports'&&openCount()?`<span class="pill a cnt">${openCount()}</span>`:''}</button>`).join('')}<button onclick="yearModal()">${ic('swap')}Switch year · ${YC.short}</button><button onclick="toggleTheme();closeModal()">${ic(isLight()?'moon':'sun')}${isLight()?'Dark mode':'Light mode'}</button><button onclick="closeModal();signOut()">${ic('logout')}Sign out</button></div><a class="msig" href="${IG_URL}" target="_blank" rel="noopener"><span class="igdot">${ic('ig','s')}</span><span style="flex:1"><b>Follow @jsmu.app</b><small>on Instagram</small></span><span class="arr">↗</span></a>`)}
 const navItems=()=>App.isOwner?[...NAV,['reports','Reports','flag'],['members','Members','users'],['qadmin','Question bank','edit'],...(YEAR!==1?[['syladmin','Edit syllabus','list']]:[])]:NAV;
-function go(v){if(v==='ask')v='dash';if((v==='battle'&&!FEAT.battle)||(['flash','fstudy'].includes(v)&&!FEAT.flash)||(v==='notes'&&!FEAT.notes))v='dash';
+function go(v){if(v==='ask')v='dash';if((v==='battle'&&!FEAT.battle)||(['flash','fstudy'].includes(v)&&!FEAT.flash)||(['notes','videos'].includes(v)&&!FEAT[v]))v='dash';if(v!=='videos')S.vid=null;
   if(S.view==='quiz'&&v!=='quiz'&&S.quiz&&!S.quiz.done&&!S.quiz.paused){const Z=S.quiz;
     if(Z.mode==='practice'&&Z.qs.every((_,i)=>Z.answers[i]!==undefined)){finishQuiz(true);toast('Session saved')}
     else if(!Z.eph){Z.paused=1;pzPause(true);toast('Session paused. Resume it from Practice or Home')}}
@@ -1928,7 +1932,7 @@ function render(){
   if(v==='loaderr'){$('root').innerHTML=vLoadErr();return}
   if(v==='onboard'){$('root').innerHTML=vOnboard();return}
   if(v==='year'){$('root').innerHTML=vYear();return}
-  const views={atlas:vAtlas,study:vStudy,sroom:vSRoom,battle:vBattle,trends:vTrends,analytics:vAnalytics,circres:vCircRes,flash:vFlash,fstudy:vFStudy,syllabus:YEAR===1?vSyllabus:vTracker,viva:vViva,syladmin:vSylAdmin,qadmin:vQAdmin,reports:vReports,members:vMembers,dash:vDash,practice:vPractice,quiz:vQuiz,results:vResults,mistakes:vMistakes,bookmarks:vBookmarks,ospe:vOspe,notes:vNotes,station:vStation,board:vBoard,profile:vProfile};
+  const views={atlas:vAtlas,study:vStudy,sroom:vSRoom,battle:vBattle,trends:vTrends,analytics:vAnalytics,circres:vCircRes,flash:vFlash,fstudy:vFStudy,syllabus:YEAR===1?vSyllabus:vTracker,viva:vViva,syladmin:vSylAdmin,qadmin:vQAdmin,reports:vReports,members:vMembers,dash:vDash,practice:vPractice,quiz:vQuiz,results:vResults,mistakes:vMistakes,bookmarks:vBookmarks,ospe:vOspe,videos:vVideos,notes:vNotes,station:vStation,board:vBoard,profile:vProfile};
   const active={sroom:'study',quiz:'practice',results:'practice',station:'ospe',circres:'ospe',fstudy:'flash'}[v]||v;if(!views[v]){S.view='dash';return render()}
   const nm=wrongIds().length,p=App.profile,lv=level(calcXp());
   $('root').innerHTML=`<div class="shell">
@@ -2162,6 +2166,7 @@ function vDash(){
     <div class="grid c2">
     ${(()=>{if(!FEAT.flash||!FC.loaded)return '';const ids=fcAll().map(c=>c.id),k=fcCounts(ids),nl=Math.min(newLeftToday(),k.n);return `<div class="card tap qa" onclick="${k.due?"fsStart('daily')":"go('flash')"}"><div class="qi">${ic('cards')}</div><div><b>Flashcards</b><div class="sm t3">${k.due?`${k.due} card${k.due>1?'s':''} due today. Tap to start`:nl?`${nl} new cards ready to learn`:'All caught up'}</div></div><span class="go">${ic('arrow')}</span></div>`})()}
     ${OSPE.length?(()=>{const d=Object.keys(App.prog.ospeBest).length;return `<div class="card tap qa" onclick="go('ospe')"><div class="qi">${ic('clip')}</div><div><b>OSPE practice</b><div class="sm t3">${d?`${d} of ${OSPE.length} stations attempted`:`${OSPE.length} timed stations`}</div></div><span class="go">${ic('arrow')}</span></div>`})():''}
+    ${FEAT.videos?`<div class="card tap qa" onclick="go('videos')"><div class="qi">${ic('play')}</div><div><b>One-shot videos</b><div class="sm t3">${VIDS().length} revision videos, in module order</div></div><span class="go">${ic('arrow')}</span></div>`:''}
     ${NOTES.length?`<div class="card tap qa" onclick="go('notes')"><div class="qi">${ic('note')}</div><div><b>High-yield notes</b><div class="sm t3">${NOTES.length.toLocaleString()} mnemonics, tables and must-knows</div></div><span class="go">${ic('arrow')}</span></div>`:''}
     </div>
     ${(()=>{const a=sylAll();return `<div class="card tap" onclick="go('syllabus')"><div class="row between" style="margin-bottom:12px"><div class="row" style="gap:12px"><div class="qa" style="padding:0"><div class="qi">${ic('list')}</div></div><div><b>Syllabus progress</b><div class="sm t3">${a.d} of ${a.n} topics ticked off</div></div></div><span class="sm b gtx">${a.p}%</span></div><div class="row" style="gap:6px">${Object.entries(MODULES).map(([k,M])=>{const s=sylStats(k);return `<div style="flex:1;min-width:0" title="${M.name}"><div class="track thin"><i style="width:${s.p}%;background:${M.c}"></i></div><div class="xs t3 b" style="margin-top:5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${(M.short||({F:'Found.',L:'Loco.',H:'Blood',C:'CVS',R:'Resp.'})[k]||M.name)}</div></div>`}).join('')}</div></div>`})()}
@@ -2540,6 +2545,26 @@ if(OX){
  document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('.ochip,.oslot,.opin');if(!b||b.disabled||S.view!=='station'||Date.now()-oSkip<80)return;oTapEl(b)});
 }
 function recSeen(s){const k=oSeenN(s);return `<details class="seenb"><summary>${k?`Asked in ${k} exam${k>1?'s':''}`:oHasR(s)?'Recalled, exam not known':'Practice station'} · ${OKIND[s.kind]}</summary>${k?`<ul>${s.seen.map(x=>`<li><b>${x[0]}</b>${x[1]?': '+x[1]:''}</li>`).join('')}</ul>`:''}<p class="xs t3" style="margin-top:8px"><b>Recalled</b> questions rebuild what students reported after the exam, so the wording is not the original paper's. <b>Practice</b> questions were added to complete the station.</p></details>`}
+/* ===================== ONE-SHOT VIDEOS =====================
+   data/yN/videos.js sets VIDEO_DATA={playlist,items:[{k,mod,title,sub,yt,len,img,ch:[[seconds,title]]}]} in module order.
+   An item without a YouTube id shows "Coming soon". YouTube loads only after a tap. */
+const VIDS=()=>typeof VIDEO_DATA!=='undefined'?VIDEO_DATA.items:[];
+const vT=s=>{s=Math.round(s);const h=Math.floor(s/3600),m=Math.floor(s%3600/60),x=String(s%60).padStart(2,'0');return h?`${h}:${String(m).padStart(2,'0')}:${x}`:`${m}:${x}`};
+function vidPlay(k,t){S.vid={k,t:t||0};keep();const e=$('vid-'+k);if(e)e.scrollIntoView({block:'start',behavior:'smooth'})}
+function vidOpen(k){S.vidCh=S.vidCh===k?'':k;keep()}
+function vVideos(){const L=VIDS(),pl=(typeof VIDEO_DATA!=='undefined'&&VIDEO_DATA.playlist)||'',on=L.filter(v=>v.yt),q=pl?'&list='+pl:'';
+  const tot=on.reduce((a,v)=>a+v.len,0);
+  return `<div class="head row between wrap" style="align-items:flex-end;gap:16px"><div><h1>One-shot videos</h1><p>${YC.name}: one revision video for every module, then the whole year's past papers. Each chapter ends with a past-paper question.</p></div>
+   ${pl?`<a class="btn pri" href="https://www.youtube.com/playlist?list=${esc(pl)}" target="_blank" rel="noopener">${ic('play','s')}Open the playlist</a>`:''}</div>
+  ${on.length?`<div class="row wrap" style="gap:8px;margin-bottom:16px"><span class="pill g">${on.length} of ${L.length} videos ready</span><span class="pill">${vT(tot)} in total</span></div>`:''}
+  <div class="grid vids">${L.map((v,i)=>{const M=MODULES[v.mod],p=S.vid&&S.vid.k===v.k&&v.yt,op=S.vidCh===v.k;return `<article class="card vid" id="vid-${v.k}">
+   <div class="vfr">${p?`<iframe src="https://www.youtube-nocookie.com/embed/${esc(v.yt)}?autoplay=1&rel=0&playsinline=1&start=${Math.floor(S.vid.t)}${q}" title="${esc(v.title)}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>`
+    :`<button ${v.yt?`onclick="vidPlay('${v.k}')"`:'disabled'} aria-label="${v.yt?'Play':'Coming soon:'} ${esc(v.title)}"><img src="${v.img}" alt="" loading="lazy" width="1280" height="720"><span class="vb">${v.yt?ic('play'):'Coming soon'}</span>${v.len?`<span class="vl">${vT(v.len)}</span>`:''}</button>`}</div>
+   <div class="row wrap" style="gap:8px;margin:14px 0 6px"><span class="pill">${M?M.paper+' · Module '+(i+1):'Whole year'}</span></div>
+   <h2>${esc(v.title)}</h2><p class="sm t3" style="margin:4px 0 14px">${esc(v.sub)}</p>
+   <div class="row wrap" style="gap:8px">${v.ch.length?`<button class="btn sm" onclick="vidOpen('${v.k}')" aria-expanded="${op}">${ic('list','s')}${op?'Hide':'Show'} ${v.ch.length} chapters</button>`:''}${M?`<button class="btn sm" onclick="practiceMod('${v.mod}')">${ic('book','s')}Practise this module</button>`:`<button class="btn sm" onclick="go('practice')">${ic('book','s')}Practise past papers</button>`}${v.yt?`<a class="btn sm ghost" href="https://www.youtube.com/watch?v=${esc(v.yt)}${q}" target="_blank" rel="noopener">YouTube ↗</a>`:''}</div>
+   ${op?`<div class="vch">${v.ch.map(c=>`<button ${v.yt?`onclick="vidPlay('${v.k}',${c[0]})"`:'disabled'}><span>${vT(c[0])}</span><b>${esc(c[1])}</b></button>`).join('')}</div>`:''}
+  </article>`}).join('')}</div>`}
 function vOspe(){if(!FEAT.ospe||!OSPE.length)return vSoon('OSPE');if(OREC)return vOspeRec();
   const ob=App.prog.ospeBest,done=OSPV().filter(s=>ob[s.id]!==undefined).length;
   const list=OSPV().filter(s=>S.ospeMod==='all'||s.mod===S.ospeMod).sort((a,b)=>OSPE_ORDER.indexOf(a.mod)-OSPE_ORDER.indexOf(b.mod)||a.id-b.id);
