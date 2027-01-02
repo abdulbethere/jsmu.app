@@ -121,11 +121,13 @@ async function pickQuestions(s, env, yr) {
   const hid = await hidden(env), BANK = (await loadBank(env, yr)).list;
   let pool = BANK.filter(r => !hid.has(r[0]) && (s.mod === 'all' || r[1] === s.mod) && (s.type === 'mixed' || (s.type === 'clinical' ? r[7] === 1 : r[7] === 0)));
   if (pool.length < s.n) pool = BANK.filter(r => !hid.has(r[0]) && (s.mod === 'all' || r[1] === s.mod));
+  // some past papers repeat a question word for word: one battle never asks it twice
+  const stems = new Set(); pool = shuffle(pool).filter(r => !stems.has(r[3]) && stems.add(r[3]));
   const lab = { easy: ['E'], medium: ['M'], hard: ['H', 'M'] }[s.diff];
   let out = [];
   if (lab) { for (const L of lab) out = out.concat(shuffle(pool.filter(r => r[8] === L && !out.includes(r)))); out = out.slice(0, s.n); }
   if (out.length < s.n) out = out.concat(shuffle(pool.filter(r => !out.includes(r))).slice(0, s.n - out.length));
-  return out.map(r => r[0]);
+  return out.slice(0, s.n).map(r => r[0]);
 }
 
 // ================= Worker entry =================

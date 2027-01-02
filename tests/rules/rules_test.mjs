@@ -23,6 +23,34 @@ for(const c of ['profiles','profiles_y2','profiles_y3','profiles_y4','profiles_y
  await t(c+' negative xp blocked',assertFails(stu.doc(c+'/u1').set({...P,xp:-1})));
  await t(c+' admin can delete',assertSucceeds(adm.doc(c+'/u1').delete()));
 }
+// ---- leaderboard seasons
+const SB={base:{x:10,c:1,a:2,o:0,s:null}},SR='seasons/2027/y1/u1';
+await t('season own row',assertSucceeds(stu.doc(SR).set({...P,...SB})));
+await t('season second save',assertSucceeds(stu.doc(SR).set({...P,...SB})));
+await t('season row of another student blocked',assertFails(oth.doc(SR).set({...P,...SB})));
+await t('season row without a starting point blocked',assertFails(stu.doc(SR).set(P)));
+await t('season row with a huge starting point object blocked',assertFails(stu.doc(SR).set({...P,base:Object.fromEntries([...Array(9)].map((_,i)=>['k'+i,1]))})));
+await t('season huge XP blocked',assertFails(stu.doc(SR).set({...P,...SB,xp:500000})));
+await t('season made-up session blocked',assertFails(stu.doc('seasons/abc/y1/u1').set({...P,...SB})));
+await t('season made-up year blocked',assertFails(stu.doc('seasons/2027/y9/u1').set({...P,...SB})));
+await t('season read by classmates',assertSucceeds(oth.collection('seasons/2027/y1').orderBy('xp','desc').limit(15).get()));
+await t('season anon read blocked',assertFails(anon.doc(SR).get()));
+await t('season student cannot delete a row',assertFails(stu.doc(SR).delete()));
+await t('season settings: admin writes',assertSucceeds(adm.doc('config/seasons').set({years:{1:{id:'2027'}}})));
+await t('season settings: student cannot write',assertFails(stu.doc('config/seasons').set({years:{}})));
+await t('archive: admin writes',assertSucceeds(adm.doc('season_arch/2026_y1_0').set({rows:[{u:'u1',x:5}]})));
+await t('archive: admin reads',assertSucceeds(adm.doc('season_arch/2026_y1_0').get()));
+await t('archive: student cannot read',assertFails(stu.doc('season_arch/2026_y1_0').get()));
+await t('archive: student cannot write',assertFails(stu.doc('season_arch/2026_y1_0').set({rows:[]})));
+await t('archive: unverified admin email blocked',assertFails(fake.doc('season_arch/2026_y1_0').get()));
+await t('archive: nobody can delete, not even the admin',assertFails(adm.doc('season_arch/2026_y1_0').delete()));
+// the count query of firebase-adapter.js, run from its own source against the emulator as a student
+{const src=fs.readFileSync(new URL('../../fb/firebase-adapter.js',import.meta.url),'utf8'),fn=src.slice(src.indexOf('  async function count('),src.indexOf('  var db={doc:docW')).replace('https://firestore.googleapis.com','http://127.0.0.1:8089');
+ const b=o=>Buffer.from(JSON.stringify(o)).toString('base64url'),tok=b({alg:'none',typ:'JWT'})+'.'+b({sub:'u2',user_id:'u2',email:'o@gmail.com',email_verified:true,aud:'demo-jsmu',iss:'https://securetoken.google.com/demo-jsmu',iat:1,exp:4e9})+'.';
+ const mk=u=>new Function('fs','auth','cfg','window','firebase',fn+';return count')({}, {currentUser:u}, {projectId:'demo-jsmu'}, {}, {});
+ for(let i=0;i<7;i++)await env.withSecurityRulesDisabled(c=>c.firestore().doc('seasons/2027/y2/k'+i).set({xp:i*10}));
+ const n=await mk({getIdToken:async()=>tok})('seasons/2027/y2','xp',30);(n===3?ok++:bad++);console.log(n===3?'PASS':'FAIL','count query: 3 of 7 rows above 30 XP, got',n);
+ await t('count query: signed out is refused',assertFails(mk({getIdToken:async()=>'x'})('seasons/2027/y2','xp',0).catch(()=>{throw Object.assign(new Error('PERMISSION_DENIED'),{code:'permission-denied'})})));}
 // ---- XP pace (leaderboard cheating)
 const seed=async(path,data)=>env.withSecurityRulesDisabled(async c=>{await c.firestore().doc(path).set(data)});
 const ago=ms=>firebase.firestore.Timestamp.fromMillis(Date.now()-ms);

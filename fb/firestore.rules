@@ -83,6 +83,19 @@ service cloud.firestore {
       allow delete: if isOwner();
     }
 
+    // Leaderboard of one academic session: seasons/2027/y1/<uid>. Same checks as above, plus the student's starting point (base).
+    match /seasons/{sid}/{yr}/{uid} {
+      allow read: if signedIn();
+      allow create, update: if isMe(uid) && sid.matches('^20[0-9][0-9]$') && yr.matches('^y[1-5]$') && profileOk() && xpPaceOk()
+        && request.resource.data.base is map && request.resource.data.base.size() <= 8;
+      allow delete: if isOwner();
+    }
+
+    // Final standings of past sessions, saved by the admin before a new one starts. Nobody can delete them, not even the admin.
+    match /season_arch/{id} {
+      allow read, create, update: if isOwner();
+    }
+
     // Private university / batch / email: the student and the admin only.
     // The email saved here must be the signed-in account's own, so the admin's Members list can be trusted.
     function memberOk() {

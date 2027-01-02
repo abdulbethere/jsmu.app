@@ -21,7 +21,7 @@
     return v}
   function err(e){if(e&&e.code==='resource-exhausted')e.code='quota_exceeded';return e}
   function snapW(s){return{id:s.id,exists:s.exists,metadata:s.metadata,data:function(){var d=s.data();return d==null?d:dec(d)}}}
-  var LB=/^profiles(_y\d+)?\/[^/]+$/;
+  var LB=/^(profiles(_y\d+)?|seasons\/\d+\/y\d+)\/[^/]+$/;
   function docW(p){var r=fs.doc(p);return{
     get:function(){return r.get().then(snapW).catch(function(e){throw err(e)})},
     set:function(v){var o=enc(JSON.parse(JSON.stringify(v)));
@@ -34,7 +34,18 @@
     orderBy:function(a,b){return qW(q.orderBy(a,b))},limit:function(n){return qW(q.limit(n))},where:function(a,b,c){return qW(q.where(a,b,c))},
     get:function(){return q.get().then(qs).catch(function(e){throw err(e)})},
     onSnapshot:function(f,e){return q.onSnapshot(function(s){f(qs(s))},e)}}}
-  var db={doc:docW,collection:function(c){return qW(fs.collection(c))}};
+  // How many documents of a collection have a field above a value. The database counts them itself: one read per 1,000 counted.
+  // The compat SDK has no count(), so this asks the REST API as the signed-in student (same rules apply).
+  async function count(path,field,above){
+    if(fs.count)return fs.count(path,field,above);
+    var u=auth.currentUser;if(!u)throw new Error('signed out');var i=path.lastIndexOf('/');
+    var h={'Content-Type':'application/json',Authorization:'Bearer '+await u.getIdToken()};
+    try{if(window.JSMU_APPCHECK_SITE_KEY&&firebase.appCheck)h['X-Firebase-AppCheck']=(await firebase.appCheck().getToken()).token}catch(e){}
+    var r=await fetch('https://firestore.googleapis.com/v1/projects/'+cfg.projectId+'/databases/(default)/documents'+(i<0?'':'/'+path.slice(0,i))+':runAggregationQuery',{method:'POST',headers:h,
+      body:JSON.stringify({structuredAggregationQuery:{structuredQuery:{from:[{collectionId:path.slice(i+1)}],where:{fieldFilter:{field:{fieldPath:field},op:'GREATER_THAN',value:{integerValue:String(Math.round(above))}}}},aggregations:[{alias:'n',count:{}}]}})});
+    if(!r.ok)throw new Error('count '+r.status);
+    var d=await r.json();return Number(d[0].result.aggregateFields.n.integerValue)}
+  var db={doc:docW,collection:function(c){return qW(fs.collection(c))},count:count};
 
   var ready=new Promise(function(res){var done=false;var un=auth.onAuthStateChanged(function(u){if(done)return;done=true;un();res(u)});setTimeout(function(){if(!done){done=true;res(auth.currentUser)}},12000)});
   var user={

@@ -40,20 +40,6 @@ rep("AI generation runs on your own Claude account, so it needs a Claude sign-in
 rep("App.db.doc('members/'+App.uid).set({uni,session,name,year:App.memberYear||YEAR,updatedAt:Date.now()})","App.db.doc('members/'+App.uid).set({uni,session,name,year:App.memberYear||YEAR,email:(App.me&&App.me.email)||'',updatedAt:Date.now()})")
 rep("mn:String((d.data()||{}).name||'').slice(0,40),at:num((d.data()||{}).updatedAt)}));","mn:String((d.data()||{}).name||'').slice(0,40),em:String((d.data()||{}).email||'').slice(0,120),at:num((d.data()||{}).updatedAt)}));")
 rep("email:(ps[x.id]&&ps[x.id].email)||''})","email:(ps[x.id]&&ps[x.id].email)||x.em||''})")
-# --- leaderboard: one read of the top 100 on load, refreshed at most every 3 minutes (keeps Firestore reads low)
-i=h.index('function subscribeBoard(){');j=h.index('\n}\n',i)+2
-h=h[:i]+'''function subscribeBoard(force){
-  if(!App.cloud)return;const now=Date.now();if(!force&&App.boardAt&&now-App.boardAt<180000)return;App.boardAt=now;
-  const t=setTimeout(()=>{if(App.boardState==='loading'){App.boardState='slow';if(['dash','board'].includes(S.view))render()}},10000);
-  App.db.collection('profiles').orderBy('xp','desc').limit(100).get().then(s=>{clearTimeout(t);
-    App.board=s.docs.map(d=>({id:d.id,...cleanProfile(d.data())})).filter(x=>x.name&&!lbHidden(x.id));App.boardState='ok';
-    if(['dash','board'].includes(S.view))render();
-  },e=>{clearTimeout(t);if(!App.board.length)App.boardState='err';if(['dash','board'].includes(S.view))render()});
-}'''+h[j:]
-rep("function go(v){","function go(v){if((v==='board'||v==='dash')&&App.cloud)subscribeBoard();",1)
-# after saving, refresh own leaderboard row locally
-rep("function saveAll(){\n  if(!App.profile)return;\n  Object.assign(App.profile,{xp:calcXp(),correct:App.prog.correct,attempted:App.prog.attempted,ospe:ospeSum(),streak:App.prog.streak.count});",
-"function saveAll(){\n  if(!App.profile)return;\n  Object.assign(App.profile,{xp:calcXp(),correct:App.prog.correct,attempted:App.prog.attempted,ospe:ospeSum(),streak:App.prog.streak.count});\n  if(App.cloud&&App.uid){const me={id:App.uid,...cleanProfile(profileDoc())};const i=App.board.findIndex(b=>b.id===App.uid);if(i>=0)App.board[i]=me;else App.board.push(me);App.board.sort((a,b)=>b.xp-a.xp)}")
 rep('<p class="cp">© ${new Date().getFullYear()} jsmu.app</p></footer>`;','<p class="cp">© ${new Date().getFullYear()} jsmu.app · <a href="/privacy.html">Privacy</a></p></footer>`;')
 # --- link previews, icons and install metadata
 for f in ['og.jpg','icon-192.png','icon-512.png']:shutil.copy(SRC+'/brand/'+f,f'{OUT}/'+f)
@@ -141,8 +127,7 @@ print('build',build)
 for f in ['privacy.html','_headers']:
     if os.path.exists(SRC+'/fb/'+f):shutil.copy(SRC+'/fb/'+f,f'{OUT}/'+f)
 print('index ok',len(h))
-# Battle Mode question bank (served for the battle server; same questions as data/mcqs.js)
+# Battle Mode question banks (served for the battle server; same questions as the site's Year 1 and Year 2 banks)
 import subprocess as _sp
-_sp.run(['node',SRC+'/battle/build_bank.js',f'{OUT}/data/battle-bank.json'],check=True,cwd=SRC+'/battle')
-print('battle bank',os.path.getsize(f'{OUT}/data/battle-bank.json'))
+_sp.run(['node',SRC+'/battle/build_bank.js',OUT+'/data'],check=True,cwd=SRC+'/battle')
 _n=sum(len(f) for _,_,f in os.walk(OUT));print('files',_n,'| packs',len(_packs));assert _n<1000,'too many files for the upload page'
