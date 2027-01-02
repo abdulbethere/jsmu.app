@@ -1,25 +1,40 @@
 // jsmu.app Battle Mode server — Cloudflare Worker + Durable Objects.
-// Hub (one instance): presence, matchmaking, invites, ratings, history, leaderboards, badges (SQLite).
+// Hub (one instance per academic year): presence, matchmaking, invites, ratings, history, leaderboards, badges (SQLite).
 // Room (one per battle code): lobby, server-timed questions, answer checking and scoring.
 import { DurableObject } from 'cloudflare:workers';
 export { SHub, SRoom } from './study.js';
 
 const PROJECT = 'jsmu-app';
 const ORIGINS = [/^https:\/\/(www\.)?jsmu\.app$/, /^https:\/\/([a-z0-9-]+\.)?jsmu-app\.pages\.dev$/, /^https:\/\/claude\.ai$/, /^https:\/\/[a-z0-9-]+\.claudeusercontent\.com$/];
-let BANK = [], QBY = new Map(), BANK_AT = 0, BANK_P = null;
-// The question bank is the same file the site serves; it is fetched once per isolate and refreshed every 6 hours.
-async function loadBank(env) {
-  if (BANK.length && Date.now() - BANK_AT < 6 * 3600e3) return;
-  if (!BANK_P) BANK_P = (async () => {
+// One entry per academic year that has battles. Each year has its own question bank and its own Hub, so players, matchmaking,
+// challenges, ratings and leaderboards never mix. Year 1 keeps the original Hub name and the unprefixed paths (/hub, /room/CODE);
+// other years use /yN/hub and /yN/room/CODE. To add a year: an entry here and a bank from build_bank.js.
+const YRS = {
+  1: { name: 'First Year', hub: 'hub', bank: 'battle-bank.json', mods: ['F', 'L', 'H', 'C', 'R'] },
+  2: { name: 'Second Year', hub: 'hub-y2', bank: 'battle-bank-y2.json', mods: ['G', 'N', 'P', 'S', 'E', 'U'] },
+};
+const yrOf = y => YRS[y] ? +y : 1;
+const hubOf = (env, yr) => env.HUB.get(env.HUB.idFromName(YRS[yrOf(yr)].hub));
+// The question banks are files the site serves; each is fetched once per isolate, when a battle needs it, and refreshed every 6 hours.
+const BANKS = {};
+async function loadBank(env, yr) {
+  yr = yrOf(yr); const B = BANKS[yr] || (BANKS[yr] = { list: [], by: new Map(), at: 0, p: null });
+  if (B.list.length && Date.now() - B.at < 6 * 3600e3) return B;
+  if (!B.p) B.p = (async () => {
     try {
-      const r = await fetch((env && env.BANK_URL) || 'https://jsmu.app/data/battle-bank.json', { cf: { cacheTtl: 600 } });
+      const u = ((env && env.BANK_URL) || 'https://jsmu.app/data/battle-bank.json').replace(/battle-bank\.json/, YRS[yr].bank);
+      const r = await fetch(u, { cf: { cacheTtl: 600 } });
       if (!r.ok) throw new Error('bank ' + r.status);
-      const b = await r.json(); if (Array.isArray(b) && b.length > 100) { BANK = b; QBY = new Map(b.map(x => [x[0], x])); BANK_AT = Date.now(); }
-    } catch (e) { if (!BANK.length) throw e; } finally { BANK_P = null; }
+      const b = await r.json();
+      if (!Array.isArray(b) || b.length <= 100 || b.some(x => !YRS[yr].mods.includes(x[1]))) throw new Error('bank content');
+      // questions of battles already running stay known, even if a new bank no longer has them
+      for (const x of b) B.by.set(x[0], x); B.list = b; B.at = Date.now();
+    } catch (e) { if (!B.list.length) throw e; B.at = Date.now() - 5.9 * 3600e3; } finally { B.p = null; }
   })();
-  await BANK_P;
+  await B.p; return B;
 }
-const MODS = ['F', 'L', 'H', 'C', 'R'];
+const ADMINS = ['abdulbethere@gmail.com'];
+const SEASON = /^20\d\d[a-z]?$/;
 const SUBJ_BADGE = { Anatomy: 'anat', Physiology: 'phys' };
 const now = () => Date.now();
 const clamp = (x, a, b) => Math.max(a, Math.min(b, x));
@@ -36,7 +51,7 @@ async function jwks() {
 const b64u = s => Uint8Array.from(atob(s.replace(/-/g, '+').replace(/_/g, '/').padEnd(Math.ceil(s.length / 4) * 4, '=')), c => c.charCodeAt(0));
 async function verifyToken(tok, env) {
   if (!tok) return null;
-  if (env.DEV_AUTH === '1' && tok.startsWith('dev.')) return { uid: tok.slice(4, 60) };
+  if (env.DEV_AUTH === '1' && tok.startsWith('dev.')) { const uid = tok.slice(4, 60); return { uid, email: env.DEV_ADMIN === uid ? ADMINS[0] : '' }; }
   const p = tok.split('.'); if (p.length !== 3) return null;
   let h, c; try { h = JSON.parse(new TextDecoder().decode(b64u(p[0]))); c = JSON.parse(new TextDecoder().decode(b64u(p[1]))); } catch (e) { return null; }
   if (h.alg !== 'RS256') return null;
@@ -92,18 +107,18 @@ async function hidden(env) {
 
 // ---------------- settings ----------------
 const DEF = { n: 10, tpq: 15, mod: 'all', diff: 'mixed', type: 'mixed' };
-function cleanSettings(s = {}) {
+function cleanSettings(s = {}, yr = 1) {
   return {
     n: [5, 10, 15, 20].includes(+s.n) ? +s.n : DEF.n,
     tpq: [10, 15, 20, 30].includes(+s.tpq) ? +s.tpq : DEF.tpq,
-    mod: MODS.includes(s.mod) ? s.mod : 'all',
+    mod: YRS[yrOf(yr)].mods.includes(s.mod) ? s.mod : 'all',
     diff: ['easy', 'medium', 'hard', 'mixed'].includes(s.diff) ? s.diff : 'mixed',
     type: ['clinical', 'conceptual', 'mixed'].includes(s.type) ? s.type : 'mixed',
   };
 }
 function shuffle(a, rnd = Math.random) { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1));[a[i], a[j]] = [a[j], a[i]]; } return a; }
-async function pickQuestions(s, env) {
-  const hid = await hidden(env);
+async function pickQuestions(s, env, yr) {
+  const hid = await hidden(env), BANK = (await loadBank(env, yr)).list;
   let pool = BANK.filter(r => !hid.has(r[0]) && (s.mod === 'all' || r[1] === s.mod) && (s.type === 'mixed' || (s.type === 'clinical' ? r[7] === 1 : r[7] === 0)));
   if (pool.length < s.n) pool = BANK.filter(r => !hid.has(r[0]) && (s.mod === 'all' || r[1] === s.mod));
   const lab = { easy: ['E'], medium: ['M'], hard: ['H', 'M'] }[s.diff];
@@ -117,12 +132,14 @@ async function pickQuestions(s, env) {
 export default {
   async fetch(req, env) {
     const url = new URL(req.url);
-    const study = /^\/(study|sroom\/[A-Z0-9]{6})$/.test(url.pathname);
-    if (!study) { try { await loadBank(env); } catch (e) { return json({ error: 'Battle questions are loading. Try again in a moment.' }, 503); } }
     if (req.method === 'OPTIONS') return new Response(null, { headers: { 'access-control-allow-origin': '*', 'access-control-allow-headers': '*' } });
-    if (url.pathname === '/' || url.pathname === '/health') return json({ ok: true, service: 'jsmu.app battle', questions: BANK.length });
-    const m = url.pathname.match(/^\/(hub|room\/([A-Z0-9]{6})|study|sroom\/([A-Z0-9]{6}))$/);
-    if (!m) return json({ error: 'not found' }, 404);
+    if (url.pathname === '/' || url.pathname === '/health') {
+      const q = {}; for (const y of Object.keys(YRS)) { try { q[y] = (await loadBank(env, y)).list.length; } catch (e) { q[y] = 0; } }
+      return json({ ok: true, service: 'jsmu.app battle', questions: q[1], byYear: q });
+    }
+    const yp = url.pathname.match(/^\/y(\d)(\/(?:hub|room\/[A-Z0-9]{6}))$/), yr = yp ? +yp[1] : 1;
+    const m = (yp ? yp[2] : url.pathname).match(/^\/(hub|room\/([A-Z0-9]{6})|study|sroom\/([A-Z0-9]{6}))$/);
+    if (!m || !YRS[yr]) return json({ error: 'not found' }, 404);
     if (req.headers.get('Upgrade') !== 'websocket') return json({ error: 'websocket only' }, 426);
     const origin = req.headers.get('Origin') || '';
     if (env.DEV_AUTH !== '1' && !ORIGINS.some(r => r.test(origin))) { log('reject_origin', { origin: origin.slice(0, 80), path: url.pathname }); return json({ error: 'origin' }, 403); }
@@ -131,13 +148,13 @@ export default {
     let who = null; try { who = await verifyToken(tok, env); } catch (e) { }
     if (!who) { log('reject_token', { path: url.pathname, has: !!tok }); return json({ error: 'auth' }, 401); }
     const id = cleanId(url.searchParams, who.email);
-    const h = new Headers(req.headers); h.set('X-Uid', who.uid); h.set('X-Name', encodeURIComponent(id.name)); h.set('X-Av', encodeURIComponent(id.av)); h.set('X-Col', id.col); h.set('X-Email', who.email || '');
+    const h = new Headers(req.headers); h.set('X-Uid', who.uid); h.set('X-Name', encodeURIComponent(id.name)); h.set('X-Av', encodeURIComponent(id.av)); h.set('X-Col', id.col); h.set('X-Email', who.email || ''); h.set('X-Yr', String(yr));
     const fwd = new Request(req.url, { headers: h, method: 'GET' });
-    const stub = m[3] ? env.SROOM.get(env.SROOM.idFromName(m[3])) : m[1] === 'study' ? env.SHUB.get(env.SHUB.idFromName('shub')) : m[2] ? env.ROOM.get(env.ROOM.idFromName(m[2])) : env.HUB.get(env.HUB.idFromName('hub'));
+    const stub = m[3] ? env.SROOM.get(env.SROOM.idFromName(m[3])) : m[1] === 'study' ? env.SHUB.get(env.SHUB.idFromName('shub')) : m[2] ? env.ROOM.get(env.ROOM.idFromName(m[2])) : hubOf(env, yr);
     return stub.fetch(fwd);
   }
 };
-function idFrom(req) { return { uid: req.headers.get('X-Uid'), name: decodeURIComponent(req.headers.get('X-Name') || 'Student'), av: decodeURIComponent(req.headers.get('X-Av') || ''), col: req.headers.get('X-Col') || '' }; }
+function idFrom(req) { return { uid: req.headers.get('X-Uid'), name: decodeURIComponent(req.headers.get('X-Name') || 'Student'), av: decodeURIComponent(req.headers.get('X-Av') || ''), col: req.headers.get('X-Col') || '', yr: yrOf(req.headers.get('X-Yr')) }; }
 function wsPair(req) { const p = new WebSocketPair(); const proto = (req.headers.get('Sec-WebSocket-Protocol') || '').split(',')[0].trim(); const hdr = proto === 'jsmu.v1' ? { 'Sec-WebSocket-Protocol': 'jsmu.v1' } : {}; return { client: p[0], server: p[1], hdr }; }
 const CODE_CH = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
 const newCode = () => Array.from(crypto.getRandomValues(new Uint8Array(6)), b => CODE_CH[b % CODE_CH.length]).join('');
@@ -153,12 +170,43 @@ export class Hub extends DurableObject {
       CREATE INDEX IF NOT EXISTS bp_uid ON bp(uid,ts); CREATE INDEX IF NOT EXISTS bp_ts ON bp(ts);
       CREATE TABLE IF NOT EXISTS badges(uid TEXT,badge TEXT,ts INT,PRIMARY KEY(uid,badge));
       CREATE TABLE IF NOT EXISTS invites(id TEXT PRIMARY KEY,frm TEXT,fname TEXT,fav TEXT,fcol TEXT,too TEXT,code TEXT,settings TEXT,ts INT,status TEXT);
-      CREATE TABLE IF NOT EXISTS queue(uid TEXT PRIMARY KEY,mod TEXT,rating REAL,ts INT);`);
+      CREATE TABLE IF NOT EXISTS queue(uid TEXT PRIMARY KEY,mod TEXT,rating REAL,ts INT);
+      CREATE INDEX IF NOT EXISTS battles_p ON battles(players,ts); CREATE INDEX IF NOT EXISTS inv_too ON invites(too,ts); CREATE INDEX IF NOT EXISTS inv_frm ON invites(frm,ts); CREATE INDEX IF NOT EXISTS players_seen ON players(seen);
+      CREATE TABLE IF NOT EXISTS meta(k TEXT PRIMARY KEY,v TEXT);
+      CREATE TABLE IF NOT EXISTS seasons(id TEXT PRIMARY KEY,start INT,ends INT,players INT);
+      CREATE TABLE IF NOT EXISTS arch(season TEXT,uid TEXT,rank INT,name TEXT,av TEXT,col TEXT,rating REAL,n INT,wins INT,losses INT,draws INT,best INT,xp INT,correct INT,answered INT,PRIMARY KEY(season,uid));
+      CREATE INDEX IF NOT EXISTS arch_uid ON arch(uid);
+      CREATE TABLE IF NOT EXISTS arch_mod(season TEXT,uid TEXT,mod TEXT,rating REAL,n INT,wins INT,PRIMARY KEY(season,uid,mod));`);
+    this.cache = new Map();
+  }
+  // Leaderboard queries read many rows, so each result is shared by everyone for 45 seconds.
+  cached(key, f) { const c = this.cache.get(key); if (c && now() - c.at < 45e3) return c.v; const v = f(); this.cache.set(key, { at: now(), v }); return v; }
+  // ---------- seasons ----------
+  season() { if (this.sea === undefined) { const r = this.sql.exec(`SELECT v FROM meta WHERE k='season'`).toArray()[0]; this.sea = r ? JSON.parse(r.v) : null; } return this.sea; }
+  seasonInfo() { return { season: this.season(), players: this.sql.exec('SELECT COUNT(*) c FROM players WHERE n>0').one().c, past: this.sql.exec('SELECT * FROM seasons ORDER BY ends DESC').toArray() }; }
+  // Ends the running season and starts a new one. Final standings are copied to arch/arch_mod first, in the same transaction as the
+  // reset, so either both happen or neither. Battle history, badges and best streaks are never touched. Repeating it changes nothing.
+  seasonStart(id, prev) {
+    const cur = this.season(); if (cur && cur.id === id) return { ...this.seasonInfo(), already: true };
+    prev = cur ? cur.id : prev;
+    if (!SEASON.test(id) || !SEASON.test(prev) || id <= prev) throw new Error('The new session must come after the last one');
+    if (this.sql.exec('SELECT 1 FROM seasons WHERE id IN (?,?)', id, prev).toArray().length) throw new Error('That session has already been archived');
+    const t = now(), next = { id, at: t };
+    this.ctx.storage.transactionSync(() => {
+      this.sql.exec(`INSERT INTO arch SELECT ?,uid,RANK() OVER (ORDER BY (n<10),rating DESC),name,av,col,rating,n,wins,losses,draws,best,xp,correct,answered FROM players WHERE n>0`, prev);
+      this.sql.exec('INSERT INTO arch_mod SELECT ?,uid,mod,rating,n,wins FROM modr', prev);
+      this.sql.exec('INSERT INTO seasons SELECT ?,?,?,COUNT(*) FROM arch WHERE season=?', prev, cur ? cur.at : 0, t, prev);
+      this.sql.exec('UPDATE players SET rating=1200,n=0,wins=0,losses=0,draws=0,streak=0,xp=0,correct=0,answered=0 WHERE n>0 OR xp>0 OR rating!=1200');
+      this.sql.exec('DELETE FROM modr'); this.sql.exec('DELETE FROM queue');
+      this.sql.exec(`INSERT OR REPLACE INTO meta VALUES('season',?)`, JSON.stringify(next));
+    });
+    this.sea = next; this.cache.clear(); log('season_start', { id, prev });
+    return this.seasonInfo();
   }
   // ---------- sockets ----------
   async fetch(req) {
-    await loadBank(this.env);
     const me = idFrom(req); const { client, server, hdr } = wsPair(req);
+    me.adm = ADMINS.includes(req.headers.get('X-Email') || '');
     this.ctx.acceptWebSocket(server, [me.uid]);
     server.serializeAttachment(me);
     this.upsert(me);
@@ -181,16 +229,23 @@ export class Hub extends DurableObject {
         case 'hello': {
           const p = this.player(me.uid);
           const inv = this.sql.exec(`SELECT * FROM invites WHERE too=? AND status='pending' AND ts>?`, me.uid, now() - 600e3).toArray();
-          reply({ t: 'hello', me: this.pub(p), online: this.online().size, invites: inv.map(this.invPub) });
+          reply({ t: 'hello', yr: yrOf(me.yr), season: this.season(), me: this.pub(p), online: this.online().size, invites: inv.map(this.invPub) });
           break;
         }
         case 'stats': reply({ t: 'stats', ...this.stats(me.uid) }); break;
-        case 'lb': reply({ t: 'lb', kind: m.kind, mod: m.mod, rows: this.leaderboard(m.kind, m.mod, me.uid) }); break;
+        case 'lb': reply({ t: 'lb', kind: m.kind, mod: m.mod, rows: this.leaderboard(m.kind, m.mod, me.uid, yrOf(me.yr)) }); break;
+        case 'season_info': case 'season_start': case 'season_lb': {
+          if (!me.adm) return reply({ t: 'error', msg: 'Admins only' });
+          if (m.t === 'season_info') reply({ t: m.t, yr: yrOf(me.yr), ...this.seasonInfo() });
+          else if (m.t === 'season_lb') reply({ t: m.t, rows: this.sql.exec('SELECT * FROM arch WHERE season=? ORDER BY rank LIMIT 2000', String(m.season || '')).toArray().map(r => ({ ...r, rating: Math.round(r.rating) })) });
+          else { let d; try { d = this.seasonStart(String(m.id || ''), String(m.prev || '')); } catch (e) { return reply({ t: 'error', msg: e.message }); } reply({ t: m.t, yr: yrOf(me.yr), ...d }); }
+          break;
+        }
         case 'search': reply({ t: 'search', rows: this.search(String(m.q || ''), me.uid) }); break;
-        case 'queue': await this.enqueue(me, m.mod); break;
+        case 'queue': await this.enqueue(me, m.mod, yrOf(me.yr)); break;
         case 'unqueue': this.sql.exec('DELETE FROM queue WHERE uid=?', me.uid); reply({ t: 'unqueued' }); break;
         case 'create': {
-          const code = await this.makeRoom({ mode: m.group ? 'group' : 'private', host: me.uid, settings: cleanSettings(m.settings), allowed: null, max: m.group ? 10 : 10 });
+          const code = await this.makeRoom({ yr: yrOf(me.yr), mode: m.group ? 'group' : 'private', host: me.uid, settings: cleanSettings(m.settings, me.yr), allowed: null, max: m.group ? 10 : 10 });
           reply({ t: 'goto', code }); break;
         }
         case 'invite': {
@@ -198,8 +253,8 @@ export class Hub extends DurableObject {
           const tp = this.player(to); if (!tp) return reply({ t: 'error', msg: 'That student has not opened Battle Mode yet' });
           const recent = this.sql.exec(`SELECT COUNT(*) c FROM invites WHERE frm=? AND ts>?`, me.uid, now() - 60e3).one().c;
           if (recent >= 5) return reply({ t: 'error', msg: 'Slow down: too many challenges in a minute' });
-          const settings = cleanSettings(m.settings);
-          const code = await this.makeRoom({ mode: 'friend', host: me.uid, settings, allowed: [me.uid, to], max: 2 });
+          const settings = cleanSettings(m.settings, me.yr);
+          const code = await this.makeRoom({ yr: yrOf(me.yr), mode: 'friend', host: me.uid, settings, allowed: [me.uid, to], max: 2 });
           const id = newCode() + newCode();
           this.sql.exec(`INSERT INTO invites VALUES(?,?,?,?,?,?,?,?,?,'pending')`, id, me.uid, me.name, me.av, me.col, to, code, JSON.stringify(settings), now());
           const inv = this.invPub(this.sql.exec('SELECT * FROM invites WHERE id=?', id).one());
@@ -234,8 +289,8 @@ export class Hub extends DurableObject {
   }
   rating(uid) { const p = this.player(uid); return p ? Math.round(p.rating) : 1200; }
   // ---------- quick match ----------
-  async enqueue(me, mod) {
-    mod = MODS.includes(mod) ? mod : 'all';
+  async enqueue(me, mod, yr) {
+    mod = YRS[yr].mods.includes(mod) ? mod : 'all';
     const r = this.rating(me.uid), t = now();
     this.sql.exec('DELETE FROM queue WHERE ts<?', t - 120e3);
     const live = this.online();
@@ -247,7 +302,7 @@ export class Hub extends DurableObject {
     if (!best) { this.sql.exec('INSERT OR REPLACE INTO queue VALUES(?,?,?,?)', me.uid, mod, r, t); this.send(me.uid, { t: 'queued', online: live.size }); return; }
     this.sql.exec('DELETE FROM queue WHERE uid IN (?,?)', me.uid, best.uid);
     const m2 = best.mod !== 'all' ? best.mod : mod;
-    const code = await this.makeRoom({ mode: 'quick', host: null, settings: cleanSettings({ n: 10, tpq: 15, mod: m2, diff: 'mixed', type: 'mixed' }), allowed: [me.uid, best.uid], max: 2 });
+    const code = await this.makeRoom({ yr, mode: 'quick', host: null, settings: cleanSettings({ n: 10, tpq: 15, mod: m2, diff: 'mixed', type: 'mixed' }, yr), allowed: [me.uid, best.uid], max: 2 });
     this.send(me.uid, { t: 'matched', code }); this.send(best.uid, { t: 'matched', code });
   }
   // ---------- results (called by Room, the only place scores come from) ----------
@@ -309,22 +364,24 @@ export class Hub extends DurableObject {
     const p = this.player(uid);
     const hist = this.sql.exec('SELECT bid,rank,score,correct,qn,rb,ra,xp,win,ts,mode,mod,opp FROM bp WHERE uid=? ORDER BY ts DESC LIMIT 20', uid).toArray().map(h => ({ ...h, opp: JSON.parse(h.opp || '[]'), dr: Math.round(h.ra - h.rb) }));
     const badges = this.sql.exec('SELECT badge,ts FROM badges WHERE uid=?', uid).toArray();
-    const rank = p ? this.sql.exec('SELECT COUNT(*) c FROM players WHERE n>0 AND rating>?', p.rating).one().c + 1 : null;
-    return { me: this.pub(p), hist, badges, rank: p && p.n ? rank : null, online: this.online().size };
+    const all = this.cached('ratings', () => this.sql.exec('SELECT uid,rating FROM players WHERE n>0').toArray());
+    const rank = p ? all.filter(x => x.uid !== uid && x.rating > p.rating).length + 1 : null;
+    const past = this.sql.exec('SELECT season,rank,rating,n,wins,xp FROM arch WHERE uid=? ORDER BY season DESC LIMIT 6', uid).toArray().map(r => ({ ...r, rating: Math.round(r.rating) }));
+    return { me: this.pub(p), season: this.season(), past, hist, badges, rank: p && p.n ? rank : null, online: this.online().size };
   }
-  leaderboard(kind, mod, uid) {
+  leaderboard(kind, mod, uid, yr) {
     const live = this.online(); const mark = r => ({ ...r, rating: Math.round(r.rating || 0), on: live.has(r.uid), prov: (r.n || 0) < 10, wr: r.n ? Math.round((r.wins || 0) / r.n * 100) : 0 });
     if (kind === 'weekly' || kind === 'monthly') {
-      const since = now() - (kind === 'weekly' ? 7 : 30) * 86400e3;
-      return this.sql.exec(`SELECT p.uid,p.name,p.av,p.col,p.rating,p.streak,COUNT(*) n,SUM(b.win) wins,SUM(b.xp) pts FROM bp b JOIN players p ON p.uid=b.uid WHERE b.ts>? GROUP BY b.uid ORDER BY pts DESC,wins DESC LIMIT 50`, since).toArray().map(mark);
+      const since = Math.max(now() - (kind === 'weekly' ? 7 : 30) * 86400e3, (this.season() || { at: 0 }).at);
+      return this.cached(kind, () => this.sql.exec(`SELECT p.uid,p.name,p.av,p.col,p.rating,p.streak,COUNT(*) n,SUM(b.win) wins,SUM(b.xp) pts FROM bp b JOIN players p ON p.uid=b.uid WHERE b.ts>? GROUP BY b.uid ORDER BY pts DESC,wins DESC LIMIT 50`, since).toArray()).map(mark);
     }
-    if (kind === 'mod' && MODS.includes(mod)) return this.sql.exec(`SELECT p.uid,p.name,p.av,p.col,m.rating,m.n,m.wins,p.streak FROM modr m JOIN players p ON p.uid=m.uid WHERE m.mod=? ORDER BY m.rating DESC LIMIT 50`, mod).toArray().map(mark);
+    if (kind === 'mod' && YRS[yr].mods.includes(mod)) return this.cached('mod' + mod, () => this.sql.exec(`SELECT p.uid,p.name,p.av,p.col,m.rating,m.n,m.wins,p.streak FROM modr m JOIN players p ON p.uid=m.uid WHERE m.mod=? ORDER BY m.rating DESC LIMIT 50`, mod).toArray()).map(mark);
     if (kind === 'friends') {
       const ids = new Set([uid]); for (const r of this.sql.exec('SELECT opp FROM bp WHERE uid=? ORDER BY ts DESC LIMIT 200', uid)) for (const o of JSON.parse(r.opp || '[]')) ids.add(o.uid);
       const arr = [...ids]; if (!arr.length) return [];
       return this.sql.exec(`SELECT uid,name,av,col,rating,n,wins,streak FROM players WHERE uid IN (${arr.map(() => '?').join(',')}) ORDER BY rating DESC LIMIT 100`, ...arr).toArray().map(mark);
     }
-    return this.sql.exec('SELECT uid,name,av,col,rating,n,wins,streak FROM players WHERE n>0 ORDER BY (n<10),rating DESC LIMIT 50').toArray().map(mark);
+    return this.cached('global', () => this.sql.exec('SELECT uid,name,av,col,rating,n,wins,streak FROM players WHERE n>0 ORDER BY (n<10),rating DESC LIMIT 50').toArray()).map(mark);
   }
   search(q, uid) {
     q = q.replace(/[%_]/g, '').trim().slice(0, 30); const live = this.online();
@@ -337,23 +394,31 @@ export class Hub extends DurableObject {
 // ================= ROOM =================
 const REVEAL_MS = 2600, COUNT_MS = 3500, GRACE_MS = 400, LOBBY_TTL = 15 * 60e3;
 export class Room extends DurableObject {
-  constructor(ctx, env) { super(ctx, env); this.S = null; this.timer = null; this.ready = ctx.blockConcurrencyWhile(async () => { this.S = (await ctx.storage.get('S')) || null; }); }
+  // Sockets hibernate: a room that is waiting in its lobby or showing results costs nothing. A running battle stays awake through its timer.
+  // Client pings are answered by the platform, so they do not wake the room.
+  constructor(ctx, env) {
+    super(ctx, env); this.S = null; this.timer = null;
+    ctx.setWebSocketAutoResponse(new WebSocketRequestResponsePair('{"t":"ping"}', '{"t":"pong"}'));
+    this.ready = ctx.blockConcurrencyWhile(async () => { this.S = (await ctx.storage.get('S')) || null; });
+  }
+  get yr() { return yrOf(this.S && this.S.yr); }
+  q(id) { return BANKS[this.yr].by.get(id); }
+  live() { return !!this.S && ['countdown', 'q', 'reveal'].includes(this.S.phase); }
   save() { return this.ctx.storage.put('S', this.S); }
   async init(o) {
-    await loadBank(this.env);
     await this.ready;
     if (this.S) return false; // code already used
-    this.S = { code: o.code, mode: o.mode, host: o.host, settings: o.settings, allowed: o.allowed, max: o.max || 10, ratings: o.ratings || {}, phase: 'lobby', players: {}, order: [], qs: [], qi: -1, created: now(), id: o.code + '-' + now().toString(36), rematch: {} };
+    this.S = { code: o.code, yr: yrOf(o.yr), mode: o.mode, host: o.host, settings: o.settings, allowed: o.allowed, max: o.max || 10, ratings: o.ratings || {}, phase: 'lobby', players: {}, order: [], qs: [], qi: -1, created: now(), id: o.code + '-' + now().toString(36), rematch: {} };
     await this.save(); await this.ctx.storage.setAlarm(now() + LOBBY_TTL); return true;
   }
   async fetch(req) {
-    await loadBank(this.env);
     await this.ready;
     const me = idFrom(req); const { client, server, hdr } = wsPair(req);
-    server.accept();
-    const fail = (msg) => { server.send(JSON.stringify({ t: 'denied', msg })); server.close(4000, 'denied'); return new Response(null, { status: 101, webSocket: client, headers: hdr }); };
+    const fail = (msg) => { this.ctx.acceptWebSocket(server, ['x']); server.send(JSON.stringify({ t: 'denied', msg })); server.close(4000, 'denied'); return new Response(null, { status: 101, webSocket: client, headers: hdr }); };
     const S = this.S;
     if (!S || S.phase === 'expired') return fail('This battle code does not exist or has expired');
+    if (this.yr !== me.yr) return fail(`This is a ${YRS[this.yr].name} battle. Switch to ${YRS[this.yr].name} to join it`);
+    try { await loadBank(this.env, this.yr); } catch (e) { return fail('Battle questions are loading. Try again in a moment'); }
     const p = S.players[me.uid];
     if (!p) {
       if (S.allowed && !S.allowed.includes(me.uid)) return fail('This is a private challenge between two other students');
@@ -363,12 +428,8 @@ export class Room extends DurableObject {
       S.order.push(me.uid);
       if (!S.host) S.host = me.uid;
     } else { p.on = true; p.left = false; Object.assign(p, { name: me.name, av: me.av, col: me.col }); }
-    this.socks = this.socks || new Map();
-    const old = this.socks.get(me.uid); if (old && old !== server) { try { old.close(4001, 'replaced'); } catch (e) { } }
-    this.socks.set(me.uid, server);
-    server.addEventListener('message', ev => this.onMsg(me.uid, server, ev.data));
-    server.addEventListener('close', () => this.onClose(me.uid, server));
-    server.addEventListener('error', () => this.onClose(me.uid, server));
+    for (const w of this.ctx.getWebSockets(me.uid)) { try { w.close(4001, 'replaced'); } catch (e) { } }
+    this.ctx.acceptWebSocket(server, [me.uid]); server.serializeAttachment({ uid: me.uid });
     await this.save();
     this.sendTo(me.uid, { t: 'welcome', you: me.uid, room: this.pubRoom(), q: this.curQ(me.uid), now: now(), startAt: S.startAt || null, done: S.phase === 'done' && S.result ? { id: S.id, ...S.result } : null });
     this.broadcast({ t: 'room', room: this.pubRoom() }, me.uid);
@@ -382,31 +443,40 @@ export class Room extends DurableObject {
     return { code: S.code, mode: S.mode, host: S.host, settings: S.settings, phase: S.phase, qi: S.qi, qn: S.qs.length || S.settings.n, max: S.max, private: !!S.allowed,
       players: S.order.map(u => { const p = S.players[u]; return { uid: u, name: p.name, av: p.av, col: p.col, score: p.score, on: p.on, left: p.left, rating: p.rating, answered: S.qi >= 0 ? p.ans[S.qi] !== undefined : false, rematch: p.rematch }; }) };
   }
-  sendTo(uid, msg) { const w = this.socks && this.socks.get(uid); if (w) { try { w.send(JSON.stringify(msg)); } catch (e) { } } }
+  socks(uid) { return this.ctx.getWebSockets(uid).filter(w => w.readyState === 1); }
+  sendTo(uid, msg) { const t = JSON.stringify(msg); for (const w of this.socks(uid)) { try { w.send(t); } catch (e) { } } }
   broadcast(msg, except) { for (const u of this.S.order) if (u !== except) this.sendTo(u, msg); }
   curQ(uid) {
     const S = this.S; if (S.phase !== 'q' && S.phase !== 'reveal') return null;
-    const r = QBY.get(S.qs[S.qi]); const ord = S.perm[S.qi];
+    const r = this.q(S.qs[S.qi]); const ord = S.perm[S.qi];
     const base = { i: S.qi, n: S.qs.length, q: r[3], opts: ord.map(k => r[4][k]), mod: r[1], subj: r[2], openAt: S.openAt, closeAt: S.closeAt, mine: S.players[uid] && S.players[uid].ans[S.qi] ? S.players[uid].ans[S.qi].c : null };
     if (S.phase === 'reveal') Object.assign(base, this.revealData());
     return base;
   }
+  async webSocketMessage(ws, raw) {
+    const a = ws.deserializeAttachment(); if (!a || !this.S) return;
+    await loadBank(this.env, this.yr);
+    if (this.live() && !this.timer) this.resume(); // the room was restarted in the middle of a battle
+    return this.onMsg(a.uid, ws, raw);
+  }
+  async webSocketClose(ws) { const a = ws.deserializeAttachment(); try { ws.close(); } catch (e) { } if (a && this.S) return this.onClose(a.uid, ws); }
+  async webSocketError(ws) { return this.webSocketClose(ws); }
   async onMsg(uid, ws, raw) {
     if (typeof raw !== 'string' || raw.length > 2000) return;
     let m; try { m = JSON.parse(raw); } catch (e) { return; }
     const S = this.S, p = S.players[uid]; if (!p) return;
     if (m.t === 'ping') return this.sendTo(uid, { t: 'pong', now: now(), c: m.c });
-    if (m.t === 'settings' && S.phase === 'lobby' && S.host === uid && !S.allowed) { S.settings = cleanSettings(m.settings); await this.save(); return this.broadcast({ t: 'room', room: this.pubRoom() }); }
+    if (m.t === 'settings' && S.phase === 'lobby' && S.host === uid && !S.allowed) { S.settings = cleanSettings(m.settings, this.yr); await this.save(); return this.broadcast({ t: 'room', room: this.pubRoom() }); }
     if (m.t === 'start' && S.phase === 'lobby' && S.host === uid) { if (S.order.filter(u => S.players[u].on).length < 2) return this.sendTo(uid, { t: 'error', msg: 'Wait for at least one more student to join' }); return this.start(); }
     if (m.t === 'kick' && S.phase === 'lobby' && S.host === uid && m.uid !== uid && S.players[m.uid]) { this.sendTo(m.uid, { t: 'denied', msg: 'The host removed you from this battle' }); this.drop(m.uid); await this.save(); return this.broadcast({ t: 'room', room: this.pubRoom() }); }
     if (m.t === 'ans') return this.answer(uid, m);
     if (m.t === 'leave') { if (S.phase === 'lobby') { this.drop(uid); if (S.host === uid) S.host = S.order[0] || null; } else if (S.phase !== 'done') { p.left = true; p.on = false; this.afterAnswer(); } await this.save(); this.broadcast({ t: 'room', room: this.pubRoom() }); this.checkEmpty(); return; }
     if (m.t === 'rematch' && S.phase === 'done') return this.rematch(uid);
   }
-  drop(uid) { const S = this.S; delete S.players[uid]; S.order = S.order.filter(u => u !== uid); const w = this.socks && this.socks.get(uid); if (w) { this.socks.delete(uid); try { w.close(1000, 'left'); } catch (e) { } } }
+  drop(uid) { const S = this.S; delete S.players[uid]; S.order = S.order.filter(u => u !== uid); for (const w of this.socks(uid)) { try { w.close(1000, 'left'); } catch (e) { } } }
   async onClose(uid, ws) {
-    if (!this.socks || this.socks.get(uid) !== ws) return;
-    this.socks.delete(uid); const S = this.S, p = S.players[uid]; if (!p) return;
+    if (this.socks(uid).some(w => w !== ws)) return; // the student is still here on a newer connection
+    const S = this.S, p = S.players[uid]; if (!p) return;
     p.on = false;
     if (S.phase === 'lobby' && !S.allowed) { this.drop(uid); if (S.host === uid) S.host = S.order[0] || null; }
     await this.save(); this.broadcast({ t: 'room', room: this.pubRoom() });
@@ -415,19 +485,19 @@ export class Room extends DurableObject {
   }
   checkEmpty() { const S = this.S; if (S.phase === 'done' || S.phase === 'expired') return; if (!S.order.some(u => S.players[u].on)) { this.ctx.storage.setAlarm(now() + (S.phase === 'lobby' ? 60e3 : 45e3)); } }
   async alarm() {
-    await loadBank(this.env);
     await this.ready; const S = this.S; if (!S) return;
+    if (this.live()) await loadBank(this.env, this.yr);
     if (S.phase === 'done') { S.phase = 'expired'; return this.save(); }
     const anyOn = S.order.some(u => S.players[u].on);
     if (S.phase === 'lobby' && (!anyOn || now() - S.created >= LOBBY_TTL - 1000)) { S.phase = 'expired'; this.broadcast({ t: 'denied', msg: 'This battle room expired' }); return this.save(); }
     if (S.phase !== 'lobby' && !anyOn) { await this.finish('abandoned'); return; }
-    if (S.phase !== 'lobby') this.resume();
+    if (S.phase !== 'lobby' && S.phase !== 'expired') { await this.ctx.storage.setAlarm(now() + 5 * 60e3); if (!this.timer) this.resume(); }
   }
   // ---------- game flow (all timing on the server clock) ----------
   async start() {
     const S = this.S; if (S.phase !== 'lobby') return;
-    S.qs = await pickQuestions(S.settings, this.env);
-    S.perm = S.qs.map(id => shuffle([...Array(QBY.get(id)[4].length).keys()]));
+    const qs = await pickQuestions(S.settings, this.env, this.yr); if (S.phase !== 'lobby') return; S.qs = qs;
+    S.perm = S.qs.map(id => shuffle([...Array(this.q(id)[4].length).keys()]));
     S.phase = 'countdown'; S.startAt = now() + COUNT_MS; S.qi = -1; S.started = now();
     for (const u of S.order) { S.players[u].score = 0; S.players[u].ans = {}; }
     await this.save(); await this.ctx.storage.setAlarm(now() + 10 * 60e3);
@@ -454,7 +524,7 @@ export class Room extends DurableObject {
     if (t > S.closeAt + GRACE_MS) return this.sendTo(uid, { t: 'ans_rej', i: m.i, msg: "Time's up" });
     if (t < S.openAt - 50) return this.sendTo(uid, { t: 'ans_rej', i: m.i, msg: 'Wait for the question to appear' });
     const c = Number.isInteger(m.c) && m.c >= 0 && m.c < S.perm[S.qi].length ? m.c : -1; if (c < 0) return;
-    const r = QBY.get(S.qs[S.qi]); const ok = S.perm[S.qi][c] === r[5];
+    const r = this.q(S.qs[S.qi]); const ok = S.perm[S.qi][c] === r[5];
     const el = clamp(t - S.openAt, 0, S.settings.tpq * 1000);
     const pts = ok ? 100 + Math.round(50 * (1 - el / (S.settings.tpq * 1000))) : 0;
     p.ans[S.qi] = { c, ok, el, pts }; p.score += pts;
@@ -470,7 +540,7 @@ export class Room extends DurableObject {
     if (act.length && act.every(u => S.players[u].ans[S.qi] !== undefined)) { clearTimeout(this.timer); this.at(now() + 400, () => this.reveal()); }
   }
   revealData() {
-    const S = this.S, r = QBY.get(S.qs[S.qi]);
+    const S = this.S, r = this.q(S.qs[S.qi]);
     return { correct: S.perm[S.qi].indexOf(r[5]), exp: r[6], results: S.order.map(u => { const a = S.players[u].ans[S.qi]; return { uid: u, c: a ? a.c : null, ok: !!(a && a.ok), pts: a ? a.pts : 0, el: a ? a.el : null, score: S.players[u].score }; }) };
   }
   async reveal() {
@@ -493,16 +563,16 @@ export class Room extends DurableObject {
     let rank = 0, last = null; ranked.forEach((p, i) => { if (last === null || p.score !== last.score || p.left !== last.left) rank = i + 1; p.rank = rank; last = p; });
     const summary = ranked.map(p => {
       const a = Object.values(p.ans), subj = {};
-      Object.entries(p.ans).forEach(([i, x]) => { if (x.ok) { const s = QBY.get(S.qs[i])[2]; subj[s] = (subj[s] || 0) + 1; } });
+      Object.entries(p.ans).forEach(([i, x]) => { if (x.ok) { const s = this.q(S.qs[i])[2]; subj[s] = (subj[s] || 0) + 1; } });
       const answered = a.length, correct = a.filter(x => x.ok).length;
       return { uid: p.uid, name: p.name, av: p.av, col: p.col, score: p.score, rank: p.rank, left: p.left, correct, wrong: answered - correct, unanswered: qn - answered, answered, acc: answered ? Math.round(correct / qn * 100) : 0, avg: answered ? Math.round(a.reduce((s, x) => s + x.el, 0) / answered) : null, subj };
     });
     let rec = {};
     if (how !== 'abandoned' && S.qi >= 0) {
-      try { rec = await this.env.HUB.get(this.env.HUB.idFromName('hub')).record({ id: S.id, mode: S.mode, mod: S.settings.mod, qn: S.qi + 1, players: summary }); } catch (e) { rec = {}; }
+      try { rec = await hubOf(this.env, this.yr).record({ id: S.id, mode: S.mode, mod: S.settings.mod, qn: S.qi + 1, players: summary }); } catch (e) { rec = {}; }
     }
     summary.forEach(s => Object.assign(s, rec[s.uid] || {}));
-    const review = S.qs.slice(0, S.qi + 1).map((id, i) => { const r = QBY.get(id), ord = S.perm[i]; return { id, q: r[3], opts: ord.map(k => r[4][k]), correct: ord.indexOf(r[5]), exp: r[6], subj: r[2], picks: Object.fromEntries(S.order.map(u => [u, S.players[u].ans[i] ? S.players[u].ans[i].c : null])) }; });
+    const review = S.qs.slice(0, S.qi + 1).map((id, i) => { const r = this.q(id), ord = S.perm[i]; return { id, q: r[3], opts: ord.map(k => r[4][k]), correct: ord.indexOf(r[5]), exp: r[6], subj: r[2], picks: Object.fromEntries(S.order.map(u => [u, S.players[u].ans[i] ? S.players[u].ans[i].c : null])) }; });
     S.result = { how, summary, review }; await this.save();
     await this.ctx.storage.setAlarm(now() + 20 * 60e3);
     this.broadcast({ t: 'done', id: S.id, how, summary, review, room: this.pubRoom() });
@@ -513,8 +583,8 @@ export class Room extends DurableObject {
     this.broadcast({ t: 'room', room: this.pubRoom() });
     if (here.length >= 2 && here.every(u => S.players[u].rematch) && !S.next) {
       S.next = 'pending';
-      const hub = this.env.HUB.get(this.env.HUB.idFromName('hub'));
-      const code = await hub.makeRoom({ mode: S.mode === 'quick' ? 'friend' : S.mode, host: S.host, settings: S.settings, allowed: here.length === S.order.length && S.allowed ? here : (S.mode === 'group' || !S.allowed ? null : here), max: S.max });
+      const hub = hubOf(this.env, this.yr);
+      const code = await hub.makeRoom({ yr: this.yr, mode: S.mode === 'quick' ? 'friend' : S.mode, host: S.host, settings: S.settings, allowed: here.length === S.order.length && S.allowed ? here : (S.mode === 'group' || !S.allowed ? null : here), max: S.max });
       S.next = code; await this.save();
       this.broadcast({ t: 'goto', code });
     }
