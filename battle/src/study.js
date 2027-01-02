@@ -412,7 +412,7 @@ export class SRoom extends DurableObject {
     const c = [S.expireAt];
     if ((S.phase === 'focus' || S.phase === 'break') && S.endAt) c.push(S.endAt);
     if (S.sessStart && S.set.dur && S.phase !== 'ended') c.push(S.sessStart + S.set.dur * MIN);
-    for (const p of Object.values(S.P)) { if (p.chk) c.push(p.chk.dl || p.chk.due); if (!p.on && p.offAt && p.sit) c.push(p.offAt + 2 * MIN + 1000); }
+    for (const p of Object.values(S.P)) { /* a check-in that is due waits until the student is focusing again; counting it here made the alarm fire twice a second */ if (p.chk && (p.chk.dl || this.credited(p))) c.push(p.chk.dl || p.chk.due); if (!p.on && p.offAt && p.sit) c.push(p.offAt + 2 * MIN + 1000); }
     if (Object.values(S.P).some(p => p.on)) c.push(now() + 2 * MIN); // keep the directory fresh
     await this.ctx.storage.setAlarm(Math.max(now() + 500, Math.min(...c)));
   }

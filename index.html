@@ -719,6 +719,7 @@ h1,h2,h3,h4{color:var(--head)}.av.avsp{overflow:hidden;padding:0}.av.avsp img,.a
 .bt-hero h1{font:900 clamp(34px,6vw,58px)/.98 Outfit,sans-serif;color:#fff;margin:12px 0 18px;letter-spacing:-.01em;text-shadow:0 0 30px rgba(255,225,77,.25)}
 .bt-kick{display:inline-flex;align-items:center;gap:8px;font:800 13px Outfit;letter-spacing:.2em;color:var(--by)}.bt-kick svg{width:16px;height:16px}
 .bt-live{margin-left:6px;font:700 11px Inter;letter-spacing:.04em;padding:4px 9px;border-radius:99px;background:#2a2430;color:var(--mu)}.bt-live.on{background:rgba(61,220,132,.14);color:var(--gr)}.bt-live.on:before{content:'';display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--gr);margin-right:6px;animation:btp 1.6s infinite}
+.bt-sea{font:700 11px Inter;letter-spacing:.04em;padding:4px 9px;border-radius:99px;background:#2a2430;color:var(--by);vertical-align:3px;white-space:nowrap}
 .bt-me{display:inline-flex;align-items:center;gap:14px;text-align:left;padding:10px 18px 10px 10px;border-radius:18px;background:rgba(255,255,255,.04);border:1px solid var(--bd)}
 .bt-rating{font:900 34px/1 Outfit;color:var(--by)}.bt-rating small{display:inline-block;margin-left:8px;font:800 10px Inter;letter-spacing:.12em;color:var(--mu);vertical-align:middle;border:1px solid var(--bd);padding:3px 6px;border-radius:6px}
 .bt-mut{color:var(--mu);font-size:14px;line-height:1.5}.bt-mut.sm,.bt-page .sm{font-size:12.5px}
@@ -1132,6 +1133,8 @@ i.lg1{background:var(--ch)!important}i.lg2{background:var(--g-2)!important}
 .gopt{display:flex;gap:14px;align-items:center;padding:14px 16px;border:1px solid var(--bd2);border-radius:14px;background:var(--s1);margin-bottom:10px}
 .gopt .gk{width:38px;height:38px;border-radius:10px;display:grid;place-items:center;background:var(--s3);font-weight:800;color:var(--g);flex:none}
 .gopt b{display:block;font-size:15px}.gopt span{font-size:13px;color:var(--tx3)}
+.seaw{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 12px}.seaw span{flex:1;min-width:110px;padding:10px 12px;border-radius:12px;background:var(--s2);border:1px solid var(--bd)}.seaw b{display:block;font-size:15px}.seaw small{color:var(--tx3);font-size:12px}
+.seat td,.seat th{white-space:nowrap}.seah .btn{width:100%;justify-content:center}.seack{display:flex;gap:10px;align-items:flex-start;font-size:14px;cursor:pointer}.seack input{margin-top:3px}
 .mtab{width:100%;border-collapse:collapse;font-size:14px}.mtab th{text-align:left;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--tx3);padding:14px 16px;border-bottom:1px solid var(--bd2)}.mtab td{padding:12px 16px;border-bottom:1px solid var(--bd)}
 .logo .mk{display:grid;place-items:center}
 .logo .mk svg.rod{height:80%;width:auto;display:block}
@@ -1441,7 +1444,7 @@ const YEAR=window.JSMU_YEAR||1;
    feat: which sections the year has content for. Sections without content are hidden (flash, notes, battle, videos) or say "Coming soon" (ospe, viva). */
 const YEARS={
  1:{n:1,name:'First Year MBBS',short:'First Year',tag:'1st year',desc:'Foundation, Locomotor, Blood, CVS, Respiratory, Islamiat and Ethics, with past papers, OSPE, notes and flashcards.',papers:[['P1','Paper 1',['F','L']],['P2','Paper 2',['H','C','R']]],extra:['I','X'],qbase:190001,subjs:['Anatomy','Embryology','Physiology','Biochemistry','Islamiat','Ethics'],feat:{ospe:1,flash:1,notes:1,battle:1,viva:1}},
- 2:{n:2,name:'Second Year MBBS',short:'Second Year',tag:'2nd year',desc:'GIT, Neuro, Reproduction, Head & Neck, Endocrine, Urinary and Pakistan Studies, with past-paper MCQs, interactive OSPE and a full syllabus tracker.',papers:[['P1','Paper 1',['G','N','P']],['P2','Paper 2',['S','E','U']]],extra:'K',qbase:290001,subjs:['Anatomy','Histology','Physiology','Biochemistry','Pharmacology','Pathology','Microbiology','Community Medicine','Medicine','Pakistan Studies'],feat:{ospe:1,videos:1}},
+ 2:{n:2,name:'Second Year MBBS',short:'Second Year',tag:'2nd year',desc:'GIT, Neuro, Reproduction, Head & Neck, Endocrine, Urinary and Pakistan Studies, with past-paper MCQs, interactive OSPE and a full syllabus tracker.',papers:[['P1','Paper 1',['G','N','P']],['P2','Paper 2',['S','E','U']]],extra:'K',qbase:290001,subjs:['Anatomy','Histology','Physiology','Biochemistry','Pharmacology','Pathology','Microbiology','Community Medicine','Medicine','Pakistan Studies'],feat:{ospe:1,videos:1,battle:1}},
  3:{n:3,name:'Third Year MBBS',short:'Third Year',tag:'3rd year',desc:'Foundation-II, Blood-II, Locomotor-II, Respiratory-II, CVS-II and GIT-II, with past-paper MCQs, interactive OSPE and a syllabus tracker.',papers:[['P1','Paper 1',['A','B']],['P2','Paper 2',['M','T','V','D']]],extra:'',qbase:390001,subjs:['Pathology','Microbiology','Pharmacology','Forensic Medicine','Community Medicine','Biochemistry'],feat:{ospe:1}},
  /* in fourth year every module is sat as its own paper */
  4:{n:4,name:'Fourth Year MBBS',short:'Fourth Year',tag:'4th year',desc:'Derma, Rehab & Ortho, ENT, Eye, Neurosciences & Psychiatry, Endocrine & Renal and Reproductive, with past papers by exam year and OSPE stations.',papers:[['P1','Derma, Rehab & Ortho',['D']],['P2','ENT',['E']],['P3','Eye',['O']],['P4','Neuro & Psychiatry',['N']],['P5','Endocrine & Renal',['R']],['P6','Reproductive',['P']]],extra:'',qbase:490001,subjs:['Dermatology','Orthopaedics','Rheumatology','Rehabilitation','ENT','Ophthalmology','Neurology','Psychiatry','Endocrinology','Nephrology','Urology','Obstetrics','Gynaecology','Breast and Male Reproductive','Pharmacology','Community Medicine'],feat:{ospe:1},
@@ -1751,10 +1754,52 @@ const pctOf=b=>b.attempted?Math.round(b.correct/b.attempted*100):0;
    members/, reports/, config/ and fc_public/ are shared (ids and module codes never overlap between years). */
 function yearDb(db){if(!db||YEAR===1)return db;const P='y'+YEAR+'_',PC='profiles_y'+YEAR;
   const mp=p=>{let m=p.match(/^data\/users\/([^/]+)\/(.+)$/);if(m)return 'data/users/'+m[1]+'/'+P+m[2];m=p.match(/^profiles\/([^/]+)$/);if(m)return PC+'/'+m[1];return p};
-  return{doc:p=>db.doc(mp(p)),collection:c=>db.collection(c==='profiles'?PC:c),raw:db}}
+  return{doc:p=>db.doc(mp(p)),collection:c=>db.collection(c==='profiles'?PC:c),count:db.count,raw:db}}
 const rawDb=()=>App.db&&App.db.raw||App.db;
 const profCol=y=>y===1?'profiles':'profiles_y'+y;
 const pRef=()=>App.db.doc('profiles/'+App.uid);
+/* ===================== LEADERBOARD SEASONS =====================
+   config/seasons {years:{'1':{id:'2027',prev:'2026',at}},past:[{id,y,at,n,chunks,xp}]} says which years run a season (admin: Seasons page).
+   No entry for a year = its leaderboard is profiles / profiles_yN, as before.
+   In a season the leaderboard is seasons/<id>/yN/<uid>. Nothing is set to zero: a student's season XP is their XP now minus their XP
+   when the season began for them, kept in App.prog.sn {id,x,c,a,o,s} and in the row itself (base). XP, level, accuracy, bookmarks and history stay whole.
+   Study Rooms XP arrives as one all-time total, so its part (s) is set when it is first read in the season.
+   The profiles row stops counting during a season and only carries the name, avatar and final XP of the session before. */
+const seaCfg=d=>({years:d&&d.years&&typeof d.years==='object'?d.years:{},past:d&&Array.isArray(d.past)?d.past:[]});
+const seasonOn=()=>!!(App.season&&App.season.id);
+const boardCol=()=>seasonOn()?'seasons/'+App.season.id+'/y'+YEAR:'profiles';
+const sRef=()=>rawDb().doc(boardCol()+'/'+App.uid);
+function seasonBase(d){return{x:num(d&&d.x),c:num(d&&d.c),a:num(d&&d.a),o:num(d&&d.o),s:d&&d.s!=null?num(d.s):null}}
+function seasonXp(){const sn=App.prog.sn;if(!seasonOn()||!sn)return calcXp();const sx=num(App.prog.sx);
+  return Math.max(0,calcXp()-sx-num(sn.x))+(sn.s==null?0:Math.max(0,sx-num(sn.s)))}
+async function seasonLoad(cfgP){let y=null;App.season=null;
+  try{const s=await cfgP;y=seaCfg(s.exists?s.data():null).years[YEAR]||null;lsSet('seaC',{v:y})}
+  catch(e){const c=lsGet('seaC',null);if(!c){App.season={bad:1};return}y=c.v}
+  if(!y||!/^20\d\d$/.test(y.id))return;App.season=y;
+  const P=App.prog,old=P.sn;if(old&&old.id===y.id)return;
+  /* first visit in this season: a row already there (another device) holds the starting point, otherwise it is now */
+  let row=null;try{const s=await withTimeout(sRef().get(),15000);row=s.exists?s.data():null}catch(e){App.season={bad:1};return}
+  if(row&&row.base){P.sn={id:y.id,...seasonBase(row.base),p:1};return}
+  const was=old&&old.id?Math.max(0,calcXp()-num(P.sx)-num(old.x)+(old.s==null?0:num(P.sx)-num(old.s))):calcXp();
+  if(was>0&&y.prev)P.snh=[...(Array.isArray(P.snh)?P.snh:[]).filter(h=>h.id!==y.prev),{id:y.prev,xp:was}].slice(-8);
+  P.sn={id:y.id,x:calcXp()-num(P.sx),c:P.correct,a:P.attempted,o:ospeSum(),s:null}}
+/* what this student's leaderboard row says now */
+function boardRow(){const d=profileDoc();if(!seasonOn())return d;const b=seasonBase(App.prog.sn);
+  return{...d,xp:seasonXp(),correct:Math.max(0,d.correct-b.c),attempted:Math.max(0,d.attempted-b.a),ospe:Math.max(0,d.ospe-b.o),base:b}}
+/* the profiles row during a season: new name and avatar, scores as they were */
+const idKey=d=>JSON.stringify([d&&d.name||'',d&&d.avatar||'',d&&d.color||'']);
+function frozenRow(){const f=App.frozen||{};return{...profileDoc(),xp:num(f.xp),correct:num(f.correct),attempted:num(f.attempted),ospe:num(f.ospe),streak:num(f.streak)}}
+/* once per season: say what happened and let promoted students move up */
+function seasonHello(){const sn=App.prog&&App.prog.sn;if(!seasonOn()||!sn||sn.p)return;
+  const done=()=>{sn.p=1;saveAll()};if(!(App.prog.attempted>0)||num(App.yearAt)>num(App.season.at)){done();return}
+  let n=0;const tick=()=>{if(!igPopSafe()){if(++n<60)setTimeout(tick,3000);return}
+    const nx=YEARS[YEAR+1],last=(App.prog.snh||[]).slice(-1)[0];
+    modal(`<div class="seah"><div class="xs b gtx">${esc(App.season.id)} SESSION</div><h3>A new leaderboard has started</h3><p class="sm t2">Everyone in ${YC.short} begins at 0. ${last?`You finished the last session with <b>${last.xp.toLocaleString()} XP</b>, and your`:'Your'} level, progress, bookmarks and history are all still here.</p>
+     <p class="sm t2" style="margin-top:12px"><b>Which year are you in now?</b></p><div class="grid" style="gap:10px;margin-top:10px">
+     ${nx?`<button class="btn pri" onclick="seasonAck(${YEAR+1})">I've moved up to ${nx.short}</button>`:''}<button class="btn" onclick="seasonAck(0)">I'm still in ${YC.short}</button></div>
+     <p class="xs t3" style="margin-top:12px">Result not out yet? Stay here for now. You can switch year any time from the menu.</p></div>`)};
+  setTimeout(tick,1500)}
+function seasonAck(y){if(App.prog.sn)App.prog.sn.p=1;closeModal();saveAll();if(y)chooseYear(y)}
 const SESSIONS=(()=>{const y=new Date().getFullYear()+1,a=[];for(let s=y;s>=2000;s--)a.push(s+'–'+(s+5));return a})();
 const SRC_DEF=[['past','Past papers','Recalled from JSMU module, semester and prof papers, with the year'],['remade','Past papers (remade)',YEAR===1?'Questions from a past-paper bank, reworded, with no year':'Recalled past-paper questions, reworded, with no exam year'],['slide','JSMU slide questions','MCQs, fill-in-the-blanks and quiz questions from the lecture slides'],['made','Practice questions',YEAR===1?'Extra questions written from the lecture notes':'Module tests, semester papers and practice banks, with no exam year']];
 App.hidden=new Set();App.hidOsp=new Set();const isHid=id=>App.hidden.has(id);const isHidO=id=>App.hidOsp.has(id);const OSPV=()=>OSPE.filter(s=>!App.hidOsp.has(s.id));
@@ -1791,7 +1836,7 @@ function syncFail(){syncFails++;if(!App.syncErr){App.syncErr=true;toast("Couldn'
 function syncOk(sv){syncFails=0;clearTimeout(syncRetryT);if(App.syncErr){App.syncErr=false;toast('Progress synced')}
   const pd=lsGet('progPend',null);if(pd&&num(pd.sv)<=sv)lsSet('progPend',null)}
 /* a newer copy saved by another tab or device replaces this tab's copy (nothing in it is lost: it was saved before) */
-function progAdopt(d,sv){if(!d||num(sv)<=num(App.progSv))return false;App.prog=cleanProg(d);App.progSv=num(sv);
+function progAdopt(d,sv){if(!d||num(sv)<=num(App.progSv))return false;const sn=App.prog&&App.prog.sn;App.prog=cleanProg(d);if(sn&&!(App.prog.sn&&App.prog.sn.id===sn.id))App.prog.sn=sn;App.progSv=num(sv);
   if(!['quiz','station','fstudy','onboard','loading'].includes(S.view))keep();return true}
 window.addEventListener('storage',e=>{try{if(!App.cloud||!App.progOk||e.key!=='pp2_'+lsK('progPend')||!e.newValue)return;const pd=JSON.parse(e.newValue);
   if(pd&&pd.u===App.uid&&pd.d){clearTimeout(saveT);saveT=0;progAdopt(pd.d,pd.sv)}}catch(_){}});
@@ -1808,14 +1853,18 @@ function saveAll(){
   if(!App.cloud){const lp=JSON.parse(JSON.stringify(App.prog));lp.sylList=Object.keys(lp.syl||{});delete lp.syl;lsSet('profile',App.profile);lsSet('prog',lp);return}
   if(!App.progOk)return;
   clearTimeout(saveT);saveT=0;
-  const pd=profileDoc(),gd=progDoc(),sv=gd.sv=nextSv();progPend(gd);
+  if(App.cloud&&App.uid)boardMine();
+  const pd=boardRow(),idr=seasonOn()?frozenRow():null,gd=progDoc(),sv=gd.sv=nextSv();progPend(gd);
   saveChain=saveChain.then(async()=>{
     try{await gRef().set(gd);syncOk(sv)}catch(e){syncFail()}
-    if(App.readOnly)return;
+    if(App.readOnly||(App.season&&App.season.bad))return;
+    if(idr&&idKey(idr)!==App.idKey)try{await pRef().set(idr);App.idKey=idKey(idr)}catch(e){}
+    if(idr&&!pd.xp&&!pd.attempted)return;/* no season row until they earn something */
     /* the leaderboard row only changes when the scores, name or avatar do (saves a Firestore write per syllabus tick) */
     const pk=JSON.stringify({...pd,updatedAt:0});if(pk===lastPd)return;
-    try{await pRef().set(pd);lastPd=pk}catch(e){
-      if(e&&e.code==='unavailable'){try{await new Promise(r=>setTimeout(r,800+Math.random()*800));await pRef().set(pd);return}catch(_){}}
+    const row=idr?sRef():pRef();
+    try{await row.set(pd);lastPd=pk}catch(e){
+      if(e&&e.code==='unavailable'){try{await new Promise(r=>setTimeout(r,800+Math.random()*800));await row.set(pd);lastPd=pk;return}catch(_){}}
       if(e&&e.code==='permission-denied'){}
       else if(e&&e.code==='invalid_argument'){App.readOnly=true;toast("Can't post to the leaderboard: ask the owner for edit access")}
       else if(e&&e.code==='quota_exceeded')toast('Leaderboard storage is full');
@@ -1844,7 +1893,7 @@ async function init(){
     try{App.isOwner=!!(await user.isOwner())}catch(e){}
     /* these reads don't depend on each other, so they run together (each one alone costs a round trip on every load and year switch) */
     const quiet=p=>{p.catch(()=>{});return p};
-    const repP=quiet(withTimeout(App.db.doc('reports/'+uid).get())),memP=quiet(withTimeout(App.db.doc('members/'+uid).get(),20000)),yrP=quiet(withTimeout(loadYearContent(),15000));
+    const repP=quiet(withTimeout(App.db.doc('reports/'+uid).get())),memP=quiet(withTimeout(App.db.doc('members/'+uid).get(),20000)),yrP=quiet(withTimeout(loadYearContent(),15000)),seP=quiet(withTimeout(rawDb().doc('config/seasons').get()));
     let p=null,g=null,okLoad=false;
     for(let a=0;a<3&&!okLoad;a++){
       try{const [ps,gs]=await withTimeout(Promise.all([pRef().get(),gRef().get()]),20000);p=ps.exists?ps.data():null;g=gs.exists?gs.data():null;okLoad=true}
@@ -1858,10 +1907,10 @@ async function init(){
     if(pend&&(pend.u!==uid||!pend.d||num(pend.sv)<=num(g&&g.sv))){lsSet('progPend',null);pend=null}
     if(pend){g=pend.d;push=true}
     App.progSv=num(g&&g.sv);
-    App.profile=cleanProfile(p);App.prog=cleanProg(g);ldSet(.82);
+    App.profile=cleanProfile(p);App.prog=cleanProg(g);App.frozen=App.profile?{...App.profile}:null;App.idKey=p?idKey(p):'';await seasonLoad(seP);ldSet(.82);
     if(push&&App.profile)setTimeout(()=>saveAll(),300);
     try{const ms=await memP;App.member=ms.exists?cleanMember(ms.data()):null;
-      const md=ms.exists?(ms.data()||{}):null,em=(App.me&&App.me.email)||'';App.memberYear=md&&YEARS[+md.year]?+md.year:0;
+      const md=ms.exists?(ms.data()||{}):null,em=(App.me&&App.me.email)||'';App.memberYear=md&&YEARS[+md.year]?+md.year:0;App.yearAt=num(md&&md.yearAt);
       /* a year picked on this device that the account hasn't taken yet wins, unless a later switch was saved from another device */
       const yp=yearTo();let ny=0;if(yp){if(App.memberYear===yp.y||num(md&&md.yearAt)>num(yp.t))lsSet('yearTo',null);else ny=App.memberYear=yp.y}
       const nn=md&&App.profile&&App.profile.name&&(md.name!==App.profile.name||(em&&md.email!==em));
@@ -1886,15 +1935,25 @@ async function init(){
   if(FEAT.battle)setTimeout(()=>{btBoot();const h=(location.hash.match(/battle=([A-Za-z0-9]{6})/)||[])[1];if(h&&!needsOnboard()){history.replaceState(null,'',location.pathname);btJoin(h.toUpperCase())}},1200);
   if(S.view==='onboard')initForm();
   ldDone(render);
-  igPopArm();
+  seasonHello();igPopArm();
 }
-function subscribeBoard(){
-  const t=setTimeout(()=>{if(App.boardState==='loading'){App.boardState='slow';if(['dash','board'].includes(S.view))render()}},10000);
-  App.db.collection('profiles').orderBy('xp','desc').limit(200).onSnapshot(s=>{
-    if(!s.metadata.fromCache)clearTimeout(t);
-    App.board=s.docs.map(d=>({id:d.id,...cleanProfile(d.data())})).filter(x=>x.name&&!lbHidden(x.id));App.boardState='ok';
-    if(['dash','board'].includes(S.view))render();
-  },e=>{clearTimeout(t);App.boardState='err';if(['dash','board'].includes(S.view))render()});
+/* The leaderboard shows the top 5 and the student's own place, so it reads the top 15 rows and asks the database to count the students
+   above this one (one read). The result is reused for 10 minutes, also after a reload: reads are what the free database plan runs out of. */
+const BOARD_N=()=>App.isOwner?100:15,BOARD_MS=600000,boardKey=()=>App.uid+'|'+YEAR+'|'+(seasonOn()?App.season.id:'');
+function boardMine(){if(App.boardState!=='ok'||!App.profile||(App.season&&App.season.bad))return;const me={id:App.uid,...cleanProfile(boardRow())};App.board=App.board.filter(b=>b.id!==App.uid);
+  if(me.xp>0&&!lbHidden(me.id))App.board.push(me);App.board.sort((a,b)=>b.xp-a.xp)}
+function boardSet(rows){App.board=rows.filter(x=>x.name&&(x.xp>0||!seasonOn())&&!lbHidden(x.id));App.boardState='ok';boardMine();if(['dash','board'].includes(S.view))render()}
+async function subscribeBoard(force){
+  if(!App.cloud||!App.prog)return;if(App.season&&App.season.bad){App.boardState='err';return}
+  const now=Date.now(),key=boardKey();if(!force&&App.boardAt&&now-App.boardAt<BOARD_MS)return;
+  const c=lsGet('boardC',null);if(!force&&c&&c.k===key&&now-c.at<BOARD_MS&&c.at<=now){App.boardAt=c.at;App.boardAbove=c.above;App.boardTotal=c.total;App.boardFull=c.full;boardSet(c.rows);return}
+  App.boardAt=now;const t=setTimeout(()=>{if(App.boardState==='loading'){App.boardState='slow';if(['dash','board'].includes(S.view))render()}},10000);
+  const col=boardCol(),N=BOARD_N(),cnt=v=>App.db.count?App.db.count(seasonOn()?col:profCol(YEAR),'xp',v).catch(()=>null):Promise.resolve(null);
+  try{const s=await App.db.collection(col).orderBy('xp','desc').limit(N).get();clearTimeout(t);
+    const rows=s.docs.map(d=>({id:d.id,...cleanProfile(d.data())})),full=rows.length>=N;
+    const at=rows.findIndex(x=>x.id===App.uid),[above,total]=full?await Promise.all([at>=0?at:App.profile?cnt(boardRow().xp):null,cnt(0)]):[null,rows.length];
+    App.boardFull=full;App.boardAbove=above;App.boardTotal=total;lsSet('boardC',{k:key,at:now,rows,above,total,full});boardSet(rows);
+  }catch(e){clearTimeout(t);if(!App.board.length)App.boardState='err';App.boardAt=now-BOARD_MS+60000;if(['dash','board'].includes(S.view))render()}
 }
 
 /* ===================== ROUTER ===================== */
@@ -1902,8 +1961,8 @@ const NAV=[['dash','Home','home'],['practice','Practice','book'],['battle','Batt
  .filter(([k])=>!(['battle','notes','flash','videos'].includes(k)&&!FEAT[k])&&!(k==='viva'&&YEAR===1));/* Y1 viva cards live in Flashcards */
 const TABS=FEAT.battle?['dash','practice','battle','ospe']:['dash','practice','study','ospe'];
 function moreSheet(){const nm=wrongIds().length;modal(`<div class="row between" style="margin-bottom:12px"><h3 style="margin:0">More</h3><button class="btn ghost icon" style="width:34px;height:34px" onclick="closeModal()">${ic('x','s')}</button></div><div class="msheet">${navItems().filter(([k])=>!TABS.includes(k)).concat([['profile','Profile','user']]).map(([k,l,i])=>`<button onclick="go('${k}')">${ic(i)}${l}${k==='mistakes'&&nm?`<span class="pill r cnt">${nm}</span>`:''}${k==='reports'&&openCount()?`<span class="pill a cnt">${openCount()}</span>`:''}</button>`).join('')}<button onclick="yearModal()">${ic('swap')}Switch year · ${YC.short}</button><button onclick="toggleTheme();closeModal()">${ic(isLight()?'moon':'sun')}${isLight()?'Dark mode':'Light mode'}</button><button onclick="closeModal();signOut()">${ic('logout')}Sign out</button></div><a class="msig" href="${IG_URL}" target="_blank" rel="noopener"><span class="igdot">${ic('ig','s')}</span><span style="flex:1"><b>Follow @jsmu.app</b><small>on Instagram</small></span><span class="arr">↗</span></a>`)}
-const navItems=()=>App.isOwner?[...NAV,['reports','Reports','flag'],['members','Members','users'],['qadmin','Question bank','edit'],...(YEAR!==1?[['syladmin','Edit syllabus','list']]:[])]:NAV;
-function go(v){if(v==='ask')v='dash';if((v==='battle'&&!FEAT.battle)||(['flash','fstudy'].includes(v)&&!FEAT.flash)||(['notes','videos'].includes(v)&&!FEAT[v]))v='dash';if(v!=='videos')S.vid=null;
+const navItems=()=>App.isOwner?[...NAV,['reports','Reports','flag'],['members','Members','users'],['seasons','Seasons','trophy'],['qadmin','Question bank','edit'],...(YEAR!==1?[['syladmin','Edit syllabus','list']]:[])]:NAV;
+function go(v){if((v==='board'||v==='dash')&&App.cloud&&App.ready)subscribeBoard();if(v==='ask')v='dash';if(v==='seasons')seaLoad();if((v==='battle'&&!FEAT.battle)||(['flash','fstudy'].includes(v)&&!FEAT.flash)||(['notes','videos'].includes(v)&&!FEAT[v]))v='dash';if(v!=='videos')S.vid=null;
   if(S.view==='quiz'&&v!=='quiz'&&S.quiz&&!S.quiz.done&&!S.quiz.paused){const Z=S.quiz;
     if(Z.mode==='practice'&&Z.qs.every((_,i)=>Z.answers[i]!==undefined)){finishQuiz(true);toast('Session saved')}
     else if(!Z.eph){Z.paused=1;pzPause(true);toast('Session paused. Resume it from Practice or Home')}}
@@ -1922,7 +1981,7 @@ window.addEventListener('popstate',e=>{const st=e.state;if(!App.ready||!st||!st.
   const par={quiz:'practice',results:'practice',station:'ospe',circres:'ospe',fstudy:'flash',sroom:'study'};let v=st.v;if(!navOk(v))v=par[v]||'dash';
   NAV_POP=true;try{go(v)}finally{NAV_POP=false}if(st.y)requestAnimationFrame(()=>window.scrollTo(0,st.y))});
 function keep(){const y=window.scrollY;render();window.scrollTo(0,y)}
-const VIEW_TITLES={atlas:'3D Atlas',year:'Choose your year',viva:'Viva',syladmin:'Edit syllabus',qadmin:'Question bank',study:'Study Rooms',sroom:'Study room',battle:'Battle Mode',profile:'Profile',members:'Members',reports:'Reports',privacy:'Privacy',quiz:'Practice',results:'Results',station:'OSPE station',circuit:'Mock OSPE',circres:'Mock OSPE results',fstudy:'Flashcards',gate:'Sign in',onboard:'Set up your profile',signedout:'Signed out',loaderr:'Reconnecting'};
+const VIEW_TITLES={atlas:'3D Atlas',year:'Choose your year',viva:'Viva',syladmin:'Edit syllabus',qadmin:'Question bank',study:'Study Rooms',sroom:'Study room',battle:'Battle Mode',profile:'Profile',members:'Members',seasons:'Leaderboard seasons',reports:'Reports',privacy:'Privacy',quiz:'Practice',results:'Results',station:'OSPE station',circuit:'Mock OSPE',circres:'Mock OSPE results',fstudy:'Flashcards',gate:'Sign in',onboard:'Set up your profile',signedout:'Signed out',loaderr:'Reconnecting'};
 function setTitle(v){try{if(v==='loading')return;let t=v==='dash'?'':(VIEW_TITLES[v]||((NAV.find(n=>n[0]===v)||[])[1])||'');document.title=t?t+' · jsmu.app':'jsmu.app · prof szn'}catch(e){}}
 function render(){
   if(LDH)return;setTitle(S.view);const v=S.view,anim=v!==S.last;S.last=v;
@@ -1932,7 +1991,7 @@ function render(){
   if(v==='loaderr'){$('root').innerHTML=vLoadErr();return}
   if(v==='onboard'){$('root').innerHTML=vOnboard();return}
   if(v==='year'){$('root').innerHTML=vYear();return}
-  const views={atlas:vAtlas,study:vStudy,sroom:vSRoom,battle:vBattle,trends:vTrends,analytics:vAnalytics,circres:vCircRes,flash:vFlash,fstudy:vFStudy,syllabus:YEAR===1?vSyllabus:vTracker,viva:vViva,syladmin:vSylAdmin,qadmin:vQAdmin,reports:vReports,members:vMembers,dash:vDash,practice:vPractice,quiz:vQuiz,results:vResults,mistakes:vMistakes,bookmarks:vBookmarks,ospe:vOspe,videos:vVideos,notes:vNotes,station:vStation,board:vBoard,profile:vProfile};
+  const views={atlas:vAtlas,study:vStudy,sroom:vSRoom,battle:vBattle,trends:vTrends,analytics:vAnalytics,circres:vCircRes,flash:vFlash,fstudy:vFStudy,syllabus:YEAR===1?vSyllabus:vTracker,viva:vViva,syladmin:vSylAdmin,qadmin:vQAdmin,reports:vReports,members:vMembers,seasons:vSeasons,dash:vDash,practice:vPractice,quiz:vQuiz,results:vResults,mistakes:vMistakes,bookmarks:vBookmarks,ospe:vOspe,videos:vVideos,notes:vNotes,station:vStation,board:vBoard,profile:vProfile};
   const active={sroom:'study',quiz:'practice',results:'practice',station:'ospe',circres:'ospe',fstudy:'flash'}[v]||v;if(!views[v]){S.view='dash';return render()}
   const nm=wrongIds().length,p=App.profile,lv=level(calcXp());
   $('root').innerHTML=`<div class="shell">
@@ -2116,7 +2175,7 @@ function vProfile(){
     ${idBlock()}
     <div class="card"><div class="row between wrap" style="gap:10px"><div><div class="xs t3 b">ACADEMIC YEAR</div><h3 style="margin-top:4px">${YC.name}</h3><p class="sm t3" style="margin-top:4px">Progress, bookmarks and the leaderboard are kept separately for each year.</p></div><button class="btn" onclick="yearModal()">${ic('swap','s')}Switch year</button></div></div>
     <div class="card"><div class="row between" style="margin-bottom:6px"><h3>Level ${lv.n} · ${lv.name}</h3><span class="pill g">${calcXp()} XP</span></div>
-     <p class="sm t3" style="margin-bottom:12px">${lv.next?`${lv.per-lv.into} XP to ${lv.next}`:'Top level reached'}</p><div class="track"><i style="width:${lv.into/lv.per*100}%"></i></div>
+     ${seasonOn()?`<div class="seaw"><span><b>${seasonXp().toLocaleString()} XP</b><small>${esc(App.season.id)} session</small></span>${(App.prog.snh||[]).slice().reverse().map(h=>`<span><b>${num(h.xp).toLocaleString()} XP</b><small>${esc(h.id)} session</small></span>`).join('')}</div>`:''}<p class="sm t3" style="margin-bottom:12px">${lv.next?`${lv.per-lv.into} XP to ${lv.next}`:'Top level reached'}</p><div class="track"><i style="width:${lv.into/lv.per*100}%"></i></div>
      <div class="grid c2" style="gap:10px;margin-top:18px">${st(rank?'#'+rank:'—','Class rank')}${st(acc()+'%','Accuracy')}${st(p.attempted,'Answered')}${st(p.streak.count+(p.streak.count===1?' day':' days'),'Streak')}</div></div>
    </div></div>`;
 }
@@ -2124,7 +2183,9 @@ function vProfile(){
 /* ===================== DASHBOARD ===================== */
 function greet(){const h=new Date().getHours();return h<12?'Good morning':h<17?'Good afternoon':'Good evening'}
 function modStats(k){const qs=MCQS.filter(q=>q.mod===k);let seen=0,c=0,n=0;qs.forEach(q=>{const s=App.prog.stats[q.id];if(s){seen++;c+=num(s[0]);n+=num(s[1])}});return{total:qs.length,seen,acc:n?Math.round(c/n*100):null}}
-function myRank(){if(!App.cloud)return null;const i=App.board.findIndex(b=>b.id===App.uid);return i<0?null:i+1}
+/* inside the loaded top rows the place is exact; below them it comes from the count (null if that failed) */
+function myRank(){if(!App.cloud)return null;const i=App.board.findIndex(b=>b.id===App.uid);if(i<0)return null;
+  if(!App.boardFull||i<App.board.length-1)return i+1;return App.boardAbove==null?null:Math.max(i,num(App.boardAbove))+1}
 function ago(t){const m=Math.round((Date.now()-t)/60000);if(m<1)return'just now';if(m<60)return m+'m ago';const h=Math.round(m/60);if(h<24)return h+'h ago';return Math.round(h/24)+'d ago'}
 function vDash(){
   const p=App.prog,nm=wrongIds().length,xp=calcXp(),lv=level(xp),r=myRank();
@@ -2643,9 +2704,11 @@ function saveStation(){
 }
 
 /* ===================== BATTLE MODE ===================== */
-const BT={hub:null,hubUp:false,hubTry:0,rid:0,pend:{},me:null,stats:null,lb:{kind:'global',mod:'F',rows:null},online:0,invites:[],sent:null,
+const BT={hub:null,hubUp:false,hubTry:0,rid:0,pend:{},me:null,stats:null,lb:{kind:'global',mod:YC.papers[0][2][0],rows:null},online:0,invites:[],sent:null,
   queue:null,room:null,rs:null,code:null,rws:null,rTry:0,q:null,rev:null,mine:null,locked:false,done:null,off:[],cd:null,raf:0,screen:null,search:null,qmod:'all',cfg:{n:10,tpq:15,mod:'all',diff:'mixed',type:'mixed'},joinCode:''};
-const BT_MOD={all:'All modules',F:'Foundation',L:'Locomotor',H:'Blood',R:'Respiratory',C:'CVS'};
+/* Each year battles in its own space: own server hub (players, ratings, leaderboards), own questions. Year 1 keeps the original paths. */
+const BT_MOD=YEAR===1?{all:'All modules',F:'Foundation',L:'Locomotor',H:'Blood',R:'Respiratory',C:'CVS'}:Object.assign({all:'All modules'},...YC.papers.flatMap(p=>p[2]).map(m=>({[m]:MODULES[m].short||MODULES[m].name})));
+const BT_MODS=Object.keys(BT_MOD).filter(m=>m!=='all'),BT_PATH=YEAR===1?'':'/y'+YEAR;
 const BT_BADGES=[['first_win','First Victory','Win your first battle'],['streak5','5-Win Streak','Win 5 battles in a row'],['perfect','Perfect Accuracy','Get every answer right in a 10+ question battle'],['anatomy','Anatomy Master','50 correct Anatomy answers in battles'],['physiology','Physiology Expert','50 correct Physiology answers in battles'],['champion','Proff Champion','Reach 1500 rating after 20 battles']];
 function btUrl(){try{const o=localStorage.getItem('battleUrl');if(o)return o}catch(e){}return window.JSMU_BATTLE_URL||''}
 function btId(){const p=App.profile||{};return `n=${encodeURIComponent((p.name||'Student').slice(0,30))}&a=${encodeURIComponent(avOk(p.avatar)?p.avatar:'')}&c=${encodeURIComponent(COLORS.includes(p.color)?p.color:'')}`}
@@ -2657,7 +2720,7 @@ const btOk=()=>!!(App.cloud&&btUrl());
 // ---------- hub (presence, matchmaking, invites, stats) ----------
 function btReauth(){if(BT.hub){BT.hubTry=0;try{BT.hub.close()}catch(e){}}else btBoot()}
 async function btBoot(){if(!btOk()||BT.hub||needsOnboard())return;const tok=await btToken();if(!tok)return;
-  let ws;try{ws=new WebSocket(btUrl()+'/hub?'+btId(),['jsmu.v1',tok])}catch(e){return}
+  let ws;try{ws=new WebSocket(btUrl()+BT_PATH+'/hub?'+btId(),['jsmu.v1',tok])}catch(e){return}
   BT.hub=ws;
   ws.onopen=()=>{BT.hubUp=true;BT.hubTry=0;btSend({t:'hello'});if(S.view==='battle')btRefresh()};
   ws.onmessage=e=>{let m;try{m=JSON.parse(e.data)}catch(x){return}btHubMsg(m)};
@@ -2667,14 +2730,14 @@ function btSend(m){if(BT.hub&&BT.hubUp){BT.hub.send(JSON.stringify(m));return tr
 function btReq(m){return new Promise((res,rej)=>{const rid=++BT.rid;BT.pend[rid]={res,rej};if(!btSend({...m,rid})){delete BT.pend[rid];rej(new Error('offline'));return}setTimeout(()=>{if(BT.pend[rid]){delete BT.pend[rid];rej(new Error('timeout'))}},12000)})}
 function btHubMsg(m){
   if(m.rid&&BT.pend[m.rid]){const p=BT.pend[m.rid];delete BT.pend[m.rid];if(m.t==='error'){toast(m.msg);p.rej(new Error(m.msg))}else p.res(m)}
-  if(m.t==='hello'){BT.me=m.me;BT.online=m.online;BT.invites=m.invites||[];btInvBar();if(S.view==='battle'&&!BT.screen)keep()}
+  if(m.t==='hello'){BT.me=m.me;BT.season=m.season||null;BT.online=m.online;BT.invites=m.invites||[];btInvBar();if(S.view==='battle'&&!BT.screen)keep()}
   else if(m.t==='invite'){BT.invites=[m.invite,...BT.invites.filter(i=>i.id!==m.invite.id)];btInvBar();try{navigator.vibrate&&navigator.vibrate([60,40,60])}catch(e){}}
   else if(m.t==='invite_status'){if(BT.sent&&BT.sent.id===m.id){BT.sent.status=m.status;if(m.status==='declined'){toast(m.name+' declined your challenge')}btDraw()}}
   else if(m.t==='queued'){BT.online=m.online||BT.online;if(BT.screen==='queue')btDraw()}
   else if(m.t==='matched'){BT.queue=null;btJoin(m.code)}
   else if(m.t==='error'&&!m.rid)toast(m.msg);
 }
-async function btRefresh(){if(!BT.hubUp)return;try{const s=await btReq({t:'stats'});BT.stats=s;BT.me=s.me||BT.me;BT.online=s.online}catch(e){}
+async function btRefresh(){if(!BT.hubUp)return;try{const s=await btReq({t:'stats'});BT.stats=s;BT.me=s.me||BT.me;BT.season=s.season||BT.season;BT.online=s.online}catch(e){}
   try{const l=await btReq({t:'lb',kind:BT.lb.kind,mod:BT.lb.mod});BT.lb.rows=l.rows}catch(e){}if(S.view==='battle'&&!BT.screen)keep()}
 async function btLb(kind,mod){BT.lb.kind=kind;if(mod)BT.lb.mod=mod;BT.lb.rows=null;keep();try{const l=await btReq({t:'lb',kind,mod:BT.lb.mod});BT.lb.rows=l.rows}catch(e){BT.lb.rows=[]}keep()}
 // ---------- invites bar (works on every page) ----------
@@ -2708,7 +2771,7 @@ async function btJoin(code){
   if(S.view!=='battle'){S.view='battle';render()}
   btOpenRoom()}
 async function btOpenRoom(){const tok=await btToken();if(!tok){toast('Please sign in again');return}
-  let ws;try{ws=new WebSocket(btUrl()+'/room/'+BT.code+'?'+btId(),['jsmu.v1',tok])}catch(e){return}
+  let ws;try{ws=new WebSocket(btUrl()+BT_PATH+'/room/'+BT.code+'?'+btId(),['jsmu.v1',tok])}catch(e){return}
   BT.rws=ws;ws._code=BT.code;
   ws.onopen=()=>{BT.rTry=0;BT.ping=setInterval(()=>{if(ws.readyState===1)ws.send(JSON.stringify({t:'ping'}))},15000)};
   ws.onmessage=e=>{let m;try{m=JSON.parse(e.data)}catch(x){return}btRoomMsg(m)};
@@ -2746,7 +2809,7 @@ function btAnswer(c){if(!BT.q||BT.locked||BT.rev)return;if(btNow()>BT.q.closeAt)
 function btLeave(){const live=BT.rs&&!['lobby','done','expired'].includes(BT.rs.phase);
   if(live&&!confirm('Leave this battle? It counts as a loss.'))return;btRoomSend({t:'leave'});btExit()}
 function btExit(){BT.code=null;btLeaveSock();BT.screen=null;BT.rs=null;BT.done=null;BT.q=null;BT.sent=null;cancelAnimationFrame(BT.raf);btDraw();btInvBar();if(S.view==='battle')keep();btRefresh()}
-function btCopy(){const t=`Join my jsmu.app battle! Code: ${BT.code}\nhttps://jsmu.app/#battle=${BT.code}`;try{if(navigator.share){navigator.share({text:t});return}navigator.clipboard.writeText(t);toast('Invite copied')}catch(e){toast('Code: '+BT.code)}}
+function btCopy(){const t=`Join my jsmu.app ${YEAR===1?'':YC.short+' '}battle! Code: ${BT.code}\nhttps://jsmu.app/#battle=${BT.code}`;try{if(navigator.share){navigator.share({text:t});return}navigator.clipboard.writeText(t);toast('Invite copied')}catch(e){toast('Code: '+BT.code)}}
 // ---------- overlay screens ----------
 function btDraw(){let ov=$('btov');if(!BT.screen){if(ov)ov.remove();document.body.classList.remove('btlock');cancelAnimationFrame(BT.raf);return}
   if(!ov){ov=document.createElement('div');ov.id='btov';document.body.appendChild(ov)}document.body.classList.add('btlock');
@@ -2817,7 +2880,7 @@ function vBattle(){
   if(!btOk())return `<div class="bt-page"><div class="bt-hero"><div class="bt-kick">BATTLE MODE</div><h1>KNOWLEDGE IS YOUR WEAPON.</h1><p>Battle Mode works on jsmu.app when you are signed in with Google.</p></div></div>`;
   if(!BT.hub)btBoot();if(BT.hubUp&&!BT.stats)btRefresh();
   const M=BT.me||{rating:1200,prov:true,n:0,wins:0,losses:0,draws:0,streak:0,xp:0},st=BT.stats||{},conn=BT.hubUp;
-  const lbTabs=[['global','Global'],['friends','Friends'],['weekly','Weekly'],['monthly','Monthly'],['mod','By module']];
+  const lbTabs=[['global',YC.short],['friends','Friends'],['weekly','Weekly'],['monthly','Monthly'],['mod','By module']];
   const rows=BT.lb.rows,k=BT.lb.kind;
   const lb=rows==null?'<div class="bt-load">Loading leaderboard…</div>':!rows.length?`<div class="bt-empty">${k==='friends'?'Battle someone and they show up here.':'No battles yet. Be the first on the board.'}</div>`
     :rows.map((r,i)=>`<div class="bt-lr ${r.uid===App.uid?'me':''}"><span class="rk ${i<3?'t'+(i+1):''}">${i+1}</span>${btAv(r,'s')}<b>${esc(r.name)}${r.on?'<i class="dot on"></i>':''}</b><span class="st">${k==='weekly'||k==='monthly'?`${r.pts||0} XP · ${r.wins||0}W`:`${r.n} battle${r.n===1?'':'s'} · ${r.wr}% wins${r.streak>1?' · 🔥'+r.streak:''}`}</span><span class="rt">${k==='weekly'||k==='monthly'?Math.round(r.rating):r.rating}${r.prov?'<small>?</small>':''}</span></div>`).join('');
@@ -2825,9 +2888,9 @@ function vBattle(){
     return `<div class="bt-hr"><span class="res ${res}">${res}</span><div class="tx"><b>vs ${vs}</b><small>${BT_MOD[h.mod]||'All modules'} · ${h.correct}/${h.qn} correct · ${new Date(h.ts).toLocaleDateString('en-GB',{day:'numeric',month:'short'})}</small></div><span class="sc">${h.score}</span><span class="${h.dr>=0?'bt-g':'bt-r'}">${h.dr>=0?'+':''}${h.dr}</span></div>`}).join('');
   const have=new Set((st.badges||[]).map(b=>b.badge));
   return `<div class="bt-page">
-  <div class="bt-hero"><div class="bt-kick">${ic('swords','s')} BATTLE MODE <span class="bt-live ${conn?'on':''}">${conn?`${BT.online||1} online`:'Connecting…'}</span></div>
+  <div class="bt-hero"><div class="bt-kick">${ic('swords','s')} BATTLE MODE · ${YC.short.toUpperCase()} <span class="bt-live ${conn?'on':''}">${conn?`${BT.online||1} online`:'Connecting…'}</span></div>
    <h1>KNOWLEDGE IS<br>YOUR WEAPON.</h1>
-   <div class="bt-me">${btAv({name:App.profile.name,av:App.profile.avatar,col:App.profile.color},'l')}<div><div class="bt-rating">${M.rating}${M.prov?'<small>PROVISIONAL</small>':''}</div><div class="bt-mut">${st.rank?'#'+st.rank+' globally · ':''}${M.n?`${M.wins}W ${M.losses}L${M.draws?' '+M.draws+'D':''}`:'No battles yet'}</div></div></div>
+   <div class="bt-me">${btAv({name:App.profile.name,av:App.profile.avatar,col:App.profile.color},'l')}<div><div class="bt-rating">${M.rating}${M.prov?'<small>PROVISIONAL</small>':''}</div><div class="bt-mut">${st.rank?'#'+st.rank+' in '+YC.short+' · ':''}${M.n?`${M.wins}W ${M.losses}L${M.draws?' '+M.draws+'D':''}`:'No battles yet'}</div></div></div>
    <div class="bt-qm"><div class="row wrap" style="gap:8px;justify-content:center">${Object.entries(BT_MOD).map(([k,l])=>`<button class="bt-chip ${BT.qmod===k?'on':''}" onclick="BT.qmod='${k}';keep()">${l}</button>`).join('')}</div>
     <button class="bt-start" onclick="btQuick()" ${conn?'':'disabled'}>${ic('swords')}<span>START BATTLE</span><small>Quick match · 10 MCQs · 15s</small></button></div>
   </div>
@@ -2841,9 +2904,9 @@ function vBattle(){
   </div>
   ${BT.invites.length?`<div class="bt-sec"><h2>Challenges for you</h2>${BT.invites.map(i=>`<div class="bt-hr">${btAv(i,'s')}<div class="tx"><b>${esc(i.name)}</b><small>${i.settings.n} Qs · ${i.settings.tpq}s · ${BT_MOD[i.settings.mod]}</small></div><button class="bt-btn sm ghost" onclick="btInvReply('${i.id}',false)">Decline</button><button class="bt-btn sm y" onclick="btInvReply('${i.id}',true)">Accept</button></div>`).join('')}</div>`:''}
   <div class="bt-grid2">
-   <div class="bt-sec"><div class="row between wrap" style="gap:8px"><h2>Leaderboard</h2>${k==='mod'?`<div class="row wrap" style="gap:6px">${['F','L','H','R','C'].map(m=>`<button class="bt-chip sm ${BT.lb.mod===m?'on':''}" onclick="btLb('mod','${m}')">${BT_MOD[m]}</button>`).join('')}</div>`:''}</div>
+   <div class="bt-sec"><div class="row between wrap" style="gap:8px"><h2>Leaderboard${BT.season?` <span class="bt-sea">${esc(BT.season.id)} session</span>`:''}</h2>${k==='mod'?`<div class="row wrap" style="gap:6px">${BT_MODS.map(m=>`<button class="bt-chip sm ${BT.lb.mod===m?'on':''}" onclick="btLb('mod','${m}')">${BT_MOD[m]}</button>`).join('')}</div>`:''}</div>
     <div class="bt-tabs">${lbTabs.map(([kk,l])=>`<button class="${k===kk?'on':''}" onclick="btLb('${kk}')">${l}</button>`).join('')}</div><div class="bt-lb">${lb}</div>
-    <p class="bt-mut sm">Ratings work like chess Elo: beat a stronger player to gain more. New players are provisional (?) for their first 10 battles.</p></div>
+    <p class="bt-mut sm">Ratings work like chess Elo: beat a stronger player to gain more. New players are provisional (?) for their first 10 battles. Only ${YC.short} students and ${YC.short} questions count here.</p>${(st.past||[]).length?`<p class="bt-mut sm" style="margin-top:8px">Your past sessions: ${st.past.map(x=>`<b>${esc(x.season)}</b> #${x.rank}, ${x.rating} rating, ${x.wins} win${x.wins===1?'':'s'}`).join(' · ')}</p>`:''}</div>
    <div class="bt-sec"><h2>Recent battles</h2>${hist||'<div class="bt-empty">Your battles show up here.</div>'}
     <h2 style="margin-top:22px">Badges</h2><div class="bt-badges">${BT_BADGES.map(([id,n,d])=>`<div class="bt-badge ${have.has(id)?'got':''}" title="${d}"><span>${have.has(id)?'🏅':'🔒'}</span><b>${n}</b><small>${d}</small></div>`).join('')}</div></div>
   </div>
@@ -2887,7 +2950,7 @@ async function stRefresh(){if(!ST.hubUp)return;
   if(ST.tab==='lb'&&ST.lb.rows==null)stLb(ST.lb.kind,true);
   if(ST.tab==='admin'&&ST.me.admin)stReports();
   if(S.view==='study')keep()}
-function stXp(x){x=num(x);if(App.prog&&x>num(App.prog.sx)){App.prog.sx=x;saveAll()}}
+function stXp(x){x=num(x);if(!App.prog)return;const sn=App.prog.sn,first=seasonOn()&&sn&&sn.s==null;if(first)sn.s=Math.max(x,num(App.prog.sx));if(first||x>num(App.prog.sx)){App.prog.sx=Math.max(x,num(App.prog.sx));saveAll()}}
 async function stLb(kind,quiet){ST.lb={kind,rows:null};if(!quiet)keep();try{ST.lb.rows=(await stReq({t:'lb',kind})).rows}catch(e){ST.lb.rows=[]}if(S.view==='study')keep()}
 async function stReports(id){try{ST.reports=(await stReq({t:'reports',resolve:id||undefined})).rows}catch(e){ST.reports=[]}if(S.view==='study')keep()}
 function stTab(t){ST.tab=t;if(t==='lb'&&ST.lb.rows==null)stLb(ST.lb.kind);if(t==='admin')stReports();if(t==='stats'||t==='rooms')stRefresh();keep()}
@@ -3250,24 +3313,91 @@ function vTrends(){
 
 /* ===================== LEADERBOARD ===================== */
 function vBoard(){
-  const head=`<div class="head"><h1>Leaderboard</h1><p>${YEAR===1?'The top 5 students in your class, ranked by XP.':`<b>${YC.name}</b> students only, ranked by XP earned in ${YC.short}. XP from other years doesn't count here.`}</p>
+  const head=`<div class="head"><h1>Leaderboard</h1>${seasonOn()?`<div class="row wrap" style="gap:8px;margin:10px 0 2px"><span class="pill g">${ic('trophy','s')}${esc(App.season.id)} session</span><span class="pill">Started ${new Date(num(App.season.at)).toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'})}</span></div>`:''}<p>${YEAR===1?'The top 5 students in your class, ranked by XP.':`<b>${YC.name}</b> students only, ranked by XP earned in ${YC.short}. XP from other years doesn't count here.`}</p>
    <div class="howxp" style="margin-top:14px"><span class="pill">${ic('check','s')}10 XP per correct MCQ</span><span class="pill">${ic('clip','s')}5 XP per OSPE mark</span></div></div>`;
   const emp=(i,t,p,btn='')=>head+`<div class="card empty"><div class="eic">${ic(i,'l')}</div><h3>${t}</h3><p>${p}</p>${btn}</div>`;
   if(!App.cloud)return App.guest?emp('trophy','Sign in to join the leaderboard','You\'re using jsmu.app as a guest, so your scores stay on this device. Sign in to Claude to rank against your class.',`<button class="btn pri" style="margin-top:18px" onclick="leaveGuest()">Use my Claude account</button>`):emp('trophy','The leaderboard is on the shared link','Open the shared jsmu.app link while signed in to Claude to compete with your class.');
   if(App.boardState==='loading')return head+`<div class="card empty"><div class="spin" style="margin:0 auto"></div></div>`;
   if((App.boardState==='err'||App.boardState==='slow')&&!App.board.length)return emp('trophy',"Can't reach the leaderboard","Check your connection. It will update by itself.");
   const top=App.board.slice(0,5),r=myRank(),me=App.board.find(b=>b.id===App.uid);
-  if(!top.length)return emp('trophy','No one is ranked yet','Finish a session to become the first on the board.',`<button class="btn pri" style="margin-top:18px" onclick="quick()">Start 10 MCQs</button>`);
+  if(!top.length)return emp('trophy',seasonOn()?`The ${esc(App.season.id)} leaderboard is open`:'No one is ranked yet','Finish a session to become the first on the board.',`<button class="btn pri" style="margin-top:18px" onclick="quick()">Start 10 MCQs</button>`);
   const sub=b=>[b.college,b.batch].filter(Boolean).map(esc).join(' · ');
   const pd=(b,i)=>b?`<div class="pd p${i+1}"><div class="who"><div class="crown">${i===0?'👑':''}</div><div class="avw">${initAv(b,'l')}<span class="rk">${i+1}</span></div><div class="nm">${esc(b.name)}</div><div class="sb">${b.id===App.uid?'<span class="gtx b">You</span>':'&nbsp;'}</div></div><div class="base"><div class="xp">${b.xp}</div><div class="xs">XP<span class="pacc"> · ${pctOf(b)}% accuracy</span></div></div></div>`:'<div></div>';
-  const row=(b,i)=>`<div class="lr ${b.id===App.uid?'me':''}"><span class="n">${i+1}</span>${initAv(b,'m')}<div class="t"><b>${esc(b.name)}${b.id===App.uid?' <span class="pill g" style="height:20px;font-size:11px">You</span>':''}</b></div><div class="xp"><b>${b.xp} XP</b><small>${pctOf(b)}% accuracy · 🔥 ${b.streak}</small></div></div>`;
+  const row=(b,i)=>`<div class="lr ${b.id===App.uid?'me':''}"><span class="n">${i===null?'–':i+1}</span>${initAv(b,'m')}<div class="t"><b>${esc(b.name)}${b.id===App.uid?' <span class="pill g" style="height:20px;font-size:11px">You</span>':''}</b></div><div class="xp"><b>${b.xp} XP</b><small>${pctOf(b)}% accuracy · 🔥 ${b.streak}</small></div></div>`;
   return head+`<div class="card" style="padding:26px 22px 0;overflow:hidden"><div class="podium">${pd(top[1],1)}${pd(top[0],0)}${pd(top[2],2)}</div></div>
   ${top.slice(3).map((b,i)=>row(b,i+3)).join('')}
-  ${r&&r>5?`<div class="sec" style="margin-top:26px"><h2>Your position</h2></div>${row(me,r-1)}`:''}
+  ${me&&(r===null||r>5)?`<div class="sec" style="margin-top:26px"><h2>Your position</h2></div>${row(me,r===null?null:r-1)}`:''}
   ${!me?`<div class="note g" style="margin-top:18px">${ic('bolt')}<span>${App.readOnly?"You can see the board, but your scores can't be posted. Ask whoever shared jsmu.app to give you edit access.":"Finish a session to get on the board."}</span></div>`:''}
-  <p class="xs t3" style="margin-top:18px;text-align:center">${ic('users','s')} ${App.board.length} student${App.board.length===1?'':'s'} ranked · updates live</p>`;
+  <p class="xs t3" style="margin-top:18px;text-align:center">${ic('users','s')} ${(n=>n!=null?`${n.toLocaleString()} student${n===1?'':'s'} ranked · `:'')(App.boardFull?App.boardTotal:App.board.length)}updates every 10 minutes</p>`;
 }
 
+/* ===================== SEASONS (admin) =====================
+   Starting a session: 1) every row of the running leaderboard is copied to season_arch/<id>_y<N>_<i> {rows} and read back to check it,
+   2) config/seasons switches the years over in one write, 3) the battle server archives and resets those years' battle ratings.
+   Nothing is deleted: the old rows also stay where they are. Any step can be repeated; a year that has switched is skipped. */
+const SEA={cfg:null,err:'',sid:'',yrs:{1:1,2:1},ok:false,busy:false,log:[],bt:{},view:null};
+const seaYears=()=>Object.keys(YEARS).map(Number).filter(y=>SEA.yrs[y]),seaBt=y=>!!(YEARS[y].feat&&YEARS[y].feat.battle);
+/* one short conversation with a year's battle hub */
+function btAdmin(y,msg){return new Promise(async(res,rej)=>{const tok=await btToken();if(!btUrl()||!tok){rej(new Error('Not signed in to the battle server'));return}
+  let ws;try{ws=new WebSocket(btUrl()+(y>1?'/y'+y:'')+'/hub?'+btId(),['jsmu.v1',tok])}catch(e){rej(e);return}
+  const end=(f,v)=>{clearTimeout(t);try{ws.close()}catch(e){}f(v)},t=setTimeout(()=>end(rej,new Error('The battle server did not answer. Is the new version deployed?')),12000);
+  ws.onopen=()=>ws.send(JSON.stringify({...msg,rid:1}));ws.onerror=()=>end(rej,new Error('The battle server refused the connection. Is the new version deployed?'));
+  ws.onmessage=e=>{let m;try{m=JSON.parse(e.data)}catch(x){return}if(m.rid!==1)return;m.t==='error'?end(rej,new Error(m.msg)):end(res,m)}})}
+async function seaLoad(){if(!App.isOwner)return;SEA.err='';
+  try{const s=await withTimeout(rawDb().doc('config/seasons').get(),15000);SEA.cfg=seaCfg(s.exists?s.data():null);if(!SEA.sid){const ids=Object.values(SEA.cfg.years).map(y=>+y.id);SEA.sid=String(ids.length?Math.max(...ids):new Date().getFullYear())}}
+  catch(e){SEA.err=e&&e.code==='quota_exceeded'?'The database has used up its free reads for today. Try again after 1 PM Pakistan time, or turn on pay-as-you-go in Firebase.':"Couldn't load the seasons. Check your connection and try again."}
+  if(S.view==='seasons')keep();
+  for(const y of Object.keys(YEARS).map(Number).filter(seaBt)){try{SEA.bt[y]=await btAdmin(y,{t:'season_info'})}catch(e){SEA.bt[y]={err:e.message}}}
+  if(S.view==='seasons')keep()}
+const seaRow=(d)=>{const r=cleanProfile(d.data())||{};return{u:d.id,n:r.name,x:r.xp,c:r.correct,a:r.attempted,o:r.ospe}};
+async function seaArchive(y,sid){const db=rawDb(),cur=SEA.cfg.years[y],prev=cur?cur.id:String(+sid-1),col=cur?'seasons/'+cur.id+'/y'+y:profCol(y);
+  const s=await withTimeout(db.collection(col).get(),90000);if(s.metadata&&s.metadata.fromCache)throw new Error('You seem to be offline');
+  const rows=s.docs.map(seaRow).filter(r=>r.n).sort((a,b)=>b.x-a.x),sum=rows.reduce((t,r)=>t+r.x,0),ch=[];for(let i=0;i<rows.length;i+=1000)ch.push(rows.slice(i,i+1000));
+  let n=0,x=0;for(let i=0;i<ch.length;i++){const ref=db.doc(`season_arch/${prev}_y${y}_${i}`);await withTimeout(ref.set({id:prev,y,i,rows:ch[i]}),30000);
+    const b=await withTimeout(ref.get(),30000),br=b.exists&&Array.isArray(b.data().rows)?b.data().rows:[];n+=br.length;x+=br.reduce((t,r)=>t+num(r.x),0)}
+  if(n!==rows.length||x!==sum)throw new Error(`The ${YEARS[y].short} archive did not match when it was read back`);
+  return{id:prev,y,at:Date.now(),n,chunks:ch.length,xp:sum}}
+function seaStart(){const sid=SEA.sid.trim(),ys=seaYears();if(!App.isOwner||SEA.busy)return;
+  if(!/^20\d\d$/.test(sid)){toast('Enter the session as a year, such as 2027');return}if(!ys.length){toast('Choose at least one year');return}
+  const bad=ys.find(y=>{const c=SEA.cfg.years[y];return c&&c.id>sid});if(bad){toast(`${YEARS[bad].short} is already in the ${SEA.cfg.years[bad].id} session`);return}
+  modal(`<h3>Start the ${esc(sid)} session?</h3><p class="sm t2">${ys.map(y=>YEARS[y].short).join(' and ')}: the leaderboard and battle ratings go back to the start for every student. The final standings are saved first, and no progress, bookmarks or history is touched.</p><label class="seack" style="margin:14px 0"><input type="checkbox" onchange="document.getElementById('seago').disabled=!this.checked"><span>I want to end the current session for these years</span></label><div class="row" style="justify-content:flex-end;gap:8px"><button class="btn ghost" onclick="closeModal()">Cancel</button><button class="btn pri" id="seago" disabled onclick="closeModal();seaRun()">Start ${esc(sid)}</button></div>`)}
+async function seaRun(){if(!App.isOwner||SEA.busy)return;const sid=SEA.sid.trim(),ys=seaYears();SEA.busy=true;SEA.log=[];
+  const log=(t,k='')=>{SEA.log.push([t,k]);if(S.view==='seasons')keep()};
+  try{const s=await withTimeout(rawDb().doc('config/seasons').get(),15000);SEA.cfg=seaCfg(s.exists?s.data():null);
+    const cfg=JSON.parse(JSON.stringify(SEA.cfg)),todo=ys.filter(y=>!(cfg.years[y]&&cfg.years[y].id>=sid));
+    for(const y of todo){log(`${YEARS[y].short}: saving the final standings…`);const a=await seaArchive(y,sid);cfg.past=cfg.past.filter(p=>!(p.id===a.id&&p.y===y)).concat(a);SEA.log.pop();log(`${YEARS[y].short}: ${a.n.toLocaleString()} students saved in the ${a.id} archive and checked`,'ok')}
+    if(todo.length){const at=Date.now();todo.forEach(y=>{const c=cfg.years[y];cfg.years[y]={id:sid,prev:c?c.id:String(+sid-1),at}});await withTimeout(rawDb().doc('config/seasons').set({...cfg,updatedAt:at}),15000);SEA.cfg=cfg;log(`${sid} leaderboards are open for ${todo.map(y=>YEARS[y].short).join(' and ')}`,'ok')}
+    else log('These years are already in the '+sid+' session','ok');
+  }catch(e){log((e&&e.code==='permission-denied'?'Not allowed. Publish the new Firestore rules first, then try again':e&&e.code==='quota_exceeded'?'The database has used up its free allowance for today':e&&e.message||'The database did not answer')+'. The leaderboards were not changed.','bad');SEA.busy=false;keep();return}
+  for(const y of ys.filter(seaBt)){try{const d=await btAdmin(y,{t:'season_start',id:sid,prev:String(+sid-1)});SEA.bt[y]=d;log(`${YEARS[y].short} battles: ${d.already?'already in this session':'ratings saved and reset'}`,'ok')}catch(e){log(`${YEARS[y].short} battles were not reset. ${e.message.replace(/[.?]?$/,x=>x||'.')} Press Start again to retry only this step.`,'bad')}}
+  SEA.busy=false;if(S.view==='seasons')keep()}
+async function seaOpen(id,y,kind){SEA.view={id,y,kind,rows:null,q:''};keep();try{
+    if(kind==='bt')SEA.view.rows=(await btAdmin(y,{t:'season_lb',season:id})).rows.map(r=>({u:r.uid,n:r.name,rank:r.rank,v:[r.rating,r.n,r.wins,r.xp]}));
+    else{const p=SEA.cfg.past.find(p=>p.id===id&&p.y===y),cs=await Promise.all([...Array(num(p&&p.chunks))].map((_,i)=>withTimeout(rawDb().doc(`season_arch/${id}_y${y}_${i}`).get(),20000)));
+      if(cs.some(c=>!c.exists))throw new Error('missing');SEA.view.rows=cs.flatMap(c=>c.data().rows).map((r,i)=>({u:r.u,n:r.n,rank:i+1,v:[r.x,r.a?Math.round(r.c/r.a*100)+'%':'—',r.a,r.o]}))}
+  }catch(e){SEA.view.rows='err'}keep()}
+const SEA_COLS={xp:['XP','Accuracy','MCQs answered','OSPE marks'],bt:['Rating','Battles','Wins','Battle XP']};
+async function seaCsv(){const V=SEA.view;if(!V||!Array.isArray(V.rows))return;const c=v=>{let t=String(v);if(/^[=+\-@\t]/.test(t))t="'"+t;return '"'+t.replace(/"/g,'""')+'"'};
+  const d=await dlInit(),name=`jsmu-${V.id}-year${V.y}-${V.kind==='bt'?'battles':'leaderboard'}.csv`,data=[['Rank','Name',...SEA_COLS[V.kind],'Student ID'],...V.rows.map(r=>[r.rank,r.n,...r.v,r.u])].map(r=>r.map(c).join(',')).join('\r\n');
+  if(!d){toast("Downloads aren't available here");return}try{await d.save({filename:name,data})}catch(e){toast("Couldn't save the file")}}
+function seaQ(v){SEA.view.q=v;const e=$('seatb');if(e)e.innerHTML=seaTb()}
+function seaTb(){const V=SEA.view,q=V.q.trim().toLowerCase(),l=V.rows.filter(r=>!q||r.n.toLowerCase().includes(q));
+  return l.slice(0,100).map(r=>`<tr><td>${r.rank}</td><td><b>${esc(r.n)}</b></td>${r.v.map(x=>`<td>${typeof x==='number'?x.toLocaleString():esc(x)}</td>`).join('')}</tr>`).join('')+(l.length>100?`<tr><td colspan="6" class="t3">Showing 100 of ${l.length.toLocaleString()}. Search by name, or download the full list.</td></tr>`:l.length?'':'<tr><td colspan="6" class="t3">No students here.</td></tr>')}
+function vSeasons(){if(!App.isOwner)return `<div class="card empty"><h3>Admins only</h3></div>`;
+  const head=`<div class="head"><h1>Leaderboard seasons</h1><p>Start a new academic session and look up past ones. Only you can see this page.</p></div>`,C=SEA.cfg,day=t=>new Date(num(t)).toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'});
+  if(SEA.err)return head+`<div class="card empty"><h3>Not available right now</h3><p>${esc(SEA.err)}</p><button class="btn" onclick="seaLoad()">Retry</button></div>`;
+  if(!C)return head+`<div class="card empty"><div class="spin" style="margin:0 auto"></div></div>`;
+  const ys=Object.keys(YEARS).map(Number),V=SEA.view;
+  const bt=y=>{if(!seaBt(y))return '—';const b=SEA.bt[y];return !b?'…':b.err?`<span class="pill r" title="${esc(b.err)}">No answer</span>`:b.season?esc(b.season.id)+' session':'First session'};
+  const past=[...C.past.map(p=>({...p,kind:'xp'})),...ys.flatMap(y=>((SEA.bt[y]||{}).past||[]).map(p=>({id:p.id,y,at:p.ends,n:p.players,kind:'bt'})))].sort((a,b)=>b.id.localeCompare(a.id)||a.y-b.y||(a.kind<b.kind?1:-1));
+  return head+`<div class="card" style="padding:0;overflow-x:auto"><table class="mtab seat"><thead><tr><th>Year</th><th>Leaderboard</th><th>Started</th><th>Battles</th></tr></thead><tbody>${ys.map(y=>{const c=C.years[y];return `<tr><td><b>${YEARS[y].short}</b></td><td>${c?esc(c.id)+' session':'All time'}</td><td>${c?day(c.at):'—'}</td><td>${bt(y)}</td></tr>`}).join('')}</tbody></table></div>
+  <div class="card" style="margin-top:16px"><h2>Start a new session</h2><p class="sm t2" style="margin:6px 0 16px">Saves the final standings, then opens an empty leaderboard. Students keep their XP, level, progress, bookmarks and history.</p>
+   <div class="field"><label class="fl" for="seaid">Session</label><input id="seaid" inputmode="numeric" maxlength="4" style="max-width:140px" value="${esc(SEA.sid)}" oninput="SEA.sid=this.value" ${SEA.busy?'disabled':''}></div>
+   <div class="fl">Years</div><div class="chips" style="margin-bottom:18px">${ys.map(y=>`<button class="chip ${SEA.yrs[y]?'on':''}" aria-pressed="${!!SEA.yrs[y]}" ${SEA.busy?'disabled':''} onclick="SEA.yrs[${y}]=!SEA.yrs[${y}];keep()">${YEARS[y].short}</button>`).join('')}</div>
+   <button class="btn pri" onclick="seaStart()" ${SEA.busy?'disabled':''}>${ic('trophy','s')}${SEA.busy?'Working…':'Start session'}</button>
+   ${SEA.log.length?`<div style="margin-top:16px" role="status">${SEA.log.map(([t,k])=>`<p class="sm" style="margin:6px 0${k==='bad'?';color:var(--red)':''}">${k==='ok'?ic('check','s'):k==='bad'?ic('x','s'):''} ${esc(t)}</p>`).join('')}</div>`:''}</div>
+  <div class="sec"><h2>Past sessions</h2></div>${past.length?`<div class="chips">${past.map(p=>`<button class="chip ${V&&V.id===p.id&&V.y===p.y&&V.kind===p.kind?'on':''}" onclick="seaOpen(${jsArg(p.id)},${num(p.y)},'${p.kind}')">${esc(p.id)} · ${YEARS[p.y].short} ${p.kind==='bt'?'battles':'leaderboard'}<span class="n">${num(p.n).toLocaleString()}</span></button>`).join('')}</div>`:`<p class="sm t3">Sessions you end are listed here with every student's final place.</p>`}
+  ${V?`<div class="card" style="margin-top:14px;padding:0">${V.rows===null?'<div class="spin" style="margin:30px auto"></div>':V.rows==='err'?'<p class="sm" style="padding:18px">Couldn\'t load this session. Tap it again to retry.</p>':`<div class="row between wrap" style="gap:10px;padding:16px"><input class="tsearch" style="flex:1;min-width:180px" placeholder="Search by name" aria-label="Search by name" value="${esc(V.q)}" oninput="seaQ(this.value)"><button class="btn" onclick="seaCsv()">Download CSV</button></div><div style="overflow-x:auto"><table class="mtab seat"><thead><tr><th>#</th><th>Name</th>${SEA_COLS[V.kind].map(c=>`<th>${c}</th>`).join('')}</tr></thead><tbody id="seatb">${seaTb()}</tbody></table></div>`}</div>`:''}`}
 
 /* ===================== HIGH-YIELD NOTES ===================== */
 const NK={hy:['High-yield','star'],clinical:['Clinicals','pulse'],mnemonic:['Mnemonics','spark'],values:['Values to remember','chart'],compare:['Comparisons','list'],slides:['Slide images','eye'],histo:['Histology slides','eye']};
@@ -3356,7 +3486,7 @@ async function loadMembers(){if(!App.cloud||!App.isOwner)return;App.members=null
    let ps={};try{ps=await App.user.profiles(list.map(x=>x.id))||{}}catch(e){}
    const nm=Object.fromEntries(App.board.map(b=>[b.id,b.name]));
    /* names: leaderboard rows only cover the top students, so read each missing member's own profile */
-   const miss=list.filter(x=>!nm[x.id]).map(x=>x.id);
+   list.forEach(x=>{if(!nm[x.id]&&x.mn)nm[x.id]=x.mn});const miss=list.filter(x=>!nm[x.id]).map(x=>x.id);
    for(let i=0;i<miss.length;i+=20)await Promise.all(miss.slice(i,i+20).map(async id=>{try{const p=await App.db.doc('profiles/'+id).get();if(p.exists){const n=String((p.data()||{}).name||'').trim();if(n)nm[id]=n}}catch(e){}}));
    list.forEach(x=>{if(!nm[x.id]&&x.mn)nm[x.id]=x.mn});
    App.members=list.map(x=>({...x,name:nm[x.id]||'',email:(ps[x.id]&&ps[x.id].email)||''})).sort((a,b)=>b.at-a.at)}catch(e){App.members='err'}
@@ -4336,7 +4466,7 @@ function saveYear(y,t){return memWrite(d=>({...d,year:y,yearAt:t,updatedAt:num(d
 function yearPrefetch(y){try{(window.JSMU_YEARS[y]||[]).forEach(f=>{const v=(window.JSMU_V||{})[f],l=document.createElement('link');l.rel='prefetch';l.as='script';l.href=f+(v?'?v='+v:'');document.head.appendChild(l)})}catch(e){}}
 /* open the page the student was on before the switch, if this year has it */
 function yearView(){let v='';try{v=(JSON.parse(sessionStorage.getItem('jsmu_ysw'))||{}).v||'';sessionStorage.removeItem('jsmu_ysw')}catch(e){}
-  if(v==='profile'){initForm();return v}if(!navItems().some(n=>n[0]===v))return 'dash';if(v==='members')loadMembers();return v}
+  if(v==='profile'){initForm();return v}if(!navItems().some(n=>n[0]===v))return 'dash';if(v==='members')loadMembers();if(v==='seasons')seaLoad();return v}
 async function chooseYear(y){y=+y;if(!YEARS[y]||yearBusy)return;yearBusy=true;closeModal();
   const prev=App.memberYear,t=Date.now();App.memberYear=y;lsSet('year',y);
   let yw=null;if(App.cloud&&!(prev===y&&!yearTo())){lsSet('yearTo',{u:App.uid,y,t});if(!App.readOnly)yw=saveYear(y,t)}

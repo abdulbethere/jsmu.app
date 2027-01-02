@@ -47,7 +47,7 @@ async def main():
     for v in ['dash','practice','analytics','syllabus','board','flash','ospe','notes','trends','profile','viva','battle']:
       await pg.evaluate(f"go('{v}')");await pg.wait_for_timeout(300)
       await pg.screenshot(path=f'/tmp/s2_{v}.png')
-    chk(await pg.evaluate('S.view')!='battle','battle blocked in Y2')
+    chk('GIT' in await pg.evaluate('document.body.innerText') and await pg.evaluate('S.view')=='battle','battles open in Y2')
     # quiz in Y2 with bookmark + review
     await pg.evaluate("go('practice')");await pg.wait_for_timeout(300)
     await pg.evaluate("startMock2('P1',50)");await pg.wait_for_timeout(400);await pg.screenshot(path="/tmp/s_mockmodal.png");await pg.click("#modal .btn.pri");await pg.wait_for_timeout(600)

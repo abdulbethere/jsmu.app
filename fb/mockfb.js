@@ -10,5 +10,5 @@ const auth={get currentUser(){if(user)user.getIdToken=async()=>'dev.'+user.uid;r
  async signInWithRedirect(){window.__redirected=1},async signOut(){user=null;localStorage.removeItem('MOCKAUTH')}};
 function GoogleAuthProvider(){this.setCustomParameters=()=>{}}
 const authF=()=>auth;authF.GoogleAuthProvider=GoogleAuthProvider;
-window.firebase={initializeApp:c=>{window.__cfg=c},auth:authF,firestore:()=>({settings(){},doc,collection:c=>q(c)})};
+window.firebase={initializeApp:c=>{window.__cfg=c},auth:authF,firestore:()=>({settings(){},doc,collection:c=>q(c),count:async(c,f,v)=>{if(window.__failCount)throw new Error('count');__fsr++;const d=db();return Object.keys(d).filter(k=>k.startsWith(c+'/')&&k.split('/').length===c.split('/').length+1&&d[k][f]>v).length}})};
 })();
